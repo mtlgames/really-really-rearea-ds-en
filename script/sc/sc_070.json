@@ -365,7 +365,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……しょうがないかな。\\nやっぱり、火って怖いもん。\\n熱いし、火傷したら\\n大変だし。火事になったら\\n死んじゃうかもしれないし。\\n",
-   "en": "...I guess it can't be helped. Fire really is scary. It's hot, and it's awful if you get burned. And if there's a fire in your house, you could even die.",
+   "en": "...I guess I can't blame her. Fire really is scary. It's hot, and it's awful if you get burned. And if there's a fire in your house, you could even die.",
    "status": "done"
   },
   {
@@ -380,7 +380,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「残念だけど、怖いなら\\n　仕方ないね。\\n　じゃあ、ボクのを見てて、\\n　もしやりたくなったら\\n　言ってよ」\\n",
-   "en": "\"It's too bad, but if you're scared, it can't be helped. Then watch me do mine, and if you start to want to try it, tell me.\"",
+   "en": "\"It's too bad, but if you're scared, that's okay. Then watch me do mine, and if you feel like trying it, tell me.\"",
    "status": "done"
   },
   {
@@ -605,7 +605,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全然熱くもないことに、\\n逆にちょっと驚いた顔の楓。\\n",
-   "en": "It wasn't hot at all, and Kaede looked a little surprised by that instead.",
+   "en": "It wasn't hot at all, which actually seemed to surprise Kaede a little.",
    "status": "done"
   },
   {
@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　楓のそれで、最後の一本」\\n",
-   "en": "\"Yeah. That one you've got is the very last, Kaede.\"",
+   "en": "\"Yeah. That one you've got is the very last one, Kaede.\"",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また、こうやって一緒に。\\n　ずっとやっていけばさ、\\n　終わっちゃっても寂しく\\n　ないよ」\\n",
-   "en": "\"Together like this, again. If we keep on doing it always, then it won't be sad even when it's over.\"",
+   "en": "\"Together like this, again. If we just keep on doing it forever, then it won't be sad even when it's over.\"",
    "status": "done"
   },
   {
@@ -1040,7 +1040,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんもお母さんも\\nおじさんもおばさんも\\nみんなが笑ってくれてる\\nその場所で……。\\n",
-   "en": "In that place where my mom and dad, Mikio-san and Momiji-san, and everyone else were smiling...",
+   "en": "In that place where everyone was smiling, my mom and dad, and Mikio-san and Momiji-san, too...",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと一緒にいてね」\\n",
-   "en": "\"Please stay together with me forever.\"",
+   "en": "\"Please, let's stay together forever.\"",
    "status": "done"
   },
   {

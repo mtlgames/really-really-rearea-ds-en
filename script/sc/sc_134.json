@@ -365,7 +365,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前も言ったけど、\\n　楓が好きでやらせてること\\n　でもないし、楓は関係ない\\n　から安心しろ」\\n",
-   "en": "\"I've told you before, it's not like you were making them do it for fun. It has nothing to do with you, Kaede, so relax.\"",
+   "en": "\"I've told you before, it's not like they were doing it because you wanted them to. It has nothing to do with you, Kaede, so relax.\"",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "青空の中に散らばる\\n桃色の点描。\\nそんな光景を眺めながら\\n楓が眩しげに目を細める。\\n",
-   "en": "Dots of pink scattered across the blue. Kaede gazed at the scene, narrowing her eyes as if it dazzled her.",
+   "en": "Dots of pink scattered across the blue. Kaede gazed at the scene, narrowing her eyes against the brightness.",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寂しげながらも、\\nどこかスッキリとした声。\\n完全に終わったことで、\\n逆に区切りがついたのかも\\nしれない。\\n",
-   "en": "She sounded lonely, but somehow refreshed, too. Maybe having it well and truly over had helped her draw a line under it.",
+   "en": "She sounded lonely, but somehow refreshed, too. Maybe having it well and truly over had helped her put it behind her.",
    "status": "done"
   },
   {
@@ -920,7 +920,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、娘が立派に\\n　成長した証だからねえ。\\n　撮れるものならもちろん\\n　撮ってるよ」\\n",
-   "en": "\"Well now, they'd be proof of how splendidly my daughter has grown! If I could have caught her snoring with her mouth wide open, then of course I did.\"",
+   "en": "\"Well now, it would be proof of how splendidly my daughter has grown! If I could have caught her snoring with her mouth wide open, then of course I would have.\"",
    "status": "done"
   },
   {
@@ -2030,7 +2030,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「撮り直し、\\n　もう……っ！！」\\n",
-   "en": "\"There's no taking it... again...!!\"",
+   "en": "\"I can't... take... another one...!!\"",
    "status": "done"
   },
   {
@@ -2270,7 +2270,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "触れるのは二度目の、\\n小さな桜の手のひら。\\n柔らかく、温かいそれは、\\n俺の手とは完全に\\n別物だった。\\n",
-   "en": "It was the second time I'd touched that small palm of Sakura's. Soft and warm, it was a completely different thing from my own hand.",
+   "en": "It was the second time I'd touched that small palm of Sakura's. Soft and warm, it felt nothing at all like my own hand.",
    "status": "done"
   },
   {
@@ -2315,7 +2315,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉家で、\\n初めて楓に出会った。\\nその後で桜を紹介された。\\n",
-   "en": "At the Fuyou house, I met Kaede for the first time. After that, she introduced me to Sakura.",
+   "en": "At the Fuyou house, I met Kaede for the first time. After that, I was introduced to Sakura.",
    "status": "done"
   },
   {
@@ -2540,7 +2540,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "変わらずにはいられない\\nのか、とふと思う。\\nけれどそれは……\\n前に進めなくするほどの\\nしがらみじゃない。\\n",
-   "en": "Things can't stay the way they are, can they? The thought suddenly crossed my mind. But that... wasn't the kind of tie that would hold us back from moving forward.",
+   "en": "Things can't stay the way they are, can they? The thought suddenly crossed my mind. But that... wasn't the kind of shackle that could keep us from moving forward.",
    "status": "done"
   },
   {
@@ -2570,7 +2570,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　今度は学校以外で、だね」\\n",
-   "en": "\"Well then, next time it'll be somewhere that isn't school, won't it?\"",
+   "en": "\"Well then, next time it'll be somewhere outside school, won't it?\"",
    "status": "done"
   },
   {
@@ -2585,7 +2585,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　学校以外で、必ずまた」\\n",
-   "en": "\"Yeah. Somewhere that isn't school. We'll meet again for sure.\"",
+   "en": "\"Yeah. Somewhere outside school. We'll meet again for sure.\"",
    "status": "done"
   },
   {
@@ -2630,7 +2630,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かろうじて繋ぎとめられて\\nいた『今までの』日常が、\\nその言葉と共に崩れていく。\\n",
-   "en": "The everyday life we'd had \"until now\" had only just been holding together, and with that word, it crumbled away.",
+   "en": "The everyday life we'd had \"until now\" had barely been holding together, and with that word, it crumbled away.",
    "status": "done"
   },
   {
@@ -2690,7 +2690,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつの日か、たいせつな人の\\n名前を、大切なものに……。\\n一緒にいられない代わりに、\\nぬいぐるみにつけた名前は、\\n大切な男の子の名前……。\\n",
-   "en": "Someday, the name of someone precious, given to something precious... Because we can't be together, the name I gave that plush toy was the name of a boy who is precious to me...",
+   "en": "Someday, the name of someone precious, given to something precious... Because we can't be together, I named my plush toy after a boy who is precious to me...",
    "status": "done"
   },
   {
@@ -2825,7 +2825,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "爽やかな笑顔で告げられる\\nお礼。\\nそこには、楓の素直な\\n気持ちがこめられていた。\\n",
-   "en": "She thanked me with a clear, fresh smile. Kaede's honest feelings were in every word.",
+   "en": "She thanked me with a bright, open smile. Kaede's honest feelings were in every word.",
    "status": "done"
   },
   {
@@ -2900,7 +2900,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は二人の気持ちを\\n正面から受け止めて、\\nそして勢いよく頭を下げた。\\n",
-   "en": "I took in what they both felt, facing them squarely, and then bowed my head with all the energy I had.",
+   "en": "I took in what they both felt, facing them squarely, and then gave them a deep, vigorous bow.",
    "status": "done"
   },
   {

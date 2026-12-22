@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……だとしたら、\\n顔を合わせないように、\\n早めに部屋に入った方が\\nいいかもしれない。\\nボクは手だけ洗うと、\\nすぐに階段を登って行った。\\n",
-   "en": "...If she was, maybe I'd better get into my room quick, so we wouldn't run into each other. I just washed my hands and went right up the stairs.",
+   "en": "...If she was, maybe I'd better get into my room quick, so we wouldn't run into each other. I only stopped to wash my hands, then went right up the stairs.",
    "status": "done"
   },
   {
@@ -335,7 +335,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その手に握られていた\\n人形が、力いっぱい\\nボクへと投げつけられる。\\n",
-   "en": "The doll in Kaede's hand came flying at me, thrown as hard as she could.",
+   "en": "Kaede threw the doll in her hand right at me, as hard as she could.",
    "status": "done"
   },
   {
@@ -485,7 +485,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幹夫おじさんがくれた、\\n今この家でたった一箇所、\\nボクが自由にいられる場所。\\n",
-   "en": "Mikio-san gave it to me. It's the only place in this house now where I can be however I want.",
+   "en": "Mikio-san gave it to me. It's the only place in this house now where I can be free.",
    "status": "done"
   },
   {
@@ -1325,7 +1325,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仕方ないよね……」\\n",
-   "en": "\"Oh, well. Can't be helped...\"",
+   "en": "\"I guess there's nothing I can do...\"",
    "status": "done"
   },
   {
@@ -1385,7 +1385,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんが帰ってくる\\nまでは、まだかなり時間が\\nありそうだ。さっきまで\\n濡れてたから、少し寒い。\\n",
-   "en": "It'd still be a long time until Mikio-san got home. I was cold, because I'd been getting wet until just now.",
+   "en": "It'd still be a long time until Mikio-san got home. I was a little cold from getting wet before.",
    "status": "done"
   },
   {
@@ -1415,7 +1415,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "真っ直ぐに、\\n仁王立ちで、\\n傘も差さずに立っていた。\\n",
-   "en": "She stood there up straight, with her feet planted, and she didn't even have an umbrella.",
+   "en": "She was standing up straight, with her feet planted, and she didn't even have an umbrella.",
    "status": "done"
   },
   {
@@ -1910,7 +1910,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……うあ……うう……」\\n",
-   "en": "\"Uh... uhh... uuh...\"",
+   "en": "\"U... uah... uuu...\"",
    "status": "done"
   },
   {
@@ -2060,7 +2060,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一度も振り返らずに、\\nボクから力いっぱいに\\n遠ざかっていく。\\n",
-   "en": "She never turned around, not once. She just got farther and farther away from me, as hard as she could.",
+   "en": "She never turned around, not once. She just kept running as hard as she could, farther and farther away from me.",
    "status": "done"
   },
   {
@@ -2345,7 +2345,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り……くん……！！」\\n",
-   "en": "\"Ri... kun...!!\"",
+   "en": "\"Ri...-kun...!!\"",
    "status": "done"
   },
   {
@@ -2405,7 +2405,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ少し重い頭を\\n回して部屋の中を確かめる。\\n間違いない、\\n今の俺の部屋だ。\\n",
-   "en": "I turned my still slightly heavy head and checked the room. No doubt about it, this was my room, the one I have now.",
+   "en": "My head was still a little heavy as I looked around the room. No doubt about it, this was my room, the one I have now.",
    "status": "done"
   },
   {
@@ -2795,7 +2795,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが俺を思ってくれてる\\nからだって分かってる。\\nそうすることで、自分達に\\nどんな反動があるかも\\n分かっていて、\\nそれでも言ってくれている。\\n",
-   "en": "I know he's saying it for my sake. He knows how it would rebound on the two of them, and he's still saying it.",
+   "en": "I know he's saying it for my sake. He knows what it could bring down on the two of them, and he's still saying it.",
    "status": "done"
   },
   {
@@ -2840,7 +2840,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉おばさんの死という\\n現実から逃げる為に\\n必要だったあの言葉。\\nその言葉の真実を知った時、\\nこの数年間の現実の\\nすべてが、鋭利な刃となって\\n楓に返ってしまう。\\n",
-   "en": "She needed those words to escape the reality of Momiji-san's death. The moment she learned the truth behind them, everything that had really happened these past few years would turn into a sharp blade and come back at Kaede.",
+   "en": "She needed those words to escape the reality of Momiji-san's death. The moment she learned the truth behind them, everything that had happened over these past few years would become a sharp blade and turn on Kaede.",
    "status": "done"
   },
   {
@@ -3140,7 +3140,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が、自分の力で楓の前から\\n消えることが出来るまで。\\nあの約束を……\\n自分の意思で、\\n自分の責任で、\\n忘れられるまで。\\n",
-   "en": "Until the day I'm able to disappear from Kaede's life by my own strength. Until I can forget that promise... by my own will, and on my own responsibility.",
+   "en": "Until the day I'm able to disappear from Kaede's life on my own. Until I can forget that promise... by my own will, taking the responsibility myself.",
    "status": "done"
   }
  ]

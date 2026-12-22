@@ -65,7 +65,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、あの日から\\n一日たりとも休むことなく\\n聞こえる優しい声。\\n",
-   "en": "It was a gentle voice, one I'd heard every day since that day, without a single day's rest.",
+   "en": "It was a gentle voice, one I'd heard every single day since that day, without fail.",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分を繋ぎとめようと\\nするまぶたの重みに\\n必死で抗い、ゆっくり\\n目を開けば……\\n",
-   "en": "I fought desperately against the weight of my eyelids, which were trying to hold me back, and slowly opened my eyes...",
+   "en": "I fought desperately against the weight of my eyelids, which were trying to drag me back under, and slowly opened my eyes...",
    "status": "done"
   },
   {
@@ -200,7 +200,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……ここ、は……」\\n",
-   "en": "\"Um... Is this...\"",
+   "en": "\"Um... this is...\"",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見慣れた光景であるはず\\nなのに、今一つ何かが\\nしっくりとこない。\\n俺は目の前の少女の姿を\\n確認するように声を出す。\\n",
-   "en": "It should have been a familiar sight, but somehow something didn't quite fit. I spoke up as if to make sure of the girl in front of me.",
+   "en": "It should have been a familiar sight, but somehow something didn't quite fit. I spoke up, as if to make sure of just who the girl in front of me was.",
    "status": "done"
   },
   {
@@ -230,7 +230,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界か魔界にでも行く\\n　夢でも見てたんですか？\\n　ここは人間界、芙蓉家。\\n　稟くんと私、それから\\n　私のお父さんの家ですよ」\\n",
-   "en": "\"Were you dreaming that you'd gone off to the Realm of Gods or the Realm of Devils? This is the Human Realm, the Fuyou house. It's the home of you, me, and my father, Rin-kun.\"",
+   "en": "\"Were you dreaming that you'd gone off to the Realm of Gods or the Realm of Devils? This is the Human Realm, the Fuyou house. It's the home you share with me and my father, Rin-kun.\"",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入学案内のパンフレットに\\n書かれていた言葉を\\n思い出す。\\n魔法なんて、使ったことも\\n見たこともない身としては\\n今一ピンとこない。\\n",
-   "en": "I recalled the words from the admission brochure. As someone who had never used magic or even seen it, they didn't really click for me.",
+   "en": "I recalled the words from the admission brochure. For someone who had never used magic or even seen it, they didn't really click.",
    "status": "done"
   },
   {
@@ -590,7 +590,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔法の存在が明らかに\\nなったのなんて、昨日今日の\\n話じゃない。\\nすでに何年もの時間が\\n経過している。\\nそれを気にしたところで\\n今更だろう。\\n",
-   "en": "It's not as if the existence of magic only came to light yesterday or today. Years have already gone by. It's a bit late to start worrying about it now.",
+   "en": "It's not as if the existence of magic only came to light yesterday. Years have already gone by. It's a bit late to start worrying about it now.",
    "status": "done"
   },
   {
@@ -965,7 +965,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お待たせしました。\\n　お味噌汁、\\n　今温め直してますから、\\n　先に食べてて下さい」\\n",
-   "en": "\"Thank you for waiting. I'm warming up the miso soup again now, so please go ahead and start.\"",
+   "en": "\"Thank you for waiting. I'm reheating the miso soup now, so please go ahead and start.\"",
    "status": "done"
   },
   {
@@ -1025,7 +1025,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実際はそこまでやばかった、\\nというわけでもなかったが\\n決して安心出来るレベルと\\nいうわけではなく必死に\\nなっていた覚えがある。\\n",
-   "en": "In reality I hadn't been in that much danger, but I hadn't been at a level where I could relax, either, and I remember being desperate.",
+   "en": "In reality I hadn't been in that much danger, but I couldn't afford to relax, either, and I remember being pretty desperate.",
    "status": "done"
   },
   {
@@ -1130,7 +1130,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普通父親というのは、\\n娘のこういう行動に対し\\n危機感を抱くものなんじゃ\\nないかと思うんですがねえ。\\n",
-   "en": "Normally, I'd think a father would feel a sense of crisis when his daughter acts this way.",
+   "en": "Normally, one would think a father would be a little alarmed when his daughter acts this way.",
    "status": "done"
   },
   {
@@ -1370,7 +1370,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉家における家事全般は\\n楓によって仕切られ、稟は\\n手を出すことすら許されな\\nい。稟は買い物に行く約束\\nを一つするにも多大な努力\\nを強いられる。\\n",
-   "en": "Kaede runs every bit of the housework in the Fuyou home, and Rin isn't even allowed to lend a hand. Just getting her to promise that he can go shopping costs him a tremendous effort.",
+   "en": "Kaede runs every bit of the housework in the Fuyou home, and Rin isn't even allowed to lend a hand. Just getting her to promise that they'll go shopping together costs him a tremendous effort.",
    "status": "done"
   },
   {
@@ -1400,7 +1400,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、気をつけて\\n　行くんだぞ」\\n",
-   "en": "\"Yes, take care on your way.\"",
+   "en": "\"Right. Take care on your way!\"",
    "status": "done"
   },
   {
@@ -1430,7 +1430,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「準備できた……か……」\\n",
-   "en": "\"Are you rea... dy...\"",
+   "en": "\"Are you ready... to...\"",
    "status": "done"
   },
   {

@@ -35,7 +35,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかな笑顔を振り撒いて、\\n後ろから現れた少女に声を\\nかけられる。\\n到着して最初に出会った\\nクラスメイトがこの少女と\\nいうことは、今日は結構\\nいい日かもしれない。\\n",
-   "en": "A girl with a soft smile for everyone appeared behind me and called out. If she's the first classmate I meet when I get here, today might turn out to be a pretty good day.",
+   "en": "A girl with a soft smile appeared behind me and called out. If she's the first classmate I meet after getting here, today might turn out to be a pretty good day.",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、最近のコンビニ弁当\\n　って、意外にバカに\\n　出来ないんだぞ。\\n　店によって同じような\\n　モノでも結構味違うし」\\n",
-   "en": "\"Hey, convenience store lunches these days are surprisingly hard to knock. Even the same kind of thing tastes pretty different depending on the store.\"",
+   "en": "\"Hey, don't knock convenience store lunches. They're surprisingly good these days. Even the same kind of thing tastes pretty different depending on the store.\"",
    "status": "done"
   },
   {
@@ -200,7 +200,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、稟くん……」\\n",
-   "en": "\"Listen, Rin-kun...\"",
+   "en": "\"Hey, Rin-kun...\"",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は、そんな俺をやはり\\nいつも通りに寂しそうな目で\\n見ながら、慌てて追いかける\\nように駆け出した。\\n",
-   "en": "Sakura watched me with sad eyes, also same as always, then broke into a run to catch up.",
+   "en": "Sakura watched me with sad eyes, the same as always, then hurriedly broke into a run to catch up.",
    "status": "done"
   },
   {
@@ -590,7 +590,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、わざと敵になろうと\\nしてるわけだし、それだけ\\n俺の目的は達成出来ている\\nということだけれど。\\n",
-   "en": "Then again, I'm trying to be their enemy on purpose, so it just means I'm achieving my goal that well.",
+   "en": "Then again, I'm trying to be their enemy on purpose, so it just shows how well my plan is working.",
    "status": "done"
   },
   {
@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に、強い衝撃が\\n背中を押した。\\n",
-   "en": "Without warning, a hard jolt struck me in the back.",
+   "en": "Without warning, something shoved me hard in the back.",
    "status": "done"
   },
   {

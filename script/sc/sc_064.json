@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待たない」\\n",
-   "en": "\"No waiting.\"",
+   "en": "\"I shall not wait.\"",
    "status": "done"
   },
   {
@@ -425,7 +425,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん。\\n　私も半分出しますね」\\n",
-   "en": "\"U-Um, Rin-kun. I'll pay half of it too.\"",
+   "en": "\"U-Um, Rin-kun. I'll pay half of it.\"",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かくて、まずは\\n俺いじめから始まった、\\n夏の休日ピクニック。\\nそれがどんな地獄絵図だった\\nかは言うまでも無い……。\\n",
-   "en": "And so our summer holiday picnic began, first of all, with everyone picking on me. Needless to say, what followed was a vision of hell...",
+   "en": "And so our summer picnic began with everyone picking on me. Needless to say, what followed was a vision of hell...",
    "status": "done"
   },
   {
@@ -605,7 +605,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺にギュっと抱きつき、\\n幸せそうに笑うプリムラ。\\nそのまま、頬を俺の胸へと\\n擦り付ける。\\n",
-   "en": "Primula hugged me tight and smiled happily. Then she rubbed her cheek against my chest like a kitten.",
+   "en": "Primula hugged me tight and smiled happily. Then she rubbed her cheek against my chest.",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、こんな感じで\\n地獄絵図でした。\\n",
-   "en": "Well, that's the sort of vision of hell it was.",
+   "en": "And that, more or less, was our vision of hell.",
    "status": "done"
   }
  ]

@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何か問題ある？\\n　カレハ」\\n",
-   "en": "\"Is there some kind of problem with that? Kareha?\"",
+   "en": "\"Is there some kind of problem with that, Kareha?\"",
    "status": "done"
   },
   {
@@ -1175,7 +1175,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな理論で分かれた\\n　世界は、きっと平和なの\\n　ですよ……」\\n",
-   "en": "\"I'm sure a world divided by that theory would be a peaceful one, you know...\"",
+   "en": "\"I'm sure a world divided by that theory would be a peaceful one...\"",
    "status": "done"
   },
   {
@@ -1370,7 +1370,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "半ば引きずられるようにして\\n岩場へと連れていかれる俺。\\nいやちょっと待て？なんか、\\nこのままいったら凄く大変な\\nことになるんじゃないか？\\n",
-   "en": "Half dragged along, I was marched off toward the rocks. No, wait a second. If she really pulls out her student ID, aren't we both going to regret this?",
+   "en": "Half dragged along, I was marched off toward the rocks. No, wait a second. If she really pulls out her student ID photo, aren't we both going to regret this?",
    "status": "done"
   },
   {
@@ -1430,7 +1430,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "近年まれにみる見事な角度で\\n麻弓はダイナミックに\\nスッ転んだ。\\n",
-   "en": "Mayumi went flying, dynamically, at one of the most splendid angles seen in recent years.",
+   "en": "Mayumi took a spectacular tumble, at one of the most splendid angles seen in recent years.",
    "status": "done"
   },
   {
@@ -1475,7 +1475,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うう〜……\\n　無事とはどうにも言い難い\\n　のですよぉ……」\\n",
-   "en": "\"Uuuh... I really can't say that I'm unharmed, you know...\"",
+   "en": "\"Uuuh... I really can't say that I'm unharmed...\"",
    "status": "done"
   },
   {
@@ -1490,7 +1490,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は涙目で起き上がると、\\nまずは顔についた砂を払い\\n落とす。\\n",
-   "en": "Mayumi sat up with tears in her eyes and first of all brushed the sand off her face.",
+   "en": "Mayumi sat up with tears in her eyes and brushed the sand off her face first.",
    "status": "done"
   },
   {
@@ -1745,7 +1745,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、\\n　マシなわけあるかー！！」\\n",
-   "en": "\"Wait, no, it doesn't beat anythiiing!!\"",
+   "en": "\"Wait, no, it does not beat thaaat!!\"",
    "status": "done"
   },
   {
@@ -2135,7 +2135,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "岩場の方は本当に人いない\\nからな。何かケガでもしたら\\n本当に動けなくなる。\\nやっぱり、少し様子を見に\\nいっておいた方がよさそう\\nだよな。\\n",
-   "en": "There's really nobody over by the rocks. If she got hurt or something, she wouldn't be able to get back. Yeah, I'd better go and see how she's doing.",
+   "en": "There's really nobody over by the rocks. If she got hurt or something, she'd be stuck there. Yeah, I'd better go and see how she's doing.",
    "status": "done"
   },
   {
@@ -2360,7 +2360,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは自分が感じて\\nいるものを、どう理解して\\nいいのかわからないの\\nだろう。\\n",
-   "en": "Primula probably has no idea how she's supposed to understand the thing she's feeling.",
+   "en": "Primula probably has no idea how she's supposed to understand what she's feeling.",
    "status": "done"
   },
   {
@@ -2435,7 +2435,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで泣いてるような、\\nそんな気持ちを言葉に\\n感じる。それはプリムラが\\n今の自分を本気で怖がって\\nいるという証なんだろう。\\n",
-   "en": "I can feel it in her words, a feeling almost as if she were crying. It must be proof that Primula is truly frightened of what she is right now.",
+   "en": "Her words sound almost as if she's crying. It must be proof that Primula is truly frightened of what she is right now.",
    "status": "done"
   },
   {
@@ -2495,7 +2495,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不安にもいろいろある。\\nけど……子供が大きくなる\\n過程で覚える不安は、必要な\\n通過儀礼だと俺は思う。\\n",
-   "en": "There are all kinds of unease. But... the kind a child picks up while growing, I think, is a rite of passage nobody should skip.",
+   "en": "There are all kinds of worries. But... the unease a child picks up while growing is, I think, a necessary rite of passage.",
    "status": "done"
   },
   {
@@ -2540,7 +2540,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうやって俺の名前を\\n呼ぶプリムラの瞳には……\\n紛れもない。\\n俺に対する親愛みたいな\\nものが込められていた。\\n",
-   "en": "There was no mistaking what was in Primula's eyes as she said my name... It was affection, plain and simple, and it was meant for me.",
+   "en": "There was no mistaking what was in Primula's eyes as she said my name... It was something very much like affection, and it was meant for me.",
    "status": "done"
   }
  ]

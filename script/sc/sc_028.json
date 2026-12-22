@@ -96,7 +96,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手探りでそれを見つけ\\n手繰り寄せると、\\nまだ重いまぶたを開き\\n時間を確認。\\n二本の針は、いつも\\n通りの時間を指していた。\\n",
-   "en": "I groped around until I found it, pulled it in, and pried my heavy eyelids open to check the time. The two hands pointed to the same hour as always.",
+   "en": "I groped around until I found it, pulled it in, and pried my heavy eyelids open to check the time. The two hands pointed to the usual time.",
    "status": "done"
   },
   {
@@ -126,7 +126,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目覚ましのスイッチを\\nオフにすると、\\n俺はモゾモゾと起き上がる。\\n窓から注ぎ込んでいる\\n陽光は、少しばかり\\n夏に近づいていた。\\n",
-   "en": "I switched off the alarm and crawled out of bed. The sunlight pouring through the window had come a little closer to summer.",
+   "en": "I switched off the alarm and crawled out of bed. The sunlight pouring through the window felt a little closer to summer.",
    "status": "done"
   },
   {
@@ -171,7 +171,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は一度だけ楓の部屋へと\\n振り返ると、それを\\n振り払うように階段を\\n下りていった。\\n",
-   "en": "I looked back at Kaede's room, just once, then went down the stairs as if to shake it off.",
+   "en": "I looked back at Kaede's room, just once, then went down the stairs as if to shake off the thought.",
    "status": "done"
   },
   {
@@ -186,7 +186,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはり静まり返った\\nキッチン。\\n綺麗に片付けられた\\nそこには誰の姿も\\n見えなかった。\\n",
-   "en": "The kitchen was just as silent. It had been tidied spotless, and nobody was there.",
+   "en": "The kitchen was just as silent. It had been tidied until it was spotless, and nobody was there.",
    "status": "done"
   },
   {
@@ -276,7 +276,7 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺はもう一度時計を見ると、\\n少し早足で家を飛び出して\\nいった。\\n",
-   "en": "I looked at the clock once more, then hurried out of the house at a brisk walk.",
+   "en": "I looked at the clock once more, then hurried out of the house.",
    "status": "done"
   }
  ]

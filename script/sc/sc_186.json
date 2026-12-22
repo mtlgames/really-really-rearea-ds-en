@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふう……眠れない……」\\n",
-   "en": "\"Phew... I can't sleep...\"",
+   "en": "\"Haah... I can't sleep...\"",
    "status": "done"
   },
   {
@@ -80,7 +80,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と、何とか平静を装おうとは\\nするものの、だめだ声が\\n上ずった。\\n",
-   "en": "I try my best to act natural, but it's no good. My voice cracked.",
+   "en": "I try my best to act natural, but it's no good. My voice cracks.",
    "status": "done"
   },
   {
@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの記憶世界、嘘の世界を\\n見させられる割には、\\nその嘘の世界の記憶が\\n残るんだよな……\\n俺たちは直に体験するような\\nもんだけに。\\n",
-   "en": "Those memory worlds show us a world of lies, but the memories of that world of lies stay with us afterward... It's like we're living through them firsthand, after all.",
+   "en": "For something that shows us a world of lies, those memory worlds sure do leave us with memories of it... I guess that's because we're more or less living through it firsthand.",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夢の中で、俺たちは\\nとても仲良くやれてた。\\n絆が一層深まったような\\n気さえする。\\n",
-   "en": "In that dream, we got along really well. It even feels like the bond between us has grown a little deeper.",
+   "en": "In that dream, we got along really well. It even feels like the bond between us has grown deeper still.",
    "status": "done"
   },
   {
@@ -200,7 +200,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、逃げるように\\n去っていってしまう\\nプリムラ。\\n",
-   "en": "And with that, Primula goes off as if she's running away.",
+   "en": "And with that, Primula hurries off as if she's running away.",
    "status": "done"
   },
   {

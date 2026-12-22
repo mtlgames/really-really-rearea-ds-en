@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、ほんとだよ。\\n　降りれなくなっちゃった\\n　のに、こうして眠って\\n　いられるんだもん」\\n",
-   "en": "\"It really does. It can't get down anymore, and it can still sleep like that.\"",
+   "en": "\"It really does. It's stuck and can't get down, and it can still sleep like that.\"",
    "status": "done"
   },
   {
@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきまでね、\\n　ここで一生懸命降りようと\\n　してたの。\\n　でも、やっぱり無理で、\\n　ついに諦めちゃった\\n　みたい」\\n",
-   "en": "\"It was trying so hard to climb down until just a little while ago. But it couldn't do it after all, and I think it finally gave up.\"",
+   "en": "\"It was trying so hard to climb down until just a little while ago. But it just couldn't, and I think it finally gave up.\"",
    "status": "done"
   },
   {
@@ -395,7 +395,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、かしこまり\\n　ました♪」\\n",
-   "en": "\"Yes, sir, right away♪\"",
+   "en": "\"Certainly, right away♪\"",
    "status": "done"
   },
   {
@@ -680,7 +680,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "猫しか見ていない桜に\\n今の状況を把握しろという\\nのは無理な話なので\\nしょうか。\\n",
-   "en": "Is it too much to ask that Sakura, who has eyes for nothing but the cat, should grasp the current situation?",
+   "en": "Would it be too much to ask Sakura, who has eyes for nothing but the cat, to notice the situation we're in?",
    "status": "done"
   },
   {
@@ -860,7 +860,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の身体が、ビクン、\\nと大きく震えた。\\nそのショックで手を離して\\nしまったのか、助けた\\nばかりの子猫は地面へと\\n飛び降り、そのまま走って\\n逃げていく。\\n",
-   "en": "Sakura jumped with a great big start. The shock must have made her let go, because the kitten she'd only just rescued leaped to the ground and ran away.",
+   "en": "Sakura gave a great big start. The shock must have made her let go, because the kitten she'd only just rescued leaped to the ground and ran away.",
    "status": "done"
   },
   {
@@ -875,7 +875,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟、くん……」\\n",
-   "en": "\"U-Um, Rin... kun...\"",
+   "en": "\"U-Um, Rin...-kun...\"",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、いいから\\n　早く手を放してくれって！\\n　このままじゃ\\n　どうにもならないん\\n　だってーーーっ！！」\\n",
-   "en": "\"Look, just hurry up and pull this bag off! We're not getting anywhere like thiiiiis!!\"",
+   "en": "\"Look, just hurry up and get this bag off me! We're not getting anywhere like thiiiiis!!\"",
    "status": "done"
   },
   {
@@ -1130,7 +1130,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "出来ればそれとまったく\\n同じ言葉を返したいところ\\nだが、さすがに女の子に\\nそれはなあ……。\\n",
-   "en": "I'd have liked to say the exact same thing right back to her, but you can't really do that to a girl...",
+   "en": "I'd have liked to throw those very words right back at her, but you can't really do that to a girl...",
    "status": "done"
   },
   {

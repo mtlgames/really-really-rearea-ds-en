@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはまさしく新学期を\\n迎える儀式のように、\\n至極当然として訪れた。\\n",
-   "en": "It came as a matter of course, like a ritual to welcome in the new term.",
+   "en": "It came as a matter of course, like a ritual to welcome the new term.",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かる！分かるのですよ、\\n　シアちゃん……おかしい\\n　わよね、おかしいはずよね\\n　おかしいって決めたー！\\n　もっと簡潔にして分かり\\n　やすい歴史を要求する！」\\n",
-   "en": "\"I hear you! I hear you, Sia-chan, yes indeed... It's weird, right? It's got to be weird. I hereby declare it weird! I demand a history that's shorter and easier to understand!\"",
+   "en": "\"I hear you! Yes indeed, I hear you, Sia-chan... It's weird, right? It's got to be weird. I hereby declare it weird! I demand a history that's shorter and easier to understand!\"",
    "status": "done"
   },
   {
@@ -305,7 +305,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まったくケチ臭い\\n　わよねえ、土見くんも。\\n　歴史年表の一つや二つ、\\n　いいじゃない」\\n",
-   "en": "\"...Good grief, you're such a cheapskate, too, Tsuchimi-kun. What's a historical timeline or two between friends?\"",
+   "en": "\"...Good grief, you're such a spoilsport, Tsuchimi-kun. What's a historical timeline or two between friends?\"",
    "status": "done"
   },
   {
@@ -845,7 +845,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかな笑顔を浮かべた\\nまま、迷いも苦しみも\\n淀みすらもない口調。\\nそこには確かに未練はない。\\n",
-   "en": "She kept her soft smile the whole time, and in her voice there was no doubt, no pain, not even a hitch. Sure enough, there was nothing in it that sounded like regret.",
+   "en": "She kept her soft smile the whole time, and in her voice there was no doubt, no pain, not even a hitch. Sure enough, there wasn't a trace of regret in it.",
    "status": "done"
   },
   {
@@ -920,7 +920,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「突っ込みいれるのも\\n　バカらしい三段攻撃を\\n　ありがとう。\\n　忘れているのは構わない\\n　けどな、時間は確実に\\n　減っていくぞ」\\n",
-   "en": "\"Thank you for that three-hit combo. It's too silly to even deserve a comeback. I don't mind if you forget about them, but the time is definitely ticking away.\"",
+   "en": "\"Thank you for that three-hit combo, too silly to even deserve a comeback. I don't mind if you forget about them, but time is definitely ticking away.\"",
    "status": "done"
   },
   {
@@ -1280,7 +1280,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日一日、自分の\\n　視界の中に誰が一番\\n　いたのかを思い出して\\n　みるといいよ」\\n",
-   "en": "\"Try to recall who was in your sights the most over the course of today.\"",
+   "en": "\"Think back over today, and try to recall who was in your view the most.\"",
    "status": "done"
   },
   {
@@ -1355,7 +1355,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまが一番大切に\\n　したい人、している人に、\\n　まずは応えてあげて\\n　下さい」\\n",
-   "en": "\"First, please give your answer to the person you most want to cherish, Rin-sama, the one you already cherish.\"",
+   "en": "\"Rin-sama, please begin by giving your answer to the person you most want to cherish, the one you already cherish.\"",
    "status": "done"
   },
   {
@@ -1430,7 +1430,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで、俺の背中を\\n押そうとしている\\nみたいで……。\\n",
-   "en": "It was as if they were trying to give me a push from behind...",
+   "en": "It was as if they were trying to push me forward...",
    "status": "done"
   },
   {
@@ -1580,7 +1580,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の心を見透かしたような\\nみんなの笑顔。\\n",
-   "en": "They were all smiling as if they could see right through my heart.",
+   "en": "They were all smiling as if they could see right into my heart.",
    "status": "done"
   },
   {
@@ -1685,7 +1685,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "受話器の中で鳴り響く\\n呼び出し音。望んだ相手は、\\n俺の期待通り素早く、\\nその音に気付いてくれた\\nらしい。\\n",
-   "en": "The ringing tone sounded in the receiver. Just as I'd hoped, the person I wanted to reach seemed to notice it right away.",
+   "en": "I listened to the line ringing in the receiver. Just as I'd hoped, the person I wanted to reach seemed to notice it right away.",
    "status": "done"
   },
   {
@@ -1715,7 +1715,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "聞き慣れた柔らかな声に、\\n俺は自然と落ち着く自分を\\n感じていた。\\n",
-   "en": "At the sound of that soft, familiar voice, I felt myself settle down.",
+   "en": "At the sound of that soft, familiar voice, I felt myself relax.",
    "status": "done"
   },
   {
@@ -1865,7 +1865,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こちらとしては間違いなく\\n真剣な悩み。その不安を\\n言葉にした途端に、呆れた\\nような声が耳に返ってきた。\\n",
-   "en": "For me, it was without a doubt a serious worry. But the moment I put it into words, an exasperated voice came back into my ear.",
+   "en": "For me, it was without a doubt a serious worry. But the moment I put it into words, an exasperated voice came back at me.",
    "status": "done"
   },
   {
@@ -1910,7 +1910,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ今の言葉は、\\n　ようやくその気になって\\n　くれたんだってことで、\\n　聞かなかったことにして\\n　あげる。\\n　稟くんの気持ちは\\n　よく分かったし」\\n",
-   "en": "\"Well, I'll take it to mean that you're finally in the mood to do something about it, and pretend I didn't hear it. I understand very well how you feel now, Rin-kun.\"",
+   "en": "\"Well, I'll take it to mean that you've finally decided to do something about it, and pretend I didn't hear it. I know just how you feel now, Rin-kun.\"",
    "status": "done"
   },
   {
@@ -2120,7 +2120,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かなりの笑い声が流れてきて\\nいるらしいが、俺の頭の中\\nにはまったく届いていない。\\nただボーッと、何をして\\nいいかも分からず時間を\\n潰している。\\n",
-   "en": "There seemed to be an awful lot of laughter coming from the set, but none of it reached the inside of my head. I was just killing time in a daze, with no idea what I should be doing.",
+   "en": "There seemed to be an awful lot of laughter coming from the set, but none of it was getting through to me. I was just killing time in a daze, with no idea what I should be doing.",
    "status": "done"
   },
   {
@@ -2240,7 +2240,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それと同時に、\\n楓が不意に姿を見せた。\\n俺は慌てて顔を下ろす。\\n",
-   "en": "Right at that moment, Kaede suddenly appeared. I hurriedly lowered my face.",
+   "en": "Right at that moment, Kaede suddenly appeared. I hurriedly looked back down.",
    "status": "done"
   },
   {
@@ -2360,7 +2360,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呼び止めるよりも早く、\\nリビングのドアが閉じ\\nられる。\\n楓は部屋へと上がって\\nいってしまった。\\n",
-   "en": "The living room door closed before I could stop her. Kaede had already gone up to her room.",
+   "en": "The living room door closed before I could stop her, and Kaede went on up to her room.",
    "status": "done"
   },
   {
@@ -2375,7 +2375,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……その買い物に\\n　付き合えてれば、\\n　結構なチャンスだったん\\n　じゃないか？」\\n",
-   "en": "\"...If I'd gone along on that shopping trip, wouldn't that have been a pretty good chance?\"",
+   "en": "\"...If I'd gone along on that errand, wouldn't that have been a pretty good chance?\"",
    "status": "done"
   },
   {
@@ -2420,7 +2420,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんなの応援に答えられる\\nことは、ない、と……。\\n",
-   "en": "I would not be able to live up to everyone's cheers...",
+   "en": "I wouldn't be able to live up to all the support everyone had given me...",
    "status": "done"
   },
   {
@@ -2465,7 +2465,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "チラリと送った視線の先には\\n時計が一つ。\\nもう日付の変わる寸前。\\n",
-   "en": "I glanced over at the clock. The date was on the verge of changing.",
+   "en": "I glanced over at the clock. It was almost midnight.",
    "status": "done"
   },
   {
@@ -2480,7 +2480,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "機会があるのを待ったり\\nせず、素直に楓の部屋に\\n向かっていたなら、\\nやっぱり何か変わったん\\nだろうか。\\n",
-   "en": "If I hadn't waited around for a chance, if I'd simply gone to Kaede's room, would something have changed after all?",
+   "en": "If I hadn't waited around for a chance, if I'd simply gone to Kaede's room, would things have turned out differently?",
    "status": "done"
   },
   {
@@ -2495,7 +2495,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それとも、買い物に\\n出る楓に気付いて、\\nそこについていけたなら？\\n",
-   "en": "Or if I'd noticed Kaede leaving to go shopping, and managed to go with her?",
+   "en": "Or if I'd noticed Kaede heading out to the store, and managed to go with her?",
    "status": "done"
   },
   {
@@ -2570,7 +2570,7 @@
    "term": "fffd",
    "box": "narration",
    "jp": "あれだけみんなに応援して\\nもらったのにな……決定的な\\n機会を逃してしまった。\\n",
-   "en": "And after everyone had cheered me on so much, too... I'd let the decisive chance slip away.",
+   "en": "And after everyone had cheered me on so much, too... I'd let my big chance slip away.",
    "status": "done"
   },
   {
@@ -2645,7 +2645,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、ほんの後数分で\\n今日という日付が変わる\\nことを示していた。\\n",
-   "en": "It told me that in only a few more minutes, today's date would change.",
+   "en": "It told me that in only a few more minutes, it would be tomorrow.",
    "status": "done"
   },
   {
@@ -2660,7 +2660,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "残念ながら、\\n今日という日はもう終わる。\\n昨日になってしまった\\n今日には、もう意味が無い。\\n",
-   "en": "Unfortunately, the day called today was about to end. And once today has turned into yesterday, there's no meaning left in it.",
+   "en": "Unfortunately, today was about to end. And once today has turned into yesterday, there's no meaning left in it.",
    "status": "done"
   },
   {
@@ -2690,7 +2690,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "日付が変わると同時に\\nテレビのリモコンを取った。\\n",
-   "en": "The moment the date changed, I reached for the TV remote.",
+   "en": "The moment it hit midnight, I reached for the TV remote.",
    "status": "done"
   },
   {
@@ -2750,7 +2750,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれだけみんなに\\n　応援されれば、\\n　決意も固まるよ。\\n　一緒に行った」\\n",
-   "en": "\"When everyone cheers you on that much, of course you make up your mind. We went together.\"",
+   "en": "\"When everyone cheers you on that much, of course you make up your mind. I went with her.\"",
    "status": "done"
   },
   {

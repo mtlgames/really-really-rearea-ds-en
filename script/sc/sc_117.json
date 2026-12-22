@@ -155,7 +155,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やあ、おはよう稟くん。\\n　目覚めはどうだい」\\n",
-   "en": "\"Hey, good morning, Rin-kun. Did you wake up well?\"",
+   "en": "\"Hey, good morning, Rin-kun. How did you sleep?\"",
    "status": "done"
   },
   {
@@ -260,7 +260,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「子供の頃は結構あったと\\n　思ったけどな。\\n　楓の身体あったかくて、\\n　一緒に寝るとよく眠れた\\n　覚えがあるぞ」\\n",
-   "en": "\"I thought you did it quite a bit when we were kids, Kaede. You'd bring me hot porridge when I had a cold, and I remember I always slept well after it.\"",
+   "en": "\"I thought you did it quite a bit when we were kids, Kaede. You'd bring me hot porridge in bed when I had a cold, and I remember I always slept well after it.\"",
    "status": "done"
   },
   {
@@ -875,7 +875,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今にも泣きそうな顔で\\n俺を見上げる楓。\\n俺も、出来ることなら\\n楓と同じクラス。\\n四人一緒のクラスを\\n望んでいた。\\n",
-   "en": "Kaede looked up at me as if she was about to cry. If it had been possible, I'd have wanted to be in the same class as her, too. All four of us, together.",
+   "en": "Kaede looked up at me as if she were about to cry. If it had been possible, I'd have wanted to be in the same class as her, too. All four of us, together.",
    "status": "done"
   },
   {
@@ -980,7 +980,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな俺の感情を\\n読み取ったのか、\\n楓は悲しげに顔を伏せた。\\n",
-   "en": "And maybe she read that feeling in me, because Kaede sadly lowered her face.",
+   "en": "And maybe she read that feeling in me, because Kaede sadly lowered her head.",
    "status": "done"
   },
   {
@@ -1190,7 +1190,7 @@
    "term": "fffd",
    "box": "narration",
    "jp": "一目で無理に作っていると\\n分かる笑顔を貼り付けて、\\n楓は自分のクラスへと戻って\\nいった。\\n",
-   "en": "With a smile pasted on that anyone could see was forced, Kaede went back to her own class.",
+   "en": "With a pasted-on smile that anyone could see was forced, Kaede went back to her own class.",
    "status": "done"
   },
   {

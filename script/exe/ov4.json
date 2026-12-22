@@ -603,7 +603,7 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
-   "en": "I'm on your side, Nerine!",
+   "en": "I'm with you, Nerine!",
    "status": "done"
   },
   {
@@ -723,7 +723,7 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
-   "en": "I'm on your side, Nerine!",
+   "en": "I'm with you, Nerine!",
    "status": "done"
   },
   {
@@ -855,7 +855,7 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "あははは\\n稟君が悪いんだよ？\\n",
-   "en": "Ahahaha, this is all your fault, Rin-kun, you know?",
+   "en": "Ahahaha, this is all your fault, you know, Rin-kun?",
    "status": "done"
   },
   {
@@ -1143,7 +1143,7 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "もしかしてこの鍋\\n空っぽですか？\\n",
-   "en": "Could it be that this pot is empty?",
+   "en": "Is this pot empty, by any chance?",
    "status": "done"
   },
   {
@@ -1155,7 +1155,7 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "お前から\\n挽き肉だぁぁぁ！！\\n",
-   "en": "You're the first one I'm turning into minceeee!!",
+   "en": "You're the first one I'm turning into mincemeeeat!!",
    "status": "done"
   },
   {
@@ -1191,7 +1191,7 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "このお肉一体何の\\nお肉なのかしらねぇ…？\\n",
-   "en": "Now, I wonder what kind of meat this meat could be...?",
+   "en": "Now, I wonder what kind of meat this really is...?",
    "status": "done"
   },
   {
@@ -1779,7 +1779,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise until\\nyou buy it♪\\nCost: 500 coins",
    "status": "done"
   },
   {
@@ -1791,7 +1791,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise until\\nyou buy it♪\\nCost: 500 coins",
    "status": "done"
   },
   {
@@ -1803,7 +1803,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise until\\nyou buy it♪\\nCost: 500 coins",
    "status": "done"
   },
   {
@@ -1815,7 +1815,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise until\\nyou buy it♪\\nCost: 500 coins",
    "status": "done"
   },
   {
@@ -2367,7 +2367,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n桜の声で目覚める朝は\\nいつもとは違うはず。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nA morning when you wake to Sakura's\\nvoice is sure to feel different.\\nCost: 2500 coins",
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWaking up to Sakura's voice is sure\\nto make any morning feel different.\\nCost: 2500 coins",
    "status": "done"
   },
   {
@@ -2379,7 +2379,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n隠れファンに妬まれないよう\\n隠れてこっそり聞いてね。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nListen to it in hiding, or her hidden\\nfans will be jealous of you.\\nCost: 2500 coins",
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nListen to it in secret, or her secret\\nfans will be jealous of you.\\nCost: 2500 coins",
    "status": "done"
   },
   {
@@ -2415,7 +2415,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nこれで目覚めれば苦痛も胸も\\n小さくなること間違いなし！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWake up to this, and your troubles and\\nyour homework are sure to shrink!\\nCost: 2500 coins",
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWake up to this, and your troubles and\\nyour test scores are sure to shrink!\\nCost: 2500 coins",
    "status": "done"
   },
   {
@@ -2439,7 +2439,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nＳ３（好き好きシアちゃん）の\\nお墨付きだ！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt has the seal of approval of\\nS3 (Suki Suki Sia-chan)!\\nCost: 2500 coins",
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt has the seal of approval from\\nS3 (Suki Suki Sia-chan)!\\nCost: 2500 coins",
    "status": "done"
   },
   {
@@ -2559,7 +2559,7 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n「きゃきゃきゃあ」と発光する\\nのでお取り扱いには注意！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt lights up with an \"Eek, eek, eek\",\\nso please handle it with care!\\nCost: 2500 coins",
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt lights up with an \"Eek, eek, eek,\"\\nso please handle it with care!\\nCost: 2500 coins",
    "status": "done"
   },
   {

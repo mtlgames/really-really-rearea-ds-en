@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「良かったら、\\n　楓ちゃんも食べてみて。\\n　一応、食べられるものには\\n　なってると思うん\\n　だけど……」\\n",
-   "en": "\"You try some too, Kaede-chan, if you like. I think it at least came out so you can eat it...\"",
+   "en": "\"You try some too, Kaede-chan, if you like. I think it's at least edible...\"",
    "status": "done"
   },
   {
@@ -515,7 +515,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは、そんなおばさんの\\n言った意味が分からなくて\\n聞き返してみた。\\n",
-   "en": "I didn't get what Momiji-san meant, so I asked her back.",
+   "en": "I didn't get what Momiji-san meant, so I echoed her words.",
    "status": "done"
   },
   {
@@ -665,7 +665,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんにも\\n　言われてたのに……\\n　ちゃんと書いてある通り、\\n　作ればって……」\\n",
-   "en": "\"And Mom even told me... to just make it the way it's written...\"",
+   "en": "\"And Mom even told me... to just make them the way it's written...\"",
    "status": "done"
   },
   {
@@ -980,7 +980,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束したから。\\n　ずっと楽しみにしてるよ」\\n",
-   "en": "\"I promised. I'll be looking forward to it the whole time.\"",
+   "en": "\"I promised. I'll be looking forward to it until then.\"",
    "status": "done"
   },
   {

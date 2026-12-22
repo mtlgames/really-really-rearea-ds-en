@@ -485,7 +485,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何をおっしゃいますか、\\n　先生っ！今のあなたの姿に\\n　欲情しない男など男では\\n　ありませんっ。具体的に\\n　言うなら、その胸っ！\\n　麻弓、横に並んでっ！」\\n",
-   "en": "\"What are you saying, Sensei!? Any man who is not moved to tears by you as you are now is no man at all! To be specific, that air of dignity! Mayumi, stand beside her for comparison!\"",
+   "en": "\"What are you saying, Sensei!? Any man who is not struck with awe by you as you are now is no man at all! To be specific, that air of dignity! Mayumi, stand beside her for comparison!\"",
    "status": "done"
   },
   {
@@ -590,7 +590,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、わざわざ来て\\n　くれたのにすまんな」\\n",
-   "en": "\"I will. And I'm sorry, when you came all this way.\"",
+   "en": "\"I will. Sorry, after you came all this way to see me.\"",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなバラバラな\\nコメントを残しつつ、\\n俺達は廊下を歩く。\\n",
-   "en": "Leaving a trail of such completely unrelated comments, we walked along the hallway.",
+   "en": "Leaving that jumble of comments behind us, we walked along the hallway.",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅女史、やるなあ……。\\n",
-   "en": "Ms. Beni sure is good...",
+   "en": "Well played, Ms. Beni...",
    "status": "done"
   }
  ]

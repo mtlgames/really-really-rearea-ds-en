@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当事者？」\\n",
-   "en": "\"People involved?\"",
+   "en": "\"One of the people involved?\"",
    "status": "done"
   },
   {
@@ -320,7 +320,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんでも……ない」\\n",
-   "en": "\"...It is... nothing.\"",
+   "en": "\"...It's... nothing.\"",
    "status": "done"
   },
   {
@@ -470,7 +470,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしかしたら自分の勘違い\\n　だったのかもしれない。\\n　不安なんじゃないの？」\\n",
-   "en": "\"That maybe you'd had it wrong all along. Isn't that what you're afraid of?\"",
+   "en": "\"That maybe you had it wrong all along. Isn't that what you're afraid of?\"",
    "status": "done"
   },
   {
@@ -605,7 +605,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時に嘘をついたのは、\\n本当に簡単な気持ちから。\\n子供心に、ただ楓を\\n失いたくないって\\n思ったから。\\n",
-   "en": "It was really such a simple feeling that made me lie back then. In my child's heart, all I thought was that I didn't want to lose Kaede.",
+   "en": "It was really such a simple feeling that made me lie back then. I was just a kid, and all I thought was that I didn't want to lose Kaede.",
    "status": "done"
   },
   {
@@ -740,7 +740,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん。稟くんがなんで\\n　今までガマンし続けてる\\n　のか考えれば当然のこと\\n　だと思う。\\n　そこまで考えられなかった\\n　私が悪いんだよ」\\n",
-   "en": "\"No. If I'd thought about why you've been putting up with it all this time, Rin-kun, it was only natural you'd stop me. It's my fault for not thinking that far.\"",
+   "en": "\"No. If I'd thought about why you've been putting up with it all this time, Rin-kun, I would've known you'd stop me. It's my fault for not thinking that far.\"",
    "status": "done"
   },
   {
@@ -905,7 +905,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、稟くんにそう\\n　言ってもらえちゃうと嬉し\\n　いな……あ、あうぅ、絶対\\n　に顔赤くなってるよね……\\n　えと、あの……わ、私、\\n　お手洗い行ってくるっ」\\n",
-   "en": "\"B-But hearing you say that does make me happy, Rin-kun... Au, auuu, my face has to be bright red by now... Er, um... I-I'm going to the restroom!\"",
+   "en": "\"B-But hearing you say that does make me happy, Rin-kun... Ah, uuu, my face has to be bright red by now... Er, um... I-I'm going to the restroom!\"",
    "status": "done"
   },
   {
@@ -1100,7 +1100,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正直失敗した。\\n絶対に聞かれちゃいけない\\nことだったのに。\\n少しでも疑問を持たせちゃ\\nいけなことだったのに……。\\n",
-   "en": "I'd messed up, to be honest. That was the one thing she must never, ever hear. I must never let her have even the slightest doubt...",
+   "en": "I'd messed up, to be honest. That was the one thing she could never be allowed to hear. I couldn't let her have even the slightest doubt...",
    "status": "done"
   },
   {
@@ -1730,7 +1730,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええ、大丈夫です」\\n",
-   "en": "\"Yeah, I'm fine.\"",
+   "en": "\"Yes, I'm fine.\"",
    "status": "done"
   },
   {
@@ -1805,7 +1805,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目が覚めてみれば、\\n時刻はとっくに\\n夜になっていた。\\n",
-   "en": "By the time I woke up, it was long since night.",
+   "en": "By the time I woke up, night had long since fallen.",
    "status": "done"
   },
   {

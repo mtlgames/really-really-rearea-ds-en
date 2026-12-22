@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結構強く打ってるから、\\n　痛みが引かないようなら\\n　また来なさい、\\n　とも言ってたよね」\\n",
-   "en": "\"She also said you hit yourself pretty hard, so come back if the pain doesn't go away, didn't she?\"",
+   "en": "\"She also said you took a pretty hard knock, so come back if the pain doesn't go away, didn't she?\"",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "多少派手に巻かれた\\n包帯が少々わずらわしく\\n感じられるものの、\\nまあ仕方ない。\\n事実、結構痛い。\\n",
-   "en": "The bandages, wrapped a bit on the showy side, were kind of a nuisance, but oh well. The fact is, it hurt quite a lot.",
+   "en": "The bandages, wrapped a bit on the dramatic side, were kind of a nuisance, but oh well. The fact is, it hurt quite a lot.",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん……」\\n",
-   "en": "\"Listen, Rin-kun...\"",
+   "en": "\"Hey, Rin-kun...\"",
    "status": "done"
   },
   {
@@ -260,7 +260,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、何もないところで\\n　転んだりするような\\n　人じゃないよね。\\n　全速力で走ったりでも\\n　しない限り、\\n　あんな階段……」\\n",
-   "en": "\"You're not the kind of person who falls over nothing, Rin-kun. Unless you were running at top speed, stairs like those would never...\"",
+   "en": "\"You're not the kind of person who falls over nothing, Rin-kun. Unless you were running at top speed, there's no way you'd fall on stairs like those...\"",
    "status": "done"
   },
   {
@@ -410,7 +410,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "病院で、もう動くことの\\nなくなった三人と出会う\\nまでの、あの重い空気を\\n覚えている。\\n",
-   "en": "I remember how heavy the air was, all the way until we met the three of them at the hospital, never to move again.",
+   "en": "I remember how heavy the air was, all the way until we reached the hospital and saw the three of them, who would never move again.",
    "status": "done"
   },
   {
@@ -590,7 +590,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉が、珍しく\\n俺へと向けられる。\\nああ、そうか。\\nこれだけ派手に巻かれてれば\\nやっぱり気にもなるか。\\n",
-   "en": "For once, her words were actually meant for me. Oh, right. With bandages this showy, I guess even she would be curious.",
+   "en": "For once, her words were actually meant for me. Oh, right. With bandages this dramatic, I guess even she would be curious.",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋の外で固まっていた\\n気配が動くのを感じた。\\nそのまま階段を下りて\\nいくのが、部屋の扉越しに\\n分かる。\\n",
-   "en": "I felt the presence that had frozen outside my room begin to move. Through the door, I could tell it was going down the stairs.",
+   "en": "I felt the presence that had frozen outside my room begin to move. Through the door, I could tell she was going down the stairs.",
    "status": "done"
   },
   {
@@ -755,7 +755,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "都合のいい未来を想像しない\\nわけじゃなかった。\\n楓が俺に謝って、\\nそれを許して。\\n全部が元通りになるなんて\\n甘い未来を。\\n",
-   "en": "It's not that I never pictured a future that suited me. A sugary one where Kaede apologizes, I forgive her, and everything goes back to the way it was.",
+   "en": "It's not that I never pictured a future where everything worked out for me. A sugary one where Kaede apologizes, I forgive her, and everything goes back to the way it was.",
    "status": "done"
   },
   {
@@ -1475,7 +1475,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の心を縛り、\\nおじさんにも迷惑をかけ、\\n桜にも気を遣わせて。\\n結局は、俺の自分勝手な\\n自己満足。先を知らない\\n子供が考えた、ただの\\nその場しのぎ。\\n",
-   "en": "I chained up Kaede's heart, caused Mikio-san trouble, and made Sakura worry over me. In the end, it was only my own selfish self-satisfaction. A stopgap, thought up by a child who couldn't see what lay ahead.",
+   "en": "I chained up Kaede's heart, caused Mikio-san trouble, and made Sakura worry over me. In the end, it was only for my own selfish satisfaction. A stopgap, thought up by a child who couldn't see what lay ahead.",
    "status": "done"
   },
   {
@@ -2030,7 +2030,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だがそんな中、\\n桜だけが一人俺のもとへと\\nやって来る。\\n",
-   "en": "Only one person came over to me instead, and that was Sakura.",
+   "en": "But one person came over to me, and that was Sakura.",
    "status": "done"
   },
   {
@@ -2090,7 +2090,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか、\\n　楓ちゃんが……？」\\n",
-   "en": "\"You don't mean that Kaede-chan...?\"",
+   "en": "\"You don't mean Kaede-chan...?\"",
    "status": "done"
   },
   {
@@ -2165,7 +2165,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを楓が\\nしたなんて嘘を、\\n通してしまうわけには\\nいかなかった。\\n",
-   "en": "I couldn't let a lie like that stand, that Kaede would do such a thing.",
+   "en": "I couldn't let the lie that Kaede had done such a thing go unchallenged.",
    "status": "done"
   },
   {
@@ -2180,7 +2180,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は何事もなかったかの\\nように、授業の準備に入る。\\nそんな俺の態度に\\n呆れたのか、桜は溜息一つ、\\n自分の席へと戻っていった。\\n",
-   "en": "I started getting ready for class as if nothing had happened. Maybe my attitude was too much for Sakura, because she heaved a sigh and went back to her seat.",
+   "en": "I started getting ready for class as if nothing had happened. Maybe my attitude exasperated her, because Sakura heaved a sigh and went back to her seat.",
    "status": "done"
   },
   {
@@ -2240,7 +2240,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し斜め前の方の席を見る。\\nどこか憮然とした表情で、\\nカバンから教科書を\\n出している楓の姿が見えた。\\n",
-   "en": "I looked at a seat diagonally ahead of mine. Kaede was taking her textbooks out of her bag, looking somehow disgruntled.",
+   "en": "I looked at a seat diagonally ahead of me. Kaede was taking her textbooks out of her bag, looking somewhat disgruntled.",
    "status": "done"
   },
   {
@@ -2495,7 +2495,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺に、滅多に聞かない\\n桜の怒声が浴びせられる。\\nいや、それなりに長い\\n付き合いだけれど、\\nこんな風にどなられたのは\\n初めてかもしれない。\\n",
-   "en": "Sakura's angry voice, which I hardly ever hear, came down on me. We've known each other a fairly long time, but this may have been the first time she'd ever yelled at me like that.",
+   "en": "Sakura's angry voice, which I hardly ever hear, came crashing down on me. We've known each other a fairly long time, but I think that was the first time she'd ever yelled at me like that.",
    "status": "done"
   },
   {
@@ -2510,7 +2510,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私だって、\\n　怒る時は怒るんだよっ」\\n",
-   "en": "\"Even I get angry when it's time to get angry!\"",
+   "en": "\"Even I get angry when I have to!\"",
    "status": "done"
   },
   {
@@ -2645,7 +2645,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで納得するくらい、\\n　私って空気読めないと\\n　思われてる？」\\n",
-   "en": "\"Do you think I'm so bad at reading the mood that I'd be satisfied with that?\"",
+   "en": "\"Do you think I'm so bad at reading the room that I'd be satisfied with that?\"",
    "status": "done"
   },
   {
@@ -2780,7 +2780,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして謝れば、\\n今までの俺への行動に対する\\n後悔が生まれてしまう。\\n",
-   "en": "And once she apologized, she would start to regret everything she's done to me until now.",
+   "en": "And once she apologized, she would start to regret everything she'd done to me until now.",
    "status": "done"
   },
   {
@@ -2855,7 +2855,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからそれまで、\\n俺はただの悪人で\\nなくちゃいけない。\\n楓の中の俺が、あいつが\\n謝罪なんかする必要のない、\\nただの悪人のままで\\nいられるように。\\n",
-   "en": "So until then, I have to be a villain and nothing more. So that the me inside Kaede's mind can stay a plain villain, someone she never needs to apologize to.",
+   "en": "So until then, I have to be a villain and nothing more. So that the Rin in Kaede's mind can stay just a villain, someone she never needs to apologize to.",
    "status": "done"
   },
   {

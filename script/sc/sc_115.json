@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう……かも\\n　しれませんね。\\n　みんなもう来てますから、\\n　リビングに行ってて\\n　下さい」\\n",
-   "en": "\"I suppose... it might be. Everyone's already here, so please go on into the living room.\"",
+   "en": "\"I suppose... you may be right. Everyone's already here, so please go on into the living room.\"",
    "status": "done"
   },
   {
@@ -350,7 +350,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスと笑いながらの\\nそのお言葉は、さすがに\\n俺達の関係を知り尽くして\\nいるものだった。\\n",
-   "en": "She said it with a little giggle, and it was the remark of someone who knew every last thing about how Kaede and I work.",
+   "en": "She said it with a little giggle, as only someone who knows Kaede and me inside and out could.",
    "status": "done"
   },
   {
@@ -485,7 +485,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ、シナを作って\\n　肩見せないっ。\\n　ブラ紐が見えそうですよ」\\n",
-   "en": "\"You there, no batting your eyelashes while you unzip your bag! I can practically see the cat pajamas in it.\"",
+   "en": "\"You there, no batting your eyelashes while you hold your bag open at me! I can practically see the cat pajamas in it.\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何がだ！\\n何がなんですか、\\nカレハ先輩ー！！\\n",
-   "en": "Dashing how!? What exactly am I doing in there, Kareha-senpai!?",
+   "en": "Dashing how!? What on earth are you picturing, Kareha-senpai!?",
    "status": "done"
   },
   {
@@ -830,7 +830,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「失礼ね。先生たち拝み\\n　倒してなんとか追加課題で\\n　パスしたんだから」\\n",
-   "en": "\"How rude. I got down on my knees to the teachers, and they let me pass if I did extra assignments.\"",
+   "en": "\"How rude. I got down on my knees to the teachers, and they let me pass with extra assignments.\"",
    "status": "done"
   },
   {
@@ -1250,7 +1250,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは言い換えれば、\\nそれだけたくさんの思い出が\\nあるということ。心から\\n喜ばしいと思えること。\\n",
-   "en": "Put another way, it meant that we had just that many memories. That was something to be glad of from the bottom of my heart.",
+   "en": "Put another way, it meant we'd made that many memories. That was something to be truly happy about, from the bottom of my heart.",
    "status": "done"
   },
   {
@@ -1310,7 +1310,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふん。\\n　言ってくれるね麻弓……」\\n",
-   "en": "\"Hmph. You do have a tongue on you, Mayumi...\"",
+   "en": "\"Hmph. You do have a sharp tongue, Mayumi...\"",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、無理してでも見に\\n　行っておくべきだった\\n　かな」\\n",
-   "en": "\"Man, maybe I really should've gone to see it, even if I had to force the time.\"",
+   "en": "\"Man, maybe I really should've gone to see it, no matter what it took.\"",
    "status": "done"
   }
  ]

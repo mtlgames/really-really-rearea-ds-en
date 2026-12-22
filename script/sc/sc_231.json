@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日か？ちょっと待った、\\n　ええと…………ああ、\\n　特に用事はないな。\\n　何があるんだ」\\n",
-   "en": "\"Tomorrow? Hang on a second. Let's see......... Yeah, I've got nothing in particular on. What's happening?\"",
+   "en": "\"Tomorrow? Hang on a second. Let's see... Yeah, I've got nothing in particular planned. What's up?\"",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "食べ終わった食器を\\n片付けながら、ちょっと\\n気になっていたことを\\n聞いてみました。\\n",
-   "en": "As I cleared away the dishes from dinner, I tried asking about what had been on my mind a little.",
+   "en": "As I cleared away the dishes from dinner, I asked him about something that had been on my mind a little.",
    "status": "done"
   },
   {
@@ -290,7 +290,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん、\\n　やっぱりまだ稟くんの\\n　こと……」\\n",
-   "en": "\"Sakura-chan, you really do still... Rin-kun...\"",
+   "en": "\"Sakura-chan, you really do still... feel that way about Rin-kun...\"",
    "status": "done"
   },
   {
@@ -335,7 +335,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日の夕方、\\n桜ちゃんが伝えて\\nくれたこと。\\n",
-   "en": "What Sakura-chan told me in the evening on that day.",
+   "en": "What Sakura-chan told me that evening.",
    "status": "done"
   },
   {
@@ -365,7 +365,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私のこの『好き』は、\\n絶対に叶うことは\\nありません。\\n叶っちゃいけないんです。\\n",
-   "en": "This love of mine will never, ever come true. It must not come true.",
+   "en": "This love of mine will never, ever be answered. It must not be.",
    "status": "done"
   },
   {

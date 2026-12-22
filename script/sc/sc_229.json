@@ -425,7 +425,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少なくとも、\\n今の言葉に真実はない。\\nそれだけは分かる。\\n一方的に自分を悪人に\\nしようとしただけ。\\n自分が悪だって示しただけ。\\n",
-   "en": "At the very least, there was no truth in what he just said. That much I can tell. He was only trying to make himself the villain, all on his own. Only showing me that he was the one in the wrong.",
+   "en": "At the very least, there was no truth in what he just said. That much I can tell. He was only trying to make himself the villain, all on his own. Only making himself out to be the one at fault.",
    "status": "done"
   },
   {
@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、その顔を見れば\\nはっきり分かってしまう。\\n悲しげに、私から視線を\\nそらしたその顔を見れば\\n……。\\n",
-   "en": "But one look at that face, and I know for certain. That face, turned sadly away from my eyes...",
+   "en": "But one look at that face, and I know for certain. That face, turned sadly away from mine...",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「担当の先生は\\n　言っていたよ。\\n　お母さんのいない\\n　この世界でも、娘さんが\\n　生きたいと思う理由が\\n　必要だって……」\\n",
-   "en": "\"The doctor in charge of you told us. He said you needed a reason to want to live, even in this world without your mother...\"",
+   "en": "\"Your doctor told us. He said you needed a reason to want to live, even in this world without your mother...\"",
    "status": "done"
   },
   {
@@ -980,7 +980,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "辿り着いた。\\n心が、私にそう言った\\n気がした。\\nだからそこで足を止めた。\\n",
-   "en": "You're here. I felt as if my heart had told me so. And so I stopped there.",
+   "en": "I made it. That was what my heart seemed to tell me. And so I stopped there.",
    "status": "done"
   },
   {
@@ -1130,7 +1130,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙が、伝う。\\n頬を伝って落ちていく。\\n",
-   "en": "The tears run down. They run down my cheeks and fall.",
+   "en": "My tears spill over. They run down my cheeks and fall.",
    "status": "done"
   },
   {
@@ -1145,7 +1145,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ズルイなって思った。\\n泣けばいい、\\n泣けば許される、\\n泣けば自分が悪人になれる。\\nそんな楽な道を選んでる\\n自分が、たまらなく\\n嫌だった。\\n",
-   "en": "It's not fair of me, I thought. Just cry. If I cry, I'll be forgiven. If I cry, I can be the villain. I couldn't stand myself for taking such an easy way out.",
+   "en": "That's cheating, I thought. Just cry. If I cry, I'll be forgiven. If I cry, I can be the villain. I couldn't stand myself for taking such an easy way out.",
    "status": "done"
   },
   {
@@ -1550,7 +1550,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思ってもいなかった言葉に、\\n私は顔を上げる。\\n",
-   "en": "At words I had never expected, I look up.",
+   "en": "I look up at the words. I'd never expected to hear them.",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……自己満足だったんだ。\\n　俺がただ、楓に生きていて\\n　ほしかっただけで……\\n　だから、あの時は、これが\\n　原因で楓がどれだけ苦しむ\\n　ことになるかなんて\\n　考えてなかった……」\\n",
-   "en": "\"...It was only for my own sake. I just wanted you to live, Kaede... So back then, I never thought about how much you'd end up suffering because of it...\"",
+   "en": "\"...I was only doing it for myself. I just wanted you to live, Kaede... So back then, I never thought about how much you'd end up suffering because of it...\"",
    "status": "done"
   },
   {
@@ -2000,7 +2000,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "震える手を軽く\\n握り締めると、\\n私は小さく息を\\n飲みこんで……\\n",
-   "en": "I lightly clench my trembling hand, swallow a tiny breath...",
+   "en": "I lightly clench my trembling hand, draw in a tiny breath...",
    "status": "done"
   },
   {
@@ -2030,7 +2030,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これがきっと、\\n新しい日々の始まりです。\\n稟くんに謝って、\\n稟くんと……\\n一緒にいられる。\\n",
-   "en": "I'm sure this is the beginning of new days. I'll apologize to Rin-kun, and then... I can be together with Rin-kun.",
+   "en": "I'm sure this is the beginning of a new life. I'll apologize to Rin-kun, and then... I can be together with Rin-kun.",
    "status": "done"
   },
   {
@@ -2045,7 +2045,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……本当の日々の、\\n始まりです。\\n",
-   "en": "...It's the beginning of my real days.",
+   "en": "...It's the beginning of my real life.",
    "status": "done"
   }
  ]

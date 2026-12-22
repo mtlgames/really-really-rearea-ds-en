@@ -35,7 +35,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちゃーんと撮って\\n　くれないと、お仕置きなの\\n　ですよ」\\n",
-   "en": "\"If you don't take a good one, you'll be punished, you know!\"",
+   "en": "\"You'd better take a good one, or you'll be punished, so there!\"",
    "status": "done"
   },
   {
@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かってるって……\\n　現像するまで、どうなるか\\n　は分からないけどな」\\n",
-   "en": "\"I know, I know... Though we won't find out how they turned out until they're developed.\"",
+   "en": "\"I know, I know... Though we won't know how they turned out until they're developed.\"",
    "status": "done"
   },
   {
@@ -350,7 +350,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "抱きしめ合うことは\\nあたたかで、心から安らぐ\\nことができる行為だ。\\n時間の限りがなければ、\\nいつまでもこうしていたい。\\n",
-   "en": "A hug is a warm thing, and it lets my heart truly rest. If there were no limit on our time, I'd want to stay like this forever.",
+   "en": "Holding each other is such a warm thing, and it lets my heart truly rest. If we had all the time in the world, I'd want to stay like this forever.",
    "status": "done"
   },
   {

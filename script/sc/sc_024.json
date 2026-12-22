@@ -35,7 +35,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、さっきも\\n　その前もその前の前も\\n　同じこと言った」\\n",
-   "en": "\"Kaede said the same last time, and the time before, and the time before that.\"",
+   "en": "\"Kaede... said the same last time. And the time before. And the time before that.\"",
    "status": "done"
   },
   {
@@ -200,7 +200,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すいません。\\nそんなにあっさりはっきり\\n言われると困って\\nしまいます。\\n",
-   "en": "Excuse me. I'm not sure what to do when you say it that quickly and that clearly.",
+   "en": "My apologies, but I'm at a loss when you say it that quickly and that clearly.",
    "status": "done"
   },
   {
@@ -260,7 +260,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね、\\n　それがいいと思います」\\n",
-   "en": "\"That's right. I think that would be best.\"",
+   "en": "\"Yes, I think that would be best.\"",
    "status": "done"
   },
   {
@@ -275,7 +275,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けど、俺ってそういう\\n　センス本当に無いぞ？」\\n",
-   "en": "\"But I really have no sense for this kind of thing, you know?\"",
+   "en": "\"But I really have no eye for this kind of thing, you know?\"",
    "status": "done"
   },
   {
@@ -680,7 +680,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当にわけが分からない。\\nそんな不服そうな目を\\n向けてくるプリムラに、\\n今度は俺と楓が顔を\\n見合わせる。\\n",
-   "en": "She honestly had no idea. Primula looked at us as if she wasn't satisfied, and this time it was Kaede and I who exchanged glances.",
+   "en": "She honestly had no idea. Primula gave us a dissatisfied look, and this time it was Kaede and I who exchanged glances.",
    "status": "done"
   },
   {
@@ -755,7 +755,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は顔を見合わせ、\\n以心伝心でお互いの\\n考えを伝え合い……。\\n",
-   "en": "We looked at each other, read each other's mind without a word, and...",
+   "en": "We looked at each other, read each other's minds without a word, and...",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「買ってあげたかったから」\\n",
-   "en": "\"Because we wanted to buy it for you.\"",
+   "en": "\"Because we wanted to buy them for you.\"",
    "status": "done"
   },
   {

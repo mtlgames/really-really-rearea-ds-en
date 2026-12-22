@@ -35,7 +35,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかな笑顔を振り撒いて、\\n後ろから現れた少女に声を\\nかけられる。\\n到着して最初に出会った\\nクラスメートがこの少女と\\nいうことは、今日は結構\\nいい日かもしれない。\\n",
-   "en": "A girl with a soft smile for everyone appeared behind me and called out. If she's the first classmate I meet when I get here, today might turn out to be a pretty good day.",
+   "en": "A girl with a soft smile appeared behind me and called out. If she's the first classmate I meet after getting here, today might turn out to be a pretty good day.",
    "status": "done"
   },
   {
@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しげに続ける桜の言葉を\\n待っていたように、\\n数人のクラスメイト達が\\n階段を下りて来るのが\\n見えた。\\n",
-   "en": "As if they'd been waiting for Sakura to finish her cheerful speech, several of our classmates came down the stairs.",
+   "en": "As if they'd been waiting for Sakura to finish her cheerful chatter, several of our classmates came down the stairs.",
    "status": "done"
   },
   {
@@ -365,7 +365,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同学年の女子で俺と\\n　普通に接するのって\\n　桜くらいだぞ……？\\n　あまり俺と一緒に\\n　いると何か言われたり\\n　するんじゃないか？」\\n",
-   "en": "\"You're about the only girl in our year who treats me like a normal person, Sakura...? Won't people start saying things if you hang around with me too much?\"",
+   "en": "\"You're about the only girl in our year who treats me normally, Sakura... Won't people start saying things if you hang around with me too much?\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は他人。\\n楓が望み、俺が仕向けた\\n関係を続けるために、\\n俺はわずかに身構えながら、\\n階段を下りるための\\n一歩を伸ばした。\\n",
-   "en": "We are strangers. To keep up the relationship that Kaede wished for, and that I set up, I braced myself slightly and reached out a foot to take the first step down.",
+   "en": "We are strangers. To keep up the relationship that Kaede wished for, and that I set up, I braced myself slightly and moved to take the first step down the stairs.",
    "status": "done"
   },
   {
@@ -830,7 +830,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜……ちゃん……」\\n",
-   "en": "\"Sakura... -chan...\"",
+   "en": "\"Sakura...-chan...\"",
    "status": "done"
   },
   {
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「壊してるつもりはないん\\n　だけどね。雰囲気的に、\\n　話し掛けても受け入れて\\n　もらえなそうだし」\\n",
-   "en": "\"I don't mean to be wrecking it. It's just that, with the mood like this, I don't think she'd accept me even if I tried talking to her.\"",
+   "en": "\"I don't mean to be wrecking it. It's just that, with the mood like this, I don't think she'd let me in even if I tried talking to her.\"",
    "status": "done"
   },
   {

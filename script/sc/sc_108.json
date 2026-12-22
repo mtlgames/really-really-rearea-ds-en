@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様の……略……」\\n",
-   "en": "\"But my great... abridged...\"",
+   "en": "\"But the great Itsu... abridged...\"",
    "status": "done"
   },
   {
@@ -485,7 +485,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅女史と樹の漫才も\\nもはや恒例。クラスの名物で\\nもあり、楽しみでもあった。\\nそれもまた、\\nこれでおしまい。\\n",
-   "en": "Ms. Beni and Itsuki's comedy routine was a tradition by now. The class was famous for it, and we all looked forward to it. That, too, ended here.",
+   "en": "Ms. Beni and Itsuki's comedy routine was a tradition by now, a class specialty we all looked forward to. That, too, ended here.",
    "status": "done"
   },
   {
@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一年間お世話になった\\n教室を最後に一度だけ\\n見回して、俺達はそこを\\n後にした。\\n",
-   "en": "We looked around one last time at the classroom that had taken care of us for a year, and left it behind.",
+   "en": "We looked around one last time at the classroom that had been ours for a year, and left it behind.",
    "status": "done"
   }
  ]

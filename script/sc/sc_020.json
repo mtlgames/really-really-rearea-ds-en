@@ -65,7 +65,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "照りつける夏特有の\\n日差しの下、降水確率０％の\\n空を見上げる。\\n広がる青いスクリーンに、\\n申し訳程度の白い雲。\\n",
-   "en": "Under the glaring sun you only get in summer, I looked up at a sky with a 0% chance of rain. A blue screen stretched out overhead, with a few white clouds thrown in for form's sake.",
+   "en": "Under the glaring sun you only get in summer, I looked up at a sky with a 0% chance of rain. A blue screen stretched out overhead, with just a few token white clouds.",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "立っているだけで\\nジワジワと滲み出てくる\\n汗を手の甲で拭いながら、\\nまだまだ暑くなるであろう\\n今日を実感していた。\\n",
-   "en": "Just standing there was enough to make the sweat ooze out. As I wiped it off with the back of my hand, I could tell that today was only going to get hotter.",
+   "en": "Just standing there was enough to bring the sweat trickling out. As I wiped it off with the back of my hand, I could tell that today was only going to get hotter.",
    "status": "done"
   },
   {
@@ -305,7 +305,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、お店で測って\\n　もらえば……」\\n",
-   "en": "\"Um, if we have them measure her at the store...\"",
+   "en": "\"Um, if we have them check her size at the store...\"",
    "status": "done"
   },
   {
@@ -830,7 +830,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのままいたら、どんな\\n遊ばれ方をしたことやら。\\n今日ばかりは、亜麻さんの\\n厳しさに本当に感謝を。\\n",
-   "en": "If we'd stayed on, who knows how they'd have toyed with me. Today, if only today, I'm truly grateful for Ama-san's strictness.",
+   "en": "If we'd stayed any longer, who knows how they'd have toyed with me. Today, if only today, I'm truly grateful for Ama-san's strictness.",
    "status": "done"
   },
   {
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "外見に騙されてはいけない！\\nこれでも彼女は○○歳っ！\\n一児の母！\\n最も、どう見たところで\\n姉妹にしか見えませんが。\\n",
-   "en": "Don't be fooled by her looks! Believe it or not, she is XX years old! And a mother of one! Then again, however you look at them, those two can only be sisters.",
+   "en": "Don't be fooled by her looks! Believe it or not, she is XX years old! And a mother of one! Then again, no matter how you look at them, all you can see is a pair of sisters.",
    "status": "done"
   },
   {
@@ -1175,7 +1175,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ、意味を飛躍させた\\n　挙句にクネクネと腰を\\n　振らないで下さい。\\n　今、通行人Ａの子供が\\n　走って逃げ出しましたよ」\\n",
-   "en": "\"You there, please don't blow up what I said and then start meowing and pawing at the air. A kid, Passerby A, just ran away from you.\"",
+   "en": "\"You there, please don't leap to wild conclusions and then start meowing and pawing at the air. A kid, Passerby A, just ran away from you.\"",
    "status": "done"
   },
   {
@@ -1205,7 +1205,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は自分の胸を見降ろして、\\n大きさを確かめるように\\nじーっと見つめている。\\n",
-   "en": "Kaede had curled her own hands into paws and was looking down at them, staring hard as if to check how they measured up.",
+   "en": "Kaede had curled her own hands into paws and was looking down at them, staring hard as if to judge how cute they were.",
    "status": "done"
   },
   {
@@ -1430,7 +1430,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、そうやって\\n　あなたが着けることになる\\n　下着を突きつけられ\\n　ましても……」\\n",
-   "en": "\"...Um, I'm not sure what to do when you shove the pajamas you're going to wear in my face in the middle of the street...\"",
+   "en": "\"...Um, I'm not sure how to react when you shove your new pajamas in my face in the middle of the street...\"",
    "status": "done"
   },
   {

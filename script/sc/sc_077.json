@@ -155,7 +155,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん、見学許可\\n　もらってるんだよね。\\n　そんなに心配なら素直に\\n　見学行けばいいのに」\\n",
-   "en": "\"...Rin-kun, you have permission to observe, don't you? If you're that worried, you could just go in and observe like a normal person.\"",
+   "en": "\"...Rin-kun, you have permission to observe, don't you? If you're that worried, you could just be honest and go in and observe.\"",
    "status": "done"
   },
   {
@@ -395,7 +395,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩のニヤリ笑いによる\\n口撃に、楓が大きく転び\\nかける。\\n手にしていたフライパン\\nから、製作途中のオムレツが\\n綺麗に空を舞った。\\n",
-   "en": "Asa-senpai's verbal attack, delivered with a grin, very nearly knocked Kaede off her feet. From the frying pan in her hand, a half-made omelette soared gracefully into the air.",
+   "en": "Asa-senpai's verbal attack, delivered with a grin, very nearly knocked Kaede off her feet. From the frying pan in her hand, a half-made omelet soared gracefully into the air.",
    "status": "done"
   },
   {
@@ -425,7 +425,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "悲鳴のような声をあげ、\\n楓は大慌てでフライパンを\\n差し出した。\\nそれはどこかの大道芸でも\\n見ているみたいに、\\nフライパンの中へと綺麗に\\n戻る。\\n",
-   "en": "With something close to a scream, Kaede frantically thrust out the frying pan. Like something out of a street performance, the omelette dropped neatly back into it.",
+   "en": "With something close to a scream, Kaede frantically thrust out the frying pan. Like something out of a street performance, the omelet dropped neatly back into it.",
    "status": "done"
   },
   {
@@ -530,7 +530,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が練習用に買ってきた\\n　材料、お味噌入ってた\\n　わよね。\\n　やっぱり、オムレツの後で\\n　作ってみるの？」\\n",
-   "en": "\"There was miso in the ingredients you bought to practice with, right, Kaede? So you are gonna try making it after the omelette?\"",
+   "en": "\"There was miso in the ingredients you bought to practice with, right, Kaede? So you are gonna try making it after the omelet?\"",
    "status": "done"
   },
   {
@@ -575,7 +575,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……思い返してみると、\\n　私、子供の頃に聞いて\\n　知ってたんですよね。\\n　それが心のどこかに\\n　残ってて、ずっと避けて\\n　いたんだと思います」\\n",
-   "en": "\"...Thinking back on it, I'd heard about it when I was a child, so I did know. I think that stayed somewhere in my heart, and I'd been avoiding it all this time.\"",
+   "en": "\"...Thinking back on it, I knew about it from when I was a child. I think it lingered somewhere in my heart, and I'd been avoiding it all this time.\"",
    "status": "done"
   },
   {
@@ -650,7 +650,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、最初の\\n　段階でもう少し激しく\\n　フライパン振った方が\\n　いいかもね。\\n　家と違ってフッ素加工の\\n　フライパンなんて、\\n　ここないし」\\n",
-   "en": "\"For now, maybe you should shake the frying pan a bit harder in the first stage. It's not like home, y'know. We don't have any fancy nonstick pans here.\"",
+   "en": "\"For now, maybe you should shake the frying pan a bit harder at the start. It's not like home, y'know. We don't have any fancy nonstick pans here.\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「冗談よ、冗談。\\n　火を使ってる時に気を\\n　そらすと危ないわよ」\\n",
-   "en": "\"Kidding, just kidding. It's dangerous to get distracted when you're using fire, y'know.\"",
+   "en": "\"Kidding, just kidding. It's dangerous to get distracted when you're at the stove, y'know.\"",
    "status": "done"
   },
   {
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう呟き、俺は大きく\\n伸びをする。そして、\\nその感覚を支持するように、\\n入り口の扉が開いた。\\n",
-   "en": "With that murmur, I had a good long stretch. And, as if to prove my hunch right, the classroom door opened.",
+   "en": "Muttering that, I had a good long stretch. And, as if to prove my hunch right, the classroom door opened.",
    "status": "done"
   },
   {
@@ -1160,7 +1160,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそのまま台所に行き\\n料理を始める楓。\\n",
-   "en": "And there, Kaede went straight to the kitchen and started cooking.",
+   "en": "Once we got there, Kaede went straight to the kitchen and started cooking.",
    "status": "done"
   },
   {
@@ -1340,7 +1340,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "矢印より早すぎたり\\n遅すぎると減点です。\\n上手くいってる間は\\nＣＨＡＩＮが続いて\\nいきます。続けば\\n続くほどスコアはＵＰ！\\n",
-   "en": "You lose points if you go much faster or slower than the arrow. As long as you're doing well, your CHAIN keeps going. The longer it lasts, the more your score goes UP!",
+   "en": "You lose points if you go too fast or too slow compared to the arrow. As long as you're doing well, your CHAIN keeps going. The longer it lasts, the more your score goes UP!",
    "status": "done"
   },
   {
@@ -1715,7 +1715,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、いや普通に\\n　美味しいよ、これ」\\n",
-   "en": "\"Wow. No, this is honestly good.\"",
+   "en": "\"Wow. Hey, this is just plain good.\"",
    "status": "done"
   },
   {
@@ -1805,7 +1805,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私、もっともっと\\n　頑張りますからっ」\\n",
-   "en": "\"I-I'll work even harder, and harder still!\"",
+   "en": "\"I-I'll work much, much harder from now on!\"",
    "status": "done"
   },
   {
@@ -1835,7 +1835,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　父親として複雑なくらいに\\n　いい顔をするねえ」\\n",
-   "en": "\"Good grief... That's such a lovely look on your face that, as your father, I have mixed feelings.\"",
+   "en": "\"Good grief... That's such a fine smile that, as your father, I have mixed feelings.\"",
    "status": "done"
   },
   {
@@ -1850,7 +1850,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に、いい顔だ」\\n",
-   "en": "\"Truly, a lovely look.\"",
+   "en": "\"A fine smile indeed.\"",
    "status": "done"
   },
   {
@@ -1865,7 +1865,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういうおじさんも、\\nやっぱりいい顔してますよ。\\n",
-   "en": "You've got a pretty lovely look on your own face, you know, Mikio-san.",
+   "en": "That's a pretty fine smile you've got there yourself, Mikio-san.",
    "status": "done"
   }
  ]

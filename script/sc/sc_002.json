@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ってことは、この扉が\\n　記憶への入り口、か。\\n　にしても、なんで縁公園\\n　なんかがロビーに……」\\n",
-   "en": "\"So these doors are the ways into her memories, huh. Still, why would Yukari Park, of all places, be the lobby...\"",
+   "en": "\"So these doors lead into her memories, huh. Still, why would Yukari Park, of all places, be the lobby...\"",
    "status": "done"
   },
   {
@@ -200,7 +200,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分……楓さんが\\n　見られることを拒否して\\n　いるんだと思います。\\n　外部から」\\n",
-   "en": "\"Most likely... Kaede-san is refusing to let it be seen, I believe. By anyone from outside.\"",
+   "en": "\"Most likely... Kaede-san is refusing to let it be seen. By anyone from outside.\"",
    "status": "done"
   },
   {
@@ -335,7 +335,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺から事情を\\n話したこともあった。\\nだから、亜沙先輩の気が\\n引ける気持ちもよくわかる。\\n",
-   "en": "I'd even told her some of the story myself. So I understood perfectly well why Asa-senpai would hold back.",
+   "en": "I'd even told her some of the story myself. So I understand perfectly well why Asa-senpai would hold back.",
    "status": "done"
   },
   {
@@ -455,7 +455,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然背後から響いた\\n穏やかな声に、\\n俺の頭の中からすべての\\n思考が吹き飛んだ。\\n",
-   "en": "A gentle voice rang out behind us without warning, and every thought in my head was blown away.",
+   "en": "A gentle voice rang out behind us without warning, and every thought was knocked clean out of my head.",
    "status": "done"
   },
   {
@@ -575,7 +575,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「紅葉……おばさん……」\\n",
-   "en": "\"Momiji... -san...\"",
+   "en": "\"Momiji...-san...\"",
    "status": "done"
   },
   {
@@ -785,7 +785,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちの知っている姿よりも\\nかなり若いけれど、昔に一度\\n見せてもらったことがある。\\nまだ学生だった頃の写真を。\\n",
-   "en": "She was much younger than the person we knew, but I'd been shown it once, long ago. A photo of her from when she was still a student.",
+   "en": "She was much younger than the person we knew, but I'd been shown a photo of her once, long ago. One from when she was still a student.",
    "status": "done"
   },
   {
@@ -1010,7 +1010,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはーい、質問ッスー。\\n　稟くんのこと、\\n　随分詳しいんですね」\\n",
-   "en": "\"Yes, yes, I've got a question! You sure know an awful lot about Rin-kun, don't you?\"",
+   "en": "\"Ooh, ooh, I've got a question! You sure know an awful lot about Rin-kun, don't you?\"",
    "status": "done"
   },
   {
@@ -1130,7 +1130,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、なんだ稟。\\n　俺様の明晰な頭脳が\\n　はじき出した、様々な\\n　憶測と予測と情報から\\n　導き出された結論によると\\n　なんだけれども……\\n　言ってもいいかい……」\\n",
-   "en": "\"Ahh, how shall I put it, Rin. According to the conclusion which my lucid brain has drawn from assorted conjectures, predictions and information... may I say it...?\"",
+   "en": "\"Ahh, how shall I put it, Rin. According to the conclusion the great Itsuki's brilliant mind has drawn from assorted conjectures, predictions and information... may I say it...?\"",
    "status": "done"
   },
   {
@@ -1445,7 +1445,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ワンパターンって、\\n　限度越えると怒りに\\n　変わるのですよ」\\n",
-   "en": "\"You know, once a one-note routine goes past its limit, it just makes people mad, and that's a fact!\"",
+   "en": "\"Once a one-note routine goes past its limit, it just makes people mad, and that's a fact!\"",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嬉しくない、といえば\\n　ウソになる。\\n　けれどご奉仕してくれ、\\n　というのは人として\\n　どうか……そう思う俺が\\n　いないこともなくもない」\\n",
-   "en": "\"I'd be lying if I said I wasn't happy. But having somebody wait on you like that, as a human being, is a bit... and it's not as if there's no part of me that doesn't fail to think so.\"",
+   "en": "\"I'd be lying if I said I wasn't happy. But having somebody wait on you like that, as a human being, is a bit... well, it's not as if I couldn't say there isn't a part of me that thinks so.\"",
    "status": "done"
   },
   {
@@ -1775,7 +1775,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹も、俺のそんな態度を\\n分かっているのか、\\n茶化すことなく楓へと\\n視線を向けた。\\n",
-   "en": "Maybe Itsuki could tell that I was ready to listen. He turned his eyes to Kaede without making fun of it.",
+   "en": "Maybe Itsuki could tell that I was ready to listen. He turned his eyes to Kaede without any of his usual jokes.",
    "status": "done"
   },
   {
@@ -1805,7 +1805,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当然、異端となった独立\\n　部分を取り込もうとする。\\n　けれど取り込まれて\\n　しまっては俺様たちに\\n　協力も出来ない」\\n",
-   "en": "\"Naturally, it will try to absorb the independent part that has become a heretic. And once she's been absorbed, she can't help us anymore.\"",
+   "en": "\"Naturally, it will try to absorb the independent part that has gone rogue. And once she's been absorbed, she can't help us anymore.\"",
    "status": "done"
   },
   {
@@ -1820,7 +1820,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、あえて別の存在の\\n　フリをすることで、\\n　強引ながらも自分を\\n　守ってるんだよ」\\n",
-   "en": "\"That's why she makes a point of posing as a different being. It's rather forced, but she's protecting herself with it.\"",
+   "en": "\"That's why she makes a point of posing as a different being. It's a rather forceful method, but that's how she's protecting herself.\"",
    "status": "done"
   },
   {
@@ -2090,7 +2090,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "差し出された手のひらの\\n上に、小さく細い棒状の\\nアクセサリーがあった。\\n紅葉の葉をあしらった\\n飾りが二つほど付いている。\\n",
-   "en": "On the palm she held out lay a small, thin, stick-shaped accessory. It had two or so ornaments on it in the shape of maple leaves.",
+   "en": "On the palm she held out lay a small accessory, shaped like a slender stick. It had a couple of ornaments on it in the shape of maple leaves.",
    "status": "done"
   },
   {
@@ -2240,7 +2240,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですから、みんなの\\n　協力が必要なんです。\\n　嘘の世界の住人を演じ\\n　ながらも、心の奥底で\\n　本当の世界を知っている\\n　みんなの力が」\\n",
-   "en": "\"That is why I need everybody's help. The power of all of you, who know the real world deep in your hearts even while you play the people of a world of lies.\"",
+   "en": "\"That is why I need everybody's help. The power of all of you, who know the real world deep in your hearts even while you play residents of a world of lies.\"",
    "status": "done"
   },
   {
@@ -2300,7 +2300,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから俺様達がそれぞれの\\n　記憶世界に入り、\\n　それぞれの登場人物に\\n　成り代わる必要がある。\\n　例え、ただの役者にしか\\n　なれなくともね」\\n",
-   "en": "\"That's why yours truly and the rest of you need to enter each memory world and take the place of its characters. Even if we can be nothing more than mere actors.\"",
+   "en": "\"That's why yours truly and the rest of us need to enter each memory world and take the place of its characters. Even if we can be nothing more than mere actors.\"",
    "status": "done"
   },
   {
@@ -2390,7 +2390,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園が世界に誇る\\n問題児。全世界、すべての\\n女性の味方を自称するその\\n姿と行動には頭が下がる。\\nこれで本気に頭がいいから、\\nまた始末に負えない。\\n",
-   "en": "The problem child Verbena Academy proudly shows the world. Calls himself every woman's ally in every realm, and one can only bow to how he acts on it. Worse still, he's truly brilliant, so he's beyond help.",
+   "en": "The problem child Verbena Academy proudly presents to the world. Calls himself the ally of every woman alive, and you have to admire how he lives up to it. Worse still, he truly is brilliant, so there's no handling him.",
    "status": "done"
   },
   {
@@ -2420,7 +2420,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "胸の無さなら世界に誇れる、\\n樹に並ぶバーベナ学園の\\n名物娘。日々を楽しく生きる\\nことが信条で、赤点と補習の\\n常習犯。課題提出率三割未満\\nは伊達じゃないっ！\\n",
-   "en": "Verbena's other local legend besides Itsuki, with world-class charm. Her creed is to enjoy every day, and she's a regular at failing grades and extra lessons. Under 30% of homework handed in is no idle boast!",
+   "en": "Verbena's other local legend besides Itsuki, with a world-class lack of elegance. Her creed is to enjoy every day, and she's a regular at failing grades and extra lessons. Under 30% of homework handed in is no idle boast!",
    "status": "done"
   },
   {
@@ -2510,7 +2510,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だったら俺達も、彼女を\\n今の彼女として。\\n『楓』でなく『紅葉』として\\n扱おう。\\n",
-   "en": "In that case, we'd treat her as who she was now. Not as \"Kaede\", but as \"Momiji\".",
+   "en": "In that case, we'd treat her as who she was now. Not as \"Kaede,\" but as \"Momiji.\"",
    "status": "done"
   },
   {
@@ -2705,7 +2705,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今すぐ火が出ても\\nおかしくないくらいに\\nその顔を真っ赤に染めて、\\n紅葉は全力でその場から\\n逃げ出していった……。\\nそれはまるで嵐のような\\n消えっぷりで……。\\n",
-   "en": "Her face so bright red that it wouldn't have been strange if it caught fire on the spot, Momiji ran away from there as fast as she could... She was gone like a passing storm...",
+   "en": "Her face so bright red that it looked ready to burst into flames, Momiji fled the scene as fast as she could... She was gone like a passing storm...",
    "status": "done"
   },
   {

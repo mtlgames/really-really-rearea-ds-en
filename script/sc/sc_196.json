@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　稟、くん……？」\\n",
-   "en": "\"U-Um... Rin... kun...?\"",
+   "en": "\"U-Um... Rin...-kun...?\"",
    "status": "done"
   },
   {
@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……嘘の記憶では\\n　あるけど。\\n　なんか、俺たちなら\\n　ありそうって気もした」\\n",
-   "en": "\"...It was a false memory, though. But somehow, I got the feeling it could have happened with us.\"",
+   "en": "\"...Sure, it was a false memory. But somehow, I got the feeling it could have happened with us.\"",
    "status": "done"
   },
   {
@@ -155,7 +155,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は言って、俺の手を\\nじーっと見つめている。\\nそして、慌てたように手を\\n振って誤魔化した。\\n",
-   "en": "Sakura said that and stared hard at my hand. Then she hastily waved her own hands as if to take it back.",
+   "en": "Sakura said that and stared hard at my hand. Then she hastily waved her own hands to brush it off.",
    "status": "done"
   },
   {

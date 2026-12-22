@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうかなあ……」\\n",
-   "en": "\"H-How is it...?\"",
+   "en": "\"H-How are they...?\"",
    "status": "done"
   },
   {
@@ -350,7 +350,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、分かった。\\n　それじゃあ、お父さん達に\\n　話してくるから、\\n　そうしたら一緒に\\n　花火買いにいこう」\\n",
-   "en": "\"Okay, got it. I'll go talk to my dad and mom, and then let's go buy the fireworks together.\"",
+   "en": "\"Okay, got it. I'll go talk to my mom and dad, and then let's go buy the fireworks together.\"",
    "status": "done"
   },
   {
@@ -455,7 +455,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これじゃあ、\\n　花火、無理かな……\\n　出来なくて残念だね」\\n",
-   "en": "\"I guess we can't do the fireworks like this... It's too bad we can't.\"",
+   "en": "\"I guess we can't do the fireworks like this... It's too bad.\"",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、仕方ないよね。\\n　天気のせいだもん」\\n",
-   "en": "\"But it can't be helped. It's the weather's fault.\"",
+   "en": "\"But there's nothing we can do. It's the weather's fault.\"",
    "status": "done"
   },
   {
@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……\\n　仕方ないよね……」\\n",
-   "en": "\"Yeah... It can't be helped...\"",
+   "en": "\"Yeah... There's nothing we can do...\"",
    "status": "done"
   },
   {
@@ -590,7 +590,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたらやんで\\nくれるんじゃないかって、\\nほんのちょっぴり期待\\nしながら。\\n",
-   "en": "Hoping just a teeny tiny bit that maybe it would stop for us.",
+   "en": "Hoping just a teeny tiny bit that maybe it would stop.",
    "status": "done"
   },
   {
@@ -650,7 +650,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだね。\\n　雨もやんでくれそうに\\n　ないし」\\n",
-   "en": "\"Yeah, let's. It doesn't look like the rain's going to stop for us.\"",
+   "en": "\"Yeah, let's. It doesn't look like the rain's going to let up.\"",
    "status": "done"
   },
   {
@@ -665,7 +665,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。やんで\\n　くれそうにないから」\\n",
-   "en": "\"Yeah. It doesn't look like it's going to stop for us.\"",
+   "en": "\"Yeah. It doesn't look like it's going to let up.\"",
    "status": "done"
   },
   {
@@ -755,7 +755,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。お父さん達に話し\\n　たらすぐ戻ってくるよ。\\n　そうしたら花火だね」\\n",
-   "en": "\"Yeah. I'll come right back once I've talked to my dad and mom. Then it's fireworks time.\"",
+   "en": "\"Yeah. I'll come right back once I've talked to my mom and dad. Then it's fireworks time.\"",
    "status": "done"
   },
   {
@@ -815,7 +815,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨、やんでくれそうに\\n　ないね」\\n",
-   "en": "\"It doesn't look like the rain's going to stop for us, huh.\"",
+   "en": "\"It doesn't look like the rain's going to let up, huh.\"",
    "status": "done"
   },
   {
@@ -845,7 +845,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたら、少し待てば\\n雨もやんでくれるかもしれ\\nない。そんな風に期待して\\nみたけれど、やっぱり\\n無理だった。\\n",
-   "en": "Maybe the rain would stop for us if we waited a little while. I tried hoping that, but it was no use after all.",
+   "en": "Maybe the rain would stop if we waited a little while. I tried hoping that, but it was no use after all.",
    "status": "done"
   },
   {
@@ -875,7 +875,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨は降らなかった。\\n　この日だけは絶対に。\\n　だから俺たちは、\\n　花火をやった。\\n　やらなかったはずが\\n　ないんだ」\\n",
-   "en": "\"It didn't rain. Not on this day, of all days. So we did have the fireworks. There's no way we didn't.\"",
+   "en": "\"It didn't rain. Not on this day, of all days. So we did do the fireworks. There's no way we didn't.\"",
    "status": "done"
   },
   {

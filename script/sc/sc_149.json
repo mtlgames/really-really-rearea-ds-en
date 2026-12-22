@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でもでも、ほーら\\n　クラスをご覧下さいませ？\\n　私以外にも疲れ果ててる\\n　人材がチラホラと……」\\n",
-   "en": "\"B-But, but! Come now, won't you kindly take a look around the class? I'm not the only one who's worn to a frazzle, there's one here, one there...\"",
+   "en": "\"B-But, but! Come now, won't you kindly take a look around the class? I'm not the only one who's worn to a frazzle—there's one here, one there...\"",
    "status": "done"
   },
   {
@@ -680,7 +680,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺のことは俺のことで、\\n　また別にやってもらう\\n　からさ。とりあえず、\\n　今日の楓による\\n　俺の世話はなしな」\\n",
-   "en": "\"I'll have you do the looking-after-me stuff separately, some other time. For now, there'll be no looking after me by Kaede today.\"",
+   "en": "\"I'll let you look after me separately, some other time. For today, though, you're off Rin duty, Kaede.\"",
    "status": "done"
   },
   {
@@ -1415,7 +1415,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクのキャラとは\\n　ちょーっと合わないかも」\\n",
-   "en": "\"Maybe it doesn't suuuper match my character.\"",
+   "en": "\"Maybe it doesn't suuuper fit my image.\"",
    "status": "done"
   },
   {
@@ -1820,7 +1820,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この人の冗談は、本気なのか\\n違うのかが真剣に分かりに\\nくいから困るんだよ……。\\n",
-   "en": "The trouble with her jokes is that it's seriously hard to tell whether she's serious or not...",
+   "en": "The trouble with her jokes is that it's seriously hard to tell whether she means them or not...",
    "status": "done"
   },
   {

@@ -395,7 +395,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手にしていた洗濯物を\\nカゴへと戻そうとする楓を、\\n俺は慌てて制止する。\\n",
-   "en": "Kaede was about to put the washing in her hands back in the basket, and I hurriedly stopped her.",
+   "en": "Kaede was about to put the laundry in her hands back in the basket, and I hurriedly stopped her.",
    "status": "done"
   },
   {
@@ -410,7 +410,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと手持ち無沙汰\\n　でさ……楓だけに\\n　働かせるのもなんだし\\n　何か手伝うこと……」\\n",
-   "en": "\"I'm kind of at a loose end... and it doesn't feel right to have you do all the work, Kaede, so is there anything I can hel—\"",
+   "en": "\"I'm kind of at loose ends... and it doesn't feel right to have you do all the work, Kaede, so is there anything I can hel—\"",
    "status": "done"
   },
   {
@@ -935,7 +935,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想外を遥かに\\n上回る発言に、\\n俺は思わず吹き出した。\\n",
-   "en": "That went so far beyond anything I'd expected that I burst out spluttering.",
+   "en": "That went so far beyond anything I'd expected that I couldn't help spluttering.",
    "status": "done"
   },
   {
@@ -1070,7 +1070,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いかん、あの人が\\n言ったとなると、問答無用で\\n冗談抜きに危険な香りに\\n満ち満ちている。\\n",
-   "en": "This is bad. If that woman was behind it, then no questions asked and no joke, the whole thing reeked of danger.",
+   "en": "This is bad. If that woman is behind it, then no questions asked and no joke, the whole thing reeks of danger.",
    "status": "done"
   },
   {
@@ -1280,7 +1280,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、普通はないから」\\n",
-   "en": "\"No, normally you're not.\"",
+   "en": "\"No, normally you don't.\"",
    "status": "done"
   },
   {
@@ -1460,7 +1460,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か、楓、ちゃん……？」\\n",
-   "en": "\"K-Kaede... -chan...?\"",
+   "en": "\"K-Kaede...-chan...?\"",
    "status": "done"
   },
   {

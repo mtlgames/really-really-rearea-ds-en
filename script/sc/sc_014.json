@@ -410,7 +410,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くんが、あの……\\n　望むんでしたらっ」\\n",
-   "en": "\"I-If that's, um... what Rin-kun would like!\"",
+   "en": "\"I-If that's, um... what you would like, Rin-kun!\"",
    "status": "done"
   },
   {
@@ -425,7 +425,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやいや、\\n　望まないって……」\\n",
-   "en": "\"No, no, I wouldn't like...\"",
+   "en": "\"No, no, I wouldn't like that...\"",
    "status": "done"
   },
   {
@@ -650,7 +650,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんですか？\\n　私はあまり印象ないん\\n　ですけど、稟くんが\\n　そう言うんだったら、\\n　間違いないですね」\\n",
-   "en": "\"Is there? I don't really have that impression, but if you say so, Rin-kun, then it must be true.\"",
+   "en": "\"Do you think so? I hadn't really noticed, but if you say so, Rin-kun, then it must be true.\"",
    "status": "done"
   },
   {
@@ -785,7 +785,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "木漏れ日通り内にあるゲーム\\nセンター。そこの店長は大の\\n猫好きのようだ。他の動物嫌\\nいなんじゃないだろうか？\\nと思ってしまうくらいに。\\n",
-   "en": "The arcade on Komorebi Street. Its manager seems to be a huge cat lover. So huge that you start to wonder if he hates every other animal.",
+   "en": "The arcade on Komorebi Street. Its manager seems to be a huge cat lover. Enough to make you wonder if he hates every other animal.",
    "status": "done"
   },
   {
@@ -1265,7 +1265,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自然と引きつる俺の顔。\\n確認するように視線を横へ。\\nそこでは楓が、やはり\\n引きつった笑顔を\\n浮かべながら頷いていた。\\n",
-   "en": "I could feel my face stiffen. I glanced to the side to make sure of what I was seeing. There was Kaede, nodding with a smile every bit as stiff.",
+   "en": "I could feel my face stiffen. I glanced to the side for confirmation, and there was Kaede, nodding with a smile every bit as stiff.",
    "status": "done"
   },
   {

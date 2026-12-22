@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっと。もしかして\\n　起こしてしまったかい、\\n　すまないね。\\n　だけど、寝るならやっぱり\\n　ベッドを使った方が……」\\n",
-   "en": "\"Whoops. Did I wake you? I'm sorry about that. But if you're going to sleep, you really would be better off in your bed...\"",
+   "en": "\"Ah. Did I wake you? I'm sorry about that. But if you're going to sleep, you really would be better off in your bed...\"",
    "status": "done"
   },
   {
@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夢の中、逃げ出す楓の\\n後ろ姿が視界から\\n消えてくれない。\\nまるで脳の最奥に焼きついて\\nしまったかのように、\\nはっきりと残っている。\\n",
-   "en": "The sight of Kaede from behind, running away in the dream, wouldn't leave my eyes. It was still so clear, as if it had been burned into the deepest part of my brain.",
+   "en": "The sight of Kaede's back as she ran away in the dream wouldn't leave my eyes. It was still so clear, as if it had been burned into the deepest part of my brain.",
    "status": "done"
   },
   {
@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "吹き飛ばすように\\n頭を振ってみたものの、\\nやはり消えない。\\n",
-   "en": "I shook my head to blow the image away, but it still wouldn't go.",
+   "en": "I shook my head hard to clear the image away, but it still wouldn't go.",
    "status": "done"
   },
   {
@@ -500,7 +500,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんは俺の顔を見て、\\nそして決めたらしい。\\n楓へと向き直ると、\\nゆっくりと呼吸を一回。\\n",
-   "en": "Mikio-san looked at my face, and he seemed to make up his mind. He turned to face Kaede and slowly took one breath.",
+   "en": "Mikio-san looked at my face, and he seemed to make up his mind. He turned to face Kaede and took one slow breath.",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして楓の横で\\n足を止めると、\\n冷たく言い放った。\\n",
-   "en": "Then I stopped beside Kaede and said it coldly.",
+   "en": "Then I stopped beside Kaede and spoke, my voice cold.",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これ以上話していれば、\\n決定的な境界を踏み\\n越えてしまう。\\n俺は楓の言葉を振り切ると\\n扉へ一歩踏み出し……\\n",
-   "en": "If I kept talking any longer, we'd step over a line that we could never cross back. I shook off Kaede's question, took a step toward the door...",
+   "en": "If I kept talking any longer, we'd cross a line there was no coming back from. I shook off Kaede's question, took a step toward the door...",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどおじさんの言葉に、\\nそれを遮られた。\\n",
-   "en": "And Mikio-san's words stopped me.",
+   "en": "But Mikio-san's words stopped me.",
    "status": "done"
   },
   {
@@ -920,7 +920,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "滅多に怒鳴ることの\\nないおじさんの叱咤が、\\nどうにか抑えようとする\\n俺を拒絶する。\\n",
-   "en": "Mikio-san hardly ever raised his voice. His rebuke threw back my every attempt to hold this down.",
+   "en": "Mikio-san hardly ever raised his voice. His rebuke shut down every attempt I made to stop this.",
    "status": "done"
   },
   {
@@ -1070,7 +1070,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心の中でどんなに願っても、\\nもう遅かった。\\n一度決壊してしまえば、\\n真実を告げる言葉はもう\\n止まらない。止められない。\\n",
-   "en": "However hard I wished in my heart, it was already too late. Once the dam had broken, the words that told the truth didn't stop. They couldn't be stopped.",
+   "en": "However hard I wished in my heart, it was already too late. Once the dam had broken, the words that told the truth wouldn't stop. They couldn't be stopped.",
    "status": "done"
   },
   {
@@ -1190,7 +1190,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「担当の先生は言って\\n　いたよ。お母さんの\\n　いないこの世界でも、\\n　娘さんが生きたいと思う\\n　理由が必要だって……」\\n",
-   "en": "\"The doctor in charge of you told us. He said you needed a reason to want to live, even in this world without your mother...\"",
+   "en": "\"Your doctor told us. He said you needed a reason to want to live, even in this world without your mother...\"",
    "status": "done"
   },
   {
@@ -1250,7 +1250,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同じ話を聞いていながら\\n　私は何もしてやれな\\n　かったというのに……\\n　むしろ被害者である\\n　稟くんが……自分を\\n　犠牲に、私の娘を救って\\n　くれたんだ……」\\n",
-   "en": "\"I'd heard the very same words from the doctor, and I hadn't been able to do a thing for you... And Rin-kun, who if anything was the victim... sacrificed himself and saved my daughter...\"",
+   "en": "\"I'd heard the very same words from the doctor, and I hadn't been able to do a thing for you... And Rin-kun, who was really the victim in all this... sacrificed himself and saved my daughter...\"",
    "status": "done"
   },
   {
@@ -1340,7 +1340,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、何かに必死に\\n耐えるように身体を\\n震わせながら、\\nその瞳から小さな涙を\\nこぼす。\\n",
-   "en": "Kaede's body shook as if she were desperately bearing something, and small tears fell from her eyes.",
+   "en": "Kaede's body shook as if she were desperately enduring something, and small tears fell from her eyes.",
    "status": "done"
   },
   {
@@ -1535,7 +1535,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして自分を嘲るように、\\nその気持ちを搾り出す。\\n",
-   "en": "And as if in scorn of himself, he forced out what he felt.",
+   "en": "And as if mocking himself, he forced out what he felt.",
    "status": "done"
   },
   {
@@ -1595,7 +1595,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし出来るのなら自分の\\n手で救いたいはずなのに、\\nそれも許されない。\\n誰よりもその幸せを願って\\nいるはずなのに。\\n",
-   "en": "He must have wanted to save her with his own hands, if only he could, and even that wasn't allowed him. When he must have wished for her happiness more than anyone.",
+   "en": "He must have wanted to save her with his own hands, if only he could, and even that was denied him. When he must have wished for her happiness more than anyone.",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに、自分の娘に対する\\nどれだけの思いがこもって\\nいるんだろう。\\n何よりも重い、けれど優しい\\n笑みを浮かべて、おじさんは\\n言った。\\n",
-   "en": "How much feeling for his own daughter was in those words? Mikio-san said it with a smile that was heavier than anything, and yet gentle.",
+   "en": "How much feeling for his own daughter was in those words? Mikio-san said it with a smile that carried more weight than anything, and yet was gentle.",
    "status": "done"
   },
   {

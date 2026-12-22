@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、つっちー。こんな\\n　問題もわからないのか。\\n　ちゃんと教えているはず\\n　だぞ？」\\n",
-   "en": "\"What's this, Tsucchi? You can't even solve a problem like this one? I'm quite sure I taught you how.\"",
+   "en": "\"What's this, Tsucchi? You can't even solve a problem like this one? I know I taught you how.\"",
    "status": "done"
   },
   {
@@ -155,7 +155,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ……？\\n　つっちー」\\n",
-   "en": "\"Wh-What is it...? Tsucchi?\"",
+   "en": "\"Wh-What is it, Tsucchi...?\"",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また何か分からないことが\\n　あったら聞いてくれ。\\n　休日でも、いちおう生徒の\\n　頼みなら聞いてやる」\\n",
-   "en": "\"If there's anything else you don't understand, come and ask. Even on a day off, I'd make time if a student asked me to.\"",
+   "en": "\"If there's anything else you don't understand, come and ask. Even on a day off, I suppose I'd make time if a student asked me to.\"",
    "status": "done"
   },
   {

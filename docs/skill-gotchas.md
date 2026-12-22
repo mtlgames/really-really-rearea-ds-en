@@ -11,3 +11,10 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/emu.py`: the driver has its own Lua global `KEYS`; a `--var KEYS=1` breaks it ("bad argument #1 to 'pairs'"). Give your own globals longer names.
 - `references/emulator-qa.md`: rare minigame boxes are quicker to reach by writing the game's phase, mode and state bytes at a set frame than by playing; find them from the jump tables whose targets call the string draw.
 - `references/pipeline.md` (marker build): a second marker build with a bar at the first and last allowed pixel of every row proves a box's size in one look; sample text alone doesn't.
+- `assets/batches.py`: `needs_english()` skips lines that are only punctuation, so 407 silent 「……」 lines passed lint and would have shown Japanese brackets. Only a line of blanks should pass.
+- `assets/batches.py`: add a lint rule for `*`, `_` and backticks in the English: 15 lines came back with *stress* markup, and one with a reviewer's note glued on.
+- `references/translation.md` (review): reviewers' "keep the literal meaning" fixes break scenes that were softened on purpose. Put that ruling into the reviewer brief, and check the seams (the lines before and after a rewrite) in the story pass.
+- `references/platform-nds.md`: NCB entries can hold ten sections, not six; the tile map (`RCSN`) is the last. Screens that look like scrambled tile sheets are drawn through it.
+- `references/platform-nds.md`: more tiles in a sprite bank can be overwritten by the next bank, which the game loads at a fixed offset. A preview can't show it: look in the game.
+- `references/graphics.md` (survey): list what a second look at every *unlisted* bank shows; the first pass missed a lamp, a record screen and half letters beside numbers.
+- `references/translation.md` (story pass): one check script that hashes the chapters as the script makes them now works in a fresh clone, where `work/` is missing.

@@ -35,7 +35,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのときの爽やかな\\n樹の笑顔を、俺は生涯\\n忘れないだろう。\\n",
-   "en": "I don't think I'll ever forget the refreshing smile Itsuki had on his face at that moment.",
+   "en": "I don't think I'll ever forget the breezy smile Itsuki had on his face at that moment.",
    "status": "done"
   },
   {
@@ -335,7 +335,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「オチを先読みされるほど\\n　切ないギャグは他にないの\\n　ですよ……」\\n",
-   "en": "\"There's no gag so sad as one whose punch line gets read in advance, you know...\"",
+   "en": "\"There's no gag sadder than one whose punch line gets guessed in advance...\"",
    "status": "done"
   },
   {
@@ -665,7 +665,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……楓も同じくらいの\\n　成績だったから、十分\\n　行けたんだけどな。\\n　惜しまれつつバーベナに\\n　来てくれたわけだ」\\n",
-   "en": "\"Well... Kaede's grades were about as good, so she could easily have gone there too. They were sorry to lose her, but she came to Verbena.\"",
+   "en": "\"Well... Kaede's grades were about as good, so she could easily have gone there too. People hated to see her pass it up, but she came to Verbena.\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「世の中、逸材だらけ\\n　なのですよ……」\\n",
-   "en": "\"The world is just crawling with talent, you know...\"",
+   "en": "\"The world is just crawling with talent...\"",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふっ。正面から挑んで\\n　やったのですよ……」\\n",
-   "en": "\"Hah. I took it on face to face, so there...\"",
+   "en": "\"Hah. I met it head-on, so there...\"",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その際、下画面には\\n制限時間が表示\\nされています。\\n",
-   "en": "While you do, the time limit is shown on the bottom screen.",
+   "en": "While you do, the remaining time is shown on the bottom screen.",
    "status": "done"
   },
   {
@@ -1355,7 +1355,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺でも分かるくらいに\\n寂しそうな背中を向けて、\\nプリムラは教室を出て\\n行った。\\n",
-   "en": "Primula turned her back on us and left the classroom. Even I could tell how lonely that back looked.",
+   "en": "Primula turned her back on us and left the classroom. Even I could tell how lonely she looked from behind.",
    "status": "done"
   },
   {

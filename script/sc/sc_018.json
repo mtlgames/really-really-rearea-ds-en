@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「て、停電か！？」\\n",
-   "en": "\"A-A power cut!?\"",
+   "en": "\"A-A power outage!?\"",
    "status": "done"
   },
   {
@@ -50,7 +50,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いきなり黒く途絶えた視界。\\nふさいでる柔らかい\\nそれは……女の子の手？\\n",
-   "en": "My view had suddenly gone black. And the soft things covering my eyes were... a girl's hands?",
+   "en": "My vision had suddenly gone black. And the soft things covering my eyes were... a girl's hands?",
    "status": "done"
   },
   {
@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、相変わらず\\n　だね……二人の関係から\\n　すれば、デートの方が\\n　今更なんだけど……」\\n",
-   "en": "\"You never change, do you, Kaede-chan...? Considering how things are with you two, a date would be a bit late in the day...\"",
+   "en": "\"You never change, do you, Kaede-chan...? Considering how things are with you two, it's a little late to be getting flustered over a date...\"",
    "status": "done"
   },
   {
@@ -320,7 +320,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、別の意味で\\n　危険すぎ……」\\n",
-   "en": "\"That sounds way too dangerous in a different sense...\"",
+   "en": "\"That sounds way too dangerous for a whole different reason...\"",
    "status": "done"
   },
   {
@@ -395,7 +395,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界の存在すら明らかに\\n　なってるこの時代に、\\n　邪神も何もあったもんじゃ\\n　なかろうに」\\n",
-   "en": "\"This is an age where even the Realm of Gods is out in the open. What would anybody want with an evil god?\"",
+   "en": "\"This is an age where even the Realm of Gods is out in the open. Aren't evil gods a bit out of date?\"",
    "status": "done"
   },
   {
@@ -440,7 +440,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前だとばかりに\\n苦笑する桜。\\nいやまあ、俺も自分の\\n幸せの度合いの大きさは\\n理解してるけどな……。\\n",
-   "en": "Sakura gave a wry smile, as if it were obvious. Well, sure, I do realize just how lucky I am...",
+   "en": "Sakura gave a wry smile, as if it were obvious. Well, sure, I do realize just how good I have it...",
    "status": "done"
   },
   {
@@ -515,7 +515,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それって、逆に言えば、\\n　ここにいるって気付かれ\\n　てる証拠なんじゃあ。\\n　すでに包囲網敷かれてるん\\n　じゃないかな？」\\n",
-   "en": "\"So if you turn that around, doesn't it prove they know you're here? Maybe they already have you surrounded.\"",
+   "en": "\"But looking at it the other way around, doesn't that prove they know you're here? Maybe they already have you surrounded.\"",
    "status": "done"
   },
   {
@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言われてみればごもっとも。\\n広くて隠れやすく、複数方向\\nへと繋がる出口も存在。\\n普通は、一番逃げ込まれる\\nことを注意する場所だよな。\\n逆に追い込まれたって\\nことか。\\n",
-   "en": "Now that she said it, she had a point. A big place, easy to hide in, with exits in several directions. Normally it's the first place you'd watch in case someone ran for it. In other words, we were the ones who'd been cornered.",
+   "en": "Now that she said it, she had a point. A big place, easy to hide in, with exits in several directions. Normally it's the first place you'd watch in case someone ran for it. So instead of getting away, we'd let ourselves be cornered.",
    "status": "done"
   },
   {
@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この場所はすでにバレバレ。\\nより確実に捕まえるために\\n人数を集めている。\\n追っているのが俺だったら\\n同じ追い込み方をした\\nだろう。\\n",
-   "en": "They already knew exactly where we were, and they were gathering more people to make sure of catching us. If I'd been the one doing the chasing, I'd have driven us into a corner the same way.",
+   "en": "They already knew exactly where we were, and they were gathering more people to make certain they'd catch us. If I'd been the one doing the chasing, I'd have driven us into a corner the same way.",
    "status": "done"
   },
   {
@@ -635,7 +635,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「変に逃げ回るよりも、\\n　そのまま家まで一気に\\n　行ってしまった方がいい\\n　かもしれませんね」\\n",
-   "en": "\"Instead of running all over the place, it might be better to make straight for home in one go.\"",
+   "en": "\"Instead of running all over the place, it might be better to head straight home in one go.\"",
    "status": "done"
   },
   {
@@ -650,7 +650,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、賛成。\\n　その方がきっと安全だよ」\\n",
-   "en": "\"Yes, I agree. I'm sure that's safer.\"",
+   "en": "\"Yeah, I agree. I'm sure that's safer.\"",
    "status": "done"
   },
   {
@@ -680,7 +680,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せっかく会えたんだし、\\n　私も付き合います♪」\\n",
-   "en": "\"Since we've finally run into each other, I'm coming along♪\"",
+   "en": "\"Since we've finally run into each other, I shall accompany you♪\"",
    "status": "done"
   },
   {
@@ -710,7 +710,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ちなみにあっちは\\n　多分ダメだと思う。\\n　駅から歩いてきた時に\\n　ちょっと怖い感じの\\n　バーベナの生徒さん\\n　見たから」\\n",
-   "en": "\"Oh, by the way, I think that direction is probably no good. On my way here from the station, I saw some slightly scary-looking Verbena students.\"",
+   "en": "\"Oh, by the way, I think that way's probably no good. On my way here from the station, I saw some slightly scary-looking Verbena students.\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの人達、きっとその\\n　Ｋ３の人じゃないかな。\\n　雰囲気から」\\n",
-   "en": "\"I bet they're from that K3 of yours. They had the air about them.\"",
+   "en": "\"I bet they're from that K3 of yours. They just had that look about them.\"",
    "status": "done"
   },
   {

@@ -470,7 +470,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、今までのレース\\n　見てれば妥当じゃない？\\n　接戦になると、いつも\\n　ブレーキ早まってたわよ、\\n　あの選手」\\n",
-   "en": "\"Huh? Isn't that about right, if you'd watched the earlier heats? That rider always brakes too early when it's close.\"",
+   "en": "\"Huh? Isn't that about right, going by the earlier heats? That rider always brakes too early when it's close.\"",
    "status": "done"
   },
   {
@@ -740,7 +740,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうかもしれない\\n　のかもしれなかったりして\\n　……ねえ？」\\n",
-   "en": "\"M-Maybe we might be, or maybe we might not not be... right?\"",
+   "en": "\"M-Maybe we might be, or maybe it might be that we might be... right?\"",
    "status": "done"
   },
   {
@@ -935,7 +935,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何気に凄いこと\\n　言ってるんですけど、\\n　土見くん……」\\n",
-   "en": "\"...You do realize you just casually said something incredible, Tsuchimi-kun...\"",
+   "en": "\"...You do realize you just casually said something pretty bold, Tsuchimi-kun...\"",
    "status": "done"
   },
   {
@@ -965,7 +965,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それじゃあ、\\n　ご飯食べに行こっか。\\n　屋台、けっこう出てるの\\n　ですよ」\\n",
-   "en": "\"S-So, shall we go get something to eat? There are plenty of food stalls out there, you know.\"",
+   "en": "\"S-So, shall we go get something to eat? There are plenty of food stalls out there.\"",
    "status": "done"
   },
   {
@@ -1040,7 +1040,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ＯＫ、そっちは任された。\\n　麻弓は向こうのたこ焼きと\\n　フランクフルトを！\\n　ヤキソバは後でいい。\\n　むしろそこが列を吸収して\\n　いる間に！」\\n",
-   "en": "\"Okay, leave that one to me. Mayumi, you take the takoyaki and the frankfurters over there! The yakisoba can wait. In fact, move in while it's soaking up the line!\"",
+   "en": "\"Okay, leave that one to me. Mayumi, you take the takoyaki and the frankfurters over there! The yakisoba can wait. In fact, move in while it's drawing off the crowd!\"",
    "status": "done"
   },
   {
@@ -1055,7 +1055,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこの串焼き、\\n　ジャンケンで勝つと\\n　半額サービス。\\n　しかも出す順番に決まりが\\n　あるのですよ。\\n　いくしかないわよね！」\\n",
-   "en": "\"At that skewer stall, you get half off if you win at rock-paper-scissors. And they always throw their hands in a set order, you know. We've gotta go for it!\"",
+   "en": "\"At that skewer stall, you get half off if you win at rock-paper-scissors. And they always throw their hands in a set order. We've gotta go for it!\"",
    "status": "done"
   },
   {
@@ -1085,7 +1085,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "といった、激しい戦略と\\n戦術双方の応酬によること\\n十数分。戦闘は、我が軍の\\n圧倒的勝利に終わった。\\n",
-   "en": "And so, after ten-odd minutes of fierce exchanges in both strategy and tactics, the battle ended in an overwhelming victory for our forces.",
+   "en": "And so, after a good ten minutes or more of fierce strategic and tactical exchanges, the battle ended in an overwhelming victory for our forces.",
    "status": "done"
   },
   {
@@ -1100,7 +1100,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "主だった屋台はほぼ制覇。\\n屋台最大の魅力である\\n中途半端な味と値段を、\\n実に心行くまで楽しませて\\nいただいた。\\n",
-   "en": "We had conquered nearly all the major stalls. The greatest charm of a food stall is its so-so flavor at a so-so price, and we'd enjoyed that to our hearts' content.",
+   "en": "We had conquered nearly all the major stalls. The greatest charm of a food stall is its so-so flavor at a not-quite-cheap price, and we'd enjoyed that to our hearts' content.",
    "status": "done"
   },
   {
@@ -1445,7 +1445,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前からやってみたかったの\\n　ですよ、このあ〜ん、って\\n　いうの。新婚奥様みたいな\\n　感じでいちゃいちゃ気分\\n　よね♪」\\n",
-   "en": "\"I've always wanted to try that 'say aaah' thing, you know. It's all lovey-dovey, like being a newlywed♪\"",
+   "en": "\"I've always wanted to try that 'say aaah' thing. It's all lovey-dovey, like being a newlywed♪\"",
    "status": "done"
   },
   {

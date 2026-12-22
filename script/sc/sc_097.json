@@ -20,7 +20,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「予想通り、誰もいないの\\n　ですよ。まさしく穴場の\\n　休憩所」\\n",
-   "en": "\"Just as I thought, nobody's here, you know. A perfect secret spot for a break.\"",
+   "en": "\"Just as I thought, nobody's here. A perfect secret spot for a break.\"",
    "status": "done"
   },
   {
@@ -80,7 +80,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "内部のやり取りが外に\\n漏れないようにとの判断か、\\n防音設備もしっかりしている\\nようだ。外部の喧騒が嘘の\\nように、部屋の中は静まり\\n返っている。\\n",
-   "en": "Maybe somebody had decided that what's said in here shouldn't leak outside, because the soundproofing seemed to be solid, too. The room was so quiet that the bustle outside might have been a lie.",
+   "en": "Maybe somebody had decided that what's said in here shouldn't leak outside, because the soundproofing seemed to be solid, too. The room was so quiet, you'd never have known about the bustle outside.",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "窓から見える外の光景。\\n多くの屋台や後夜祭用の櫓。\\nそして多くの生徒と来客達。\\n切り取られたその四角の中\\nだけが、まるで別空間の\\nように賑わって見える。\\n",
-   "en": "The view outside the window. All the food stalls, the scaffold for the closing party, the crowds of students and visitors. Only inside that square frame was it lively, like a separate world.",
+   "en": "The view outside the window. All the food stalls, the wooden tower for the closing party, the crowds of students and visitors. Only inside that square frame was it lively, like a separate world.",
    "status": "done"
   },
   {
@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人っきり、よね……」\\n",
-   "en": "\"It's just us two, isn't it...?\"",
+   "en": "\"It's just the two of us, isn't it...?\"",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓の言葉が、声が、\\n今何を求めて、何をしようと\\nしているのか。\\n",
-   "en": "Mayumi's words, her voice. What was she hoping for right now? What was she trying to tell me?",
+   "en": "Mayumi's words, her voice. What was she hoping for right now? What was she trying to do?",
    "status": "done"
   },
   {
@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……」\\n",
-   "en": "\"Ah...\"",
+   "en": "\"Mm...\"",
    "status": "done"
   },
   {
@@ -335,7 +335,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "文化祭から少しだけ、\\n二人の時間を切り取る。\\nそう心に決めて、俺は\\nしばらくの間時計を見るのを\\nやめた。\\n",
-   "en": "We'd cut out just a little time for the two of us from the culture festival. With my mind made up, I stopped looking at the clock for a while.",
+   "en": "We'd carve out a little time for just the two of us from the culture festival. With my mind made up, I stopped looking at the clock for a while.",
    "status": "done"
   }
  ]
