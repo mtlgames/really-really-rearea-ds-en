@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、やっぱり\\n　お医者さんに\\n　行った方が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I still think you should see a doctor...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だって、\\n　保健の菊川先生も\\n　言ってたろ。\\n　ただの打身だって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm fine. You heard the nurse, Kikukawa-sensei. It's just a bruise.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結構強く打ってるから、\\n　痛みが引かないようなら\\n　また来なさい、\\n　とも言ってたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She also said you hit yourself pretty hard, so come back if the pain doesn't go away, didn't she?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「引かなかったら行くよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it doesn't go away, I'll go.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう言って、いつも\\n　我慢しちゃうくせに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You say that, and then you always just put up with it...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "日の落ちかけた道を、\\n俺と桜は芙蓉家に\\n向かって歩く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sun was going down as Sakura and I walked along the road to the Fuyou house.",
+   "status": "done"
   },
   {
    "id": "sc034_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "多少派手に巻かれた\\n包帯が少々わずらわしく\\n感じられるものの、\\nまあ仕方ない。\\n事実、結構痛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The bandages, wrapped a bit on the showy side, were kind of a nuisance, but oh well. The fact is, it hurt quite a lot.",
+   "status": "done"
   },
   {
    "id": "sc034_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「心配性だよな、桜は。\\n　わざわざこんな所まで\\n　ついてくるし。\\n　完全に逆方向だろ、家」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're such a worrier, Sakura. Coming all the way out here with me. Your house is in the exact opposite direction.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「万が一があったら\\n　嫌だもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd hate it if something happened to you...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に頭を打った\\n　わけでもないん\\n　だけどなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not like I hit my head or anything...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "苦笑する俺だが、\\n桜は本気で心配そうな目で\\n見ていた。\\nこういう目で見られると、\\nさすがに申し訳なさが\\n先に立つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave a wry smile, but Sakura was looking at me with real worry in her eyes. When someone looks at me like that, guilt gets the better of me.",
+   "status": "done"
   },
   {
    "id": "sc034_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、わかった。\\n　痛みが続くようなら、\\n　病院行きも考える」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay. If it keeps hurting, I'll consider going to the hospital.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の答えに、\\n桜ははあ、っとため息一つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my answer, Sakura let out a sigh.",
+   "status": "done"
   },
   {
    "id": "sc034_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんがそこまで\\n　我慢するのって……\\n　やっぱり、そういうこと\\n　なのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When you put up with this much, Rin-kun... it really does mean what I think it means, doesn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういうことだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And what would that be?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、何もないところで\\n　転んだりするような\\n　人じゃないよね。\\n　全速力で走ったりでも\\n　しない限り、\\n　あんな階段……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're not the kind of person who falls over nothing, Rin-kun. Unless you were running at top speed, stairs like those would never...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全速力で急いでたんだよ。\\n　授業に間に合いそうに\\n　なかったから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was running at top speed. I wasn't going to make it to class on time.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜が何を言いたいのか、\\n何を聞きたいのか。\\nそれだけで充分に\\n理解出来た。\\nだからこそ俺は、\\nその考えを全力で断ち切る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What Sakura was trying to say, what she was trying to ask. That alone was enough for me to understand. And that's exactly why I did everything I could to cut that thought short.",
+   "status": "done"
   },
   {
    "id": "sc034_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺と楓の関係は壊れて\\nしまっている。\\nこれ以上、大切な人を\\n巻き込むわけにはいかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What Kaede and I had is broken. I can't drag anyone else I care about into it.",
+   "status": "done"
   },
   {
    "id": "sc034_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜はそれだけで察して\\nくれたのか、もう何も\\n言わなかった。\\nただ黙って俺の隣を歩く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe that was enough for Sakura to understand, because she didn't say anything more. She just walked beside me in silence.",
+   "status": "done"
   },
   {
    "id": "sc034_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがて目的の家が\\n見えてくる。\\n芙蓉家。\\n俺が居候になっている、\\n楓の家。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before long, our destination came into view. The Fuyou house. Kaede's home, where I live as a freeloader.",
+   "status": "done"
   },
   {
    "id": "sc034_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　何かあったら\\n　すぐ医者に行くよ。\\n　それは約束する」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, if anything happens I'll go straight to a doctor. That's a promise.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと不安だけど……\\n　分かった。稟くん、約束は\\n　破らないもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm a little uneasy, but... all right. You don't break your promises, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　さすがにこういうことで\\n　不安がらせたりは\\n　しないよ。\\n　嫌というほど\\n　思い知ってるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I wouldn't leave you worrying over something like this. I know what that feels like, a lot better than I'd like to.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "父さんと母さん、\\nそして紅葉おばさんを\\n失ったあの日。\\n病院からの電話を受けて、\\nその顔色を変えた\\n幹夫おじさん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The day I lost Dad, Mom, and Momiji-san. Mikio-san taking the call from the hospital, and the color draining from his face.",
+   "status": "done"
   },
   {
    "id": "sc034_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "病院で、もう動くことの\\nなくなった三人と出会う\\nまでの、あの重い空気を\\n覚えている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I remember how heavy the air was, all the way until we met the three of them at the hospital, never to move again.",
+   "status": "done"
   },
   {
    "id": "sc034_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "希望と絶望の中間にある、\\nあの、灰色の不安。\\nあんな思い、\\nもう二度と味わいたくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That gray unease, halfway between hope and despair. I never want to taste that feeling again.",
+   "status": "done"
   },
   {
    "id": "sc034_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、またね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, see you.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ少し心配そうながらも\\n笑顔を浮かべて、桜は\\n来た道を戻っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura put on a smile, though she still looked a bit worried, and went back the way we had come.",
+   "status": "done"
   },
   {
    "id": "sc034_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそんな桜の姿が\\n見えなくなるまで見送ると、\\n家の門をくぐる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched until Sakura was out of sight, then went in through the gate.",
+   "status": "done"
   },
   {
    "id": "sc034_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして玄関。\\nドアへと手を伸ばす。\\n鍵はかかっていない。\\n楓も先に帰ってきている\\nようだ。\\nさすがにあの時の\\nようなことはもうない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then the front door. I reached for the handle. It wasn't locked. Kaede must have gotten home first. At least what happened that one time doesn't happen anymore.",
+   "status": "done"
   },
   {
    "id": "sc034_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は深呼吸を一回。\\n気を引き締めると\\nドアを開ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took one deep breath, braced myself, and opened the door.",
+   "status": "done"
   },
   {
    "id": "sc034_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただいま」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm home.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然ながら返事はない。\\n俺は靴を脱ぐと、\\n自分の部屋のある二階へと\\n真っ直ぐに登っていった。\\nそうやって、楓と出会う\\n機会を出来るだけ減らす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No reply, of course. I took off my shoes and went straight up to the second floor, where my room is. That's how I keep my chances of running into Kaede as low as possible.",
+   "status": "done"
   },
   {
    "id": "sc034_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、今日ばかりは\\nそれが完全に裏目に\\n出たらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But today, of all days, it seemed that had completely backfired.",
+   "status": "done"
   },
   {
    "id": "sc034_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の姿を見て、\\n楓の表情が一瞬歪んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When she saw me, Kaede's face twisted for an instant.",
+   "status": "done"
   },
   {
    "id": "sc034_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……その包帯……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Those bandages...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉が、珍しく\\n俺へと向けられる。\\nああ、そうか。\\nこれだけ派手に巻かれてれば\\nやっぱり気にもなるか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For once, her words were actually meant for me. Oh, right. With bandages this showy, I guess even she would be curious.",
+   "status": "done"
   },
   {
    "id": "sc034_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「軽い打ち身だよ。\\n　菊川先生、大げさだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just a light bruise. Kikukawa-sensei likes to exaggerate.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は気楽にそう\\n言ってみせると、\\nそのまま楓の横を過ぎる。\\nそして自分の部屋への\\n扉を開けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it as casually as I could and walked right past Kaede. Then I opened the door to my room.",
+   "status": "done"
   },
   {
    "id": "sc034_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は何かを言おうとする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was about to say something.",
+   "status": "done"
   },
   {
    "id": "sc034_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……そうだ、優しいから。\\nでも俺は責めたくもないし、\\n悪いことをしたとも\\n思って欲しくはなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Of course she was. She's kind. But I didn't want to blame her, and I didn't want her to feel she'd done something wrong, either.",
+   "status": "done"
   },
   {
    "id": "sc034_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は、\\n楓が口を開く前に……\\nいつもと同じように。\\nひとりの部屋に戻って、\\n鍵をかけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So before Kaede could open her mouth... I did the same as always. I went back into my room, alone, and locked the door.",
+   "status": "done"
   },
   {
    "id": "sc034_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が、俺に謝って\\nしまえないように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So that Kaede wouldn't be able to apologize to me.",
+   "status": "done"
   },
   {
    "id": "sc034_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……今更やめるのは\\n　無しだぞ、楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You can't quit on me now, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋の外で固まっていた\\n気配が動くのを感じた。\\nそのまま階段を下りて\\nいくのが、部屋の扉越しに\\n分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I felt the presence that had frozen outside my room begin to move. Through the door, I could tell it was going down the stairs.",
+   "status": "done"
   },
   {
    "id": "sc034_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は制服のままベッドに\\n身を投げ出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I threw myself onto the bed, still in my uniform.",
+   "status": "done"
   },
   {
    "id": "sc034_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "都合のいい未来を想像しない\\nわけじゃなかった。\\n楓が俺に謝って、\\nそれを許して。\\n全部が元通りになるなんて\\n甘い未来を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's not that I never pictured a future that suited me. A sugary one where Kaede apologizes, I forgive her, and everything goes back to the way it was.",
+   "status": "done"
   },
   {
    "id": "sc034_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、それじゃダメなんだ。\\n楓は悪くなくて……俺を\\n憎むことを、生きるための\\n力にし続けてくれなきゃ\\nいけない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But that won't do. Kaede isn't to blame... and she has to go on turning her hatred of me into the strength to live...",
+   "status": "done"
   },
   {
    "id": "sc034_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりとめのない\\n考えを捨てる。\\n目を閉じて、\\nすべての情報を遮断する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I threw out those rambling thoughts, closed my eyes, and shut out the world.",
+   "status": "done"
   },
   {
    "id": "sc034_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……やっぱり、\\n　結構痛いかもな、\\n　これ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Maybe this does hurt quite a bit, after all...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "包帯を巻いたところ\\n以外からも熱のように\\n広がる痛み。\\n顔をしかめつつ、\\nそれでも俺は\\n目を閉じていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The pain was spreading like a fever, and not just from where the bandages were. I grimaced, but I kept my eyes closed all the same.",
+   "status": "done"
   },
   {
    "id": "sc034_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがてその痛みに慣れて\\n何も感じなくなった頃、\\nゆっくりと睡魔が顔を\\nもたげてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Eventually, around the time I'd grown so used to the pain that I no longer felt anything, drowsiness slowly raised its head.",
+   "status": "done"
   },
   {
    "id": "sc034_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は無抵抗のまま\\nその衝動を受け入れると、\\n静かにまどろみに\\n落ちていった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave in to it without a fight and sank quietly into sleep...",
+   "status": "done"
   },
   {
    "id": "sc034_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入った瞬間、\\n来るタイミングを\\n間違えたことが分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I walked in, I knew I'd picked the wrong time.",
+   "status": "done"
   },
   {
    "id": "sc034_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然に音の途切れた\\n室内からは、\\nそれまで談笑していた\\nらしい気配が感じ取れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The room had gone suddenly silent, and I could tell that until a second ago there had been pleasant conversation in it.",
+   "status": "done"
   },
   {
    "id": "sc034_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やあ、稟くん。\\n　起きたのかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello there, Rin-kun. Are you up?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん、お疲れ様です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Welcome home, sir. You must be tired.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあお父さん、私、\\n　部屋に戻っていますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, Dad, I'll be going back to my room.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の挨拶を遮るようにして、\\n楓が音を立てながら\\n椅子から立ち上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Cutting off my greeting, Kaede got up from her chair with a clatter.",
+   "status": "done"
   },
   {
    "id": "sc034_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、いかにも\\n機嫌の悪そうな顔で、\\n部屋を出て行った。\\n俺をきつく睨みつけながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then she left the room, looking thoroughly displeased and glaring daggers at me the whole way.",
+   "status": "done"
   },
   {
    "id": "sc034_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓は、\\n　いつも通りだね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede is the same as always, I see...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓の出て行った扉を\\n見つめながら、悲しげに\\n言うおじさん。\\n俺は普通に笑いながら、\\nおじさんの前の席へと座る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san said it sadly, gazing at the door Kaede had gone out through. I smiled as if nothing were wrong and sat down across from him.",
+   "status": "done"
   },
   {
    "id": "sc034_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええ、いつも通りです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, same as always.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺の前以外では、\\n　いつも通りに\\n　笑ってくれてますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As long as I'm not around, she smiles, same as always.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう、いつものこと。\\nいつも通り。\\n楓のあの態度は、あくまでも\\n俺に対してだけ。\\n他の誰にも笑いかけるし、\\n他の誰にも優しく接する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, it's nothing new. Same as always. Kaede is only like that with me. She smiles at everyone else, and she's kind to everyone else.",
+   "status": "done"
   },
   {
    "id": "sc034_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "男子はもちろん女子からも\\n好かれる……間違いなく、\\n学園で一番の人気者。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Boys like her, of course, and so do girls... Without a doubt, she's the most popular person in school.",
+   "status": "done"
   },
   {
    "id": "sc034_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう……止めに\\n　しないかい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Shouldn't we... put a stop to this now...?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何をですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...A stop to what?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれから時間も経った。\\n　楓も多少は大人になった。\\n　自分で気付いても\\n　おかしくないくらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Time has passed since then. Kaede has grown up a little, too. Enough that it wouldn't be strange if she worked it out for herself.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当のことを伝えても\\n　いいんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't you think it would be all right to tell her the truth?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "真剣に俺を\\n見ながら言うおじさん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san looked at me earnestly as he spoke.",
+   "status": "done"
   },
   {
    "id": "sc034_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それは、無理です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I can't do that.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど俺は、\\nはっきりそれを断った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I turned him down flat.",
+   "status": "done"
   },
   {
    "id": "sc034_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんは、そんな俺の\\n態度に予想通りとばかりの\\n落胆を見せる。\\nそれでも、諦めないと\\nばかりに言葉を続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san looked disappointed, as if he'd expected nothing else from me. Even so, he went on, not ready to give up.",
+   "status": "done"
   },
   {
    "id": "sc034_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの時の楓は\\n　精神的にも未熟すぎた。\\n　失うことを受け入れる\\n　ことが出来なかった。\\n　正直、君がいてくれ\\n　なかったらと思うと\\n　ゾッとするよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Back then, Kaede was far too fragile. She couldn't accept what she had lost. To be honest, I shudder to think what would have happened if you hadn't been there...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれど、もういいだろう。\\n　君は楓のために充分\\n　頑張ってくれた。\\n　あの子の親として、\\n　君にはどう恩を返せば\\n　いいのか想像もつかん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But surely that's enough now. You have done more than enough for Kaede. As that child's parent, I can't even imagine how I could ever repay you.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺をこの家に置いて\\n　くれて、ここまで\\n　育ててくれました。\\n　それで充分過ぎますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You let me stay in this house and raised me all this time. That's more than enough for me.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前に言って\\n笑う俺を見て、\\nおじさんは辛さを\\n顔に出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it with a smile, as if it were only natural, and pain showed on Mikio-san's face.",
+   "status": "done"
   },
   {
    "id": "sc034_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに……\\n　楓は優しいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides... Kaede is kind.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「優しいから、\\n　言えません。\\n　言ったらきっと、\\n　あいつ笑えなく\\n　なります……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's kind, so I can't tell her. If I did, I'm sure she'd never be able to smile again...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かに、真実を知れば\\n　あの子も傷つくだろう。\\n　それでも、今のあの子なら\\n　分かることが\\n　できるはずだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's true that knowing the truth would hurt her. Even so, the girl she is today should be able to understand.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓は、優しすぎます。\\n　分かってくれるだろうけど\\n　今度はそれを自分の重荷に\\n　してしまう。そんなことで\\n　苦しんでる楓を、俺は\\n　見たくないんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede is too kind. She'd understand, but then she'd turn it into her own burden. I don't want to see Kaede suffering over something like that.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But still...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、これで話は終わりと\\nばかりに席を立った。\\nそして、扉へと足を向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stood up as if to say the conversation was over, and turned toward the door.",
+   "status": "done"
   },
   {
    "id": "sc034_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、今のままで\\n　いいんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So it's fine the way it is now.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ノブを握った瞬間、\\n小さく廊下の床が\\n鳴った気がした。\\n俺は扉を開けてみる\\nものの、そこには\\n誰の姿も見当たらない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I gripped the knob, I thought I heard a floorboard creak faintly in the hall. I opened the door, but there was nobody to be seen.",
+   "status": "done"
   },
   {
    "id": "sc034_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "念のため、注意深く周囲の\\n気配を探ってもみるが、\\n大丈夫だ。誰もいない。\\n聞かれてはいなかった\\nようだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just in case, I carefully checked for any sign of someone nearby, but it was all right. Nobody there. It seemed we hadn't been overheard.",
+   "status": "done"
   },
   {
    "id": "sc034_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　俺は部屋にいますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, I'll be in my room.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "背中にかけられる暗い声。\\nおじさんの気持ちは\\n充分伝わっているし、\\nありがたいと素直に思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "His voice was heavy behind me. I know very well how Mikio-san feels, and I'm honestly grateful for it.",
+   "status": "done"
   },
   {
    "id": "sc034_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも、やっぱり\\nこれは聞けない。\\n聞くわけにいかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, this is the one thing I can't do for him. I can't let myself.",
+   "status": "done"
   },
   {
    "id": "sc034_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "考える度にやっぱり思う。\\nあの時自分のとった行動。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Every time I think about it, I come back to the same thing. What I did back then.",
+   "status": "done"
   },
   {
    "id": "sc034_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の心を縛り、\\nおじさんにも迷惑をかけ、\\n桜にも気を遣わせて。\\n結局は、俺の自分勝手な\\n自己満足。先を知らない\\n子供が考えた、ただの\\nその場しのぎ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I chained up Kaede's heart, caused Mikio-san trouble, and made Sakura worry over me. In the end, it was only my own selfish self-satisfaction. A stopgap, thought up by a child who couldn't see what lay ahead.",
+   "status": "done"
   },
   {
    "id": "sc034_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのツケを、\\n　楓に背負わせるわけには\\n　いかないもんな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't let Kaede be the one to pay the bill for that.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんにも\\n聞こえないように\\n小さく呟き、\\n俺は自分の部屋へと戻った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I muttered it too quietly for even Mikio-san to hear, and went back to my room.",
+   "status": "done"
   },
   {
    "id": "sc034_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつも通りギリギリの登校。\\nあえて楓と家で会わない\\nように時間をずらした結果\\nだが、おかげで他の生徒の\\n姿をほとんど見ない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I got to school at the last minute, as always. That's because I shift my schedule on purpose so I don't run into Kaede at home, and thanks to that I hardly see any other students.",
+   "status": "done"
   },
   {
    "id": "sc034_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予鈴寸前の時間を、\\n俺は教室に向かって\\n少し早足で歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the warning bell about to ring, I headed for the classroom at a slightly hurried walk.",
+   "status": "done"
   },
   {
    "id": "sc034_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に、上空から\\n何か嫌な気配を感じた。\\nここ数年の生活のおかげ\\nだろうか、こういった\\n気配にはいやに敏感に\\nなった俺がいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All of a sudden, I sensed something nasty overhead. Maybe it's thanks to the life I've led these past few years, but I've become awfully sensitive to that kind of thing.",
+   "status": "done"
   },
   {
    "id": "sc034_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は見上げようともせず、\\nただその場から反射的に\\n飛び退いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't even try to look up. I just leapt back from the spot by reflex.",
+   "status": "done"
   },
   {
    "id": "sc034_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "瞬間、目の前を何かが\\n通り過ぎ、地面に当たると\\n粉々に砕け散る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that instant, something shot past right in front of my eyes, hit the ground, and smashed to pieces.",
+   "status": "done"
   },
   {
    "id": "sc034_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「痛っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ow!\"",
+   "status": "done"
   },
   {
    "id": "sc034_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "割れた破片が掠めたらしい。\\n頬を、わずかながらも\\n熱さの伴った痛みが走った。\\n手で触れてみると、わずかに\\n濡れているような感触が。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One of the flying shards must have grazed me. A pain with a trace of heat in it ran across my cheek. When I touched it, it felt slightly wet.",
+   "status": "done"
   },
   {
    "id": "sc034_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見上げてみれば、\\n屋上で誰かが慌てて\\n頭を引っ込めるのが見えた。\\n男子……楓じゃない、\\nというだけでいくらか\\n安堵を覚える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up and saw someone on the roof hurriedly pull his head back. A boy... Just knowing it wasn't Kaede was something of a relief.",
+   "status": "done"
   },
   {
    "id": "sc034_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まったく、\\n　ヒマな奴らだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Good grief. Some people have too much free time.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呟きながら、指先についた\\n血を確かめる。\\n大した傷じゃない、\\n出血は微々たるものだ。\\nそのまま視線を地面へ移し、\\n俺は散乱した破片の一つを\\n摘み上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Muttering, I checked the blood on my fingertip. It wasn't much of a wound, hardly bleeding at all. Then I looked down at the ground and picked up one of the scattered pieces.",
+   "status": "done"
   },
   {
    "id": "sc034_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓のことを慕っている生徒\\nには、楓の気持ちに関係なく\\n俺を攻撃する奴もいる。\\nしかし、これほどとは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Some of the students who adore Kaede will attack me no matter how Kaede herself feels about it. But I never thought they'd go this far...",
+   "status": "done"
   },
   {
    "id": "sc034_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「花瓶か……\\n　ご丁寧なことに、\\n　花はなしと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A vase... And how considerate, no flowers in it.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう一度校舎を\\n見上げてみる。\\n開いている窓はない。\\n窓際に見える花瓶もない。\\nやっぱり偶然落ちてきた、\\nという線はなさそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up at the school building once more. No open windows. No vases on any windowsill, either. So much for the theory that it fell by accident.",
+   "status": "done"
   },
   {
    "id": "sc034_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがに\\n　ヤバいだろ……これは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, this one is seriously bad...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "長きに渡って鍛えられた\\n自らの防衛本能に、\\n今心から感謝した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I offered heartfelt thanks to my own survival instinct, trained over many long years.",
+   "status": "done"
   },
   {
    "id": "sc034_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "周囲を見渡すものの、\\n他に人の姿は見受け\\nられない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked all around, but there was nobody else in sight.",
+   "status": "done"
   },
   {
    "id": "sc034_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このまま放置、って\\n　わけにはいかないよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't exactly leave this lying here, can I?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "容疑者＝楓の親衛隊。\\n被害者＝俺。\\nこうなると、楓にまで\\n話が及びかねない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Suspects: Kaede's fan club. Victim: me. At this rate, Kaede could end up getting dragged into it.",
+   "status": "done"
   },
   {
    "id": "sc034_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は清掃用具を借りるため、\\n用務員室へと歩を向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turned my steps toward the janitor's office to borrow a broom and dustpan.",
+   "status": "done"
   },
   {
    "id": "sc034_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……無事だったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So you are unhurt.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "教室に入った瞬間、\\n楓の冷たい声が\\n浴びせられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I entered the classroom, Kaede's cold voice washed over me.",
+   "status": "done"
   },
   {
    "id": "sc034_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「上手くかわしましたよね。\\n　あのタイミングなら、\\n　間違いなく当てられると\\n　思ったんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You dodged it well. With that timing, I was certain that I would hit you.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり楓に似つかわしく\\nない冷笑。\\nいつもなら黙ってる\\nところだ……けど、\\n今回は少し訳が違った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A cold smile, one that really doesn't suit Kaede. Normally I'd keep my mouth shut... but this time things were a little different.",
+   "status": "done"
   },
   {
    "id": "sc034_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪いけど、\\n　そればっかりは\\n　嘘だと言わせてもらう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, but on this one point I'm going to have to call that a lie.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「『手を滑らせた』のは\\n　間違いなく男子だった。\\n　俺の知らないやつだった\\n　けど、それは間違いない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who 'let it slip' was definitely a boy. Nobody I know, but I'm sure of that much.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あなたは、自分が見た\\n　ものをそこまで\\n　信用出来るんですね。\\n　凄い自信」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You have that much faith in what you saw, do you? What remarkable confidence.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「咄嗟にかわした\\n　あなたが見上げるまで、\\n　ご丁寧に相手が待ってて\\n　くれるわけないでしょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You dodged on the spur of the moment. Do you suppose the culprit would be so considerate as to wait until you looked up?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……自信はあるよ。\\n　楓のしたことじゃ\\n　ないから、そう\\n　言ってるだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I am confident. I'm only saying it because it wasn't your doing, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉に、教室の\\n空気が少しだけ変わる。\\nなぜそこまで信じられるのか\\n……宇宙人でも見るような\\n気分なのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my words, the mood in the classroom shifted just a little. How could I believe in her that much...? Maybe they felt like they were looking at an alien.",
+   "status": "done"
   },
   {
    "id": "sc034_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普通、当たったか\\n　どうかくらいは\\n　確認してから逃げるだろ。\\n　落とした本人なら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Normally you'd at least check whether it hit before you ran. If you were the one who dropped it, that is.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That is...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……じきに先生も来る。\\n　もう座った方がいいぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...The teacher will be here any minute. You'd better sit down.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ何かを言おうとする\\n楓を制して、俺は真っ直ぐ\\n自分の席へと向かう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede still seemed to want to say something, but I cut her off and went straight to my seat.",
+   "status": "done"
   },
   {
    "id": "sc034_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "数人の生徒が俺達の様子を\\n窺っていたが、やがて楓が\\n席へと戻ったのを皮切りに、\\n散り散りに自分の席に\\n戻った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A few students had been watching to see what we'd do, but once Kaede returned to her seat, they too drifted back to theirs.",
+   "status": "done"
   },
   {
    "id": "sc034_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だがそんな中、\\n桜だけが一人俺のもとへと\\nやって来る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Only one person came over to me instead, and that was Sakura.",
+   "status": "done"
   },
   {
    "id": "sc034_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……\\n　今の会話って……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... what you two were just talking about...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、たいしたこと\\n　じゃないよ。\\n　ただ、上からいきなり\\n　花瓶が落ちてきただけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, it's no big deal. A vase just suddenly fell on me from above, that's all.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「花瓶って……それ、\\n　絶対たいしたことっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A vase...? But that's a very big deal!!\"",
+   "status": "done"
   },
   {
    "id": "sc034_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか、\\n　楓ちゃんが……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You don't mean that Kaede-chan...?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、それはない。\\n　さっき言った通り、\\n　やったのは男だった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it wasn't her. Like I said just now, it was a boy who did it.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だけど、楓ちゃん、\\n　前にも何回か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But Kaede-chan has done things before, more than once...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「以前のことでは楓に\\n　やられたのもあるけど、\\n　これは違うから。\\n　だから訂正した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Some of the earlier stuff was Kaede, yes, but this wasn't. That's why I set the record straight.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一つ間違えば、\\nおおごとになっていた……\\n俺は入院じゃ済まなかった\\nかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One wrong step and it would have been a disaster... A hospital stay might have been the least of my worries.",
+   "status": "done"
   },
   {
    "id": "sc034_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを楓が\\nしたなんて嘘を、\\n通してしまうわけには\\nいかなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't let a lie like that stand, that Kaede would do such a thing.",
+   "status": "done"
   },
   {
    "id": "sc034_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は何事もなかったかの\\nように、授業の準備に入る。\\nそんな俺の態度に\\n呆れたのか、桜は溜息一つ、\\n自分の席へと戻っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I started getting ready for class as if nothing had happened. Maybe my attitude was too much for Sakura, because she heaved a sigh and went back to her seat.",
+   "status": "done"
   },
   {
    "id": "sc034_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「にしても、今の楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, Kaede just now...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの楓は、いつもとは\\n少し違っていた。\\nあえて自分に罪を\\n着せたがってるように\\n見えた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That Kaede was a little different from usual. It looked like she actually wanted to take the blame...",
+   "status": "done"
   },
   {
    "id": "sc034_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさか、とは思うけれど……\\nあれはもしかしたら、\\n謝罪のつもりなのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I doubt it, but... maybe, just maybe, that was her idea of an apology.",
+   "status": "done"
   },
   {
    "id": "sc034_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し斜め前の方の席を見る。\\nどこか憮然とした表情で、\\nカバンから教科書を\\n出している楓の姿が見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at a seat diagonally ahead of mine. Kaede was taking her textbooks out of her bag, looking somehow disgruntled.",
+   "status": "done"
   },
   {
    "id": "sc034_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "所詮は子供の浅知恵。\\nいつかは気付かれる日も\\n来るだろうとは思ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was only a child's shallow trick, after all. I always figured the day would come when she'd catch on.",
+   "status": "done"
   },
   {
    "id": "sc034_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、さすがに\\nちょっと早すぎる。\\nせめて俺が楓の前から\\nいなくなり、楓が俺のことを\\n忘れられる時が\\n来るまでは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But this is a little too soon. At least until I'm gone from Kaede's life, until the time comes when Kaede can forget about me...",
+   "status": "done"
   },
   {
    "id": "sc034_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結局、あれ以降は\\n特に問題もなく一日が\\n終わった。\\nあとは家に帰って、部屋で\\n静かにしていればいい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, the rest of the day went by without any trouble. Now I just had to go home and stay quiet in my room.",
+   "status": "done"
   },
   {
    "id": "sc034_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に寄り道する用事もない。\\n真っ直ぐ家路を辿り……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had no reason to stop off anywhere. I was heading straight home when...",
+   "status": "done"
   },
   {
    "id": "sc034_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに見知った顔を\\n見つけて立ち止まった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I spotted a familiar face there and stopped.",
+   "status": "done"
   },
   {
    "id": "sc034_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜……？\\n　なんだ、どうかしたのか？\\n　桜の家は向こうだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura...? What is it, did something happen? Your house is the other way.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の質問に、\\n桜は寂しそうな視線を\\n返してきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura answered my question with a sad look.",
+   "status": "done"
   },
   {
    "id": "sc034_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっとね……\\n　心配だったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's just... I was worried...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今朝の件に関してなら、\\n　ご覧の通りかすり傷で\\n　ピンピンしてるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's about this morning, it's only a scratch, as you can see. I'm alive and kicking.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……今日は、ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Today, you are.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日もその程度で済むとは\\n　限らないよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no guarantee you'll get off that lightly tomorrow, too...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、こう見えても\\n　危険回避能力は\\n　自信があるんだ。\\n　今回だって、それで\\n　かわせたわけだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I may not look it, but I'm pretty confident in my ability to avoid danger. That's how I dodged it this time, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜、そんなに心配性\\n　だったっけか？\\n　少し気にしすぎじゃ\\n　ないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Were you always such a worrier, Sakura? I think you're letting it get to you a bit too much.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、\\n軽く笑ってみせる俺。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it and gave a little laugh.",
+   "status": "done"
   },
   {
    "id": "sc034_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc034_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺に、滅多に聞かない\\n桜の怒声が浴びせられる。\\nいや、それなりに長い\\n付き合いだけれど、\\nこんな風にどなられたのは\\n初めてかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's angry voice, which I hardly ever hear, came down on me. We've known each other a fairly long time, but this may have been the first time she'd ever yelled at me like that.",
+   "status": "done"
   },
   {
    "id": "sc034_0166",
@@ -2510,8 +2510,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私だって、\\n　怒る時は怒るんだよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even I get angry when it's time to get angry!\"",
+   "status": "done"
   },
   {
    "id": "sc034_0167",
@@ -2525,8 +2525,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今回の事故、場合によって\\n　はケガじゃ済まなかったん\\n　だからねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This time, you could have ended up a lot worse than injured, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc034_0168",
@@ -2540,8 +2540,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……悪い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sorry.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0169",
@@ -2555,8 +2555,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かに、少なくとも本気で\\n心配してくれてる人にとる\\n態度じゃなかったな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was right. That was no way to treat someone who was honestly worried about me...",
+   "status": "done"
   },
   {
    "id": "sc034_0170",
@@ -2570,8 +2570,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……本当に、\\n　何があったの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... what really happened?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0171",
@@ -2585,8 +2585,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本気で心配されているのが\\n分かるその言葉に、\\n俺は静かに嘆息した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could hear in her words how seriously she was worried, and I quietly sighed.",
+   "status": "done"
   },
   {
    "id": "sc034_0172",
@@ -2600,8 +2600,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜も結構粘り強いよな。\\n　これで何回目だっけ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're pretty persistent too, Sakura. How many times does this make?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0173",
@@ -2615,8 +2615,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も覚えてないくらい\\n　だもん。\\n　その度に、こうやって\\n　笑ってごまかして\\n　きたんだよ、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So many that even I've lost count. And every time, you've laughed it off just like this, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0174",
@@ -2630,8 +2630,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごまかすも何もさ、\\n　特に何もないんだって。\\n　ないものは教えようが\\n　ないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not laughing anything off. There's nothing to tell. I can't tell you something that doesn't exist.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0175",
@@ -2645,8 +2645,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで納得するくらい、\\n　私って空気読めないと\\n　思われてる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you think I'm so bad at reading the mood that I'd be satisfied with that?\"",
+   "status": "done"
   },
   {
    "id": "sc034_0176",
@@ -2660,8 +2660,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「空気を読めすぎるから。\\n　強敵だからこそ、なんとか\\n　納得してほしいなあ……\\n　って思ってるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, you're too good at reading it. You're a formidable opponent, which is exactly why I'm hoping you'll be satisfied with that anyway...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0177",
@@ -2675,8 +2675,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の視線が、\\nジッと俺の顔を見る。\\n桜のことだ、俺の真意を\\n明確に汲み取ってくれてる\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's eyes stayed fixed on my face. Knowing Sakura, she could probably read exactly what I really meant.",
+   "status": "done"
   },
   {
    "id": "sc034_0178",
@@ -2690,8 +2690,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しばらく見つめ合ったあと、\\n桜はふっと目をそらし、\\n小さなため息をついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We looked at each other for a while. Then Sakura glanced away and let out a small sigh.",
+   "status": "done"
   },
   {
    "id": "sc034_0179",
@@ -2705,8 +2705,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はあ……楓ちゃん、\\n　きっと何かに気付いてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haah... I'm sure Kaede-chan has noticed something.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0180",
@@ -2720,8 +2720,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、今の行動、\\n　昔と違うよ。\\n　何かから逃げるために、\\n　無理やり行動してる\\n　みたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, the way she's acting now isn't like before. It's as if she's forcing herself to act, to run away from something...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0181",
@@ -2735,8 +2735,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それでも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Even so.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0182",
@@ -2750,8 +2750,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それでも、やっぱり\\n　知らない方がいいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, she's still better off not knowing.\"",
+   "status": "done"
   },
   {
    "id": "sc034_0183",
@@ -2765,8 +2765,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今知れば、\\nきっと楓は謝罪する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If she found out now, I'm sure Kaede would apologize.",
+   "status": "done"
   },
   {
    "id": "sc034_0184",
@@ -2780,8 +2780,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして謝れば、\\n今までの俺への行動に対する\\n後悔が生まれてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And once she apologized, she would start to regret everything she's done to me until now.",
+   "status": "done"
   },
   {
    "id": "sc034_0185",
@@ -2795,8 +2795,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうすれば楓は、\\n今度はその後悔を、\\nしてきたことを背負わなく\\nちゃならなくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then Kaede would have to carry that regret, and all the things she's done, on her own back.",
+   "status": "done"
   },
   {
    "id": "sc034_0186",
@@ -2810,8 +2810,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それじゃあ意味がない。\\n俺が今までやってきたこと、\\n耐えてきたこと、\\nそのすべてが無意味になる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There'd be no point, then. Everything I've done, everything I've endured, all of it would become meaningless.",
+   "status": "done"
   },
   {
    "id": "sc034_0187",
@@ -2825,8 +2825,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が……\\n笑えなくなってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede... would no longer be able to smile.",
+   "status": "done"
   },
   {
    "id": "sc034_0188",
@@ -2840,8 +2840,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あと数年だ。\\n数年経てば、俺も働ける。\\n楓の前から、\\n姿を消してやれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just a few more years. In a few years, I'll be able to work. I'll be able to disappear from Kaede's life.",
+   "status": "done"
   },
   {
    "id": "sc034_0189",
@@ -2855,8 +2855,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからそれまで、\\n俺はただの悪人で\\nなくちゃいけない。\\n楓の中の俺が、あいつが\\n謝罪なんかする必要のない、\\nただの悪人のままで\\nいられるように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So until then, I have to be a villain and nothing more. So that the me inside Kaede's mind can stay a plain villain, someone she never needs to apologize to.",
+   "status": "done"
   },
   {
    "id": "sc034_0190",
@@ -2870,8 +2870,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束は破ることに\\n　なっちゃうけどな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess I'll end up breaking my promise, though...\"",
+   "status": "done"
   },
   {
    "id": "sc034_0191",
@@ -2885,8 +2885,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の呟きに、\\n桜はあえて何も言っては\\nこなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura heard me mutter it, but chose not to say anything.",
+   "status": "done"
   },
   {
    "id": "sc034_0192",
@@ -2900,8 +2900,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓にも、桜にまでも\\n苦しい思いをさせてる俺。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm making Kaede suffer, and now even Sakura.",
+   "status": "done"
   },
   {
    "id": "sc034_0193",
@@ -2915,8 +2915,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "つまりはやっぱり、\\n俺は悪人なんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So in other words, I am a villain after all.",
+   "status": "done"
   }
  ]
 }

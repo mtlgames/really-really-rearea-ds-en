@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "相変わらずの無骨な\\nチャイムに、何度来ても\\n苦笑してしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That doorbell is as rugged as ever. No matter how many times I come here, it gets a wry smile out of me.",
+   "status": "done"
   },
   {
    "id": "sc168_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おう、誰でい。\\n　名を名乗ってくれねーか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yo, who goes there? Let's hear your name.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "インターホンの向こうから\\n消えてくる声は紛れも無く\\n神王のおじさん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The voice coming through the intercom is, beyond any doubt, the King of Gods.",
+   "status": "done"
   },
   {
    "id": "sc168_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうも、土見です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello, it's Tsuchimi.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おう、稟殿かっ。\\n　稟殿だったら遠慮は\\n　いらねえ。さあ、\\n　ズカズカと入ってくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-dono! No need to stand on ceremony, not you, Rin-dono. C'mon, march right on in!\"",
+   "status": "done"
   },
   {
    "id": "sc168_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は稟殿が来ると聞いて\\n　たからな、明日の朝まで\\n　飲めるようにたーっぷりと\\n　いい酒揃えといたからあ\\n　ああっんぷ……！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard you were comin' today, see, so I laid in a whole looot of the good stuff, enough to keep us drinkin' till tomorrow morniaaaagh—mmph...!!\"",
+   "status": "done"
   },
   {
    "id": "sc168_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リアお母さんナイスッス！\\n　お父さん、なんですぐに\\n　そう稟くん巻き込もうと\\n　するの！ライラお母さん\\n　お仕置きお願いね。\\n　終わったらアイお母さんの\\n　ところで反省」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nice one, Mama Ria! Dad, why do you always try to drag Rin-kun into things like that!? Mama Lila, punishment, please! And when that's done, he can go sit with Mama Ai and think about what he did.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご、ごめんね、稟くん。\\n　どうぞ遠慮しないで\\n　入って♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sorry about that, Rin-kun. Please, come right on in♪\"",
+   "status": "done"
   },
   {
    "id": "sc168_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやまあ……相変わらず\\n　賑やかな家族だよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, well... Your family's as lively as ever, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、神王のおじさんの\\n無事を祈りつつ……\\nやっぱりあのおじさんなら\\n何も問題ないなと思い直し\\n屋敷の中へと足を踏み入れ\\nていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Praying for the King of Gods' safety... and then deciding that, no, a man like him will be perfectly fine, I stepped into the mansion.",
+   "status": "done"
   },
   {
    "id": "sc168_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね稟くん。午後から\\n　用事あるんでしょ？\\n　強引にお父さんが約束させ\\n　ちゃったみたいで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, Rin-kun. You've got plans this afternoon, right? It sounds like Dad pretty much forced you to promise...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "申し訳なさそうに言いながら\\nシアはグラスを俺の前へと\\n置いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looking apologetic, Sia set a glass down in front of me.",
+   "status": "done"
   },
   {
    "id": "sc168_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、大丈夫だよ。多少\\n　慌ただしくなったのは事実\\n　だけど全然こなせるレベル\\n　だし……むしろゆっくり\\n　出来なくてごめんな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's fine. It did make the day a bit of a rush, but nothing I can't handle... If anything, I'm sorry I can't stay longer.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん。少しでも\\n　時間作ってくれただけで、\\n　私はもう大満足だから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuh-uh. You made time for me, even just a little, and that's more than enough to make me happy♪\"",
+   "status": "done"
   },
   {
    "id": "sc168_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも本当、\\n　うちのお父さんも、\\n　同じ過保護でも\\n　リンちゃんのお父さんを\\n　見習ってほしいな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But seriously, if my dad has to be overprotective, I wish he'd at least follow the example of Lin-chan's dad...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、その、\\n　非常に言いにくいところ\\n　なんだが……魔王さまも\\n　同様だったり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, er, this is extremely hard to say, but... the King of Devils is much the same...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんと言いましても、\\n本日向こうにもお呼ばれして\\nおりますし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I am, after all, expected over there today as well.",
+   "status": "done"
   },
   {
    "id": "sc168_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、本当にごめんね、\\n　伯父さんともども迷惑\\n　かけちゃって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm really, really sorry, Rin-kun! My dad and my uncle both, causing you all this trouble...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を真っ赤にしながら\\n謝ってくるシアに、自然と\\n苦笑が浮かぶ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia apologizes with her face bright red, and I can't help but smile.",
+   "status": "done"
   },
   {
    "id": "sc168_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもさっきの\\n　インターホン、\\n　今日はお母さんたち\\n　全員いるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Judging from that intercom just now, though, all of your moms are home today?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。そういえば、\\n　ちゃんとしたご挨拶\\n　とかって、まだして\\n　ないんだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep. Come to think of it, you haven't been properly introduced yet, have you?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううー、\\n　でも今日はお父さんを\\n　封印してもらうのに\\n　頑張ってもらってるし……\\n　また今度でいい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu, but they're working so hard to keep Dad sealed away today... Is another time okay...?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、俺はいつでも。\\n　シア達の都合のいい時で。\\n　でもまあ、さっきの聞いて\\n　るだけでも相当個性的な\\n　人達なんだろうなあ、\\n　というのは分かった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sure, any time's fine by me. Whenever it suits you all, Sia. Still, just from hearing that, I can tell they must be quite some characters.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そもそも、このシアの\\nお母さんで、あの神王の\\nおじさんの奥さんという\\nだけで……かなりの強者で\\nあるのは間違いないだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For that matter, being Sia's mother and the wife of that King of Gods... that alone makes them formidable, no doubt about it.",
+   "status": "done"
   },
   {
    "id": "sc168_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なんか、考え始めると\\n気になってくるな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Now that I've started thinking about it, I'm getting curious.",
+   "status": "done"
   },
   {
    "id": "sc168_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、シアの母さんって\\n　どんな人達なのか聞いても\\n　いいか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Sia, mind if I ask what your moms are like?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　あのね、私のお母さんは\\n　全部で三人いるの。\\n　まずライラお母さん。\\n　本当の名前はライラック\\n　っていうんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sure! See, I've got three moms in all. First there's Mama Lila. Her real name is Lilac.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結構ボーイッシュな感じの\\n　元気でマジメなお母さん。\\n　お父さんとは幼馴染みでね\\n　昔から身の回りのお世話を\\n　してあげてたんだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's kind of boyish, full of energy, and really hardworking. She and Dad are childhood friends, and I hear she's been looking after him since way back then.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「基本的には優しいけど、\\n　怒らせちゃダメ。\\n　もし怒らせたときは、\\n　魔力貸与のメリケンサック\\n　使用による鉄拳制裁が\\n　待ってます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's basically a sweetheart, but you must not make her mad. If you do, an iron fist awaits you, courtesy of magically charged brass knuckles.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアのお仕置きは、\\n　ライラお母さんから\\n　受け継いだんだな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So your style of punishment was handed down from Mama Lila, Sia...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば……\\n　稟くんすごいね、\\n　私は全然気付いて\\n　なかったのに。\\n　そっかぁ、ライラお母さん\\n　直伝だったんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that you mention it... Wow, Rin-kun, I never even noticed! I see, so I learned it straight from Mama Lila...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自覚がなかったのか……\\nこの二人にお仕置きされる\\n神王様の心中、推して\\n知るべしだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She wasn't aware of it...? One can only imagine how the King of Gods feels, being punished by the pair of them.",
+   "status": "done"
   },
   {
    "id": "sc168_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人目はアイお母さん。\\n　アイリスっていう名前\\n　なの。元が貴族でお嬢様\\n　だったんだけど、いっつも\\n　ポケポケしてて……\\n　すごくおっとりしてるの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Number two is Mama Ai. Her name's Iris. She was born a noble, a real young lady, but she's always got her head in the clouds... She's super easygoing.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さんが子供の時に、\\n　アイリスお母さんの\\n　お父さんに会ってね。\\n　すごく気に入られて……\\n　そのまま娘と婚約させ\\n　よう、っていうことに\\n　なったんだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When Dad was a kid, he met Mama Iris's father, see? And he took such a liking to Dad... that he decided to engage him to his daughter, right then and there.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、元から相性が\\n　よかったのかな。\\n　お父さんとアイお母さんは\\n　すぐ意気投合して、\\n　ライラお母さんとも\\n　仲良くなったの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I guess they were a good match from the start. Dad and Mama Ai hit it off right away, and she got to be friends with Mama Lila, too.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ……おじさん、\\n　甲斐性あるなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh... He really knows how to take care of a family, your dad.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「アイお母さんはね、\\n　旦那さまに一生ついて\\n　いきますっ、っていう\\n　感じだけど……実は\\n　怒らせると一番怖いの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mama Ai's the type to say, 'I'll follow my husband all my life!' But actually... she's the scariest of all when she's mad.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、神族の貴族とも\\n　なれば、やっぱりそれ\\n　相応の魔力が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if she's a noble among the gods, she must have the magic power to match...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「違うの違うの。\\n　お母さんね、\\n　絶対暴力とか、\\n　相手を傷つけるような\\n　ことしなくて……\\n　見つめるの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no, not that. See, Mama would never, ever use violence, or do anything to hurt somebody... She just looks at you...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……呪いか何か……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is that some sort of curse...?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれはむしろそれに近い\\n　かも……。じぃっとね、\\n　無垢なキラッキラに澄んだ\\n　瞳に涙を溜めてね、何も\\n　言わずにただ見つめ続ける\\n　の……納得するまで\\n　とにかくずうっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It might actually be close to one... She staaares at you, see, with tears welling up in those innocent, sparkling clear eyes, and she never says a word. She just keeps on staring... on and on and on, until she's satisfied...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれに耐えられる人なんて\\n　見たことないよ……私も\\n　すぐに『ごめんなさい』\\n　って言っちゃうから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've never seen anybody hold out against it... I always end up saying 'I'm sorry' right away, too.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……いや、聞いてるだけで\\n恐ろしいぞ、それ……\\n警察の取り調べなんかで\\n導入したら自白率１００％\\nいくんじゃないか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...No, just hearing about it is terrifying. If the police used that in their interrogations, wouldn't they get a 100% confession rate?",
+   "status": "done"
   },
   {
    "id": "sc168_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なのでまあ、\\n　お父さんを封じるのに一番\\n　頑張ってもらってます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So yeah, she's the one who works the hardest at keeping Dad sealed.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "シアの無垢で素直な\\nところは、きっと\\nそのお母さんから受け継いだ\\nのかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe that's the mother Sia got her innocent, honest side from.",
+   "status": "done"
   },
   {
    "id": "sc168_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それから最後の三人目。\\n　サイネリア、\\n　リアお母さん。\\n　実は魔王さまの妹で、\\n　私の生みの親」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then number three, the last one. Cineraria, Mama Ria. She's actually the King of Devils' little sister, and she's the one who gave birth to me.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん、どうしたの？\\n　急に抱きついたりして。\\n　嬉しいけど、緊張\\n　しちゃうよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun, what's wrong? Hugging me all of a sudden... I'm happy, but you're making me nervous...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……なんというか\\n　唐突に抱き締めてあげたく\\n　なった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I just... How do I put it? I was suddenly seized by the urge to give you a hug...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神王のおじさんと\\n魔王のおじさん……\\nあの両方と繋がってるなんて\\n……不憫な……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Gods and the King of Devils... To be related to both of them... The poor thing...",
+   "status": "done"
   },
   {
    "id": "sc168_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は心からの同情と\\n憐憫とをもって、シアを\\n抱き締める。が、まるで\\n茹でダコみたいに真っ赤に\\nなって煙を上げるシアに、\\n今の状況の危険さに気が\\n付いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hug Sia with all the sympathy and pity in my heart. But then she turns as red as a boiled octopus and starts giving off steam, and I realize this situation is hazardous to her health.",
+   "status": "done"
   },
   {
    "id": "sc168_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は慌ててその細い\\n身体を自分から引き剥がす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hurriedly let go of her and back away.",
+   "status": "done"
   },
   {
    "id": "sc168_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　もうやめちゃうの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? You're stopping already...?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、とりあえず……\\n　話しづらそうだし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, for now... It looked like it was getting hard for you to talk...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うう、残念です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu, what a shame.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心底残念そうに言うシアに、\\n苦笑を浮かべてごまかす俺。\\nいや、俺も気持ち的には\\n残念なんだけど、さすがに\\nこれ以上はヤバイので……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia sounds disappointed from the bottom of her heart, and I cover it up with an awkward smile. I'm a little disappointed myself, to be honest, but any more of that and she would have boiled over...",
+   "status": "done"
   },
   {
    "id": "sc168_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと、それで\\n　リアお母さん\\n　なんだけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, so, about Mama Ria...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてシアは気を取り直す\\nように改めて口を開き……\\nけれどそこまで言ったところ\\nで、その顔を引きつらせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia pulled herself together and opened her mouth again... but that was as far as she got before her face stiffened.",
+   "status": "done"
   },
   {
    "id": "sc168_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔王さまを\\n　思い浮かべて下さい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please picture the King of Devils...\"",
+   "status": "done"
   },
   {
    "id": "sc168_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、なんか全部\\n理解出来た気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ah. I feel like I just understood everything.",
+   "status": "done"
   },
   {
    "id": "sc168_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ以上三人が\\n　私のお母さん。\\n　三人が全員。一人かけても\\n　成り立たない、大切な私の\\n　お母さん。\\n　今度、ぜひ会ってね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, those three are my moms. All three of them. It wouldn't work if even one was missing. They're my precious moms. You've got to meet them sometime, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、シアがシアな理由が\\n　分かる気がするな。神王の\\n　おじさんも含んでさ、\\n　みんな楽しそうな人達だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I think I can see why you're you, Sia. They all sound like fun people, the King of Gods included.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉に、シアは\\n嬉しそうに顔を綻ばせる。\\n自分の両親を誉められた\\nことに、素直に喜びを\\n見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my words, Sia's face breaks into a happy smile. I praised her parents, and she's simply, honestly delighted.",
+   "status": "done"
   },
   {
    "id": "sc168_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんな、私の幸せを\\n　祈ってくれてるから……\\n　だから稟くん。\\n　私、諦めないからね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're all praying for me to be happy... So, Rin-kun? I'm not giving up, okay♪\"",
+   "status": "done"
   },
   {
    "id": "sc168_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが神界に来て\\n　くれたら……ね、みんなで\\n　幸せになれるから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you came to the Realm of Gods, Rin-kun... see, then we could all be happy together♪\"",
+   "status": "done"
   },
   {
    "id": "sc168_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、シア……\\n　なにげにものすごい誘いを\\n　かけないでくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sia... Please don't casually slip in an invitation that outrageous.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神界は一夫多妻制。\\n神王のおじさんみたいに、\\n俺にも複数の奥さんが……\\nなんて、考えるだけで\\nすさまじい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Realm of Gods allows polygamy. Me with several wives, like the King of Gods... The mere thought is staggering.",
+   "status": "done"
   },
   {
    "id": "sc168_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも……ありえなくは\\nないのかな。シアの笑顔を\\n見ていると、そう感じて\\nしまう自分がいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then... maybe it isn't out of the question. Looking at Sia's smile, I caught myself feeling that way.",
+   "status": "done"
   },
   {
    "id": "sc168_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ、稟くんどうしたの？\\n　まだ他の人との約束あるん\\n　だよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm, what's up, Rin-kun? You've still got plans with other people, right?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、まだ少し時間が\\n　余ってたんで……\\n　だったら、シアのところが\\n　いいかなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I still have a little time left over... and I thought, if I'm going to spend it anywhere, your place would be nice, Sia.\"",
+   "status": "done"
   },
   {
    "id": "sc168_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、本当、稟くんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you mean it, Rin-kun!?\"",
+   "status": "done"
   },
   {
    "id": "sc168_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、嘘でも嬉しい\\n　っス♪うん、後一分でも\\n　一時間でもいいから、\\n　一緒にいよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, I'm totally happy even if it's a fib♪ Yep, one more minute, one more hour, whatever you've got, let's spend it together♪\"",
+   "status": "done"
   },
   {
    "id": "sc168_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こうやって喜んでくれる姿を\\n見ると、少しでも時間を作っ\\nてよかったなって思うな。\\nもう少しくらいなら、ここに\\nいたって大丈夫だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seeing her this happy makes me glad I set aside the time, little as it was. It should be all right to stay just a bit longer.",
+   "status": "done"
   }
  ]
 }

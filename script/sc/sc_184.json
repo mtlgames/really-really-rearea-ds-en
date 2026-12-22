@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、みなさん、\\n　お疲れ様でした。\\n　思い出の方も無事に\\n　入手出来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work, Rin-kun, everyone. We've safely obtained the memory, too.\"",
+   "status": "done"
   },
   {
    "id": "sc184_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、今のうちに\\n　まだ見ていない思い出を\\n　見て解放してしまいま\\n　しょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, while we have the chance, let's view the memories you haven't seen yet and release them.\"",
+   "status": "done"
   }
  ]
 }

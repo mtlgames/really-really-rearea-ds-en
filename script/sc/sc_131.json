@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目が覚めてみると、\\nすぐ前に真っ赤になった楓の\\n顔があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I woke up, Kaede's face was right in front of me, bright red.",
+   "status": "done"
   },
   {
    "id": "sc131_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……子供の頃とは違う、\\n成長した楓の顔。\\n数年ぶりに見る\\nその端整な顔立ちに、\\n俺も思わず見惚れてしまう。\\nが、慌てて意識を引っ張り\\n戻した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It wasn't the face she'd had as a child. Kaede had grown up. It was the first time in years that I'd seen those lovely features up close, and I caught myself staring. Then I hurriedly dragged my mind back.",
+   "status": "done"
   },
   {
    "id": "sc131_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと、あの楓さん……？\\n　何をしていらっしゃるの\\n　でしょうか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Er, excuse me, Kaede-san...? Might I ask what you are doing...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのあの……\\n　その……な、何をして\\n　らっしゃったらいいで\\n　しょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, um... Well... Wh-What might I kindly be so good as to be doing, if you please...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目を覚ました\\n俺に慌てているのか、\\n支離滅裂状態な\\nご様子で……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently my waking up had thrown her into a panic. The young lady was making no sense whatsoever...",
+   "status": "done"
   },
   {
    "id": "sc131_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、これからの希望\\n　ではなく現時点での事実を\\n　報告していただけると\\n　ありがたいかなあと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, no, rather than your aspirations for the future, I would be grateful for a report on the facts as they currently stand...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の補足説明に、\\n楓の顔が赤く染まった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At this supplementary explanation of mine, Kaede's face flushed red.",
+   "status": "done"
   },
   {
    "id": "sc131_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、そろそろ時間なので\\n　起こした方がいいかと\\n　思ってきたんですけど……\\n　ほ、本当にいいのか\\n　分からなくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, it was almost time, so I came because I thought I should wake you, but... I-I didn't know if it was really all right...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よく考えてみたら、\\n　私、朝の稟くんの\\n　スケジュールとか\\n　何も知らなくて……\\n　それであの、\\n　迷ってるうちに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When I thought about it, I didn't know anything about your morning schedule, Rin-kun... And, um, while I was trying to decide...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うちに？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"While you were?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご、ごめんなさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc131_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恐る恐る楓が指差した\\n目覚まし時計。\\nそこに刻まれて\\nいたのは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede timidly pointed at my alarm clock. And the time it showed was...",
+   "status": "done"
   },
   {
    "id": "sc131_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一番最初に目覚まし\\n　止めてたのかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You stopped the alarm first thing!?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「消し忘れないように、\\n　癖になっちゃってるん\\n　ですっ……\\n　す、すみません……\\n　私……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's become a habit, so that I don't forget to turn it off! I-I'm sorry... I...!\"",
+   "status": "done"
   },
   {
    "id": "sc131_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺を起こそうとして、\\nでも躊躇して。\\nそんなことを楓が繰り返して\\nいるうちに、時計の針は\\n起床の時間を遥かに\\n過ぎていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She'd gone to wake me, then hesitated. And while Kaede was busy repeating that, the hands of the clock had gone far, far past the time to get up.",
+   "status": "done"
   },
   {
    "id": "sc131_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今すぐにダッシュすれば\\n間に合う、という\\n俺の経験から導き出された\\n答えによって、俺達は今、\\n全速力で光陽学園を\\n目指している。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If we dashed right now, we'd make it. Such was the answer derived from my long experience, and so here we were, heading for Koyo Academy at full speed.",
+   "status": "done"
   },
   {
    "id": "sc131_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然コンビニに寄ってる\\n時間なんてない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Naturally, there was no time to stop at a convenience store.",
+   "status": "done"
   },
   {
    "id": "sc131_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すいません、\\n　すいません、\\n　すいません、\\n　すいません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, I'm sorry, I'm sorry, I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう朝から何度聞いたか\\n分からない謝罪の言葉に、\\n俺もつい苦笑してしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd lost count of how many times I'd heard those words since this morning, and I couldn't help smiling wryly.",
+   "status": "done"
   },
   {
    "id": "sc131_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だからそんなに\\n　気にすることないって。\\n　俺なんて遅刻回数\\n　それなりにあるし、\\n　今更だよ。むしろ楓の\\n　皆勤のが大事だろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, I told you, it's nothing to worry about. I've got a fair number of late arrivals to my name, so what's one more? Your perfect attendance is what matters here, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、別に狙っていた\\n　わけでもないです\\n　から……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's not as if I was aiming for it or anything...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら狙おう。\\n　まだ狙える範囲にあるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let's aim for it. It's still within range.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……は、はいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Y-Yes!\"",
+   "status": "done"
   },
   {
    "id": "sc131_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はあ……はあ……\\n　ぜい……ぜい……\\n　ほら、間に合うもんだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hah... hah... Wheeze... wheeze... See? We made it after all.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、本当、\\n　はあ……はあ……\\n　ですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You're... hah... hah... right...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、それでもここまでの\\nチキンレースは初体験\\nだったけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Though I have to say, I'd never played chicken with the bell quite this closely before.",
+   "status": "done"
   },
   {
    "id": "sc131_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもまあ、\\n問題はここから、か。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But, well, this is where the problems start, I guess.",
+   "status": "done"
   },
   {
    "id": "sc131_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想外の展開になってくれた\\nおかげで、ここまでは何も\\nなかったけれど、ここから\\n先はな。いったい、どんな\\n反応があるやら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Thanks to the morning's unexpected turn of events, nothing had happened so far. But from here on... Just what kind of reaction were we going to get?",
+   "status": "done"
   },
   {
    "id": "sc131_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は大きく深呼吸を繰り返し\\n息を整えると、楓と一緒に、\\n校舎の中へと足を入れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took deep breath after deep breath until I'd recovered, and then, together with Kaede, I set foot in the school building.",
+   "status": "done"
   },
   {
    "id": "sc131_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やっぱり、\\n　注目浴びちゃって\\n　ますね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-We really are getting a lot of attention, aren't we...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、予想通りって\\n　ところじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, isn't that about what we expected?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まずは廊下を歩いていた\\nときに別のクラスに\\n見つかり、思い切り指を\\n差された。\\nそれにより情報は光並の\\n速度にて伝播。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "First, someone from another class spotted us walking down the hallway and pointed right at us. From there, the news spread at roughly the speed of light.",
+   "status": "done"
   },
   {
    "id": "sc131_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達を迎え入れた教室は、\\nただ静寂の固まりだった。\\n同時に入ってきた俺達の\\n姿を見て、クラス中から\\n音が掻き消える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The classroom that received us was one solid block of silence. The moment the class saw the two of us walk in together, every sound in the room went out.",
+   "status": "done"
   },
   {
    "id": "sc131_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、ですから\\n　あれは私の勘違いだった\\n　っていうことが\\n　分かって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, as I said, I found out that it was all a misunderstanding on my part...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんには、\\n　何も悪いところ\\n　ありませんから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun didn't do anything wrong at all.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ホームルーム寸前\\nというのに、質問攻め状態の\\n楓を、さすがに不憫に思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Homeroom was about to start, and Kaede was still being bombarded with questions. Even I felt sorry for her.",
+   "status": "done"
   },
   {
    "id": "sc131_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもあいつ、\\n　さっきから全部自分の\\n　責任にしてないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But hasn't she been taking the blame for everything this whole time?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の横で、\\n桜が小さく苦笑する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Next to me, Sakura gave a small, wry smile.",
+   "status": "done"
   },
   {
    "id": "sc131_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんは、\\n　多分本気でそう\\n　思ってるんじゃないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think Kaede-chan probably really does believe that.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、約束守れそう？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So do you think you can keep your promise now?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんが、\\n　ずっと昔に言ってたよ。\\n　稟くんと花火をしながら、\\n　とっても大切な約束を\\n　したんだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan told me, a long, long time ago. That she made a very precious promise with you, Rin-kun, while you were doing fireworks.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前の状態じゃあ、\\n　約束どころじゃ\\n　なかったもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The way things were before, promises were the last thing you two could think about, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "約束。\\n俺が楓と結んだ小さな約束。\\nそう。その約束を守る\\nために、俺は今まで楓の\\n傍にいた。\\n楓を苦しめることになると\\n分かっていながらも。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A promise. The small promise I'd made with Kaede. That's right. To keep that promise, I'd stayed by Kaede's side until now. Even though I knew it would end up hurting her.",
+   "status": "done"
   },
   {
    "id": "sc131_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど諦めかけた。\\n楓の前から消える決意も\\nあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I'd almost given up. I'd even been resolved to disappear from Kaede's life.",
+   "status": "done"
   },
   {
    "id": "sc131_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ああ、そうだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah, you're right.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな言葉と共に、\\n自然と口元が緩んでくる。\\nそこに笑みが浮かんでくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I said it, my mouth relaxed all by itself. A smile came to my lips.",
+   "status": "done"
   },
   {
    "id": "sc131_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「守れそうだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think I can keep it.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は胸を張りながら、\\nそう言い切った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I held my head high and said it without a doubt.",
+   "status": "done"
   },
   {
    "id": "sc131_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『花火』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fireworks\"",
+   "status": "done"
   },
   {
    "id": "sc131_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏の日。\\n晴れ渡った夜空の下、\\n芙蓉家の庭でやった花火。\\nその日に結ばれた、\\n大切な約束……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A summer day. The fireworks we lit in the Fuyou family's yard, under a perfectly clear night sky. The precious promise we made that day...",
+   "status": "done"
   },
   {
    "id": "sc131_0051",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さく響くその音に\\n俺は振り返る。\\n今この家であんな殊勝な\\nノックをするのなんて\\n一人しかいない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turned around at the soft sound. There was only one person in this house who would knock so meekly.",
+   "status": "done"
   },
   {
    "id": "sc131_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「開いてるぞ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's open, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はその一人を、当然と\\nばかりに受け入れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I welcomed that one person in as if it were the most natural thing in the world.",
+   "status": "done"
   },
   {
    "id": "sc131_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　晩ご飯出来たので……\\n　その……た、食べて\\n　もらえますか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... dinner's ready, so... well... w-would you eat it for me...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "赤く顔を染めながら、どこか\\n恐る恐る尋ねてくる楓。\\nそんな申し出を俺が断る\\nわけがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's face was red, and she asked it almost fearfully. There was no way I'd turn down an offer like that.",
+   "status": "done"
   },
   {
    "id": "sc131_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は即答すると、\\n読みかけの本を閉じた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I answered at once and closed the book I'd been reading.",
+   "status": "done"
   },
   {
    "id": "sc131_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、来たかね稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, there you are, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん、\\n　今日は随分早いですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're home really early today, sir.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、さすがに\\n　昨日の今日なんでね……\\n　気になってたんだよ。\\n　なんといっても焚きつけ\\n　たのは私だからねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, after what happened yesterday, you know... it was on my mind. I'm the one who lit the fire under you both, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもと違い、\\nどこか殊勝に言うおじさん。\\nまったくだ、と言いたくも\\nなるけれど、そのおかげで\\n俺は大切なものを繋ぎ\\nとめられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san sounded unusually humble. I was tempted to tell him he could say that again, but thanks to him, I'd been able to hold on to something precious.",
+   "status": "done"
   },
   {
    "id": "sc131_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ俺は、\\n感謝するべきなんだと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If anything, I think I ought to be grateful to him.",
+   "status": "done"
   },
   {
    "id": "sc131_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうぞ、稟くん。\\n　そこに座って下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here you are, Rin-kun. Please, sit down over there.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "温かな湯気を立ち上らせる\\n作りたての夕食が並ぶ\\nテーブル。\\n数年ぶりに見る楓の料理は、\\n驚くくらいに美味しそう\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The table was laid with a freshly made dinner, warm steam rising from the dishes. I hadn't seen Kaede's cooking in years, and it looked amazingly good.",
+   "status": "done"
   },
   {
    "id": "sc131_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、お口に合えば\\n　いいんですけれど……\\n　ど、どうぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, I hope you'll like it, but... P-Please, go ahead.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃ、遠慮なく。\\n　いただきます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, I won't hold back, then. Thanks for the food.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "緊張気味の楓の声に\\n促されて、俺は早速箸を\\n伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Prompted by Kaede's slightly nervous voice, I reached out with my chopsticks right away.",
+   "status": "done"
   },
   {
    "id": "sc131_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どう、でしょう……\\n　む、無理はしないで\\n　下さいね。\\n　おいしくなかったら素直に\\n　出してもらって大丈夫です\\n　から……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How... is it...? P-Please don't force yourself. If it doesn't taste good, you can just spit it out, I don't mind at all...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、こんなに料理上手く\\n　なってたんだな……\\n　いや、普通に美味しいよ、\\n　どれも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, I had no idea you'd gotten this good at cooking... No, seriously, it's good. All of it.\"",
+   "status": "done"
   },
   {
    "id": "sc131_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、これは違うんです。\\n　あの……嬉しくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, this isn't what it looks like. Um... I'm just so happy...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嬉しくて……た、たくさん\\n　食べて下さいね。\\n　お代わりもありますから。\\n　これからも……\\n　毎日作りますから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm so happy... P-Please eat lots, all right? There's more if you want seconds. From now on, too... I'll cook for you every day...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙をこぼしながらも、\\n本当に嬉しそうな笑顔で。\\n俺が料理を誉めたことを、\\n楓は心から喜んで\\nくれていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tears were falling from her eyes, but her smile was a truly happy one. I'd praised her cooking, and Kaede was glad of it from the bottom of her heart.",
+   "status": "done"
   },
   {
    "id": "sc131_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、\\nその涙は止まらない。\\n心からの笑顔を浮かべ\\nながら、ポロポロと\\nこぼれ続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And those tears didn't stop. They kept on rolling down her cheeks, even as she smiled with all her heart.",
+   "status": "done"
   },
   {
    "id": "sc131_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫か、楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you okay, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……\\n　ごめんなさい……\\n　本当に、違うんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes... I'm sorry... It really isn't what it looks like...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「違うのに……\\n　止まってくれなくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It isn't, but... they just won't stop...\"",
+   "status": "done"
   },
   {
    "id": "sc131_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に……なんで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They really... Why won't they...?\"",
+   "status": "done"
   },
   {
    "id": "sc131_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓がこんな顔を\\n見せてくれた。\\nそれが何よりも嬉しくて、\\nもっと笑顔が見たくて、\\n俺は次々と料理に\\n手を伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had shown me a face like that. It made me happier than anything, and because I wanted to see her smile even more, I reached for one dish after another.",
+   "status": "done"
   },
   {
    "id": "sc131_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはどれも\\n今まで食べていた\\nコンビニの弁当なんか\\n色褪せるくらいの味で、\\nここ数年の楓の努力が\\nよく分かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Every one of them was good enough to put the convenience-store lunches I'd been living on to shame, and I could tell just how hard Kaede had worked these past few years.",
+   "status": "done"
   },
   {
    "id": "sc131_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそんな俺を、\\n楓は泣きながら、\\nやっぱり笑顔で見つめ\\n続けていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede kept on watching me eat, crying, and still smiling all the while.",
+   "status": "done"
   },
   {
    "id": "sc131_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうな、\\n　稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you, Rin-kun...\"",
+   "status": "done"
   }
  ]
 }

@@ -21,8 +21,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "テスト１だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Test 1.",
+   "status": "done"
   },
   {
    "id": "sc238_0001",
@@ -36,8 +36,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "ネクスト１だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Next 1.",
+   "status": "done"
   },
   {
    "id": "sc238_0002",
@@ -51,8 +51,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "ネクスト２だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Next 2.",
+   "status": "done"
   },
   {
    "id": "sc238_0003",
@@ -66,8 +66,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "ネクスト４だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Next 4.",
+   "status": "done"
   },
   {
    "id": "sc238_0004",
@@ -81,8 +81,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "ネクスト５だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Next 5.",
+   "status": "done"
   },
   {
    "id": "sc238_0005",
@@ -96,8 +96,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "ネクスト６だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Next 6.",
+   "status": "done"
   },
   {
    "id": "sc238_0006",
@@ -111,8 +111,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "終了\\n",
-   "en": "",
-   "status": "todo"
+   "en": "End",
+   "status": "done"
   },
   {
    "id": "sc238_ch00_0",
@@ -127,8 +127,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ネクスト１",
-   "en": "",
-   "status": "todo"
+   "en": "Next 1",
+   "status": "done"
   },
   {
    "id": "sc238_ch00_1",
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ネクスト２",
-   "en": "",
-   "status": "todo"
+   "en": "Next 2",
+   "status": "done"
   },
   {
    "id": "sc238_ch01_0",
@@ -159,8 +159,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ネクスト４",
-   "en": "",
-   "status": "todo"
+   "en": "Next 4",
+   "status": "done"
   },
   {
    "id": "sc238_ch01_1",
@@ -175,8 +175,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ネクスト５",
-   "en": "",
-   "status": "todo"
+   "en": "Next 5",
+   "status": "done"
   },
   {
    "id": "sc238_ch01_2",
@@ -191,8 +191,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ネクスト６",
-   "en": "",
-   "status": "todo"
+   "en": "Next 6",
+   "status": "done"
   }
  ]
 }

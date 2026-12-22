@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わーい♪\\n　まだ残ってたー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yaaay♪ They still have it♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、本当に\\n　でかくないか？\\n　これ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, isn't this thing seriously huge...?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　おっきくて可愛いでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Isn't it big and cute?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その分値段も\\n　ビッグですな……\\n　普通に五桁か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And the price is big to match, I see... Five digits, just like that...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こりゃあ、桜が今日の\\nイベントに飛びつくわけだ。\\n学生にこの値段は\\n厳しすぎる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No wonder Sakura had jumped at today's event. A price like this was just too harsh for a student.",
+   "status": "done"
   },
   {
    "id": "sc138_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへー。\\n　今夜は一緒に寝るんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ehehe. Tonight I'm going to have it next to my pillow.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、相変わらず、\\n　ぬいぐるみが絡むと桜は\\n　年齢が下がるよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, your age still drops whenever plush toys are involved, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この子たちには、\\n　正面からぶつかるって\\n　決めてるからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I've made up my mind to always face these little ones head-on.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「可愛いものは\\n　可愛いんだよ。\\n　偏見に満ちた大人の目で\\n　触れてはいけないのです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's cute is cute. One must not lay hands on them with the prejudiced eyes of an adult.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねーかえでちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that right, Kaede-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、また微妙な\\n　名前をつけたな。\\n　桜、よくぬいぐるみ\\n　抱くだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's a tricky name you've picked. You hug your plushies a lot, don't you, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん♪\\n　可愛いみんなをギュって\\n　抱き締めるの気持ちいい\\n　もん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course♪ It feels so nice to give all those cuties a big squeeze.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その相手に、その名前か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that's the name you give to something you do that to?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私のね、友情表現♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's my way of expressing friendship, you see♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「友情というか\\n　愛情っぽいのは\\n　気のせいだろうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is it just me, or does that sound less like friendship and more like love...?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どきっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Gulp.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0016",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん……\\n　その子は私の代わり\\n　なんですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan... So that little one is a stand-in for me...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。だって、\\n　毎日楓ちゃんを抱き締めて\\n　いたいから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Because I want to hold you in my arms every single day, Kaede-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私もです。\\n　私も桜ちゃんを……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I feel the same. I want to hold you, too, Sakura-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、桜ちゃんの\\n　代わりに出来るもの\\n　なんて、ないっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But there is nothing in this world that could ever stand in for you, Sakura-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も……私だってっ。\\n　もうこんな代わりじゃ\\n　ガマンできない！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Me, too... I feel that way, too! I can't bear to make do with a stand-in any longer!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫です……\\n　今ここにいる私は本物\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all right... The me who is here now is the real one.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本物の私が、\\n　本物の桜ちゃんを……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The real me, and the real you, Sakura-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっと……やっと……\\n　楓ちゃん……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At last... At long last... Kaede-chan...!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0025",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "えーと……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Uhh...",
+   "status": "done"
   },
   {
    "id": "sc138_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん、\\nにーげーてーっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san, ruuun! Run for iiit!",
+   "status": "done"
   },
   {
    "id": "sc138_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがにあれは\\n　持ち帰らないんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess even you're not going to carry that thing home.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、持って帰るよ。\\n　帰りに寄りますから\\n　包んでおいて下さいって\\n　頼んだの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no, I'm taking it home. I asked them to have it wrapped up, because we'll stop by on our way back.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は呆れたように言うと、\\n桜の身体を眺めやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it in disbelief, and looked Sakura over from head to toe.",
+   "status": "done"
   },
   {
    "id": "sc138_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なにかな？\\n　稟くん、ちょっと視線Ｈ。\\n　まあ、稟くんだから\\n　特別だけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What is it? Rin-kun, you're sizing me up like a pack mule. Well, since it's you, I'll forgive the insult, but...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違いなく潰れるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll be squashed flat, no doubt about it.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あう……だ、大丈夫。\\n　これでもスタミナある\\n　からっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Au... I-I'll be fine. I may not look it, but I've got stamina!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「スタミナだけで\\n　重いものをもてるなら、\\n　重量挙げの金メダルは\\n　マラソン選手が独占だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If stamina was all it took to lift heavy things, marathon runners would win every gold medal in weightlifting.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、大丈夫だもん……\\n　連れて帰って、今夜は\\n　かえでちゃんと一緒に\\n　寝るんだもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'll be fine, I will... I'm going to take Kaede-chan home, and tonight we're going to have a sleepover, so there...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙目で拗ねる桜。\\nこれもひとえに、\\nかえでに対する愛のなせる\\nワザか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura sulked with tears in her eyes. Such, I suppose, is the power of her love for Kaede the plush...",
+   "status": "done"
   },
   {
    "id": "sc138_0038",
@@ -590,8 +590,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "仕方ない。\\n今日の帰り道は随分と\\n遠回りになりそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, well. It looked like I'd be taking quite a detour on the way home today.",
+   "status": "done"
   },
   {
    "id": "sc138_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楽しみだなあ。\\n　早くまた、かえでちゃんを\\n　モフってしたい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't wait. I want to snuggle up to all that fluff again soon, Kaede-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんか微妙な\\n　気分だなあ。\\n　知り合いの女の子の名前が\\n　ついたぬいぐるみって。\\n　どこからつけたんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...This is kind of a weird feeling. A plush toy named after a girl I know. Where'd you get the name from?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、楓ちゃんだよ。\\n　抱き締めたら柔らかくて\\n　あったかくって気持ち\\n　よさそうじゃない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"From Kaede-chan, of course. Don't you think she'd be soft and warm and lovely to hug?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ガチだっ、\\n　この娘さんガチだっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She means it! This young lady actually means it!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今夜は、かえでちゃんと\\n　ベッドでいちゃいちゃら\\n　ぶらぶするんだー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tonight, Kaede-chan and I are going to have a super-duper lovey-dovey pillow fight♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お前、わざと\\n　言ってるだろ、それ絶対」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You're saying that on purpose, aren't you? You have to be.\"",
+   "status": "done"
   },
   {
    "id": "sc138_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？\\n　何か変かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Did I say something strange?\"",
+   "status": "done"
   },
   {
    "id": "sc138_0046",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっとツッコミ入れる\\n　べきかとも思ったんだが、\\n　普通に同意されたら\\n　大事なものを失いそうなの\\n　であえてやめるわ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was wondering if I should call you out on that, but if you just calmly agreed with me, I feel like I'd lose something important, so I'm going to let it go...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「クス。変な稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Giggle. You're funny, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc138_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「憎い……自らの崩壊を\\n　恐れてこの言葉にすら\\n　ツッコミを入れられない\\n　自分の弱さが憎いっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I hate it... I'm so afraid of falling to pieces that I can't even make a comeback to that! I hate this weakness of mine!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0050",
@@ -770,8 +770,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "昼下がりの木漏れ日通り。\\n光陽町は今日もすこぶる\\n平和らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Early afternoon on Komorebi Street. All was extremely peaceful in Koyo Town again today, it seemed.",
+   "status": "done"
   },
   {
    "id": "sc138_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ないから！\\n　百合的展開とかないから！\\n　付けた名前は『りん』、\\n　俺の名前だからっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It never happened! There was no yuri plot twist! The name she gave it was 'Rin,' my name!\"",
+   "status": "done"
   },
   {
    "id": "sc138_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それはそれで\\n　ちょっと問題な気が\\n　するなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Although I get the feeling that's a bit of a problem in its own way...\"",
+   "status": "done"
   }
  ]
 }

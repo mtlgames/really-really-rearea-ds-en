@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔法を使える？\\n　プリムラが、ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She can use magic? Primula can?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そうだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, that's right.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "よくぞ聞いて下さいました\\nとばかりに、神王の\\nおじさんはニヤリと\\n笑みを浮かべて言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Gods grinned as if to say he'd been waiting for somebody to ask.",
+   "status": "done"
   },
   {
    "id": "sc001_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正直誰がどこから\\nどの角度で見ようとも\\nまったくそうは見えないが、\\nこれでも神界を治める\\n神王の地位にある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly, he doesn't look the part from any angle, to anyone, but this man rules the Realm of Gods as the King of Gods.",
+   "status": "done"
   },
   {
    "id": "sc001_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その実力は歴代の\\n神王と比べても\\nトップクラスだという。\\n見かけによらず、\\nかなりすごい人なの\\nだが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They say his power is top class, even next to every King of Gods before him. Contrary to appearances, he's a pretty amazing person...",
+   "status": "done"
   },
   {
    "id": "sc001_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ふだん豪快で、\\n親ばかなところばかり\\n見せられているので\\n首を傾げずにはいられない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All I ever see is a loudmouth who's crazy about his daughter, so I can't help but wonder.",
+   "status": "done"
   },
   {
    "id": "sc001_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、リムちゃんは確か、\\n　魔力の制御が出来ない\\n　から魔法は使えない、\\n　っていう話でしたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I thought Rim-chan couldn't use magic because she can't control her magical power.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのはずだったし、\\n　私達もそう認識していた。\\n　ところがだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was supposed to be the case, and it's what we believed ourselves. However...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん達の家を出て、\\n　私達の家に来たあの日\\n　の夜、プリムラは確かに\\n　奇跡を起こして\\n　みせたのさ。\\n　暴走なんかじゃない。\\n　自ら望んだ奇跡を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The night she left your house and came to ours, Rin-chan, Primula most certainly worked a miracle. It was no loss of control. It was a miracle she herself wished for.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、こちらが魔界を\\n治める魔王様。\\n三度の食事より家事が好き。\\n魔王のイメージを\\n根底からくつがえす\\nアットホームダディだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And this is the King of Devils, who rules the Realm of Devils. He loves housework more than his three meals a day. He's a stay-at-home daddy who turns the whole image of a King of Devils on its head.",
+   "status": "done"
   },
   {
    "id": "sc001_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱりその実力は、\\n魔界の歴史に名を\\n残せるほどだという。\\nここでさらに疑問符である。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He, too, is supposedly powerful enough to go down in the history of the Realm of Devils. Cue another question mark.",
+   "status": "done"
   },
   {
    "id": "sc001_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "王様ふたり、どちらも\\nありえない程に親バカ。\\n娘に邪険にされると\\n本気で泣く……\\nある意味で純粋な人たちだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Both of these kings are impossibly doting fathers. If their daughters are cold to them, they cry for real... In a way, they're very pure-hearted people.",
+   "status": "done"
   },
   {
    "id": "sc001_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラの魔法に\\n　関しては、私達の世界でも\\n　最優先事項の一つに\\n　位置付けられている。\\n　当然、その引き金の解明も\\n　最優先とされてきた\\n　わけだけれども」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula's magic is ranked among the highest priorities in our worlds as well. Naturally, finding out what triggers it has been a top priority too.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今回の件から、私達は\\n　一つの答えを導き出した。\\n　まだ仮定であり、\\n　予測でしかないが、\\n　私と神ちゃんは間違い\\n　ないと確信している」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"From this latest incident, we have arrived at an answer. It's still a hypothesis, no more than a guess, but Shin-chan and I are convinced we're right.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すなわち、プリムラが\\n　感情を手に入れたからだ、\\n　とね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Namely, that it's because Primula has gained emotions.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「元々魔法ってのは心で\\n　操るものだと言われて\\n　きてるからな。\\n　感情が密接に関わっていた\\n　としても、まったく\\n　おかしくねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They've always said magic's somethin' you work with your heart. Wouldn't be one bit strange if emotions were tied up in it.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「感情の制御が\\n　そのまま魔力の\\n　制御に繋がる。\\n　俺らはそう結論した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Control your emotions, and you control your magic. That's what we figure.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正直、驚いたよ。\\n　感情だったならば、\\n　プリムラもすでに\\n　手に入れていたはず\\n　なんだからね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was surprised, to be honest. If emotions were all it took, Primula should already have had them, you see...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは、悲しい負の\\n　感情だったけれども……\\n　リコリス……\\n　人工生命二号体。\\n　彼女が姉と慕った存在の\\n　消滅によってね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Though those were sad, negative emotions... brought on by the loss of Lycoris... Artificial Life Form No. 2, whom Primula looked up to as an older sister...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わずかながらも翳る、\\nおじさん二人の表情。\\n王として、普段自分の弱さを\\nほとんど見せないはずの\\n二人が見せている表情。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A faint shadow crossed the two men's faces. As kings, they hardly ever let their own weakness show, but they were showing it now.",
+   "status": "done"
   },
   {
    "id": "sc001_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "リコリスという少女のことは\\nよく知らない。けれども、\\nこの二人の顔を見れば\\nどれだけ愛されていた\\n少女なのかはわかる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know much about this girl Lycoris. But looking at these two, I could tell how dearly she'd been loved.",
+   "status": "done"
   },
   {
    "id": "sc001_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが姉と慕っていた\\n女の子……一度、\\n話をしてみたかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl Primula looked up to as an older sister... I would have liked to talk with her, just once.",
+   "status": "done"
   },
   {
    "id": "sc001_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりだ、マイナスなだけ\\n　じゃあだめだったって\\n　こったな。笑って怒って、\\n　喜んで泣いて。そんな、\\n　すべての感情が必要\\n　だったってことだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So what I'm sayin' is, the bad feelings weren't enough by themselves. Laughin', gettin' mad, bein' happy, cryin'. She needed the whole lot of 'em.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そしてそれを、\\n　まだわずかでは\\n　あるけれども\\n　プリムラは手に入れた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And Primula has now gained those, though still only a little.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、持って\\n　いなかったわけじゃない。\\n　けれどもプリムラは、\\n　その表し方を\\n　知らなかった。\\n　心の使い方を\\n　知らなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It isn't that she didn't have them, of course. But Primula didn't know how to express them. She didn't know how to use her heart.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔王のおじさんは\\n言葉を区切ると、\\n優しく微笑みながら\\nプリムラへと視線を向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Devils paused there and turned to Primula with a gentle smile.",
+   "status": "done"
   },
   {
    "id": "sc001_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、最近は\\n　笑ってくれるんです。\\n　本当に、ほんの少し\\n　ですけど……でも\\n　とっても可愛らしく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan smiles for us these days. It's only the tiniest bit... but it's so very sweet.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "以前と比べれば、\\nその口数も間違いなく\\n増えている。\\nそれは思ったことを、\\n感情を表に出せているって\\nことなんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Compared with before, there's no doubt she talks more too. I suppose that means she's able to let out what she thinks and feels.",
+   "status": "done"
   },
   {
    "id": "sc001_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だがな、残念だがいいこと\\n　ばかりってわけでも\\n　ねえのさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thing is, I'm sorry to say it ain't all good news.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "室内に満ちた明るい空気。\\nそこに唐突に割り込んだ\\n神王のおじさんに、\\n俺と楓は訝しげな表情を\\n向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Gods had cut abruptly into the cheerful mood that filled the room. Kaede and I looked at him, puzzled.",
+   "status": "done"
   },
   {
    "id": "sc001_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういう、\\n　ことですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you... mean by that...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前にも一度言ったがな、\\n　プリムラは元々研究の\\n　ための存在だ。\\n　遥か昔から続けられる\\n　重要な魔法の研究。\\n　その中枢部分だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told you once before, Primula was made for research to begin with. Big, important magical research that's been goin' on since way back when. She's the core of the whole thing.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのプリムラが、\\n　実験に必要となる\\n　魔力制御を\\n　覚えたってんなら、\\n　本来なら今すぐにでも\\n　研究所に\\n　帰さなくちゃならねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If Primula's learned to control her magic like the experiments need, then by rights we gotta send her back to the lab this very minute.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……あ、あの、\\n　それってどういう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? U-Um, what does that mean...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「言葉通りの意味だよ。\\n　魔法を使えるようになった\\n　今、プリムラは魔界にある\\n　研究所に連れ戻される。\\n　そして、今までとは\\n　比べ物にならない軟禁\\n　生活を送ることになる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Exactly what it says. Now that she can use magic, Primula will be taken back to the laboratory in the Realm of Devils. And there she'll live in confinement far stricter than anything she's known before.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの口調は静か\\nだったけれど、その言葉には\\n少しの淀みもなかった。\\nだからこそ、それが本気で\\nあることがはっきりと\\n分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Devils spoke quietly, but without the slightest hesitation. That's what made it perfectly clear that he was serious.",
+   "status": "done"
   },
   {
    "id": "sc001_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんな！\\n　だ、だって\\n　せっかく……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You can't! N-Not when she's finally...!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、本気だから\\nこそ分からない。\\n俺は今にも泣き出し\\nかねない楓の肩を抱くと、\\n二人の王に視線を\\n送りながらそれを尋ねる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But because he was serious, there was something I didn't understand. I put an arm around the shoulders of Kaede, who looked ready to burst into tears, and looked at the two kings as I asked.",
+   "status": "done"
   },
   {
    "id": "sc001_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったらどうして、\\n　まだこの人間界に\\n　いるんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then why is she still here in the Human Realm?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが俺達の家族で\\nなくなったあの日から、もう\\n一月以上が経過している。\\n魔法を使えるようになった\\nのがあの日だというなら、\\nとっくに連れ戻されている\\nはずだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It had already been more than a month since the day Primula stopped being part of our household. If that was the day she became able to use magic, she should have been taken back long ago.",
+   "status": "done"
   },
   {
    "id": "sc001_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今まだプリムラは\\n　ここにいます。\\n　つまり、方法がある、\\n　ということじゃ\\n　ないですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula is still here, even now. Doesn't that mean there's a way?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の疑問に、おじさん達は\\n少し驚いたような顔をする。\\nそして互いの視線を短く\\n交わすと、安心したように\\nその表情を緩めてみせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The two of them looked a little surprised at my question. Then they exchanged a brief glance, and their faces softened as if in relief.",
+   "status": "done"
   },
   {
    "id": "sc001_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　これだから\\n　あなどれないね、\\n　稟ちゃんは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. This is why one can never underestimate you, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普段はぼーっとしてる\\n　ように見えるんだがなあ。\\n　時々こうやって鋭く\\n　突っ込んできやがる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Most of the time you look like you're half asleep. Then every so often you go and hit the nail on the head like that.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっ……ええ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What...? Huhhh?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一人よく分かっていない\\n楓の前で、おじさん達は\\n本当に愉快そうに\\n笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "While Kaede alone was left bewildered, the two kings laughed with real delight.",
+   "status": "done"
   },
   {
    "id": "sc001_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「念のために言わせて\\n　もらうと、今言ったことに\\n　嘘偽りはまったくないよ。\\n　プリムラは大事な研究の\\n　ために作られた存在だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just to be clear, there wasn't one word of a lie in what we said. Primula was created for important research.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからまあ、本当なら\\n　魔法を使えるようになった\\n　時点で研究所へと\\n　強制送還しなければ\\n　ならないんだけれど\\n　ねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, well, strictly speaking, we ought to have shipped her back to the laboratory the moment she could use magic...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「目の前であんな姿を\\n　見せられちまったら\\n　なあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, after seein' her like that with my own two eyes...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、ネリネちゃんにも\\n　怒られてしまったし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And besides, Nerine-chan gave me such a scolding...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアの椅子がちと\\n　激しくてなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And Sia's chair packed a bit of a wallop...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……つまりは、\\n　娘の直訴によって、\\n　王としての立場を捨て\\n　去ったわけですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So in other words, your daughters made a direct appeal, and you threw your royal duties out the window...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あっはっはっはっはっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah ha ha ha ha!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「親ばかにも\\n　限度ってもんが\\n　あるでしょうがっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are limits to being a doting father!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とは言うものの、\\n俺にだって分かる。\\nこの二人は、\\n本気でプリムラを\\n助けたがっている。\\nプリムラを大事に\\n思っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That said, even I could tell. These two truly want to save Primula. They truly care about her.",
+   "status": "done"
   },
   {
    "id": "sc001_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、今もプリムラへと\\n注がれている優しげな視線\\nからも充分感じられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could feel it well enough from the gentle way they were looking at Primula even now.",
+   "status": "done"
   },
   {
    "id": "sc001_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからこそ、王としての\\n立場ギリギリのところで、\\n必死に少女を救える方法を\\n考えているんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's why they must be desperately searching for a way to save this girl, going right up to the very edge of what their positions as kings allow.",
+   "status": "done"
   },
   {
    "id": "sc001_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、\\n　なんとかプリムラを\\n　この人間界に今のまま\\n　住まわせる手はない\\n　ものかと考えていたん\\n　だが、そこに貴重な意見の\\n　提供者が現れてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And so we were wondering whether there might be some way for Primula to go on living here in the Human Realm as she is now, when someone came forward with a valuable suggestion.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちと待てい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now hold it right there.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の想いは、\\n直後の一文で綺麗\\nサッパリ吹き飛んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Those feelings of mine were blown clean away by the very next thing he said.",
+   "status": "done"
   },
   {
    "id": "sc001_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「提供者……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A contributor...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なぜだろう。\\nその言葉に不安以外の\\n何も感じないのは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder why. That word filled me with nothing but dread.",
+   "status": "done"
   },
   {
    "id": "sc001_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてその不安を\\n体現するかのような存在が、\\n恐らくは出番を待って\\nいたのだろうタイミングで\\nその姿を見せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then the living embodiment of that dread made his entrance, with timing that suggested he'd been waiting for his cue.",
+   "status": "done"
   },
   {
    "id": "sc001_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃーん！\\n　俺様の胸の中に\\n　ようこそ〜♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chaaan! Welcome to the great Itsuki's embrace♪\"",
+   "status": "done"
   },
   {
    "id": "sc001_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのまま永遠に\\n　無念の海に沈め、樹……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Go sink into the sea of disgrace and stay there forever, Itsuki...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ稟殿の気持ちは\\n　分からねえでもねえが、\\n　今回ばかりは\\n　その兄ちゃんに\\n　助けられたのは\\n　間違いねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Rin-dono, it ain't like I don't get how you feel, but this time there's no denyin' the young fella helped us out.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今回の実験は、\\n　間違いなく彼の発案だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The experiment was most definitely his idea.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「実験、ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Experiment?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔王のおじさんの口から\\n漏れた予想外の単語に、\\n思わず楓が口を挟む。\\nおじさんは、それに\\n答えるように樹へと\\n視線を送った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the unexpected word from the King of Devils, Kaede couldn't help cutting in. By way of an answer, he turned his eyes to Itsuki.",
+   "status": "done"
   },
   {
    "id": "sc001_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラちゃんの\\n　魔法制御が感情の\\n　表現を手に入れたことが\\n　原因だとするなら、\\n　ここで問題となるのは\\n　一つ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If Primula-chan can control her magic because she's learned to express emotions, then there's only one question that matters.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラちゃんが、\\n　その感情制御をどこで\\n　どうやって\\n　手に入れたのか、だろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Where, and how, did Primula-chan learn to control those emotions? Right?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、これに関してくらいは\\n　さすがに胸を張って\\n　いいんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'd say this is one thing you really can be proud of.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹にしては珍しい、\\n純粋な微笑みが\\n俺に向けられる。\\nその視線に、\\n俺は思わず呟いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki gave me a genuine smile, a rare thing for him. Under that gaze, I found myself murmuring.",
+   "status": "done"
   },
   {
    "id": "sc001_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達との生活……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Her life with us...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういうことだね。\\n　だとすれば答えは簡単さ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right. And in that case, the answer is simple.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりだ。稟殿達と生活を\\n　続けさせることで、\\n　プリムラの魔力制御はより\\n　確実なものになっていく。\\n　そう示すことが出来れば、\\n　あいつをここに残す立派な\\n　理由になるわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's like this. If Primula keeps on livin' with you two, Rin-dono, her control over her magic's gonna get surer and surer. If we can show 'em that, we've got ourselves a fine reason to leave her here.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　リムちゃんは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then Rim-chan can...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だがな、そのためには\\n　そいつを示せる確実な\\n　証拠が必要になる。何も\\n　見せずに言葉だけで納得\\n　させられるほどに甘い\\n　連中でもねえ。あの研究に\\n　期待している奴らはな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But for that, we need solid proof to show for it. The folks with their hopes ridin' on that research ain't so soft they'll be won over by talk alone.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確実な証拠って\\n　いいますと……\\n　実験結果、ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By solid proof, do you mean... the results of an experiment?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、さすがに稟ちゃんの\\n　選んだお嬢さんだ。\\n　実に話が早い。\\n　まさにその通りだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Just what I'd expect from the young lady Rin-chan chose. You catch on wonderfully fast. That's it exactly.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「君達と共にいることで、\\n　より確実な魔力制御が\\n　出来るようになる。\\n　それを示すための\\n　実験を行いたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By being with the two of you, she gains surer control of her magic. We'd like to conduct an experiment to demonstrate that.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「協力、してくれないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Won't you help us?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「頼む。稟殿、嬢ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please. Rin-dono, little lady.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その顔を、俺は知っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew that look on their faces.",
+   "status": "done"
   },
   {
    "id": "sc001_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今はもう記憶の彼方にしか\\nない、まだ幼かった自分。\\nその頃に見たことがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd seen it back when I was little, in days that now exist only in distant memory.",
+   "status": "done"
   },
   {
    "id": "sc001_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラは、\\n　神界と魔界が協力して\\n　行っていた重要な研究の\\n　中核……なんですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula is at the core of some important research that the Realm of Gods and the Realm of Devils were doing together... isn't she?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったら、おじさん達は\\n　むしろ連れ戻す方じゃ\\n　ないんですか？\\n　それをなんで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then shouldn't you two be on the side that takes her back? So why...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二人の視線を受け止め\\nながら、俺はわざと意地の\\n悪い質問をぶつけてみた。\\n返ってくる答えは既に\\n予想できているけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Meeting their eyes, I deliberately threw a nasty question at them. Though I could already guess what the answer would be.",
+   "status": "done"
   },
   {
    "id": "sc001_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそんな俺の質問に、\\n二人の王は小さく\\n苦笑しながら口を開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And at that question, the two kings smiled a small, wry smile and began to speak.",
+   "status": "done"
   },
   {
    "id": "sc001_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かにそうだね。\\n　だけどね稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're quite right. But you see, Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楽しそうなんだよ、\\n　プリムラが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's having fun. Primula is.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「研究所にいる時には\\n　生きていなかった。\\n　ただそこに存在している。\\n　本当にそれだけだった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When she was at the laboratory, she wasn't alive. She was simply there. Truly, that was all.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リコリスの前でしか、\\n　プリムラは生きている\\n　気配を見せなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Only in front of Lycoris did Primula ever show any sign of being alive.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのプリムラが、\\n　楽しそうに自分から\\n　話し掛けてくる。\\n　実に嬉しいじゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And now that same Primula comes up and talks to us on her own, and enjoys it. Isn't that a joy to see?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラの奴は、\\n　やっと手に入れたのよ。\\n　負の感情だけでなく、\\n　正の感情を。\\n　楽しいとか、嬉しいやら、\\n　そういった感情をだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula's finally got 'em. Not just the bad feelings, but the good ones. Havin' fun, bein' happy, all that kinda stuff.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟殿と芙蓉の嬢ちゃん。\\n　二人の力でな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And it was you two that did it, Rin-dono. You and the little Fuyou lady.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この場所に来て、\\n　ようやくプリムラは本当の\\n　意味での生命を得た。\\n　見てみてえじゃねえか。\\n　こいつが、本当に\\n　笑った顔ってのを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was comin' here that finally gave Primula a life in the true sense of the word. Don'tcha wanna see it? What she looks like when she's really, truly smilin'.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、いつもの\\nおちゃらけた二人じゃない。\\nだからといって神界と魔界、\\n二つの世界を治める\\n王としての顔でもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "These weren't the two clowns I was used to. But neither were they wearing the faces of the kings who rule two worlds, the Realm of Gods and the Realm of Devils.",
+   "status": "done"
   },
   {
    "id": "sc001_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、これはお願いだ。\\n　王としての命令なんかじゃ\\n　ないよ、あくまでも\\n　私達個人としての\\n　お願いだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is a request. It's no order from a king. It's a request from the two of us, purely as individuals.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラを、\\n　またこの家の家族に\\n　してはくれないかね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Won't you let Primula be part of this family again?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "真剣な、父親としての\\n顔がそこにはあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What I saw there were the earnest faces of two fathers.",
+   "status": "done"
   },
   {
    "id": "sc001_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「家族、ですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Family, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二人にとってプリムラは、\\nもう一人の娘も同じなのかも\\nしれない。\\nだとすれば俺達だって\\n負けてはいられない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe to these two, Primula is as good as another daughter. If so, then we can't let ourselves be outdone.",
+   "status": "done"
   },
   {
    "id": "sc001_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何かを望むような目で\\n俺を見る楓。\\nそれが何を望んでいるかは\\n考える必要もない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked at me with eyes that were hoping for something. I didn't even need to think about what.",
+   "status": "done"
   },
   {
    "id": "sc001_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラはどうしたい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you want to do, Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "横で、ただ黙ってケーキを\\n食べているプリムラを\\n見下ろす俺を、\\nその大きな瞳が静かに\\n見上げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked down at Primula, who'd been silently eating cake beside me, and her big eyes looked quietly up at me.",
+   "status": "done"
   },
   {
    "id": "sc001_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "以前とは違う、\\n静かではあるけれど、\\n確かな感情のこもった瞳が。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They were different from before. Quiet, but filled with real feeling.",
+   "status": "done"
   },
   {
    "id": "sc001_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう。\\n目の前の二人にとって\\nプリムラが娘だって\\nいうのなら……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's right. If Primula is a daughter to the two men in front of us...",
+   "status": "done"
   },
   {
    "id": "sc001_0110",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一緒にいたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Want to stay together...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺や楓にとっても、\\nプリムラは家族の一人も\\n同然なんだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then to Kaede and me, Primula is as good as one of the family.",
+   "status": "done"
   },
   {
    "id": "sc001_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん俺も。\\n　プリムラと一緒にいたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I want that too, of course. I want to stay with you, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……\\n　はいっ、ぜひお手伝い\\n　させて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... Yes! Please, do let us help.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからこそ俺達は、\\nただ望むままに頷いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And that's why we agreed, simply because it was what we wanted.",
+   "status": "done"
   },
   {
    "id": "sc001_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまり、リムちゃんの\\n　今後がこの実験に\\n　かかっている、\\n　そういうこと？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So what you're saying is, Rim-chan's whole future is riding on this experiment?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういうことだね。\\n　麻弓にしては珍しく\\n　物分りがよくて助かるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's the size of it. It's a great help when you're quick on the uptake, Mayumi. Such a rare event.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少し引っかかる\\n　言い方だけど、\\n　状況が状況だから\\n　流してあげるわ。\\n　それで、本当に\\n　大丈夫なわけ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't quite like how you put that, but given the situation, I'll let it slide. So, is this really going to be okay?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その実験結果の採取に\\n　成功すればいいけど、\\n　もし失敗なんか\\n　したら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all well and good if you manage to get those results, but if it should fail or something...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ、麻弓ちゃん。\\n　私もね、リンちゃんと\\n　色々考えてみたんだけど、\\n　どんなに考えても答えは\\n　一つしか出なかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It'll be fine, Mayumi-chan. Lin-chan and I thought about it too, you know. And no matter how hard we thought, we only ever came up with one answer.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんの魔力制御を\\n　可能にしたのは、\\n　稟さまと楓さんとの生活。\\n　これ以外には\\n　ありえません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What made it possible for Rim-chan to control her magic is her life with Rin-sama and Kaede-san. There can be no other explanation.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからね、ほら。\\n　このあとのパーティーの\\n　準備もばっちりッス♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, see? The party for afterward is all good to go♪\"",
+   "status": "done"
   },
   {
    "id": "sc001_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時雨先輩たちも\\n　お呼びしてますので、\\n　リムちゃんの人間界移住を\\n　みなさんで\\n　お祝いしましょう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We have invited Shigure-senpai and the others as well, so let us all celebrate Rim-chan's move to the Human Realm together♪\"",
+   "status": "done"
   },
   {
    "id": "sc001_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そんな大事に\\n　しませんでも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now really, you needn't go to so much trouble...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "床に置かれた二桁は\\n行くだろうスーパーの\\n袋を見て、俺は思わず\\n嘆息した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at the supermarket bags on the floor, which had to number in the double digits, and couldn't help but sigh.",
+   "status": "done"
   },
   {
    "id": "sc001_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "話を聞く限りでは\\n実験そのものは\\nそんな大掛かりでも\\n危険なものでもなく、\\nしかもごく短時間で\\n終わるという。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From what I'd heard, the experiment itself was neither large-scale nor dangerous, and it would be over in no time at all.",
+   "status": "done"
   },
   {
    "id": "sc001_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いくらなんでも、そこに\\n仲間内全員呼ぶのは\\n大げさではありませんで\\nしょうか……。\\nまあ、パーティー自体は\\nむしろ賛成なんだけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't it just a tiny bit excessive to invite our entire circle of friends to that...? Well, as for the party itself, I'm all in favor.",
+   "status": "done"
   },
   {
    "id": "sc001_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お食事の準備は\\n　任せて下さいね。\\n　もう、腕によりを\\n　かけて準備してますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please leave the food to me. I'm putting everything I've got into it!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の心の言葉を\\n察したように、メイド服に\\n身を包んだ小柄な女性が\\nキッチンの方から顔を出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if she'd read my mind, a petite woman in a maid uniform popped her head out of the kitchen.",
+   "status": "done"
   },
   {
    "id": "sc001_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お嬢さん、\\n　もし出来ることなら\\n　あなたのその手料理は、\\n　俺様一人のためだけに\\n　作ってほしい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fair lady, if it is at all possible, I would have you prepare that home cooking of yours for the great Itsuki alone...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっとぉ……誰かのため\\n　だけに尽くすのはメイドの\\n　本分なんですけど、\\n　ごめんなさい。\\n　もうその一人は決まって\\n　しまってますんで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Devoting herself to just one person is a maid's true calling, but I'm sorry. I'm afraid that one person has already been decided...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "唐突な樹の攻撃を、\\n戸惑いつつも綺麗に\\n受け流す。\\nさすがというべきだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Though taken aback by Itsuki's sudden attack, she parried it beautifully. I'd expect no less of her.",
+   "status": "done"
   },
   {
    "id": "sc001_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一応言っては\\n　おくけどな、その人は\\n　ひとりの娘を持つ\\n　お母さんだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just so you know, that lady's a mother with a daughter.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに、生きてきた時が\\n　長いほど女性の魅力は\\n　増すというものさ。\\n　さあ、俺様と愛について\\n　語りましょう！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why, the longer a woman has lived, the greater her charm. Come, let us speak of love, you and yours truly!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、そこまで言うなら\\n　止めないけどな。\\n　魔王のおじさん相手に\\n　頑張って強奪してくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if you feel that strongly about it, I won't stop you. Good luck stealing her from the King of Devils.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ギギギ、とさび付いた\\n歯車の音を立てて樹の首が\\nこっちを向く。\\nその顔は明らかに\\n引きつっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki's head turned my way with a creak like a set of rusty gears. His face was visibly twitching.",
+   "status": "done"
   },
   {
    "id": "sc001_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「セージさん。魔王の\\n　おじさんのれっきとした\\n　奥さんであり、\\n　ネリネのお母さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is Sage-san. The King of Devils' lawfully wedded wife, and Nerine's mother.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうした、\\n　金魚みたいにパクパク口を\\n　動かして。\\n　樹らしくないぞ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's wrong? Your mouth's opening and shutting like a goldfish's. That's not like you, Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、樹の気持ちは\\n分からなくもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I can't say I don't understand how Itsuki feels.",
+   "status": "done"
   },
   {
    "id": "sc001_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのキビキビした動きに、\\n二十歳前半で充分通じる\\n顔立ち。\\n極めつけに、ネリネは\\nおろかプリムラよりも\\n低い背。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Those brisk movements, and a face that could easily pass for early twenties. To top it all off, she's shorter not only than Nerine, but even than Primula.",
+   "status": "done"
   },
   {
    "id": "sc001_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして……俺の知り合いの\\n中ではかろうじて下から\\n二番目になるが、\\nバストの数値が……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And also... though she does just barely manage second from the bottom among the people I know, her score for motherly dignity is...",
+   "status": "done"
   },
   {
    "id": "sc001_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、今ほ〜んの\\n　ちょっぴり失礼なこと\\n　考えたりしません\\n　でしたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you weren't thinking something just the teeeniest bit rude just now, were you?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえいえ……セージさんは\\n　いつも綺麗だなあ、\\n　って見とれてたんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no... I was just lost in admiration, thinking how lovely you always are, Sage-san.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに魔王様の連れ添いを\\n長年やってるだけはある。\\nその洞察力と勘の鋭さは\\n尋常じゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She hasn't been the King of Devils' better half all these years for nothing. Her insight and the sharpness of her instincts are out of this world.",
+   "status": "done"
   },
   {
    "id": "sc001_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大半の方が初めて\\n　お目にかかりますけど、\\n　ネリネちゃん共々\\n　宜しくお願いしますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm meeting most of you for the first time, but I hope you'll be kind to both Nerine-chan and me.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "眩しい笑顔と丁寧な\\nお辞儀を残し、セージさんは\\nいくつかの袋を持って\\nキッチンの方へと\\n消えていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a dazzling smile and a polite bow, Sage-san picked up a few of the bags and vanished into the kitchen.",
+   "status": "done"
   },
   {
    "id": "sc001_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、緑葉さま……\\n　気をつけて下さいね。\\n　本気になったお母様は、\\n　お父様すら一睨みで\\n　縮こまらせてしまう\\n　ので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Midoriba-sama... Please do be careful. When Mother is in earnest, a single glare from her is enough to make even Father shrivel up...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの魔王様をも\\n　凌ぐ逸材……ふふふふ……\\n　この緑葉樹。\\n　友達の彼女はみな恋人だ、\\n　とまで言わしめた男。\\n　高い壁ほど越えてみたく\\n　なる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...A prodigy who surpasses even the mighty King of Devils... Heh heh heh heh... I am Itsuki Midoriba, the man of whom it is said that every friend's girlfriend is his sweetheart. The higher the wall, the more one longs to climb it...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バカは死ななきゃ\\n　治らない。昔の人は\\n　ほんとーに、上手いこと\\n　言うのですよ。\\n　緑葉くん、そのバカ\\n　治してあげましょうか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'Only death can cure a fool.' The people of old suuure had a way with words, yes indeed! Midoriba-kun, shall I cure you of being a fool?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バカを治療すること\\n　自体は大いに歓迎だが、\\n　この家の中でやるの\\n　だけは勘弁してくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm all for curing him of being a fool, but please, just don't do it inside this house.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな騒がしい光景を\\n溜息と共に見つめていた\\nところ、再び扉が\\n開け放たれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was watching this noisy scene with a sigh when the door was flung open again.",
+   "status": "done"
   },
   {
    "id": "sc001_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、リムちゃんも\\n　準備出来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, Rim-chan is ready now too.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……完璧」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Perfect.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日のメインとも言うべき\\n少女が、楓と一緒に現れる。\\nそして、その背後には\\n二人の王様。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl who was, you could say, today's main event came in with Kaede. And behind them were the two kings.",
+   "status": "done"
   },
   {
    "id": "sc001_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待たせちまって\\n　すまねえな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry to keep ya waitin'.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おやおや、随分と賑やかに\\n　なってるねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, it's gotten quite lively in here.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に誰も呼んだ覚えは\\n　ないんですけどねえ……\\n　やっぱり、\\n　このパパラッチに\\n　知られたのは失敗だった\\n　みたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't actually remember inviting anybody... Letting this paparazzo find out about it was a mistake after all, it seems.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんが大人の\\n　階段をまさに駆け上がる\\n　その瞬間！\\n　これぞまさしく\\n　シャッターチャンス\\n　よね〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The very moment when Rim-chan goes racing up the stairway to growing up! If that's not a photo opportunity, I don't know what iiis!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさしく、リムちゃんに\\n　とっての新しい生活の\\n　始まりなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's the start of a whole new life for Rim-chan, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "パパラッチは実に\\n楽しそうに愛用のデジカメを\\nかざして見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The paparazzo held up her beloved digital camera, clearly having the time of her life.",
+   "status": "done"
   },
   {
    "id": "sc001_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな大それた実験でも\\n　ないらしいし、\\n　終わってから集合でも\\n　よかったろうに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not supposed to be that grand an experiment. You could have just come over once it was done.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日はかなり大げさに\\n言われたものの、\\n実際のところは、\\n実験というよりデータの\\n採取といった方が\\n早いらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They'd made it sound like a very big deal yesterday, but apparently it was really less of an experiment and more a matter of collecting some data.",
+   "status": "done"
   },
   {
    "id": "sc001_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確か、稟くんと\\n　カエちゃんがいる時と\\n　いない時の差を\\n　調べるんだよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're checking the difference between when you and Kae-chan are there and when you're not, right, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「らしいな。俺と楓が\\n　いる時といない時。\\n　それぞれの状態での\\n　魔力制御に関するデータを\\n　集めるわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I hear. When Kaede and I are there, and when we're not. They'll collect data on how well she controls her magic in each case.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0166",
@@ -2510,8 +2510,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結果として、俺と楓がいる\\n　時の方が魔力の制御が\\n　できてるとしたら……\\n　十分、プリムラが\\n　ここにいる理由になる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And if it turns out she controls it better when Kaede and I are there... that's reason enough for Primula to be here.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0167",
@@ -2525,8 +2525,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "単純ではあるけれど、\\n明快で確実な方法だ。\\n最初に実験なんて言葉を\\n聞いた時には何をやらされる\\nのかと思ったけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's simple, but it's a clear and reliable method. When I first heard the word \"experiment,\" I'd wondered what on earth they were going to make us do.",
+   "status": "done"
   },
   {
    "id": "sc001_0168",
@@ -2540,8 +2540,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、と。\\n　それじゃあいっちょ、\\n　始めるとしようぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right, then. Let's get this show on the road.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0169",
@@ -2555,8 +2555,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "響き渡る神王の\\nおじさんの声に、\\n部屋の中が瞬時に静まる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As the King of Gods' voice rang out, the room fell silent in an instant.",
+   "status": "done"
   },
   {
    "id": "sc001_0170",
@@ -2570,8 +2570,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、いいかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you ready, Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0171",
@@ -2585,8 +2585,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……平気」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I am fine.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0172",
@@ -2600,8 +2600,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言うプリムラの顔は、\\nわずかながらも\\n緊張しているように見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even as she said it, Primula's face looked tense, if only slightly.",
+   "status": "done"
   },
   {
    "id": "sc001_0173",
@@ -2615,8 +2615,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちと家族になりたい、\\nと思ってくれている。\\nそう思うと、応援する\\n気持ちにもさらに\\n熱がこもった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She wants to be family with us. When I thought of that, I found myself rooting for her all the harder.",
+   "status": "done"
   },
   {
    "id": "sc001_0174",
@@ -2630,8 +2630,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　頑張って下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do your best, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0175",
@@ -2645,8 +2645,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓の言葉に、\\nプリムラは少しだけ頬を\\n赤らめながら頷いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Kaede's words, Primula blushed just a little and nodded.",
+   "status": "done"
   },
   {
    "id": "sc001_0176",
@@ -2660,8 +2660,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0177",
@@ -2675,8 +2675,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すげえな、\\n　こいつは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hot damn, this is somethin' else...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0178",
@@ -2690,8 +2690,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ……想像以上だよ、\\n　神ちゃん。覚えたての\\n　魔力制御でこれだけの\\n　力を引き出すなんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... It's more than I imagined, Shin-chan. To draw out this much power, when she's only just learned to control her magic...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0179",
@@ -2705,8 +2705,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神界と魔界──\\n二つの世界で最強の\\n魔道師が言う通り、\\nその力は絶大だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Realm of Gods and the Realm of Devils—just as the mightiest sorcerers of those two worlds said, her power was tremendous.",
+   "status": "done"
   },
   {
    "id": "sc001_0180",
@@ -2720,8 +2720,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔力に触れた機会の\\n少ない俺でも分かる、\\n不思議な圧迫感。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A strange sense of pressure that even I could feel, for all the little contact I'd had with magic.",
+   "status": "done"
   },
   {
    "id": "sc001_0181",
@@ -2735,8 +2735,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるでこの家全体を何かが\\nゆっくり握り潰している\\nような息苦しさ。\\nそれもプリムラの力の\\n成せるわざなのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was hard to breathe, as if something were slowly crushing the entire house in its grip. Was that the work of Primula's power too?",
+   "status": "done"
   },
   {
    "id": "sc001_0182",
@@ -2750,8 +2750,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……う……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... uh...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0183",
@@ -2765,8 +2765,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これだけの魔力を\\n　扱えるとなれば、\\n　さすがに連中も引き下がる\\n　しかねえだろうな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If she can handle this much magic, I reckon even that lot'll have no choice but to back down.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0184",
@@ -2780,8 +2780,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　よくこれだけの力を\\n　身につけたものだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief... It's a marvel that she's acquired such power.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0185",
@@ -2795,8 +2795,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、う……う、あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, uh... uh, ah...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0186",
@@ -2810,8 +2810,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん、リムちゃん\\n　苦しそうじゃない\\n　ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun, doesn't Rim-chan look like she's in pain...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0187",
@@ -2825,8 +2825,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ちょっと\\n　おかしいな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Something's not quite right...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0188",
@@ -2840,8 +2840,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの、おじさん？\\n　プリムラ、少し苦しみ\\n　過ぎじゃないですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um, sir? Isn't Primula suffering a bit too much?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0189",
@@ -2855,8 +2855,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　いや、本格的な魔法を\\n　使うのはこれが初めて\\n　だからな。\\n　慣れるまではどうしても\\n　こんなもんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? Nah, it's her first time usin' real magic. It's always like this till you get used to it.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0190",
@@ -2870,8 +2870,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、あのプリムラの\\n　あんな顔……\\n　尋常じゃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But for Primula, of all people, to make a face like that... It's not nor—\"",
+   "status": "done"
   },
   {
    "id": "sc001_0191",
@@ -2885,8 +2885,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、\\n　けれどこの数値は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...No, wait. These readings are...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0192",
@@ -2900,8 +2900,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0193",
@@ -2915,8 +2915,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなおじさんの呟きと\\n同時に、楓の悲鳴じみた\\n声が上がる。\\nプリムラの周囲に\\n浮かんでいた魔力の光。\\nその配列がいつの間にか\\n大きく乱れていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as the King of Devils muttered that, Kaede let out what was almost a scream. The lights of magical power floating around Primula had, before we knew it, fallen badly out of formation.",
+   "status": "done"
   },
   {
    "id": "sc001_0194",
@@ -2930,8 +2930,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、まー坊！\\n　こいつは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Maa-bou! This is...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0195",
@@ -2945,8 +2945,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「かなり余裕を持った\\n　限界値を設定していた\\n　つもりなんだけどね……\\n　どうやらプリムラの持つ\\n　力は私達の予想以上だった\\n　ようだよ。神ちゃん！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought I'd set the limit with plenty of room to spare... It seems the power Primula holds is greater than we ever expected. Shin-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0196",
@@ -2960,8 +2960,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かってる！\\n　防御結界なら展開中だ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know! I'm already puttin' up the barrier!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0197",
@@ -2975,8 +2975,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌ただしくなるおじさん達を\\nあざ笑うように、光の配列は\\nより乱れていく。\\nそれは決して望まれていない\\n現象に違いない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if mocking the two men's sudden scramble, the lights fell into even greater disarray. Whatever was happening, surely nobody had wished for it.",
+   "status": "done"
   },
   {
    "id": "sc001_0198",
@@ -2990,8 +2990,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは、必死で\\nその魔力を制御しようと\\nしている。\\nしかし、その表情を見る\\n限り限界が近い……！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula was fighting desperately to control the magic. But from the look on her face, she was near her limit...!",
+   "status": "done"
   },
   {
    "id": "sc001_0199",
@@ -3005,8 +3005,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おい、プリムラ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Primula!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0200",
@@ -3020,8 +3020,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0201",
@@ -3035,8 +3035,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もう……逃げっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Can't... Ru—!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0202",
@@ -3050,8 +3050,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "苦しげに歪んだ言葉が、\\nその小さな唇からこぼれた。\\nと、同時──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words spilled from her small lips, twisted with pain. And in that same moment—",
+   "status": "done"
   },
   {
    "id": "sc001_0203",
@@ -3065,8 +3065,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "空間そのものが瞬時に\\n弾けた。\\nブレーカーが落ちたような\\n唐突さで、世界が魔力の渦に\\nチャンネルを切り替えられる\\n……そんな感覚。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Space itself burst in an instant. As suddenly as a breaker tripping, the world's channel was switched over to a whirlpool of magic... That was how it felt.",
+   "status": "done"
   },
   {
    "id": "sc001_0204",
@@ -3080,8 +3080,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "意識が一瞬で漆黒に\\n塗りつぶされ、\\nすべてが見えなくなる。\\n何も感じられなくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In a flash my mind was painted over in jet black, and I couldn't see anything. I couldn't feel anything.",
+   "status": "done"
   },
   {
    "id": "sc001_0205",
@@ -3095,8 +3095,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ闇色一色のその海に、\\n抵抗も出来ず、\\n俺は沈んでいった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And into that sea of nothing but darkness, unable to resist, I sank...",
+   "status": "done"
   },
   {
    "id": "sc001_0206",
@@ -3110,8 +3110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん！？\\n　稟くん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun!? Rin-kun!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0207",
@@ -3125,8 +3125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さま！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0208",
@@ -3140,8 +3140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん！\\n　稟くんは\\n　目を覚ましたよ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad! Rin-kun's awake!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0209",
@@ -3155,8 +3155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に……よかった……\\n　稟さま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am... so very glad... Rin-sama...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0210",
@@ -3170,8 +3170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだどこかぼんやりとした\\n意識の向こうで、シアと\\nネリネが叫んでいる。\\nここは……どうやら\\n俺の部屋……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Somewhere beyond my still-hazy consciousness, Sia and Nerine were shouting. This was... my room, it seemed...?",
+   "status": "done"
   },
   {
    "id": "sc001_0211",
@@ -3185,8 +3185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……おかしいな。\\n俺、自分の部屋に\\nなんかいたっけか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...That's odd. Was I in my own room before...?",
+   "status": "done"
   },
   {
    "id": "sc001_0212",
@@ -3200,8 +3200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆっくりと頭を動かし、\\n改めて周囲の風景を\\n確認する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I slowly moved my head and took another look at my surroundings.",
+   "status": "done"
   },
   {
    "id": "sc001_0213",
@@ -3215,8 +3215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "間違いない、ここは\\n俺の部屋のベッドの上。\\nけれど何かおかしい。\\n直前まで俺は別の場所に\\nいた気がする……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No doubt about it, I was on the bed in my room. But something was off. I had the feeling I'd been somewhere else until just now...",
+   "status": "done"
   },
   {
    "id": "sc001_0214",
@@ -3230,8 +3230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その時俺は、\\n確か……楓と……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I was... with Kaede, wasn't I...?",
+   "status": "done"
   },
   {
    "id": "sc001_0215",
@@ -3245,8 +3245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0216",
@@ -3260,8 +3260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだ！\\n　楓とプリムラ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right! Kaede and Primula!!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0217",
@@ -3275,8 +3275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はいきなり起き上がると、\\nもう一度周囲を見回す。\\nそこには、突然の俺の\\n様子に驚きを見せるシアと\\nネリネの姿しか見えない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I shot upright and looked around once more. All I could see was Sia and Nerine, startled by how suddenly I'd moved.",
+   "status": "done"
   },
   {
    "id": "sc001_0218",
@@ -3290,8 +3290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓もプリムラも、\\n樹達の姿もない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was no sign of Kaede or Primula, or of Itsuki and the others.",
+   "status": "done"
   },
   {
    "id": "sc001_0219",
@@ -3305,8 +3305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シア！ネリネ！\\n　実験は！？\\n　あれからどうなった！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sia! Nerine! The experiment!? What happened after that!?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0220",
@@ -3320,8 +3320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのね、稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, listen, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0221",
@@ -3335,8 +3335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「落ち着いて\\n　聞いていただきたいの\\n　ですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I would ask you to please stay calm and hear us out...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0222",
@@ -3350,8 +3350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は悲しげに翳った二人の\\n顔に、決していい返事が\\nこないことを知る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From the sorrow that clouded their faces, I knew the answer wasn't going to be a good one.",
+   "status": "done"
   },
   {
    "id": "sc001_0223",
@@ -3365,8 +3365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　プリムラは無事だ。\\n　問題ない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"First off, Primula's safe. She's all right.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0224",
@@ -3380,8 +3380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sir?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0225",
@@ -3395,8 +3395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつの間にか開いていた\\n扉の向こうに、神王の\\nおじさんが立っていた。\\nいつものようなどこか\\n余裕めいた表情じゃない。\\nただ真剣な顔がそこには\\nある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The door had opened at some point, and the King of Gods was standing beyond it. He didn't have his usual easygoing look. His face was nothing but serious.",
+   "status": "done"
   },
   {
    "id": "sc001_0226",
@@ -3410,8 +3410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まずは見てもらった方が\\n　早え。来てもらえるか、\\n　稟殿」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It'll be quicker if you see for yourself. Will you come with me, Rin-dono?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0227",
@@ -3425,8 +3425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が、目覚めない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede won't wake up?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0228",
@@ -3440,8 +3440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は部屋にいた。\\nごく当たり前に、\\nごく普通に、いつもと\\nなんら変わらない顔で、\\nただ静かに眠っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was in her room. As naturally and as normally as could be, looking no different from any other day, she was just quietly sleeping.",
+   "status": "done"
   },
   {
    "id": "sc001_0229",
@@ -3455,8 +3455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、眠り続けていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No. She was sleeping on and on.",
+   "status": "done"
   },
   {
    "id": "sc001_0230",
@@ -3470,8 +3470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラの引き出した\\n　魔力が大きすぎたんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The magical power Primula drew out was too great.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0231",
@@ -3485,8 +3485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラは確かに\\n　魔力の制御を出来るように\\n　なっていた。\\n　けれどもそれが、逆に\\n　私達が予想していた以上の\\n　魔力を引き出して\\n　しまった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula had indeed become able to control her magic. But that very fact caused her to draw out more power than we had anticipated.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0232",
@@ -3500,8 +3500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラの中に眠っていた\\n　魔力は、私達が把握して\\n　いたものよりも遥かに\\n　強大で、強力だった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The power that lay dormant inside Primula was far vaster, and far stronger, than we had ever grasped...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0233",
@@ -3515,8 +3515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは、今のプリムラの\\n　制御では到底及ばない\\n　レベルの力だ。\\n　俺やまー坊ですらも\\n　扱いきれるか分からない\\n　ほどのな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's way beyond anything Primula can control as she is now. So strong, I dunno if even me or Maa-bou could handle it.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0234",
@@ -3530,8 +3530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、\\n　暴走しちまった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that power ran wild...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0235",
@@ -3545,8 +3545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「幸い、あらかじめ張って\\n　おいた神ちゃんの\\n　防御結界をとっさに\\n　増やせたのと、私の\\n　魔力相殺も間に合って\\n　くれたおかげで物理的\\n　被害は回避できた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fortunately, Shin-chan was able to strengthen the barrier he had put up beforehand, and I managed to cancel out some of the magic in time, so we avoided any physical damage.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0236",
@@ -3560,8 +3560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれども、それでも\\n　抑えきれなかった魔力が、\\n　一番近くにいた\\n　彼女の精神になんらかの\\n　作用をもたらして\\n　しまった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, the magic we couldn't contain had some sort of effect on the mind of the person closest to it. On her...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0237",
@@ -3575,8 +3575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二人の王は言うと、\\nただ安らかな寝息を\\n立てる楓の顔を、\\n苦渋の表情で見下ろした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, the two kings looked down with anguished faces at Kaede, who simply went on breathing peacefully in her sleep.",
+   "status": "done"
   },
   {
    "id": "sc001_0238",
@@ -3590,8 +3590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまねえ……稟殿……。\\n　まさかここまでの\\n　潜在魔力を引き出せる\\n　ほどになっているとは……\\n　完全に俺らの\\n　ミスだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... Rin-dono... I never figured she'd gotten to where she could draw out this much hidden power... This is our screwup, plain and simple...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0239",
@@ -3605,8 +3605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが理由はハッキリ\\n　している。それに、\\n　こうなってしまった\\n　原因も大方予想は\\n　ついている」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But the reason is clear. And we have a fair idea of what brought her to this state as well.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0240",
@@ -3620,8 +3620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「恐らくは記憶の崩壊……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In all likelihood, it's a collapse of memory...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0241",
@@ -3635,8 +3635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「記憶が？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Her memory?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0242",
@@ -3650,8 +3650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、記憶だよ。\\n　暴走した魔力が彼女の\\n　精神を侵してしまった\\n　ことは間違いない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, her memory. There's no doubt that the runaway magic invaded her mind.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0243",
@@ -3665,8 +3665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そしてそれは、\\n　彼女の奥底、その記憶を\\n　改ざんしてしまった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And there, deep down inside her, it altered her memories.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0244",
@@ -3680,8 +3680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれども彼女にとって、\\n　その記憶は何にも変えられ\\n　ないほどに大切なもの\\n　だったのだろう。\\n　改ざんされてしまった\\n　それを、彼女自身が\\n　拒否しているんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But to her, those memories must have been so precious that nothing could ever replace them. Now that they've been altered, she herself is rejecting them.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0245",
@@ -3695,8 +3695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その記憶の中にある\\n　自分を、彼女自身が\\n　認めていない。\\n　だから目を覚まさない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She doesn't accept the self that exists in those memories. That's why she won't wake up.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0246",
@@ -3710,8 +3710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなこと、\\n　現実に起こるんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do things like that really happen?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0247",
@@ -3725,8 +3725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔力が原因となった\\n　記憶の崩壊。\\n　滅多にあることじゃあ\\n　ねえが、前例が\\n　ないわけでもねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Memories collapsin' on account of magic. It don't happen often, but it ain't unheard of either.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0248",
@@ -3740,8 +3740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔力と精神は密接な\\n　関係にあるからな。\\n　神界と魔界の歴史を\\n　紐解けば、こういった\\n　事態もあるには\\n　あるんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Magic and the mind are tied up real close, see. If you dig through the history of the Realm of Gods and the Realm of Devils, you'll find cases like this one, but...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0249",
@@ -3755,8 +3755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりは、自分で自分を\\n　閉じ込めちまうのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What it comes down to is, you lock yourself up inside yourself.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0250",
@@ -3770,8 +3770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違っている自分が、\\n　たとえ一時的であっても、\\n　代わりであっても、\\n　この世界に足を踏み\\n　入れることを\\n　嫌がっているんだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She can't bear the thought of a mistaken version of herself setting foot in this world, not even for a while, not even as a stand-in.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0251",
@@ -3785,8 +3785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「恐らくは稟ちゃん。\\n　君に見られたく\\n　ないんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Most likely, Rin-chan, it's you. She doesn't want you to see her like that.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0252",
@@ -3800,8 +3800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0253",
@@ -3815,8 +3815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの過去があるからこその\\n過剰反応でもあるんだろう。\\nけれど俺だって、同じ立場に\\nなったら、きっと楓に\\n嘘の自分を見られることを\\n拒否するだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a past like ours, I suppose it was only to be expected that she'd react so strongly. But if I were in the same position, I'm sure I'd refuse to let Kaede see a false me too.",
+   "status": "done"
   },
   {
    "id": "sc001_0254",
@@ -3830,8 +3830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで……\\n　治す手段は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So... is there a way to cure her...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0255",
@@ -3845,8 +3845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の顔を見ながら呟くように\\n尋ねると、魔王のおじさんは\\nはっきりと言い切った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I asked, almost in a whisper, with my eyes on Kaede's face, the King of Devils gave me a clear answer.",
+   "status": "done"
   },
   {
    "id": "sc001_0256",
@@ -3860,8 +3860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの精神そのもの\\n　へと潜り込み、彼女の\\n　記憶を何らかの手段を\\n　用いて修正する。\\n　それしかない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Someone must dive into Kaede-chan's mind itself and correct her memories by some means or other. There is no other way.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0257",
@@ -3875,8 +3875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえず治せる手段が\\nあるということに胸を\\n撫で下ろしつつも、\\nその方法にどうしても\\n不安が残る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was relieved that there was a way to cure her at all, but I couldn't help feeling uneasy about the method.",
+   "status": "done"
   },
   {
    "id": "sc001_0258",
@@ -3890,8 +3890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなこと、\\n　可能なんですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that even possible!?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0259",
@@ -3905,8 +3905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「精神の中へと\\n　潜り込むことは\\n　可能だよ。\\n　けれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Diving into her mind is possible, yes. However...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0260",
@@ -3920,8 +3920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまねえ……稟殿を\\n　嬢ちゃんの中へと送り込む\\n　ことは俺らで出来る。\\n　だがその先、どんな手段を\\n　使えば記憶を修正できる\\n　のかまでは……\\n　分からねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... We can send you into the little lady's mind, Rin-dono. But after that, how you're supposed to go about fixin' her memories... we just don't know...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0261",
@@ -3935,8 +3935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嬢ちゃんが自分に\\n　課しているプロテクト。\\n　そいつがどんなもの\\n　なのかがまったく\\n　分からねえんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The little lady's put herself under some kinda protection. And we ain't got the first clue what it's like.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0262",
@@ -3950,8 +3950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「中を覗き込まれることを、\\n　俺らの力すら拒むほどの\\n　意思力で拒否して\\n　やがる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's refusin' to let anybody look inside, with a will so strong it shuts out even our power...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0263",
@@ -3965,8 +3965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正直、危険がないとは\\n　言い切れない。\\n　下手をすれば、中に\\n　潜り込んだ稟ちゃん\\n　すらもが巻き込まれて\\n　しまう可能性もある……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To be honest, I can't say there's no danger. If things go badly, Rin-chan, you might well be caught up in it yourself once you're inside...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0264",
@@ -3980,8 +3980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれど、これは稟ちゃんに\\n　しか出来ないことなんだ。\\n　彼女の過去を知っている\\n　君にしか出来ない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But this is something only you can do, Rin-chan. Only you, who know her past...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0265",
@@ -3995,8 +3995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私達の予測の甘さが招いた\\n　事故だというのに本当に\\n　済まない……けれど\\n　稟ちゃん……彼女を\\n　救えるのは本当に\\n　君しかいないんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am truly sorry, when it was our own poor judgment that caused this accident... But Rin-chan... you really are the only one who can save her...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0266",
@@ -4010,8 +4010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0267",
@@ -4025,8 +4025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に聞こえた声と共に、\\n小さな手が俺の裾を掴んだ。\\n振り返ったそこに、いつも\\n通りの無表情な瞳がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Along with that unexpected voice, a small hand took hold of the hem of my shirt. When I turned around, there were those same expressionless eyes as always.",
+   "status": "done"
   },
   {
    "id": "sc001_0268",
@@ -4040,8 +4040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもと同じに見えて、\\nけれども違った無表情な\\n瞳が。\\n今にも泣きそうに見える、\\n無表情な瞳が。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They looked the same as always, and yet those expressionless eyes were different. They were expressionless eyes that seemed about to cry at any moment.",
+   "status": "done"
   },
   {
    "id": "sc001_0269",
@@ -4055,8 +4055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ？\\n　お前、どこに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula? Where have you...?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0270",
@@ -4070,8 +4070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね。\\n　ちょっと消耗が激しかった\\n　から下で私たちが\\n　診てたんだけど……\\n　楓ちゃんの側に\\n　いたいって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. She was so worn out that we were looking after her downstairs, but... she said she wanted to be with Kaede-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0271",
@@ -4085,8 +4085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜、来てたのか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura, you're here too...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0272",
@@ -4100,8 +4100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。楓ちゃんが\\n　大変なことになってる\\n　って、麻弓ちゃんから\\n　連絡もらって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hm. Mayumi-chan got in touch and told me that something terrible had happened to Kaede-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0273",
@@ -4115,8 +4115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "扉の向こうには、\\nプリムラと一緒に\\n来たんだろう。\\n他のみんなの姿もあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Beyond the door I could see everyone else too. They must have come up together with Primula.",
+   "status": "done"
   },
   {
    "id": "sc001_0274",
@@ -4130,8 +4130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0275",
@@ -4145,8 +4145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご飯、食べたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want to eat... dinner...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0276",
@@ -4160,8 +4160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の作ってくれたご飯、\\n　食べたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want to eat... the dinner Kaede makes...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0277",
@@ -4175,8 +4175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓と一緒に、\\n　食べたい……一緒に\\n　テレビ見たい……\\n　一緒に洗濯物\\n　干したい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want to eat with Kaede... Watch TV with Kaede... Hang up the laundry with Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0278",
@@ -4190,8 +4190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一緒に……いたい……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want to be... with Kaede...!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0279",
@@ -4205,8 +4205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was crying.",
+   "status": "done"
   },
   {
    "id": "sc001_0280",
@@ -4220,8 +4220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓を……助けて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Save... Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0281",
@@ -4235,8 +4235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙も無く嗚咽も無く\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without tears, without sobs",
+   "status": "done"
   },
   {
    "id": "sc001_0282",
@@ -4250,8 +4250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなの……やだ……\\n　いやだ……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't... want this... I don't want it...!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0283",
@@ -4265,8 +4265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……けれども確かに、\\nプリムラは泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...And yet, without a doubt, Primula was crying.",
+   "status": "done"
   },
   {
    "id": "sc001_0284",
@@ -4280,8 +4280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ覚えたての、表し方を\\n知ったばかりの\\nたどたどしい感情。\\nそれでも一生懸命に泣いて、\\n身体じゅうを使って\\n訴えていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her emotions were clumsy, newly learned, and she'd only just found out how to show them. Even so, she was crying as hard as she could, pleading with her whole body.",
+   "status": "done"
   },
   {
    "id": "sc001_0285",
@@ -4295,8 +4295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は、紫色の髪を\\n優しく撫でてやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I gently stroked her violet hair.",
+   "status": "done"
   },
   {
    "id": "sc001_0286",
@@ -4310,8 +4310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫。\\n　必ず助けるから、\\n　任せてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. I'll save her, I promise. Leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0287",
@@ -4325,8 +4325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そしたら、また一緒に\\n　楓の作ってくれた\\n　ご飯を食べよう……な？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then we'll all eat the dinner Kaede makes together again... all right?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0288",
@@ -4340,8 +4340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心からの言葉と、笑顔で、\\n少しでもプリムラが安心\\n出来るように、自分を\\n責めてしまわないように。\\n優しく、優しく、\\n撫でてやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With words from the heart and a smile, so that Primula could feel even a little safer, so that she wouldn't blame herself, I stroked her hair, gently, ever so gently.",
+   "status": "done"
   },
   {
    "id": "sc001_0289",
@@ -4355,8 +4355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてその瞳から、\\n一筋ずつの涙が溢れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, from each of those eyes, a single tear spilled over.",
+   "status": "done"
   },
   {
    "id": "sc001_0290",
@@ -4370,8 +4370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはきっと、\\nこの小さな少女が流した\\n初めての涙。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They must have been the first tears this little girl had ever shed.",
+   "status": "done"
   },
   {
    "id": "sc001_0291",
@@ -4385,8 +4385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その無表情な瞳に、\\nそれでも精一杯の思いを\\n浮かべて、力いっぱいに\\n泣いて流した、初めての涙。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The first tears, which she'd cried with all her might, those expressionless eyes brimming even so with every feeling she had.",
+   "status": "done"
   },
   {
    "id": "sc001_0292",
@@ -4400,8 +4400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0293",
@@ -4415,8 +4415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん、お願いします。\\n　俺を楓の精神の中に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please, both of you. Send me into Kaede's mind.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0294",
@@ -4430,8 +4430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺ははっきりと顔を上げ、\\nおじさん達に向かって\\n言い切った。\\nおじさん達は真剣な表情の\\nまま、任せろとばかりに\\n力強く頷いてくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I raised my head and said it to the two kings without wavering. Their faces still serious, they gave me a firm nod, as if to say, \"Leave it to us.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0295",
@@ -4445,8 +4445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺らも全力で\\n　バックアップする。\\n　だから、頼んだぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll back you up with everything we've got. So we're countin' on you.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0296",
@@ -4460,8 +4460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せめて、中に少しでも\\n　いいから無事な楓ちゃんの\\n　意識が残っていてくれれば\\n　いいんだけどね。\\n　そうすれば、多少なりとも\\n　情報を得られるかも\\n　しれない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If only some part of Kaede-chan's consciousness were still unharmed in there, however small. Then you might be able to get at least a little information.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0297",
@@ -4475,8 +4475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあその辺は、解説役も\\n　同行するのでなんとか\\n　なるのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you'll have someone along to do the explaining, so that part will work out somehow, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0298",
@@ -4490,8 +4490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのあからさまな脇役宣言\\n　にはかなり本気で異を唱え\\n　たいところだけれどね。\\n　ちなみに問題発生役も\\n　同行するらしいから\\n　注意しておいた方が\\n　いいよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I would like to object in all seriousness to being so blatantly declared a supporting character. Incidentally, I hear you'll also have someone along to cause the problems, so do be careful.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0299",
@@ -4505,8 +4505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんか、まるでいつも\\n　私が問題を持ち込んでいる\\n　かのような\\n　物言いじゃない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Excuse me, but aren't you making it sound as if I'm always the one who brings the problems?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0300",
@@ -4520,8 +4520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこで疑問符をつけられる\\n　麻弓の勇気に、心から\\n　拍手喝采を送りたいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The courage it takes to put a question mark on that, Mayumi, deserves a heartfelt round of applause.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0301",
@@ -4535,8 +4535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ごく当たり前のような\\n口調に、俺は思わず\\n振り返る。そこにいる\\n全員が、やはり当たり前と\\n笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They sounded so matter-of-fact that I turned around without thinking. Everyone there was smiling, as if it were indeed a matter of course.",
+   "status": "done"
   },
   {
    "id": "sc001_0302",
@@ -4550,8 +4550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの過去を\\n　知ってるのは、稟くん\\n　だけじゃないんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're not the only one who knows about Kaede-chan's past, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0303",
@@ -4565,8 +4565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まぁ桜ほどじゃないけど、\\n　ボクも少しくらいはね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, not as much as Sakura does, but I know a little bit too, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0304",
@@ -4580,8 +4580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こういう時の人数は、\\n　多いほどいいのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At a time like this, the more the merrier, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc001_0305",
@@ -4595,8 +4595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうそう。\\n　赤信号だって、みんなで\\n　渡れば大丈夫だもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, yep. Even a red light's no problem if everybody crosses together, right?\"",
+   "status": "done"
   },
   {
    "id": "sc001_0306",
@@ -4610,8 +4610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアちゃん、それは気が\\n　大きくなるだけで、\\n　決して無事になるわけ\\n　じゃあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sia-chan, that only makes you feel braver. It does not actually make you any safer...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0307",
@@ -4625,8 +4625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、楓ちゃんの笑顔が\\n　見られなくなるなんて\\n　いうのは、この俺様の\\n　死活問題でもあるからね。\\n　解説役、甘んじて引き\\n　受けようじゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, never seeing Kaede-chan's smile again would be a matter of life and death for the great Itsuki too. I shall graciously resign myself to the role of explainer.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0308",
@@ -4640,8 +4640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……危険が無いとも\\n　言い切れないって\\n　説明されたばかり\\n　なんだけどなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You know, I was only just told that they can't say there's no danger.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0309",
@@ -4655,8 +4655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あまりに気楽なみんなの\\n言葉に、俺も思わず\\n苦笑する。\\n楓がいかにみんなに\\n愛されてるかがよく分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone sounded so carefree that I couldn't help a wry smile. It really showed me just how much they all love Kaede.",
+   "status": "done"
   },
   {
    "id": "sc001_0310",
@@ -4670,8 +4670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、もう一人。\\n横から俺の裾を引っ張る\\n感触が一つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there was one more. I felt a tug at the hem of my shirt from beside me.",
+   "status": "done"
   },
   {
    "id": "sc001_0311",
@@ -4685,8 +4685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私も行く……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I will go too...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0312",
@@ -4700,8 +4700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0313",
@@ -4715,8 +4715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな、\\n　一緒に行くか。\\n　楓を起こしに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. Let's go together. Let's go wake Kaede up.\"",
+   "status": "done"
   },
   {
    "id": "sc001_0314",
@@ -4730,8 +4730,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はっきりと頷くその瞳には、\\n明らかな感情の光が見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She gave a clear nod, and in her eyes I could see the unmistakable light of emotion.",
+   "status": "done"
   },
   {
    "id": "sc001_0315",
@@ -4745,8 +4745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて……俺が楓を起こす\\n　なんてレア体験、\\n　そうないしな。\\n　張り切って行こうか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right... It's not every day I get to be the one who wakes Kaede up. Shall we give it all we've got?\"",
+   "status": "done"
   }
  ]
 }

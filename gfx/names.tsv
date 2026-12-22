@@ -1,0 +1,163 @@
+# names: option names, keyword titles, character names, record screens, slot quiz
+%opt	button;size=11;fill=FFEEEE;line=8B414A;w1=1.2;erase=clear;minx=0.6
+%key	button;font=bold;size=9;fill=FFFFFF;line=D56283;w1=1.0;erase=clear;minx=0.55
+%key2	key;size=8;w1=1.0;lead=7
+%chr	button;font=bold;size=10;fill=8B6A5A;line=FFF6F6;w1=1.3;erase=clear;minx=0.95
+%rec	button;size=13;w1=1.0;erase=row250;minx=0.6
+%q	button;font=bold;size=8;fill=FFFFFF;line=5A524A;w1=0.75;erase=clear;minx=0.55
+%ans	q;size=10;minx=0.62
+# option values: one text per cell (wide= gives each its own tiles), centred
+168.1	*	opt	Options
+168.2	*	opt	Voice Output
+168.3	*	opt	Sound
+168.4	*	opt	Stereo
+168.5	*	opt	Surround
+168.6	*	opt	Headphones
+168.7	*	opt	BGM Volume
+168.8	*	opt	None
+168.9	*	opt;wide=48	Low
+168.11	*	opt;wide=48	High
+168.12	*	opt	Message Speed
+168.13	*	opt;wide=48	Slow
+168.15	*	opt;wide=48	Fast
+168.16	*	opt	Voice Output
+168.10+14	*	opt	Normal
+168.17	*	opt;wide=32	Off
+168.18	*	opt;wide=32	On
+168.19	*	opt;wide=32	Off
+168.20	*	opt;wide=32	On
+168.21	*	opt;wide=32	Off
+168.22	*	opt;wide=32	On
+168.23	*	opt;wide=32	Off
+168.24	*	opt;wide=32	On
+# voice option names: widened where the name would be squeezed
+168.33	*	opt;wide=80;minx=0.9	Kaede Fuyou
+168.34	*	opt;wide=72;minx=0.9	Sakura Yae
+168.35	*	opt;wide=72;minx=0.9	Asa Shigure
+168.36	*	opt	Primula
+168.37	*	opt;wide=120;minx=0.9	Nadeshiko Benibara
+168.38	*	opt	Mayumi Thyme
+168.39	*	opt;wide=96;minx=0.9	Itsuki Midoriba
+168.40	*	opt	Lisianthus
+168.41	*	opt	Nerine
+168.42	*	opt	Kareha
+168.43	*	opt;wide=80;minx=0.9	Ama Shigure
+168.44	*	opt	Sage
+168.45	*	opt;wide=80;minx=0.9	Momiji Fuyou
+168.46	*	opt;wide=72;minx=0.9	Mikio Fuyou
+168.47	*	opt;wide=80;minx=0.9	Rin Tsuchimi
+168.48	*	opt	Others
+# keyword titles (.29 is already "Exit")
+170.0	*	key;wide=72;minx=0.95	Itsuki Midoriba
+170.1	*	key	Mayumi Thyme
+170.2	*	key	Shopping
+170.3	*	key;wide=80;minx=0.95	Beloved Teacher
+170.4	*	key;wide=64;minx=0.95	Asa Shigure
+170.5	*	key	Fan Club
+170.6	*	key;wide=24;minx=0.95	Cats
+170.7	*	key;wide=64;minx=0.95	Ama Shigure
+170.8	*	key;wide=120;minx=0.95	Strelitzia Girls' Academy
+170.9	*	key	Plush Toys
+170.10	*	key;wide=56;minx=0.95	Housework
+170.11	*	key;wide=112;minx=0.95	The Past the Two Share
+170.12	*	key;wide=104;minx=0.95	Courteous to Everyone
+170.13	*	key;wide=88;minx=0.95	The Devil Princess
+170.14	*	key;wide=72;minx=0.95	Alone Together
+170.15	*	key;wide=40;minx=0.95	Resolve
+170.16	*	key	First Date
+170.17	*	key	Meeting Up
+170.18	*	key;wide=56;minx=0.95	Confession
+170.19	*	key;wide=104;minx=0.95	Embarrassing Parents
+170.20	*	key	Special Cake Recipe
+170.21	*	key	Party
+170.22	*	key;wide=88;minx=0.95	Festival Costumes
+170.23	*	key;wide=48;minx=0.95	Fireworks
+170.24	*	key	Name
+170.25	*	key;wide=56;minx=0.95	Atonement
+170.26	*	key;wide=48;minx=0.95	Emotions
+170.27	*	key;wide=40;minx=0.95	Lovers
+170.28	*	key;wide=64;minx=0.95	Kaede Fuyou
+# character names: bold 10, unsqueezed
+319.5	*	chr;wide=72	Kaede Fuyou
+319.6	*	chr;wide=64	Sakura Yae
+319.7	*	chr;wide=64	Asa Shigure
+319.8	*	chr;wide=48	Primula
+319.9	*	chr;wide=104	Nadeshiko Benibara
+319.10	*	chr;wide=80	Mayumi Thyme
+319.11	*	chr;wide=80	Itsuki Midoriba
+319.12	*	chr;wide=72	Lisianthus
+319.13	*	chr;wide=48	Nerine
+319.14	*	chr;wide=48	Kareha
+319.15	*	chr;wide=72	Ama Shigure
+319.16	*	chr;wide=40	Sage
+319.17	*	chr;wide=72	Momiji Fuyou
+319.18	*	chr;wide=64	Mikio Fuyou
+319.19	*	chr;wide=72	Rin Tsuchimi
+319.20	*	chr;wide=64	Eustoma
+319.21	*	chr;wide=72	Forbesii
+319.22	*	chr;wide=48	Tsubomi
+# keyword record screens (11 is already "etc")
+5	168,28,84,21	rec;fill=EEB400;line=FFF6CD	Kaede Fuyou
+6	168,28,84,21	rec;fill=EE5A8B;line=FFEEF6	Sakura Yae
+7	166,28,86,21	rec;fill=089400;line=EEFFEE	Asa Shigure
+8	168,28,84,21	rec;fill=8310C5;line=F6EEFF	Primula
+9	164,28,88,21	rec;fill=7B8B83;line=FFFFFF	Mayumi Thyme
+10	162,28,92,21	rec;fill=A41829;line=EEC5CD	Nadeshiko Benibara
+12	174,28,70,21	rec;fill=416AC5;line=CDD5EE;erase=tile12x21@244,28	Background
+# machine number plate
+312.16	40,8,24,16	q;size=10;erase=5A524A	Unit
+# slot game: coins counter, bonus call, answer prompt
+320.15	0,0,48,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	Coins won
+320.15	96,0,16,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	\N
+320.29	*	button;size=17;fill=FF9C08;line=FFFFFF;w1=1.6;erase=clear;minx=0.6	Bonus Confirmed
+320.69	0,0,88,12	ans;objs=2+3+4+5;erase=5A524A	Pick the one you like
+# quiz questions: one text per cell over the top row's OBJs, left edge kept (shift=). wide= treats the circled numbers
+# as a plate: it moves one and doubles the other, so two order= rows put all of them back on the left edge
+320.33	*	ans;objs=0+1+2+3+4+7+8;wide=112;shift=12;align=left;order=2	Q. Kaede's height?
+320.33	*	ans;erase=none;order=3	\N
+320.34	*	ans;objs=0+1+2+3+4+7+8;wide=112;shift=12;align=left;order=2	Q. Sakura's height?
+320.34	*	ans;erase=none;order=3	\N
+320.35	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Asa's height?
+320.35	*	ans;erase=none;order=3	\N
+320.36	*	ans;objs=0+1+2+3+4+7+8;wide=128;shift=12;align=left;order=2	Q. Primula's height?
+320.36	*	ans;erase=none;order=3	\N
+320.37	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Nadeshiko's height?
+320.37	*	ans;erase=none;order=3	\N
+320.38	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Mayumi's height?
+320.38	*	ans;erase=none;order=3	\N
+320.39	*	ans;objs=0+1+2+3+6+7;wide=120;shift=12;align=left;order=2	Q. Kaede's birthday?
+320.39	*	ans;erase=none;order=3	\N
+320.40	*	ans;objs=0+1+2+3+6+7;wide=120;shift=12;align=left;order=2	Q. Sakura's birthday?
+320.40	*	ans;erase=none;order=3	\N
+320.41	*	ans;objs=0+1+2+3+4+7+8;wide=128;shift=12;align=left;order=2	Q. Asa's birthday?
+320.41	*	ans;erase=none;order=3	\N
+320.42	*	ans;objs=0+1+2+3+6+7;wide=136;shift=12;align=left;order=2	Q. Primula's birthday?
+320.42	*	ans;erase=none;order=3	\N
+320.43	*	ans;objs=0+1+2+3+4+7+8;wide=128;shift=12;align=left;order=2	Q. Nadeshiko's birthday?
+320.43	*	ans;erase=none;order=3	\N
+320.44	*	ans;objs=0+1+2+3+4+7+8;wide=128;shift=12;align=left;order=2	Q. Mayumi's birthday?
+320.44	*	ans;erase=none;order=3	\N
+320.45	*	ans;objs=0+1+2+3+4+7+8;wide=112;shift=12;align=left;order=2	Q. Kaede's hobby?
+320.45	*	ans;erase=none;order=3	\N
+320.46	*	ans;objs=0+1+2+3+4+7+8;wide=112;shift=12;align=left;order=2	Q. Sakura's hobby?
+320.46	*	ans;erase=none;order=3	\N
+320.47	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Asa's hobby?
+320.47	*	ans;erase=none;order=3	\N
+320.48	*	ans;objs=0+1+2+3+4+7+8;wide=128;shift=12;align=left;order=2	Q. Primula's hobby?
+320.48	*	ans;erase=none;order=3	\N
+320.49	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Nadeshiko's hobby?
+320.49	*	ans;erase=none;order=3	\N
+320.50	*	ans;objs=0+1+2+3+4+5+8+9;wide=120;shift=12;align=left;order=2	Q. Mayumi's hobby?
+320.50	*	ans;erase=none;order=3	\N
+# quiz answers: heights are already "162cm". Birthdays month/day: the month kanji becomes /, the day kanji goes
+320.57+58+59+60+61+62	*	ans;objs=5;erase=clear	/
+320.57+58+59+60+61+62	*	ans;objs=4	\N
+# hobbies (64 and 65 share their "making" piece)
+320.63	*	ans	Housework
+320.64+65	*	ans;objs=0+1;align=right	making
+320.64	*	ans;objs=2+3;align=right	Plush toy
+320.65	*	ans;erase=none;order=0+1+2	\N
+320.65	*	ans;objs=2;align=right	Cake
+320.66	*	ans;align=left	Basking in the sun
+320.67	*	ans;align=left	Bath tours
+320.68	*	ans;align=left	Scoops, walking

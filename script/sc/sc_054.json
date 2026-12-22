@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てていたためにバランスを\\n崩して、撫子さんがこっちに\\n倒れてきて……俺はそれを\\n支えようとして。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was in such a hurry that she lost her balance, and Nadeshiko-san came toppling my way... I tried to catch her, and then...",
+   "status": "done"
   },
   {
    "id": "sc054_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目を閉じているから\\nよくわからないけど……\\n唇に、温くてやわらかい\\n感触が触れている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My eyes are shut, so I can't really tell, but... something warm and extremely hard has just met my forehead.",
+   "status": "done"
   },
   {
    "id": "sc054_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恐る恐る目を開けると、\\nそこにあったのは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Timidly, I open my eyes, and what I find there is...",
+   "status": "done"
   },
   {
    "id": "sc054_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんの……顔。\\n触れ合っているのが唇だと\\n理解して、俺は頭が沸騰する\\nような感覚に襲われる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san's... forehead. When it dawns on me that the two of us have just head-butted each other at full force, my brain feels as if it's coming to a boil.",
+   "status": "done"
   },
   {
    "id": "sc054_0005",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは唇が重なった\\n状態のままで、俺の肩を\\n支えにするように手を\\n置いている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With her forehead still planted against mine, Nadeshiko-san has put her hands on my shoulders to prop herself up.",
+   "status": "done"
   },
   {
    "id": "sc054_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "キス……というより、\\n事故で唇が重なってしまった\\nだけだ。\\nそれは分かってるけど……\\nでも、キスはキスで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A head-butt... or rather, our heads just collided by accident. I know that, but... from across the room, this has to look ridiculous.",
+   "status": "done"
   },
   {
    "id": "sc054_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "教室の時計の音がはっきりと\\n時間を刻んでいく。\\n誰かに見られたら……\\n思うけれど、撫子さんは目を\\n開けてくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The classroom clock ticks away the seconds, loud and clear. What if somebody walks in and sees us hunched together like this...? I think, but Nadeshiko-san won't open her eyes. She must be seeing stars.",
+   "status": "done"
   },
   {
    "id": "sc054_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ngh...\"",
+   "status": "done"
   },
   {
    "id": "sc054_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かすかに吐息が聞こえて、\\n耳に伝わってくる。\\n撫子さんは俺の肩に置いた\\n手を、ゆっくりと背中に\\n回そうとして……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A faint groan reaches my ears. Nadeshiko-san takes her hands off my shoulders and slowly gropes for the desk behind me...",
+   "status": "done"
   },
   {
    "id": "sc054_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ぎりぎりで保たれていた\\nバランスが崩れて、俺たちは\\n座っていた椅子ごと\\nもつれあって倒れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The balance we'd only just been keeping was lost, and we went crashing to the floor in a heap, chairs and all.",
+   "status": "done"
   },
   {
    "id": "sc054_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いてて……\\n　大丈夫ですか？\\n　先生」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ow, ow, ow... Are you all right, Sensei?\"",
+   "status": "done"
   },
   {
    "id": "sc054_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんとか……\\n　稟が支えてくれたからな、\\n　怪我はない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"More or less... You broke my fall, Rin, so apart from the bump, I'm not hurt.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それより……\\n　『先生』に戻っているが、\\n　もうさっきのようには\\n　呼んでくれないのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"More importantly... you've gone back to 'Sensei.' Won't you call me what you did just now anymore?\"",
+   "status": "done"
   },
   {
    "id": "sc054_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……先生って呼び方も\\n　好きなんですよ。\\n　『撫子さん』は時々で\\n　お願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I like calling you 'Sensei,' too, you know. I'll save 'Nadeshiko-san' for now and then, if that's okay.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか……そうだな、\\n　私たちにはこういう空気が\\n　合っている。急に変える\\n　ことはないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... Yes, this is the sort of mood that suits us. There's no need to change it all of a sudden.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "先生はスーツの襟元を正し、\\nスカートを整えて……\\nまだ倒れている俺に手を\\n差し伸べて、引き起こして\\nくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sensei straightened the collar of her suit, brushed off the dust... and held out a hand to me, still lying on the floor, to pull me up.",
+   "status": "done"
   },
   {
    "id": "sc054_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきのは事故だが……\\n　その、額にくらいなら\\n　いいんだろうか。\\n　生徒に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was an accident, but... well, would it be all right if I got you a cold pack for that forehead, at least? Maybe walked you to the infirmary...\"",
+   "status": "done"
   },
   {
    "id": "sc054_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょ、ちょっとそれは\\n　仲が良すぎるような……\\n　俺は嬉しいですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hang on, aren't you fussing over me a little too much...? Not that I'm complaining.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか。そう言って\\n　もらえると助かる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. I'm glad you don't mind, then.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そろそろ行くか、\\n　つっちー。\\n　あまり遅くなると楓が\\n　心配するだろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Shall we get going, Tsucchi? If you're too late, Kaede will worry.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'am.\"",
+   "status": "done"
   },
   {
    "id": "sc054_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちは連れ立って、まだ\\n明るい教室を後にした。\\n唇に残る感触は、しばらく\\n消えそうになかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Together we left the still sunlit classroom. The bump on my forehead didn't look like it would go down anytime soon.",
+   "status": "done"
   }
  ]
 }

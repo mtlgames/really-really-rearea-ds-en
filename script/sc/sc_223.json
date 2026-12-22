@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん？\\n　どうかしたんですか、\\n　こんなところで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan? Is something the matter? What are you doing here...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩の卒業式も終わり\\n三学期ももうわずかしか\\n残されていないその日、\\n買い物にでかけようとした\\n私が出会ったのは、\\nまったく反対側に住んでいる\\n桜ちゃんでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai's graduation ceremony was over, and there was very little left of the third term. That day, as I was about to go shopping, I ran into Sakura-chan, who lives in completely the opposite direction.",
+   "status": "done"
   },
   {
    "id": "sc223_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり……\\n　運命なのかも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So it might be... fate after all.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのままね、\\n　あと五分待って\\n　会えなかったら、\\n　あのまま帰るつもり\\n　だったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You see, if I'd waited five more minutes and still hadn't met you, I was going to just go home...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね。\\n　このこと、楓ちゃんに\\n　言うべきかどうか私も\\n　迷ってて……こんな方法で\\n　賭けてみたんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. I couldn't decide whether I ought to tell you this or not, Kaede-chan... so I left it to a bet like this.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜ちゃんは私に背を向ける\\nよう振り返ると、そのまま\\n空を見上げて……まるで、\\n旅行の話でもしてるみたいに\\n楽しそうな口調で\\n言い切りました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura-chan turned around so that her back was to me, looked up at the sky... and said it outright, in a voice as cheerful as if she were talking about a trip...",
+   "status": "done"
   },
   {
    "id": "sc223_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、稟くんに\\n　告白しました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told Rin-kun that I love him.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと、好きだったから。\\n　子供の頃からずっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because I've always loved him. Ever since we were children, always...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜ちゃんが稟のことを\\n好きだったのは知って\\nいました。\\nだってあの頃……私たちが\\n出会ったばかりのあの頃……\\n私も、好きだったから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew that Sakura-chan loved Rin. After all, back then... back when we had only just met... I loved him too...",
+   "status": "done"
   },
   {
    "id": "sc223_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　それで、稟くんは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... So, what did Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「フられちゃいました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He turned me down♪\"",
+   "status": "done"
   },
   {
    "id": "sc223_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなっ……\\n　だ、だって、桜ちゃんで\\n　ダメだったら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He couldn't have...! I-I mean, if even you weren't right for him, Sakura-chan, then...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ一人、\\n　残ってるよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's still one person left, isn't there?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私が好きだったのは、\\n　もうずっと昔で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I did love him, but that was such a long time ago...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういうことに\\n　しておいてあげても\\n　いいけど……\\n　でも、忠告です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I could be nice and let you leave it at that... but here is a word of warning.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「想いを伝えろなんてことは\\n　言わないよ。\\n　だけど、自分を無理に\\n　騙さないでいいと思う」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not going to say you have to tell him how you feel. But I don't think you need to force yourself to live a lie.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「好きなら\\n　好きでいいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you love him, then it's fine to love him.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私、は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I... I...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもとりあえず、これで\\n　もう誰にも引け目を感じる\\n　必要はないよ……将来、\\n　他にどんな美少女がやって\\n　きたって、私と楓ちゃん\\n　以上の歴史を持ってる人\\n　なんていませんから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, now you don't have to feel inferior to anybody anymore... No matter what beautiful girls come along in the future, there isn't a single one with more history than you and me, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん……まさか、\\n　そのためですか……？\\n　私の背中を押すため……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan... You didn't do this for that, did you...? To give me a push...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしそうなら……私……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If that's why... then I...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全然見当違いだよ♪\\n　むしろ、私が怖く\\n　なっちゃっただけです。\\n　後ろから凄い勢いで\\n　追いかけてきてる誰かが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're completely off the mark♪ If anything, I just got scared. Because of a certain somebody who's coming up behind me at an incredible speed.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このままじゃあ\\n　絶対に抜かれるなって、\\n　そう思ったから先行して\\n　みた。もちろん、\\n　ＯＫがでたら最高♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought, 'At this rate, she's definitely going to overtake me,' so I tried to get a head start. Of course, if he'd said okay, that would've been the best♪\"",
+   "status": "done"
   },
   {
    "id": "sc223_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、結果は\\n　今言った通りなんだけど\\n　ね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, the result was what I just told you, though...\"",
+   "status": "done"
   },
   {
    "id": "sc223_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも稟くん、言ってたよ。\\n　約束、守れそうだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But Rin-kun did say it, you know. That he thinks he can keep his promise.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんにとって楓ちゃんが\\n　大切な人っていうのは変わ\\n　らないから……だから\\n　楓ちゃんも、自分だけは\\n　騙さないでね。じゃないと\\n　稟くんの想いまで、全部\\n　無意味になっちゃうし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll always be someone precious to Rin-kun. That isn't going to change... So don't you go lying to yourself, at least, Kaede-chan. Otherwise even Rin-kun's feelings will all have been for nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん……\\n　それを伝えるために\\n　ずっと外で……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan... You were waiting out here all this time just to tell me that...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「賭けです、賭け。\\n　だって、意気揚々と\\n　告白しといて振られた\\n　なんて誰にも言えないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was a bet, just a bet. I mean, I went charging in to tell him how I felt and got turned down. I couldn't tell just anybody that.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず伝えておく\\n　ことは以上です。\\n　あとはそれをどう考えるか\\n　だけど……この答えを\\n　出すのは、楓ちゃんの\\n　役割だからね。\\n　それがどんな答えでも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, that's everything I had to tell you. The rest is up to how you take it... but finding the answer is your job, Kaede-chan. Whatever that answer may be.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...All right.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は、稟くんを好きで\\nいちゃいけないと\\n思っていました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had always thought that I wasn't allowed to love Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc223_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれだけ稟くんに助けられ、\\nあれだけ稟くんを苦しめた\\n私が稟くんを好きになっては\\nいけないって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After Rin-kun had saved me so much, after I had made Rin-kun suffer so much, I thought I must never fall in love with him...",
+   "status": "done"
   },
   {
    "id": "sc223_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、言われて\\nしまいました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But now I had been told otherwise...",
+   "status": "done"
   },
   {
    "id": "sc223_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ずっと稟くんだけを\\n見てきて、ずっと稟くんの\\n傍で支え続けて、その想いを\\n正面からぶつけた人に……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By the one who had always had eyes only for Rin-kun, who had always stayed by his side and supported him, and who had faced him head-on with those feelings...",
+   "status": "done"
   },
   {
    "id": "sc223_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は稟くんが好きです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc223_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これから私がどんな\\n答えを出すことになっても、\\nこのことだけは迷いません。\\n絶対に。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whatever answer I come to from here on, about this one thing I will never waver. Never.",
+   "status": "done"
   },
   {
    "id": "sc223_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、そうだ。\\n　最後に一つ言い忘れて\\n　ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right. There's one last thing I forgot to tell you.\"",
+   "status": "done"
   },
   {
    "id": "sc223_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes...?\"",
+   "status": "done"
   },
   {
    "id": "sc223_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ファーストキス、\\n　捧げちゃった♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I gave him my first kiss♪\"",
+   "status": "done"
   },
   {
    "id": "sc223_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"............Huh?\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、桜……緊張しすぎだ。\\n　もう少し、身体の力を\\n　抜いてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sakura... You're way too nervous. Try and relax a little.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……\\n　でも、稟くんが触れてる\\n　って思うと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay... But when I think that it's really you, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc145_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうだな。\\n　実は俺もかなり\\n　緊張してる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah. To tell you the truth, I'm pretty nervous myself.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "キスをしておいて、\\n互いのこの純情さは……\\n思いはするけど、抱き合う\\nことにも相当な勇気がいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd already kissed once, and yet here we were, both this innocent... The thought did cross my mind, but it takes a good deal of courage just to hug someone, too.",
+   "status": "done"
   },
   {
    "id": "sc145_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "早鐘を打つ心臓の音。\\nちょうどそのあたりに、\\n桜の頬が触れて……\\n伝わってるんだろうな、\\nと照れくさくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My heart was pounding like an alarm bell. Sakura's cheek was resting right around there... She must be able to hear it, I thought, and felt embarrassed.",
+   "status": "done"
   },
   {
    "id": "sc145_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そっか。\\n　一緒なんだ、お互いに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see. So we're the same, you and I.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなこと、\\n　一生で何回も経験が\\n　ないからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's not something I get to do many times in my life.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんとお父さん、\\n　おばあちゃん以外では\\n　初めてだよ。\\n　あ、楓ちゃんともあった\\n　かな、小さいころは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's my first time with anyone except Mom, Dad, and Grandma. Oh, maybe with Kaede-chan, too, back when we were little.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「家族以外では、\\n　桜が初めてかな。\\n　記憶にないくらいの\\n　昔はわからないけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You might be the first for me, too, Sakura, outside of family. I can't speak for the days when I was too small to remember.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、私も。\\n　だからこんなに\\n　緊張するんだね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm, same here. So that's why we're this nervous...\"",
+   "status": "done"
   },
   {
    "id": "sc145_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "理由を明らかにしたかった\\nわけじゃない。だからそんな\\nやりとりがおかしくて、\\n俺は笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't as if we'd wanted to get to the bottom of it. That made the whole exchange seem funny, and I laughed.",
+   "status": "done"
   },
   {
    "id": "sc145_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今抱きしめ合っているのは\\n……一日という言葉はつく\\nけれど。紛れもなく、\\n恋人同士だからだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The reason we were hugging each other now... was that, even if it came with the words \"for a day\" attached, we were a couple. There was no mistaking that.",
+   "status": "done"
   },
   {
    "id": "sc145_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「できれば……稟くんとを、\\n　最初で最後にしたいな。\\n　一日だけど、思い出は\\n　ずっと残るから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I could... I'd like you to be my first boyfriend and my last, Rin-kun. It's only for one day, but the memory will stay with me forever.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……桜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思わず、言葉につまる。\\n始まりは、「恋人になって\\nほしい」なんてぬいぐるみの\\nためのお願いに過ぎな\\nかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I found myself at a loss for words. In the beginning, that \"please be my boyfriend\" had been nothing more than a favor for the sake of a plush toy.",
+   "status": "done"
   },
   {
    "id": "sc145_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが今日一日で、まるで\\n意味を変えてしまった。\\n桜は俺と恋人でいることを、\\n嬉しいと思ってくれていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And in the course of this one day, its meaning had changed completely. Being a couple with me had made Sakura happy.",
+   "status": "done"
   },
   {
    "id": "sc145_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その恋心を、終わること\\nなく持ち続けていくと宣言\\nできるくらいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So happy that she could declare she'd go on carrying that love with her, without it ever coming to an end.",
+   "status": "done"
   },
   {
    "id": "sc145_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり……\\n　忘れなきゃ駄目かな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do I... have to forget it after all?\"",
+   "status": "done"
   },
   {
    "id": "sc145_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことない。\\n　俺もずっと覚えてるよ、\\n　今日のことを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course not. I'll always remember it, too. Everything about today.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ありがとう、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Thank you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それにしても……\\n　桜、かなり成長したな。\\n　色んな意味で立派に\\n　なった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know... you've really grown up, Sakura. You've turned into a pretty impressive person, in all kinds of ways.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが喜んでくれるなら\\n　……良かったな。\\n　自分では身長が足り\\n　ないな、って思ってるん\\n　だけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If that makes you happy, Rin-kun... then I'm glad. I do think I could stand to be a little taller, though.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これくらいだと、\\n　抱きしめやすくていいと\\n　思うけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd say this is just about the right height for a hug.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "半分は冗談めかせて言う。\\n桜もそうだと分かっていた\\nのか、俺の胸の中でくすっと\\n笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was half joking. Sakura must have known it, because she gave a little giggle against my chest.",
+   "status": "done"
   },
   {
    "id": "sc145_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私ね、ドラマとかで\\n　男の人と女の人が\\n　抱き合うのはどうして\\n　だろうって思ってた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You know, I always used to wonder why men and women in TV dramas and things hug each other.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、その理由が今\\n　分かった気がする。\\n　こうしてるとすごく\\n　落ち着くから……みんな、\\n　それを知ってるん\\n　だなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I feel like I understand the reason now. Being like this is so very calming... Everybody must have known that all along.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな……俺も、\\n　だんだん落ち着いてきた。\\n　ずっとこうしてても\\n　いいくらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... I'm starting to calm down, too. I wouldn't mind staying like this forever.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん……\\n　またそうやって\\n　嬉しいことばっかり。\\n　帰れなくなっちゃう\\n　でしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun... There you go again, saying nothing but things that make me happy. I won't be able to go home, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……じゃあ、\\n　もう少しだけ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Then just a little longer.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の髪から、女の子らしい\\nシャンプーの香りがする。\\n胸に温かいものを感じ\\nながら、抱き締める力を\\n強める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The breeze carried a faint scent of shampoo from Sakura's hair. With something warm glowing in my chest, I hugged her a little tighter.",
+   "status": "done"
   },
   {
    "id": "sc145_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私からお願いしたのに……\\n　逆転しちゃってるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was the one who asked for this... and now it's the other way around, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc145_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「抱き心地のいい桜が悪い。\\n　俺も思い出として、\\n　身体で覚えとかないとな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's your fault for being such a good hugger, Sakura. I've got to learn this by heart, too, so I'll have it as a memory.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あはは……うん。\\n　私もそうする」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahaha... Mm. Then I'll do the same.\"",
+   "status": "done"
   },
   {
    "id": "sc145_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それからしばらく、\\n俺たちは互いの手触りを\\n確かめるように抱き合い\\n続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For a while after that, we went on holding each other, as if to make sure that the other was really there.",
+   "status": "done"
   },
   {
    "id": "sc145_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "日没という名の\\nタイムリミットまで、\\n一分一秒を惜しむように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if we couldn't bear to waste a single minute or second left until the time limit called sunset.",
+   "status": "done"
   }
  ]
 }

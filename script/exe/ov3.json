@@ -21,8 +21,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：芙蓉　楓\\n身長　　：１６２ｃｍ\\n３サイズ：８３／５９／８４\\n誕生日　：１１月１０日\\n趣味　　：家事全般\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Kaede Fuyou\\nHeight: 162 cm\\nBirthday: November 10\\nHobbies: All kinds of housework",
+   "status": "done"
   },
   {
    "id": "omake_profiles_001",
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "稟の幼なじみでもあり恋人。\\n国立バーベナ学園に通う。\\n容姿端麗・頭脳明晰で学園\\nではマドンナ的存在として\\nファンも多い。とにかく稟に\\n尽くすことが生きがいで、\\n稟を優先するあまりに自分の\\n事に関してはドジをしがち。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin's childhood friend and girlfriend. She attends the national Verbena Academy. Beautiful and brilliant, she is the idol of the school and has many fans. Doing everything for Rin is what she lives for, and she puts him first so much that she tends to be clumsy about her own affairs.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_002",
@@ -45,8 +45,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "ある理由で稟の事を憎んで\\nいた時期もあったが、わだ\\nかまりが解けた今は稟に感\\n謝し、惜しみない想いを向\\nけている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For a certain reason, there was a time when she hated Rin. Now that the ill feeling is gone, she is grateful to him and gives him all of her love.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_003",
@@ -57,8 +57,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：八重　桜\\n身長　　：１５８ｃｍ\\n３サイズ：８２／５８／８３\\n誕生日　：５月９日\\n趣味　　：ぬいぐるみ作り\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Sakura Yae\\nHeight: 158 cm\\nBirthday: May 9\\nHobbies: Making plush toys",
+   "status": "done"
   },
   {
    "id": "omake_profiles_004",
@@ -69,8 +69,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "稟と楓の共通の幼なじみで、\\nおしとやかな少女。\\n周りの空気を読み取ることに\\n長けていて、他人の悩みを聞\\nくことはうまい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A childhood friend of both Rin and Kaede, and a graceful, gentle girl. She is very good at reading the mood around her and at listening to other people's troubles.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_005",
@@ -81,8 +81,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "しかし自分の悩みとなると\\nめっきり弱く、慌てふため\\nいてしまう。現在、稟と楓\\nとは違う学園に通っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When it comes to her own troubles, though, she is quite helpless and gets all flustered. At present, she goes to a different school from Rin and Kaede.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_006",
@@ -93,8 +93,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：時雨　亜沙\\n身長　　：１６３ｃｍ\\n３サイズ：８７／６０／８５\\n誕生日　：１０月２０日\\n趣味　　：ケーキ作り\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Asa Shigure\\nHeight: 163 cm\\nBirthday: October 20\\nHobbies: Baking cakes",
+   "status": "done"
   },
   {
    "id": "omake_profiles_007",
@@ -105,8 +105,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "楓が所属していた料理クラブ\\nの先輩で、稟とは知り合った\\n当初から仲良くしている。\\n元気でノリが良く、真面目な\\nしっかりもの。それでいて意\\n外に甘え上手なところがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's senpai from the Cooking Club she used to belong to, and good friends with Rin ever since they met. She is lively, always up for fun, serious and dependable. And yet she is surprisingly good at getting others to spoil her.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_008",
@@ -117,8 +117,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "自分の出生の事情から、\\n「魔法」に対して複雑な\\n感情を持っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because of the circumstances of her birth, she has complicated feelings about \"magic\".",
+   "status": "done"
   },
   {
    "id": "omake_profiles_009",
@@ -129,8 +129,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：プリムラ\\n身長　　：１５１ｃｍ\\n３サイズ：７８／５５／８０\\n誕生日　：１月２５日\\n趣味　　：ひなたぼっこ\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Primula\\nHeight: 151 cm\\nBirthday: January 25\\nHobbies: Basking in the sun",
+   "status": "done"
   },
   {
    "id": "omake_profiles_010",
@@ -141,8 +141,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "神界と魔界が共同で研究を行い\\n生み出した人工生命体の少女。\\n三世界で最強クラスの魔力を持\\nつが、魔力の制御がうまくでき\\nないため、まだ具体的に使える\\n魔法はない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A girl who is an artificial life form, created in joint research by the Realm of Gods and the Realm of Devils. Her magical power is among the strongest in the three realms, but she can't control it well, so there is no actual magic she can use yet.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_011",
@@ -153,8 +153,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "人との交流に慣れておらず、\\nとても無口。\\n稟や楓と同居し家族のように\\n接する中で、少しずつ感情を\\n表す方法を身に付けていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She isn't used to being around people and says very little. Living with Rin and Kaede and being treated like family, she is learning, bit by bit, how to show her feelings.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_012",
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：紅薔薇　撫子\\n身長　　：１７１ｃｍ\\n３サイズ：９２／６１／８９\\n誕生日　：１２月１４日\\n趣味　　：銭湯まわり\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Nadeshiko Benibara\\nHeight: 171 cm\\nMeasurements: 92/61/89\\nBirthday: December 14\\nHobbies: Touring public baths",
+   "status": "done"
   },
   {
    "id": "omake_profiles_013",
@@ -177,8 +177,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "国立バーベナ学園の教師で、\\n稟たちのクラスの担任。\\n思ったことをはっきり口にし\\n自分の信念に対して真っ直ぐ\\nな熱血教師。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A teacher at the national Verbena Academy, and homeroom teacher of Rin's class. A passionate teacher who says exactly what she thinks and stays true to what she believes in.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_014",
@@ -189,8 +189,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "その気さくな性格からか、学生\\nたちの間の人気はとても高い。\\n世界史を担当し、人界・魔界・\\n神界の交流の歴史についても\\n詳しい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Perhaps because she is so easy to talk to, she is extremely popular with the students. She teaches world history, and also knows a great deal about the history of relations between the Human Realm, the Realm of Devils and the Realm of Gods.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_015",
@@ -201,8 +201,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：麻弓＝タイム\\n身長　　：１６７ｃｍ\\n３サイズ：７７／５７／８２\\n誕生日　：１月１日\\n趣味　　：スクープ、散歩\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Mayumi Thyme\\nHeight: 167 cm\\nBirthday: January 1\\nHobbies: Scoops, going for walks",
+   "status": "done"
   },
   {
    "id": "omake_profiles_016",
@@ -213,8 +213,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "人間と魔族のハーフで、楓と\\n稟達のクラスメイト。好奇心\\n旺盛で、些細な事件にも首を\\n突っ込むのが好き。そのため、\\n常にカメラを携帯している。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Half human and half devil, she is a classmate of Kaede and Rin. She is full of curiosity and loves to poke her nose into even the most trivial incident. That's why she always carries a camera.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_017",
@@ -225,8 +225,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "大人しくしていれば美人で、\\nモデル並みのスタイルを持つ。\\n…が、胸はない。けれど胸を\\n張って生きるのが彼女の信条。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As long as she keeps quiet, she is a beauty with the poise of a model. ...Except that she never keeps quiet. Loud as she is, going through life with her head held high is her creed.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_018",
@@ -237,8 +237,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：緑葉　樹\\n身長　　：１７８ｃｍ\\n３サイズ：女性と俺との秘密\\n誕生日　：３月１４日\\n趣味　　：ナンパ\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Itsuki Midoriba\\nHeight: 178 cm\\nMeasurements: A secret between me\\nand the ladies\\nBirthday: March 14\\nHobbies: Chatting up girls",
+   "status": "done"
   },
   {
    "id": "omake_profiles_019",
@@ -249,8 +249,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "バーベナ学園に通う、稟達の\\nクラスメイトにして悪友。\\n成績優秀で常に学園トップ。\\n一見すると真面目で優しそう\\nだが、実はいいかげんな性格\\nで極度の女好き。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A student at Verbena Academy, and classmate and partner in crime of Rin and the others. His grades are superb, always the best in the school. At first glance he seems serious and kind, but he is really a slacker who is hopelessly crazy about girls.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_020",
@@ -261,8 +261,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "趣味・特技ともにナンパという\\nどうしようもない男だが、いざ\\nという時には頼りになる……\\nこともある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A hopeless man whose hobby and special talent are both chatting up girls. But when it really counts, you can rely on him... Sometimes.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_021",
@@ -273,8 +273,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：リシアンサス\\n身長　　：１６０ｃｍ\\n３サイズ：８１／５８／８３\\n誕生日　：７月３０日\\n趣味　　：ニュース鑑賞\\n　　　　　家事、ハープ\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Lisianthus\\nHeight: 160 cm\\nBirthday: July 30\\nHobbies: Watching the news,\\nhousework, playing the harp",
+   "status": "done"
   },
   {
    "id": "omake_profiles_022",
@@ -285,8 +285,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "通称はシア。神界を治める神王\\nの娘。稟と幼い頃に会って一目\\n惚れしてしまい、家族とともに\\n人界にやってきた。明るく元気\\nで、誰とでも分け隔てなく接す\\nる気さくな人柄。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Known to all as Sia. She is the daughter of the King of Gods, who rules the Realm of Gods. She met Rin when they were little, fell in love at first sight, and came to the Human Realm with her family. Cheerful, lively and friendly, she treats everyone alike.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_023",
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "家事も運動も得意だが、勉強は\\n少し苦手。\\n暴走気味の父親を実力行使で止\\nめるなど、穏やかな日頃からは\\n想像もつかない過激なところも\\nある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She is good at housework and sports, but not so good at studying. She also has an intense side you would never guess from her usual gentle self, such as stopping her out-of-control father by force.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_024",
@@ -309,8 +309,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ネリネ\\n身長　　：１５４ｃｍ\\n３サイズ：８８／５９／８５\\n誕生日　：１０月１３日\\n趣味　　：手芸、裁縫、編み物\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Nerine\\nHeight: 154 cm\\nBirthday: October 13\\nHobbies: Handicrafts, sewing, knitting",
+   "status": "done"
   },
   {
    "id": "omake_profiles_025",
@@ -321,8 +321,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "通称はリン。\\n「ＮＥＲＩＮＥ」\\nの一部を取ってリンと呼ぶ。\\n魔界を治める魔王の一人娘。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Known to her friends as Lin, a nickname taken from part of \"NERINE\". She is the only daughter of the King of Devils, who rules the Realm of Devils.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_026",
@@ -333,8 +333,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "礼儀正しく、控え目で大人しい\\n性格だが、稟に危害が及んだり\\n稟を悪く言われたりすると容赦\\nなく攻撃魔法で制裁を加える。\\n「天使の鐘」と呼ばれるほどの\\n美しい声を持つが、本人は歌を\\n嫌っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She is polite, modest and quiet, but if Rin is in danger or someone speaks ill of him, she punishes them with attack magic and shows no mercy. Her voice is so beautiful that it is called the \"Angel's Bell\", but she herself dislikes singing.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_027",
@@ -345,8 +345,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：カレハ\\n身長　　：１５６ｃｍ\\n３サイズ：８２／５６／８３\\n誕生日　：９月１日\\n趣味　　：お菓子作り、妄想\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Kareha\\nHeight: 156 cm\\nBirthday: September 1\\nHobbies: Making sweets, daydreaming",
+   "status": "done"
   },
   {
    "id": "omake_profiles_028",
@@ -357,8 +357,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "亜沙の親友で共に料理部に所属\\nしている。過剰なロマンチスト\\nで妄想家。\\nちょっとしたやりとりから頭の\\n中で勝手に恋物語を作り上げ、\\nすぐ「まあ」と顔を赤らめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa's best friend, who belongs to the Cooking Club with her. An extreme romantic and a daydreamer. The slightest exchange is enough for her to make up a whole love story in her head, and then she blushes with a \"My!\"",
+   "status": "done"
   },
   {
    "id": "omake_profiles_029",
@@ -369,8 +369,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "さらに話が発展していくと、\\n「まままあ」という言葉と共に\\n目がキラキラと輝き始める。\\n妹のツボミのことを非常に可愛\\nがっている、優しいお姉さんで\\nもある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As the story goes further, her eyes begin to sparkle, along with the words \"My, my, my\". She is also a kind big sister who simply adores her little sister Tsubomi.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_030",
@@ -381,8 +381,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：時雨　亜麻\\n身長　　：１５８ｃｍ\\n３サイズ：８３／５５／８３\\n誕生日　：６月３日\\n趣味　　：お買い物、カラオケ\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Ama Shigure\\nHeight: 158 cm\\nBirthday: June 3\\nHobbies: Shopping, karaoke",
+   "status": "done"
   },
   {
    "id": "omake_profiles_031",
@@ -393,8 +393,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "どう見ても姉妹にしか見えない\\n亜沙の母親。初めて見た人は誰\\n一人として信じないが、紛れも\\nない一児の母。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa's mother, though they can only be taken for sisters. Not one person believes it when they first meet her, but she is beyond any doubt a mother of one.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_032",
@@ -405,8 +405,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "旦那様と娘をこよなく愛する、\\n包容力に溢れた、心優しい\\nおっとり美（少）女。\\nよく補導されそうになるほど\\n幼く見えるが、本当に迷子に\\nなることも少なくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She loves her husband and daughter with all her heart: a bighearted, kind and easygoing beauty (or beautiful girl). She looks so young that she often nearly gets picked up as a truant, and it's not unusual for her to really get lost.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_033",
@@ -417,8 +417,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：セージ\\n身長　　：１４６ｃｍ\\n３サイズ：７８／５６／７９\\n誕生日　：１２月１８日\\n趣味　　：仕事・石鹸作り\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Sage\\nHeight: 146 cm\\nBirthday: December 18\\nHobbies: Work, making soap",
+   "status": "done"
   },
   {
    "id": "omake_profiles_034",
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "魔王の妻にしてネリネの母親。\\nかつては魔王付きのメイドでも\\nありその家事能力は天下一品。\\n夫の魔王も一流の主夫であるた\\nめ、常に家事をどちらがするか\\nで争っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Wife of the King of Devils and mother of Nerine. She was once the king's personal maid, and her housework is second to none. As her husband is a first-rate househusband himself, they are always fighting over who gets to do the chores.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_035",
@@ -441,8 +441,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "必殺の\\n「スピニングサンダーキック」\\nは、暴走する魔王と神王すら\\n一撃でしとめる威力を持つ。\\n家族を溺愛しているが、ネリネ\\nの胸には嫉妬の炎を燃やしてい\\nるらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her finishing move, the \"Spinning Thunder Kick\", is strong enough to take down even a rampaging King of Devils and King of Gods in one blow. She dotes on her family, but it seems she burns with jealousy over how much taller Nerine is.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_036",
@@ -453,8 +453,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：芙蓉　紅葉\\n身長　　：１６２ｃｍ\\n３サイズ：８５／６０／８８\\n誕生日　：９月１５日\\n趣味　　：家事、ドライブ\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Momiji Fuyou\\nHeight: 162 cm\\nMeasurements: 85/60/88\\nBirthday: September 15\\nHobbies: Housework, going for drives",
+   "status": "done"
   },
   {
    "id": "omake_profiles_037",
@@ -465,8 +465,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "楓の母親。\\n楓にとっては時に厳しく導いて\\nくれて、時に温かく包んでくれ\\nる存在だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's mother. To Kaede, she was someone who at times guided her strictly, and at times wrapped her in warmth.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_038",
@@ -477,8 +477,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "夫の幹夫の事を「幹夫くん」\\nと若い頃の呼び方で呼び続け、\\n仲の良さは周囲も知るところ\\nである。今回は楓の心の中に\\nいる存在として、稟たちを\\nサポートする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She still calls her husband Mikio \"Mikio-kun\", just as she did when they were young, and everyone around them knows how close they are. This time, she supports Rin and the others as someone who lives in Kaede's heart.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_039",
@@ -489,8 +489,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：芙蓉　幹夫\\n身長　　：１７７ｃｍ\\n３サイズ：メタボに注意してる\\n誕生日　：６月２８日\\n趣味　　：写真撮影\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Mikio Fuyou\\nHeight: 177 cm\\nMeasurements: Watching my waistline\\nBirthday: June 28\\nHobbies: Photography",
+   "status": "done"
   },
   {
    "id": "omake_profiles_040",
@@ -501,8 +501,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "楓の父親。\\n\\n稟の父親とは友人で、両親を\\n亡くして身寄りの無い稟を引\\nき取り、育ててきた。\\n楓に対しては非常に甘く、\\n神王・魔王に劣らぬ親バカ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's father. A friend of Rin's father, he took in and raised Rin, who had lost both parents and had no one else. He is terribly soft on Kaede, a doting parent to rival the King of Gods and the King of Devils.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_041",
@@ -513,8 +513,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "娘の記念写真を撮ること、式な\\nどでの晴れ姿を見るためなら他\\nのすべてを犠牲にする。稟と楓\\nの関係は認めていて、むしろ後\\n押ししようとしている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He will sacrifice anything and everything to take photos of his daughter's big moments, or to see her dressed up for a ceremony. He approves of Rin and Kaede's relationship, and is even trying to give them a push.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_042",
@@ -525,8 +525,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：土見　稟\\n身長　　：秘密だ\\n３サイズ：知って楽しいか？\\n誕生日　：いつだと思う？\\n趣味　　：音楽鑑賞\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Rin Tsuchimi\\nHeight: It's a secret\\nMeasurements: Is this fun for you?\\nBirthday: When do you think?\\nHobbies: Listening to music",
+   "status": "done"
   },
   {
    "id": "omake_profiles_043",
@@ -537,8 +537,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "主人公。楓の家に居候しており\\nバーベナ学園に通う。幼い頃の\\n経験から、目の前で人に悲しま\\nれることを何よりも嫌う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The hero. He lives with Kaede's family and attends Verbena Academy. Because of what he went through as a child, he hates nothing more than having people be sad in front of him.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_044",
@@ -549,8 +549,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "同時に我慢強い性格で、自分が\\n辛いと思っていることを、他人\\nに知られまいと振舞うところが\\nある。楓とは恋人同士の関係。\\n好物は楓の作るなめこ汁。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He is also very good at enduring things, and tends to act so that others won't find out when he is suffering. He and Kaede are a couple. His favorite food is the nameko soup Kaede makes.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_045",
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：神王　ユーストマ\\n身長　　：１９１ｃｍ\\n３サイズ：見事な逆三角形！\\n誕生日　：１月１日\\n趣味　　：トレーニング\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Eustoma, King of Gods\\nHeight: 191 cm\\nMeasurements: A splendid V-shape!\\nBirthday: January 1\\nHobbies: Working out",
+   "status": "done"
   },
   {
    "id": "omake_profiles_046",
@@ -573,8 +573,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "神界の王（神王）にしてシアの\\n父親。ケンカが大好きで、魔法\\nの腕もすさまじいが肉弾戦の強\\nさも並大抵のものではない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The king of the Realm of Gods (King of Gods) and Sia's father. He loves a good brawl. His magic is tremendous, but his strength in a fistfight is no ordinary thing either.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_047",
@@ -585,8 +585,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "三人の妻を持つ。\\n（神界は一夫多妻制）\\n全員を平等に愛している。\\n魔王とは親友で、互いに\\n「まー坊」\\n「神（しん）ちゃん」\\nと呼び合っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He has three wives (the Realm of Gods allows polygamy) and loves them all equally. He and the King of Devils are best friends, and they call each other \"Maa-bou\" and \"Shin-chan\".",
+   "status": "done"
   },
   {
    "id": "omake_profiles_048",
@@ -597,8 +597,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：魔王　フォーベシイ\\n身長　　：１８０ｃｍ\\n３サイズ：細いけどがっしり\\n誕生日　：２月２９日\\n趣味　　：家事\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Forbesii, King of Devils\\nHeight: 180 cm\\nMeasurements: Slim but solid\\nBirthday: February 29\\nHobbies: Housework",
+   "status": "done"
   },
   {
    "id": "omake_profiles_049",
@@ -609,8 +609,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "魔界を統べる王（魔王）にして\\nネリネの父親。\\n一見キザな優男だが、家庭的な\\nことを好み、腕も一流。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The king who reigns over the Realm of Devils (King of Devils) and Nerine's father. At first glance he is an affected pretty boy, but he loves all things domestic, and is first-rate at them too.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_050",
@@ -621,8 +621,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "綺麗な女性には目がないが、\\n何より家族を一番愛している。\\n特に、娘のネリネに対しては\\nガムシロップよりも甘い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He has a weakness for beautiful women, but he loves his family more than anything. With his daughter Nerine in particular, he is sweeter than sugar syrup.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_051",
@@ -633,8 +633,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ツボミ\\n身長　　：１５２ｃｍ\\n３サイズ：７９／５４／８１\\n誕生日　：８月１１日\\n趣味　　：小説鑑賞・執筆\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Tsubomi\\nHeight: 152 cm\\nBirthday: August 11\\nHobbies: Reading and writing novels",
+   "status": "done"
   },
   {
    "id": "omake_profiles_052",
@@ -645,8 +645,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "カレハの妹。一見すると清楚な\\n美少女だが、口を開けば明るく\\n元気。稟に昔困っているところ\\nを助けられたことがあり、\\n「おにーさん」と呼んで懐いて\\nいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha's little sister. At first glance she is a neat and pretty girl, but once she opens her mouth, she is bright and lively. Rin once helped her when she was in trouble, and she has been attached to him ever since, calling him \"Rin-oniisan\".",
+   "status": "done"
   },
   {
    "id": "omake_profiles_053",
@@ -657,8 +657,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "姉のカレハ同様に妄想癖を持ち\\n「きゃきゃきゃあ♪」と、顔を\\n赤らめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just like her big sister Kareha, she is given to daydreams, and blushes with an \"Eek, eek, eek♪\"",
+   "status": "done"
   },
   {
    "id": "omake_profiles_054",
@@ -669,8 +669,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ネリネ（赤）\\n身長　　：１５４ｃｍ\\n３サイズ：８８／５９／８５\\n誕生日　：１０月１３日\\n趣味　　：稟をからかうこと\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Name: Nerine (Red)\\nHeight: 154 cm\\nBirthday: October 13\\nHobbies: Teasing Rin",
+   "status": "done"
   },
   {
    "id": "omake_profiles_055",
@@ -681,8 +681,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "「ｔｉｃｋ　ｔａｃｋ」で登場\\nした、ネリネのもう一つの可能\\n性を示した姿。大人しい青い髪\\nのネリネとは違い、自由奔放で\\nおてんばに振舞う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Another possible Nerine, who appeared in \"Tick! Tack!\". Unlike the quiet, blue-haired Nerine, she is a free spirit and a tomboy.",
+   "status": "done"
   },
   {
    "id": "omake_profiles_056",
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "それでも稟が大好きなことに\\n変わりはなく愛情をストレート\\nに表現する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, she loves Rin just as much, and she shows her love straight out.",
+   "status": "done"
   }
  ]
 }

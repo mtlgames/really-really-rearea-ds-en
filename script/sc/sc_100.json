@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、あと休憩とって\\n　ないのは……あー、\\n　土見くんと楓とさっちゃん\\n　がいたのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So the only ones who haven't had a break yet are... Aaah, I forgot about Tsuchimi-kun and Kaede and Sacchan!\"",
+   "status": "done"
   },
   {
    "id": "sc100_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、どうりで休憩\\n　遅いなと思ったら\\n　忘れてたな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So that's it. I was wondering why my break was so late, and you just forgot...\"",
+   "status": "done"
   },
   {
    "id": "sc100_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやん。\\n　ちょっとした記憶障害って\\n　やつよ。それじゃあ、\\n　三人とも一緒に休憩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oopsie. Just a teensy memory disorder, that's all. Okay, then all three of you can go on break toge—\"",
+   "status": "done"
   },
   {
    "id": "sc100_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみませーん、\\n　この服のサイズ違いとか\\n　ありませんかあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse meee, do you have this one in a different size?\"",
+   "status": "done"
   },
   {
    "id": "sc100_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、はい。\\n　少々お待ちくださいー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, yes. One moment, please.\"",
+   "status": "done"
   },
   {
    "id": "sc100_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのー、この服\\n　なんですけどー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, about this ooone...\"",
+   "status": "done"
   },
   {
    "id": "sc100_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーい、ちょっと\\n　待ってねー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Coming, just a moment♪\"",
+   "status": "done"
   },
   {
    "id": "sc100_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あら、捕まっちゃった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, dear. They've been captured.\"",
+   "status": "done"
   },
   {
    "id": "sc100_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とはいえ、稟も女性客の\\n　指名は多いからね。\\n　今入らせないと今日は\\n　ずっと休憩無し、という\\n　パターンも考えられる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mind you, Rin gets requested by plenty of female customers himself. If we don't let him go now, he may well end up with no break at all today.\"",
+   "status": "done"
   },
   {
    "id": "sc100_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー、まあ仕方ないわね。\\n　それじゃあ土見くん休憩\\n　入っちゃって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm, well, it can't be helped. Okay, Tsuchimi-kun, go take your break.\"",
+   "status": "done"
   },
   {
    "id": "sc100_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まぁせっかくの文化祭だし\\n　亜沙先輩のとことか全速\\n　特急で行ってくるといいの\\n　ですよ。いちゃいちゃ\\n　らぶらぶー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a culture festival, after all, so why don't you take the super express straight to Asa-senpai, you know? Lovey-dovey, kissy-kissy♪\"",
+   "status": "done"
   },
   {
    "id": "sc100_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いちゃいちゃ\\n　らぶらぶー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lovey-dovey, kissy-kissy♪\"",
+   "status": "done"
   },
   {
    "id": "sc100_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前ら、応援してるのか\\n　茶化してるのかどっちだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you guys cheering me on or making fun of me? Which is it?\"",
+   "status": "done"
   },
   {
    "id": "sc100_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん茶化してます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Making fun of you, of course.\"",
+   "status": "done"
   },
   {
    "id": "sc100_0014",
@@ -230,8 +230,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "即答かよこんちくしょー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They didn't even hesitate. Damn them both.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、無事に\\n　終わったんですね、課題」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you managed to finish it all, then? Your homework.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "アイスコーヒーの入った\\nグラスを差し出しながら\\n言う楓に、俺は胸を張って\\n答えてやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede held out a glass of iced coffee as she spoke, and I answered with my chest puffed out.",
+   "status": "done"
   },
   {
    "id": "sc092_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、なんとかな。\\n　量といい質といい、\\n　光陽学園のときとは\\n　全然違うからなあ。\\n　今回は本気で焦った」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, somehow. The amount, the difficulty, it's nothing like what we got back at Koyo Academy. I was seriously sweating this time.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「喫茶店で麻弓の教えを\\n　請いながら、\\n　全力で立ち向かった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I sat in a cafe, begged Mayumi to teach me, and faced it with everything I had.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一時は紅女史による死刑執行\\nを覚悟はしたものの、\\nいざやるとなればどうしても\\n欲が出る。\\n結局全部終わるまで、\\n俺は麻弓を拘束していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At one point I'd resigned myself to being executed by Ms. Beni, but once you get going, you can't help getting greedy. In the end, I held Mayumi captive until every last bit was done.",
+   "status": "done"
   },
   {
    "id": "sc092_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを少しも嫌がらず、\\nむしろその分一緒にいられる\\nからと笑顔で付き合って\\nくれた麻弓には本当に\\n惚れ直してしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She didn't mind in the least. She even kept me company with a smile, saying it meant we could be together that much longer. I honestly fell for Mayumi all over again.",
+   "status": "done"
   },
   {
    "id": "sc092_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、\\n　最終日だけでやるのは\\n　厳しいですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I really do think it's too much to do it all on the last day...\"",
+   "status": "done"
   },
   {
    "id": "sc092_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、それは大いに\\n　承知してるんだけどな、\\n　一分一秒でも有意義に\\n　休みを使いたいという\\n　気持ちの表れなわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no, I'm well aware of that. It's just an expression of my desire to spend every minute and every second of my vacation meaningfully.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……課題に使う時間は\\n　同じだと思うん\\n　ですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I believe the time you spend on homework would be the same either way, though...\"",
+   "status": "done"
   },
   {
    "id": "sc092_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……痛いとこ\\n　つきますな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You do know how to hit where it hurts...\"",
+   "status": "done"
   },
   {
    "id": "sc092_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあなんにせよ首は\\n　繋がった。これで紅女史の\\n　地獄の処刑台を受けずに\\n　すむ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, in any case, my neck's still attached. I won't have to climb Ms. Beni's scaffold from hell.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすが麻弓ちゃん\\n　ですよね。普段遊んでる\\n　ように見せて、\\n　実はマジメですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's Mayumi-chan for you. She makes it look as if she's always playing around, but she's actually very serious.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくだ。\\n　侮れない奴だよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You said it. You can't underestimate her.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさに、人は外見じゃない、\\nを地で行くキャラだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's living proof that you can't judge people by their looks.",
+   "status": "done"
   },
   {
    "id": "sc092_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、偉大な\\n　勝利を噛みしめながら、\\n　今夜は最後の休みを楽しむ\\n　とするよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, I'm going to savor this great victory and enjoy the last night of my vacation.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　明日からはまた、学園での\\n　毎日が始まりますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That sounds lovely. Starting tomorrow, it's back to school every day, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "よく冷えたアイスコーヒー\\nを含みながら、俺は新聞の\\nテレビ欄を広げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sipping my ice-cold coffee, I spread out the TV page of the newspaper.",
+   "status": "done"
   },
   {
    "id": "sc092_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏休み最後の夜。\\nその特別な時間を過ごすのに\\n最もいいパートナー。\\n相応しい番組は果たして\\nどれか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The last night of summer vacation. The perfect partner for spending this special time. Which show would be worthy of it?",
+   "status": "done"
   },
   {
    "id": "sc092_0018",
@@ -290,8 +290,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺は一つのバラエティ番組に\\n目をつけると、テレビの\\nリモコンを手に取った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I set my sights on a certain variety show and picked up the TV remote.",
+   "status": "done"
   },
   {
    "id": "sc092_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしまあ、今回は\\n　本当にダメかと思ったぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, though, I really thought I was done for this time.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ソファーに大きく背を\\n預けながら、俺は安堵の息を\\n吐いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sank deep into the sofa and let out a sigh of relief.",
+   "status": "done"
   },
   {
    "id": "sc092_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、麻弓には本当に\\n　感謝だな。今夜はあいつの\\n　家に足を向けないように\\n　枕の向きを調整するよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I really do have Mayumi to thank. I'd better adjust my pillow tonight so I don't sleep with my feet pointing toward her house.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて……寝るまで\\n　最後の休みを思いっきり\\n　楽しむかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then... I'm going to enjoy the last of my vacation to the fullest until bedtime.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、明日から\\n　新学期ですから、あまり\\n　夜更かしはしないで\\n　下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But the new term starts tomorrow, so please don't stay up too late, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc092_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……起き上がれなかったら\\n　お世話になると思う。\\n　悪いな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If I can't get up, I expect I'll be needing your services. Sorry.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえいえ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all♪\"",
+   "status": "done"
   },
   {
    "id": "sc092_0026",
@@ -410,8 +410,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "学生にとって蜜月といえる\\n最大の幸福が終わりを\\n告げる。\\n俺はテレビのリモコンを\\n手に取ると、適当に回し\\n始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so the greatest happiness a student can know, our honeymoon with freedom, came to an end. I picked up the TV remote and started flipping through the channels.",
+   "status": "done"
   },
   {
    "id": "sc092_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓、いくら親友\\n　だからってな、甘やかし\\n　すぎはよくないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede, I know she's your best friend, but it's not good to spoil her too much.\"",
+   "status": "done"
   },
   {
    "id": "sc092_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「誰がどう考えたって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No matter who you ask, no matter how you look at it...\"",
+   "status": "done"
   },
   {
    "id": "sc092_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの麻弓がマジメな\\n　はずあるかー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no way that Mayumi is seriooous!!\"",
+   "status": "done"
   },
   {
    "id": "sc092_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで正しく\\n　修正修正」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And with that, let's get this properly fixed, fixed, fixed.\"",
+   "status": "done"
   }
  ]
 }

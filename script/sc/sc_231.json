@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしもし芙蓉ですが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello, Fuyou residence.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、こんばんは。\\n　どうした？\\n　桜が俺に電話なんて\\n　珍しいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, good evening. What's up? It's not often you call me, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日か？ちょっと待った、\\n　ええと…………ああ、\\n　特に用事はないな。\\n　何があるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tomorrow? Hang on a second. Let's see......... Yeah, I've got nothing in particular on. What's happening?\"",
+   "status": "done"
   },
   {
    "id": "sc231_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "リビングの方から、\\n稟くんが電話をしているのが\\n聞こえてきます。相手は……\\n桜ちゃんみたい、ですね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From the living room, I can hear Rin-kun talking on the phone. The person on the other end... seems to be Sakura-chan.",
+   "status": "done"
   },
   {
    "id": "sc231_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明日、ですか……。\\nデート……でもするのかな\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tomorrow...? I wonder if they're going... on a date...",
+   "status": "done"
   },
   {
    "id": "sc231_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日は桜ちゃんと\\n　会うんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you meeting Sakura-chan tomorrow?\"",
+   "status": "done"
   },
   {
    "id": "sc231_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "食べ終わった食器を\\n片付けながら、ちょっと\\n気になっていたことを\\n聞いてみました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I cleared away the dishes from dinner, I tried asking about what had been on my mind a little.",
+   "status": "done"
   },
   {
    "id": "sc231_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぬいぐるみを買う\\n　協力してくれだってさ。\\n　二人で行くと安いらしい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She wants me to help her buy a plush toy. Apparently it's cheaper if two people go.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昔を思い出したのか、\\n稟くんは楽しそうに\\n笑いながら\\n教えてくれました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Perhaps he was remembering the old days, because Rin-kun laughed happily as he told me.",
+   "status": "done"
   },
   {
    "id": "sc231_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜ちゃん、昔から、\\nぬいぐるみを見ると我を\\n忘れて騒いじゃうところとか\\nありましたから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura-chan has always been like that. Whenever she sees a plush toy, she forgets herself and makes such a fuss.",
+   "status": "done"
   },
   {
    "id": "sc231_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、稟くんに協力、\\nですか……。\\nそれは、多分……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she wants Rin-kun to help her...? That must be...",
+   "status": "done"
   },
   {
    "id": "sc231_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　桜ちゃんによろしく\\n　伝えておいてくださいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, please give Sakura-chan my best.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、任された」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんは笑顔でそう言うと、\\nリビングの方へ去って\\nいきました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun said that with a smile and went off to the living room.",
+   "status": "done"
   },
   {
    "id": "sc231_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お茶と……それから\\n何か果物でも剥いていきま\\nしょうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I think I'll bring him some tea... and maybe peel some fruit to go with it.",
+   "status": "done"
   },
   {
    "id": "sc231_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は果物カゴの中を\\n物色しながら、\\n少し昔を思い出します。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I look through the fruit basket, I think back a little to the old days.",
+   "status": "done"
   },
   {
    "id": "sc231_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜ちゃんから前聞いたことの\\nあるぬいぐるみのことを。\\nその子につける名前のことを\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To the plush toy that Sakura-chan once told me about. And to the name she was going to give it...",
+   "status": "done"
   },
   {
    "id": "sc231_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分、\\n　『りん』くんですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's probably 'Rin'-kun, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc231_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん、\\n　やっぱりまだ稟くんの\\n　こと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan, you really do still... Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc231_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『ずっと、好きだったから。\\n　子供の頃からずっと……』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Because I've always loved him. Ever since we were children, always...'",
+   "status": "done"
   },
   {
    "id": "sc231_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫です、\\n　忘れていません。\\n　だから、迷いません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all right. I haven't forgotten. And so I won't waver.\"",
+   "status": "done"
   },
   {
    "id": "sc231_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日の夕方、\\n桜ちゃんが伝えて\\nくれたこと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What Sakura-chan told me in the evening on that day.",
+   "status": "done"
   },
   {
    "id": "sc231_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "好きでいいって\\n言ってくれたこと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That she said it was fine for me to love him.",
+   "status": "done"
   },
   {
    "id": "sc231_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私のこの『好き』は、\\n絶対に叶うことは\\nありません。\\n叶っちゃいけないんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This love of mine will never, ever come true. It must not come true.",
+   "status": "done"
   },
   {
    "id": "sc231_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど絶対に見失いません。\\n迷いません。\\n私のこの想いは本物だから。\\n絶対に絶対に、これからも\\nずっと、本物のままなん\\nですから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I will never lose sight of it. I will never waver. Because this feeling of mine is real. And it will never, ever stop being real, from now on and always...",
+   "status": "done"
   }
  ]
 }

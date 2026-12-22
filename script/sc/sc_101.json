@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、結構客\\n　入ってるんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, we've really got a lot of visitors.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはり、神族と魔族とが\\n一緒に生活する空間が珍しい\\nのだろうか。学園内は結構な\\n人の数だった。\\n中には、俺達のクラスで\\n貸したと思われる服を着た\\n人もそこそこ見られる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe a place where gods and devils live side by side really is a rare sight. The school was packed. Here and there, I even saw people wearing what looked like outfits rented from our class.",
+   "status": "done"
   },
   {
    "id": "sc101_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これはまあ、\\n　忙しいはずだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, no wonder we were busy.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他の階もこんな感じなら、\\n亜沙先輩、抜けるのは結構\\n大変じゃないのか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If the other floors are like this, won't it be pretty hard for Asa-senpai to get away?",
+   "status": "done"
   },
   {
    "id": "sc101_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな不安を感じつつ\\n階段へと歩を進める。\\nそういえば亜沙先輩の\\nクラス、一体何をやって\\nるんだ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that worry in mind, I headed for the stairs. Come to think of it, what is Asa-senpai's class even doing?",
+   "status": "done"
   },
   {
    "id": "sc101_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーっとぉ、\\n　まさかこんな所で、\\n　稟ちゃんはっけーん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoooa, who'd have thought? Rin-chan spotted, right here of all places♪\"",
+   "status": "done"
   },
   {
    "id": "sc101_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "噂をすれば影が射す。\\n間違えようのない元気印な\\n声が前の人ごみの中から\\n聞こえてきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Speak of the devil. From the crowd ahead came a voice so full of pep that there was no mistaking it.",
+   "status": "done"
   },
   {
    "id": "sc101_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーろー、稟ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hel-looo, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc101_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんのクラスも\\n　結構盛況だって聞いてた\\n　から、もしかしたら\\n　会えないかもなー、\\n　なんて心配だったのよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard your class was doing great business too, Rin-chan, so I was kinda worried that I might not get to see you.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この奇跡のような\\n　出会いも、やっぱり愛の力\\n　だったりしちゃって。\\n　きゃあー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet this miraculous meeting is all thanks to the power of love. Eeek♪\"",
+   "status": "done"
   },
   {
    "id": "sc101_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、何ホケーっと\\n　してますかこの人は。\\n　せっかく、このボクが\\n　愛しの人を捜して三千歩な\\n　状況に、クネクネと喜びを\\n　表現しているっていう\\n　のに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, what are you spacing out for, mister? Here I am, three thousand steps into the search for my beloved, wriggling all over to show you how happy I am!\"",
+   "status": "done"
   },
   {
    "id": "sc101_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ……あの、\\n　また凄い格好で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I just... That's, um, quite an outfit you've got on...\"",
+   "status": "done"
   },
   {
    "id": "sc101_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、これ？\\n　そっか。そういえばそう\\n　よねー。稟ちゃんには\\n　内緒だったし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, this? Right. That's right, I kept it a secret from you, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクたちのクラス、\\n　ネコミミ喫茶やってる\\n　から。この制服。結構\\n　可愛いでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our class is running a cat-ear cafe. This is the uniform. Pretty cute, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc101_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って爽やかにクルリと\\n一回転。\\nうん、実にお約束だ。\\nその短いスカートの中から、\\n眩いものが見えそうになった\\nことも含めて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, she did a breezy little twirl. Yep, a true classic. Right down to the way her cat ears nearly went flying off her head.",
+   "status": "done"
   },
   {
    "id": "sc101_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気になるなら\\n　着替えてくるけど？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's distracting you, I could go change.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気になるのでそのままで\\n　いて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It is distracting me, so please stay exactly as you are.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわ、稟ちゃん\\n　やっぱり正直者」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, honest as ever, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「了解であります♪\\n　当然ながら、一緒に回って\\n　くれるのよね、文化祭」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Roger that, sir♪ And naturally you're going around the culture festival with me, right?\"",
+   "status": "done"
   },
   {
    "id": "sc101_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩の時間さえ\\n　大丈夫なんでしたら\\n　もちろん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course, as long as you have the time, senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっしゃー、\\n　待望の文化祭デートっ。\\n　それじゃあ、まずは\\n　どこから行こっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Awright, my long-awaited culture festival date! So, where should we go first?\"",
+   "status": "done"
   },
   {
    "id": "sc101_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　亜沙先輩のクラスに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, how about your class, Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc101_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメっ！ダメですっ！\\n　絶対ダメダメっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No! No way! Absolutely, positively not!\"",
+   "status": "done"
   },
   {
    "id": "sc101_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は、両腕で\\n大きなバツを描きつつ\\n拒否をする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai refused, drawing a huge X in the air with both arms.",
+   "status": "done"
   },
   {
    "id": "sc101_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……なぜに\\n　そこまで拒否反応を？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... why such a violent reaction?\"",
+   "status": "done"
   },
   {
    "id": "sc101_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だってぇ……\\n　この格好で戻れば\\n　お客さんの対応しない\\n　わけにいかないし……\\n　それに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well... if I go back dressed like this, I can't exactly not wait on the customers... And besides...\"",
+   "status": "done"
   },
   {
    "id": "sc101_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この格好で、\\n　稟ちゃん以外の人に\\n　接客してるとこ、見られ\\n　たくないじゃない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't want you to see me dressed like this and waiting on anybody but you, Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc101_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そういう言い方を\\n　されてしまうと、さすがに\\n　行くわけにはいかない\\n　ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...When you put it like that, I really can't make you go.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、少なくとも今の俺が\\n　亜沙先輩を独占出来てるっ\\n　てことで納得しましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'll settle for the fact that, for now at least, I've got you all to myself, Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc101_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。もう独占しまくっ\\n　ちゃっていいからね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep. You can keep me all to yourself as much as you want♪\"",
+   "status": "done"
   },
   {
    "id": "sc101_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然とばかりに腕を絡ませ、\\n身体を密着させてくる\\n亜沙先輩。\\nこの人の、信用した人物に\\n対する甘えっぷりは、\\nどうにも可愛く思えて\\nしかたない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if it were only natural, Asa-senpai linked her arm through mine and held on tight. When she trusts somebody, she gets so clingy that I can't help finding it cute.",
+   "status": "done"
   },
   {
    "id": "sc101_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結構狂ってしまってるの\\nかもなあ、俺。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I might be pretty far gone myself.",
+   "status": "done"
   }
  ]
 }

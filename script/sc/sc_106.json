@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、やっとおしまい\\n　なのですよ〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah, finally all done, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "校庭の中央で燃える櫓を\\n眺めつつ、麻弓が大きく\\n背伸びをする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi gazed at the bonfire burning in the middle of the schoolyard and had a good, long stretch.",
+   "status": "done"
   },
   {
    "id": "sc106_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさかあんなに\\n　混むとは思わなかった\\n　よなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never thought it'd get that crowded.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、忙しかったけど\\n　楽しかったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was busy, but it was fun.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ様です、\\n　稟くん、桜ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You've worked so hard, Rin-kun, Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "購買で買ってきて\\nくれたのか、よく冷えた\\n缶飲料を差し出しながら、\\n楓は疲れを感じさせない\\n笑顔を見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede held out some ice-cold canned drinks she must have bought at the school store. Nothing in her smile showed how tired she had to be.",
+   "status": "done"
   },
   {
    "id": "sc106_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、今日だけで\\n　かなりの成果だったし、\\n　大成功と言っていいんじゃ\\n　ないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, today alone brought in quite the haul, so I think we can call it a great success.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉くん、何？\\n　そのメモ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Midoriba-kun, what's with that notepad?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日知り合った子達の\\n　住所と携帯番号だね。\\n　まさに大成功だったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The addresses and cell phone numbers of the girls I met today. A great success indeed.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっちかい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"THAT haul, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれど、桜ちゃんの\\n　連絡先は教えてもらえて\\n　ないんだよなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And yet Sakura-chan's contact details still elude me...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は別に構わないって\\n　言ったんだけど、\\n　稟くんが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told him I didn't mind, but Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当然だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Obviously.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「妥当よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Reasonable.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "誰が好き好んで大事な\\n幼馴染を狼の巣に\\n投げ込むものか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Who in his right mind would toss his precious childhood friend into a den of wolves?",
+   "status": "done"
   },
   {
    "id": "sc106_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、部外者の私が\\n　ここにいていいのかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But is it really okay for me to be here? I don't even go to this school.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれだけうちの手伝いを\\n　して何を今更。その辺は\\n　問題無いだろ、麻弓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all the help you gave us? Bit late to worry about that. It's not a problem, is it, Mayumi?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その辺はもうお任せ\\n　なのですよ。\\n　さっちゃんだったら\\n　全男子生徒を味方に\\n　出来るもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just leave that sort of thing to me! With Sacchan, I could get every boy in school on our side.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「オ、オープンな\\n　学園なんだね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-This is a very open academy, isn't it...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そりゃあまあ、\\n　文化も考え方も、\\n　すべてが違う二世界を\\n　受け入れるんだしね。\\n　ガチガチな校風じゃあ\\n　やっていけないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, naturally. It takes in two other worlds whose culture and way of thinking are different in every respect. One could hardly manage that with a stuffy school.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時々、オープンすぎて\\n　困っちゃいますけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Although sometimes it's so open that it's a bit of a problem...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に樹とか麻弓とか樹とか\\n麻弓とか樹とか樹とか\\n麻弓とか麻弓とか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Particularly when it comes to Itsuki, or Mayumi, or Itsuki, or Mayumi, or Itsuki, or Itsuki, or Mayumi, or Mayumi.",
+   "status": "done"
   },
   {
    "id": "sc106_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ、バーベナが\\n　いかに世間から注目\\n　されてる学園かってのが\\n　よく分かったな。\\n　テレビなんかも取材来てた\\n　んじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, today really showed me how much attention Verbena gets from the outside world. Weren't there even TV crews here?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、インタビューされ\\n　ちゃいましたけど……\\n　あれって映ってるんで\\n　しょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They interviewed me, actually... Do you think I'll be on television...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓にインタビューねえ、\\n　取材側も分かってるじゃ\\n　ない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"An interview with Kaede, huh? Those TV people know what they're doing.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがだね。\\n　しっかり絵になるところを\\n　撮っていったわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Impressive. They made sure to film exactly what looks good on screen.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「またファン増えちゃうん\\n　じゃない？楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll probably end up with even more fans, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩？\\n　いつからそこに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai? How long have you been there...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「丁度今来たとこ。\\n　更衣室混んでるんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just got here. The changing room was packed, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙ちゃん、教室で着替え\\n　ようとしだして大変だった\\n　んですのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-chan grew tired of waiting and tried to cut to the front of the line. It was quite the ordeal.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だって、あの調子じゃ\\n　あとどれだけ待つか分から\\n　なかったんだもん。\\n　男子は全員追い出したし、\\n　問題ないじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But at that rate, who knows how long I'd have been stuck there! I said sorry to every last person, so what's the problem?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですが、男子のみなさん\\n　廊下で扉に張り付いて\\n　ましたのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, everyone in the hallway was glaring at you ever so fiercely.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、音くらいは\\n　出血大さーびす、って\\n　感じで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, I threw in a little song and dance as a super special bonus, so let's call it even...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「更衣室の混雑は予想\\n　出来てましたから。\\n　私たちも、それで着替える\\n　のを後回しにしたん\\n　ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We expected the changing room to be crowded. That's why we decided to leave changing until later.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "苦笑する楓の横で、\\n麻弓と樹の目が輝く。\\nこの二人、何を企んで\\nくれてるんだ……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Beside Kaede and her wry smile, Mayumi's and Itsuki's eyes gleamed. What are those two plotting now...?",
+   "status": "done"
   },
   {
    "id": "sc106_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと。\\n　ボクも着替えるの後に\\n　すればよかったかなぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No kidding. Maybe I should've left it till later, too.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　結局亜沙先輩達のクラス\\n　行けなかったんですよね。\\n　何やってたんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, I never did make it to your class, Asa-senpai. What were you all doing?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さんたら、それは\\n　勿体無かったですわ。\\n　亜沙ちゃん、とーっても\\n　可愛かったんですのよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-san, what a terrible waste. Asa-chan was simply, simply adorable, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ……あなたが\\n　それを言う……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kareha... YOU'RE saying that...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　カレハ目当てのお客さんの\\n　多いこと多いこと。\\n　おかげさまで大盛況すぎ\\n　て、ボクも全然見て\\n　回れなかったのよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly. You wouldn't believe how many customers came just to see Kareha. We were such a smash hit that I didn't get to look around at all.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですが、亜沙ちゃんを\\n　見るお客さんの視線、\\n　とってもネットリとして\\n　いて夏の日差しのような\\n　熱さを感じましたわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But the customers were gazing at Asa-chan with such admiration, I could feel a warmth like the summer sun.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それを言うなら、\\n　カレハ目当てのお客さん、\\n　カレハが横を通る度に、\\n　一生懸命身体を乗り出して\\n　視線を低くしようとしてた\\n　じゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you wanna talk about that, every time you walked by, Kareha, YOUR customers leaned out so far to wave at you that they fell off their chairs.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……本当に何してたん\\n　ですか、お二方は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Seriously, what were you two doing...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、本当に知らない\\n　のかい、稟？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What, do you honestly not know, Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓ちゃんの\\n　メイド姿と共に、バーベナ\\n　男子生徒の歴史へと名を\\n　連ねた女性達がいた……\\n　そう思っておくといいよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, let's just say that alongside Kaede-chan in her maid outfit, there were other ladies who wrote their names into the history of Verbena's male students...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なんとなく予想は\\n出来るが……うーむ。\\n少しくらい無理してでも\\n見に行くべきだったかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I had a rough idea, but... Hmm. Maybe I should have pushed myself a little and gone to see it.",
+   "status": "done"
   },
   {
    "id": "sc106_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ところで麻弓ちゃん。\\n　裏のあれは集計\\n　終わったの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, Mayumi-chan, is the count finished for that secret little thing?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いかにも悪巧み、\\nといった感じで、亜沙先輩が\\n麻弓へと話し掛ける。\\nすいません。\\nなんか激しく嫌過ぎる予感が\\nするんですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai said this to Mayumi with the look of someone hatching a wicked scheme. Excuse me, I'm getting an extremely bad feeling about this...",
+   "status": "done"
   },
   {
    "id": "sc106_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お任せなのですよ。\\n　この麻弓＝タイム、\\n　課題は忘れてもイベント\\n　ごとは決して忘れないの\\n　ですっ。ねえ、楓♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Leave it to me, yes indeed! Mayumi Thyme may forget her homework, but she never, ever forgets an event! Right, Kaede♪\"",
+   "status": "done"
   },
   {
    "id": "sc106_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっとぉ……\\n　麻弓ちゃん？\\n　あの、そのいかにも\\n　眩しい笑顔が凄く\\n　怖いんですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Mayumi-chan? That dazzling smile of yours is very frightening...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふむ。生徒達も大半が\\n　揃ったみたいだし、\\n　そろそろ頃合じゃ\\n　ないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm. Most of the students seem to have gathered. I'd say it's about time.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言いながら、樹は、\\nどこからか取り出した\\nマイクを麻弓へと手渡した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Itsuki produced a microphone from who knows where and handed it to Mayumi.",
+   "status": "done"
   },
   {
    "id": "sc106_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お前ら、\\n　何を企んでる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What are you two plotting...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に変なことじゃ\\n　ないわよ、ただぁ、\\n　こういう文化祭には\\n　なくてはならない\\n　大イベントが一つ、\\n　今回はなかったのよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, nothing weird. It's juuust that there was one big event no culture festival can do without, and we didn't have it this time.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがにこのイベント\\n　だけは俺様としても外す\\n　わけにはいかないんでね。\\n　全面的に協力させて\\n　もらった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is the one event that yours truly could not possibly let slip, you see. So I cooperated in every way I could.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「裏でっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In secret!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで表でやらない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why not in the open...?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の不安を悪魔風に\\n調理された笑顔で跳ね返し、\\n麻弓は朝礼用の台の上へと\\n飛び乗った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi batted my worries aside with a smile served deviled, and hopped up onto the morning assembly platform.",
+   "status": "done"
   },
   {
    "id": "sc106_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、みなさん大変\\n　お待たせいたしましたー\\n　なのですよー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay, everybody, thank you sooo much for waiting, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc106_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全校生徒のみなさんの\\n　ご協力によります\\n　第一回、ミスバーベナを\\n　決めようコンテスト！\\n　その集計結果を発表いたし\\n　まーす！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Made possible by the cooperation of the entire student body, it's the first ever Let's Pick Miss Verbena Contest! And I will now announce the results!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってましたあぁぁ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We've been waiting for thiiiis!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "マイクを通じて校庭\\nいっぱいに響く麻弓の声に、\\n大歓声が返っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi's voice rang through the microphone to every corner of the schoolyard, and a huge cheer came back.",
+   "status": "done"
   },
   {
    "id": "sc106_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……おい、樹……俺は\\n　こんなコンテストが\\n　行われていたことを\\n　まったく聞いていないん\\n　だが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Hey, Itsuki... This is the first I've heard of any such contest...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そりゃそうだろうね。\\n　言ってないし、稟の耳には\\n　入らないよう最大限の\\n　努力をした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I should think so. I didn't tell you, and I made every possible effort to keep it from reaching your ears, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……どういうことだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...And why is that?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結果の予想が\\n　容易いからね。\\n　絶対妨害工作してくる\\n　だろうと思ったし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because the result was so easy to predict. I was certain you would try to sabotage it.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……紅女史はどこだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Where's Ms. Beni?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみにさっきも\\n　言ったけど、今回は俺様も\\n　全面的に協力させて\\n　もらった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Incidentally, as I said a moment ago, yours truly cooperated in every way I could this time.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、紅女史は\\n　おろか、全教師の許可は\\n　もらってあるよ。\\n　文化祭というお祭りを\\n　盛り上げられるなら\\n　いいだろう、ってね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We naturally have permission from Ms. Beni, and from every other teacher as well. If it livens up the culture festival, then why not, they said.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……こいつらの行動力を\\n見くびりすぎていた……\\nまさか、そこまで大規模な\\nコンテストを、ここまで\\n完璧な緘口令を敷きつつ\\n実行するとは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I'd badly underestimated what these two could do... To think they'd pull off a contest on that scale while keeping such a perfect gag order on it...",
+   "status": "done"
   },
   {
    "id": "sc106_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やはり予想通りと\\n　いいますか、下馬評通りの\\n　人材による、中々に激しい\\n　上位争いでありましたっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The top spots were very fiercely contested, by just the people we all predicted, just as the rumors had it!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、\\n　この麻弓＝タイムも\\n　なんと６位入賞を果たして\\n　おります。\\n　投票してくれた皆の者ー！\\n　よくやったー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, Mayumi Thyme here actually made it into sixth place! To all of you who voted for me: well done, my people!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その胸は俺達の\\n　誇りだー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That big loud voice of yours is our pride!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その胸があるかぎり、\\n　俺たちはあんたに\\n　ついていくぜー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As long as you keep on yelling, we'll follow you anywhere!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっぴり涙が色々な\\n　意味で出そうになっちゃう\\n　声援ありがとう\\n　ございましたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you for those cheers! They make me want to shed a little tear, for all sorts of reasons!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「では、うだうだ\\n　引っ張っても何のプラスも\\n　ないことですし、\\n　さっさとトップ３の発表に\\n　移るのですよー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, there's nothing to gain by dragging this out, so let's get right on to the top three, yes indeed!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うおおおおおおおおーーー\\n　ーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wooooooooooaaaaahhhhh!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "待ってたぜ、とばかりに再び\\n轟く大歓声。女子から男子に\\n至るまで、余すところ無く\\n混じったその声は、確かに\\n祭りの締めくくりとしては\\n相応しいものだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if to say \"about time,\" another great cheer thundered out. Girls and boys alike, with not one voice missing, it truly was a fitting way to close out a festival.",
+   "status": "done"
   },
   {
    "id": "sc106_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……教師も混じってる\\nのはどうかと思うんだけど\\nな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I do have my doubts about the teachers joining in, though...",
+   "status": "done"
   },
   {
    "id": "sc106_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「では、まずは第三位ー！！\\n　この名前は予想通りか\\n　予想外か！\\n　このコンテストが\\n　バーベナ公式である\\n　現れだー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let's start with third place!! Did you see this name coming, or didn't you? It's the proof that this contest is officially approved by Verbena!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「我らが１−Ｂ担任、\\n　世界史担当、\\n　紅薔薇撫子ー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our very own homeroom teacher of Class 1-B, in charge of world history, Nadeshiko Benibara!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待て！\\n　候補は学生だけじゃ\\n　なかったのか！？\\n　私は聞いていないぞ、\\n　こんなの！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait! Wasn't this only for students!? Nobody told me about this!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ミスバーベナ、ですから。\\n　当然教師も対象に\\n　含まれております」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's MISS VERBENA, after all. Teachers are naturally included.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に、本日のコスプレ姿は\\n　感涙もの。可愛かった！\\n　綺麗でなく可愛かった！\\n　との意見も大多数」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Today's costume, in particular, moved people to tears. Many, many of you wrote: 'She was cute! Not beautiful, CUTE!'\"",
+   "status": "done"
   },
   {
    "id": "sc106_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、忘れろ！\\n　今日のことは今すぐ\\n　全員忘れ去れ！\\n　少しでも覚えていた\\n　やつは、全員期末考査で\\n　３０点マイナスだ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"F-Forget it! Every one of you, forget today ever happened, right now! Anyone who remembers even a scrap of it loses thirty points on the final exam!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と言いつつも、未だに\\n　着替えていないところが\\n　可愛い、我らがなっちゃん\\n　こと、紅薔薇撫子先生\\n　でしたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And yet, how cute is it that she still hasn't changed out of it? That was our own Nacchan, Nadeshiko Benibara-sensei!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、これは……その……\\n　やはり最後まで生徒と\\n　文化祭気分を分かち合おう\\n　とだなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-This is... I mean... I merely thought I should share the festival spirit with my students to the very end...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その胸は俺達の\\n　誇りだー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That big loud voice of yours is our pride!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なっちゃん可愛いーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nacchan, you're so cuuute!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その胸があるかぎり、\\n　俺たちはあんたに\\n　ついていくぜー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As long as you keep on yelling, we'll follow you anywhere!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お姉様！\\n　私の妹になって\\n　下さいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Big sister! Please be my little sister!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……聞こえなかった\\nことにしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I'll pretend I didn't hear that.",
+   "status": "done"
   },
   {
    "id": "sc106_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、続いて二位！\\n　特に上位二名の\\n　デッドヒートは凄まじい\\n　ものがありました。\\n　結果として二位になった\\n　とはいえ、実に素晴らしい\\n　成績であります」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And now for second place! The dead heat between our top two was truly incredible. She may have finished second, but it's a splendid result all the same.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その想像は妄想の\\n　域にあらず！\\n　癒しの創造神！\\n　２−Ｃ、\\n　カレハ先輩ー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Her imagination has gone far beyond mere daydreams! The goddess who created comfort itself! From Class 2-C, Kareha-senpai!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……私、ですの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh my... Do you mean me?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やはり天然は強かった、\\n　ということでしょうか。\\n　解説の緑葉樹さんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So a natural airhead really is hard to beat, is that it? Over to our commentator, Itsuki Midoriba-san!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「癒しと天然。\\n　人々が愛してやまない\\n　二次元世界のヒロインを\\n　彷彿とさせる、現実には\\n　ありえないその女性\\n　らしさが勝因であると\\n　思われます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Comfort and an airy innocence. I believe she placed so high thanks to a gentle grace that cannot exist in reality, one that recalls the two-dimensional heroines people so dearly love.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして当然のことながら、\\n　一際目立つ女神の如き\\n　容姿に、均整の取れた\\n　プロポーション！\\n　これで上位にこれなきゃ\\n　誰が来る！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And, it goes without saying, the striking looks of a goddess, paired with impeccable poise! If she didn't place near the top, who would?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「否定意見を出せるもの\\n　ならぜひとも出して\\n　いただきたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anyone has an argument to the contrary, I should dearly like to hear it.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに現在、カレハ先輩\\n　の妄想対象にされたい\\n　カレハ先輩に捧げる\\n　同好会、ＫＭＫ団の設立が\\n　申請されておりますが、\\n　こちらは却下される公算が\\n　大とのことであります」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, an application has been filed to found the KMK Brigade, a club devoted to Kareha-senpai by people who long to appear in her daydreams. We hear it will most likely be rejected.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「尚、カレハ先輩ブロマイド\\n　は一枚あたり最低二千円、\\n　亜沙先輩とのツーショット\\n　は倍額以上に跳ね上がる\\n　とか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I might add that photos of Kareha-senpai go for at least 2,000 yen apiece, and that ones of her together with Asa-senpai shoot up to more than double that...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと！\\n　何よその写真！！\\n　誰の許可とって\\n　売ってるのっ！！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey! What photos!? Who said you could sell those!!?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それでは、カレハ先輩、\\n　コメントをどうぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And now, Kareha-senpai, a few words, please!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか、私が亜沙ちゃんを\\n　差し置いてこのような\\n　順位をいただけるなんて\\n　思ってもいませんでした\\n　ので、驚きです。\\n　みなさま、本当にありが\\n　とうございましたわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never dreamed that I would be given such a place ahead of Asa-chan, so I am quite astonished. Thank you all so very much.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちなみに、後日聞いたところ\\nによると、この時点で四位\\nから十位までは既に掲示板\\nにて発表されていたらしく、\\n亜沙先輩は八位であった\\nとのこと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Incidentally, I heard later that fourth through tenth place had already been posted on the bulletin board by then, and that Asa-senpai had come in eighth.",
+   "status": "done"
   },
   {
    "id": "sc106_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うーん。\\nもう少し上いってもいいと\\n思うんだけどなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm. I'd have thought she'd make it a little higher.",
+   "status": "done"
   },
   {
    "id": "sc106_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それにしましても、\\n　私と亜沙ちゃんの本……\\n　まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But to think, a whole book of Asa-chan and me... My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc106_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっとぉ、\\n　出ました伝家の宝刀！！\\n　話が進行できなくなって\\n　しまいますので、それでは\\n　次行きたいと思います」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, there it is, her secret weapon!! We'd never get anywhere at this rate, so let's move on to the next one.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあさあさあさあ\\n　準備はいいか、\\n　みなの衆ー！！\\n　バーベナ学園光陽祭最後を\\n　華麗に締める最後の\\n　イベント！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, all right, all right, are you ready, my people!? The very last event, to bring Verbena Academy's Koyo Festival to its glorious close!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ミスバーベナの発表\\n　なのですよお！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's time to announce Miss Verbena, yes indeeeed!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナ！　バーベナ！\\n　バーベナ！　バーベナ！\\n　バーベナ！　バーベナ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Verbena! Verbena! Verbena! Verbena! Verbena! Verbena!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "盛大な足踏みと共に空気を\\n引き裂く大音量。\\nうちの学園、こんなにノリ\\nよかったのかっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A roar that split the air, along with a mighty stamping of feet. Has our school always been this easy to get going!?",
+   "status": "done"
   },
   {
    "id": "sc106_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、その歓声に応える\\nように麻弓がマイクを口元\\nへと運び、息を吸う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then, as if in answer to the cheers, Mayumi raised the microphone to her lips and took a breath.",
+   "status": "done"
   },
   {
    "id": "sc106_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やはり彼女しか\\n　いなかったっ！\\n　トトカルチョ予想倍率\\n　０．８倍！完璧超人！\\n　１−Ｂ所属、芙蓉楓！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It could only have been her! Paying out just eighty cents on the dollar! The perfect superhuman! From Class 1-B, Kaede Fuyou!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、ええーーーーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-Whaaaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっすがだね楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew you could do it, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさに下馬評通り。\\n　彼女しかいない、\\n　というところに\\n　落ち着きましたね、\\n　緑葉さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Exactly as the rumors had it. In the end it could only be her, wouldn't you say, Midoriba-san?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくですね。カレハ\\n　先輩との予想外の激戦は\\n　驚きましたが、あれはあく\\n　までもカレハ先輩が凄か\\n　ったということであり、\\n　楓ちゃんの評価を落とす\\n　ものではありません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I would indeed. The unexpectedly fierce battle with Kareha-senpai was a surprise, but that merely shows how remarkable Kareha-senpai was. It takes nothing away from Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また、これに関しましては\\n　親衛隊こと『Ｋ３』も、\\n　実に紳士的な態度であった\\n　ことも重要です。\\n　信頼、そして圧倒的な\\n　までのカリスマ。芙蓉楓の\\n　真骨頂はここにあり」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It also matters that her fan club, 'K3', behaved like true gentlemen throughout. Trust, and overwhelming charisma. Therein lies the true worth of Kaede Fuyou.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし楓選手、何が\\n　ここまでの強さの原因なの\\n　でしょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But what is it that makes our contestant Kaede so very strong?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまでくれば、\\n　あの容姿とプロポーション\\n　はもはや言うまでもあり\\n　ません。ですがやはり、\\n　そのポイントは\\n　あの性格でしょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At this point, her looks and her grace hardly need mentioning. The key, however, is surely that personality of hers.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、どこかおっとり\\n　かげんな雰囲気……！\\n　一人を想い、一人に尽くす\\n　健気っぷり、にも関わらず\\n　時々ドジッ子……！\\n　まさに二次元の集大成とも\\n　言える夢の固まり！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That gentle, slightly dreamy air...! The devotion with which she thinks of one person and does everything for him, and yet the occasional clumsy slip...! She's a bundle of dreams, the sum of everything two-dimensional!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正直、彼女が我々と同じ\\n　この次元に実在しているの\\n　だということに、\\n　まず奇跡を覚えます。\\n　神は、なぜ俺様にも同じ\\n　ような幼馴染をくれ\\n　なかったのか！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Frankly, the mere fact that she exists in the same dimension as the rest of us strikes me as a miracle. Oh God, why did you not give yours truly a childhood friend like that!?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、微妙にケンカ\\n　売られた気もしますが、\\n　それはまた後で。\\n　解説の緑葉さん、ありが\\n　とうございましたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, I feel like you just kinda picked a fight with me, but that can wait. Thank you very much to our commentator, Midoriba-san!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ではここで、勝利の\\n　女神にインタビューと\\n　いきたいと思います」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And now I'd like to interview our goddess of victory.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、芙蓉選手。\\n　現在の心境をどうぞっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, contestant Fuyou! Tell us how you're feeling right now!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、あの、その、\\n　ですから、え、えーと……\\n　と、突然で、こんな\\n　イベントがあったなんて\\n　事も知らなかったので、\\n　その、驚いてます……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh, u-um, well, that is, er, w-well... It's s-so sudden, and I didn't even know there was an event like this, so, um, I'm very surprised...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうでしょうそうで\\n　しょう。きっと反対される\\n　と思って知らせなかった\\n　甲斐があったというもの\\n　です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet you are, I bet you are. It was well worth not telling you, because we were sure you'd be against it.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あえて着替えさせ\\n　なかったコスプレ衣装の\\n　ままで、みなさんに\\n　ご挨拶をー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, still in the costume we very deliberately didn't let you change out of, say a few words to everybody!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そういう意図\\n　だったんですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's what that was for!?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、そういう\\n　意図でしたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, that's what that was for!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……こいつら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...These two...",
+   "status": "done"
   },
   {
    "id": "sc106_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけですので、\\n　最後に応援してくれた\\n　みなさんへ、ミスバーベナ\\n　としましてぜひ挨拶を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And so, to finish, let's have a word from Miss Verbena to everyone who cheered her on.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……みなさん、\\n　ありがとうございました。\\n　ふ、芙蓉楓、です。\\n　その……り、稟くんの\\n　所有物ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Thank you very much, everyone. I'm K-Kaede Fuyou. I, um... I b-belong to Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0135",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その場から一瞬で音声が\\n消失した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In an instant, all sound vanished from the place.",
+   "status": "done"
   },
   {
    "id": "sc106_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのぉ……楓さん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Kaede-san?\"",
+   "status": "done"
   },
   {
    "id": "sc106_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、ああっ。\\n　す、すみません、気が\\n　動転してて、い、今のは\\n　あの、間違いで、その、\\n　り、稟くんにすべて\\n　捧げてますっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, aaah! I-I'm sorry, I'm so flustered! Th-That was, um, a mistake. What I mean is, I've d-devoted my entire life to Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0142",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん……\\n　それもちょっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan... that's not much better...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "空気が、ざわめく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The air began to stir.",
+   "status": "done"
   },
   {
    "id": "sc106_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嵐の前のような静けさの\\n中で、空気がパチパチと\\n肌を焼く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In a hush like the calm before a storm, the air crackled against my skin.",
+   "status": "done"
   },
   {
    "id": "sc106_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー、まあなんだ。\\n過去の経験から言うと\\nなんですが……いや、\\n経験も何もないなあ、\\nこれは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Uh, well, how do I put this? If past experience is anything to go by... No, I don't even have any experience with this one.",
+   "status": "done"
   },
   {
    "id": "sc106_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえずは誰が\\n見たとしても……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At any rate, as anyone could plainly see...",
+   "status": "done"
   },
   {
    "id": "sc106_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ様でしたーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Great work today, everyone, and good niiight!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の人生の危機なのでは\\nないでしょうかー！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Would this not be what one calls mortal danger!?",
+   "status": "done"
   },
   {
    "id": "sc106_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「コロスコロスコロス\\n　コロス……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kill him kill him kill him kill him...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ＳＡＴＵＧＡＩせよ\\n　ＳＡＴＵＧＡＩせよ\\n　ＳＡＴＵＧＡＩせよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"SLAUGHTER HIM SLAUGHTER HIM SLAUGHTER HIM...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫……死んだら\\n　また殺してやる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay... Once you're dead, we'll just kill you again...\"",
+   "status": "done"
   },
   {
    "id": "sc106_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幽鬼の如く、ゆらり、\\nと蠢く死人兵のみなさん。\\nすみません、怒りに\\n任せているよりも遥かに\\n怖いです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The gentlemen of the undead army swayed and shambled like ghosts. Excuse me, but this is far scarier than if you were simply angry...",
+   "status": "done"
   },
   {
    "id": "sc106_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、以上大変\\n　分かりやすいオチでした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And there you have it, folks, a very easy-to-follow punch line.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、王道は\\n　大切だからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, one must respect the classics.\"",
+   "status": "done"
   },
   {
    "id": "sc106_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前ら、こうなることを\\n　予想して俺に言っておか\\n　なかっただろう！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You two knew this would happen, and that's why you never told me!!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、急いでーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, hurryyy!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああああ！\\n　ち、違うんです！\\n　本当に、り、稟くん\\n　逃げてくださーいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, aaaaah! Y-You've got it wrong! Truly, I... R-Rin-kun, please ruuun!!\"",
+   "status": "done"
   },
   {
    "id": "sc106_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽祭、最後の競技。\\n土見稟争奪フルマラソン。\\n只今絶賛開催中。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The final event of the Koyo Festival: the Catch Rin Tsuchimi Full Marathon. Now showing, to rave reviews.",
+   "status": "done"
   },
   {
    "id": "sc106_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺に果たして明日があるの\\nか……それは、誰も知る由も\\nない。逃げて逃げて、\\n俺の文化祭は逃げながら\\n終わることとなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Would I live to see tomorrow...? No one could possibly say. I ran, and I ran, and on the run is how my culture festival came to an end.",
+   "status": "done"
   }
  ]
 }

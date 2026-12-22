@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、お疲れさまです。\\n　無事に思い出を\\n　一つ入手出来ました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work, Rin-kun. We've safely obtained one memory♪\"",
+   "status": "done"
   },
   {
    "id": "sc182_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これは『バーベナ学園』。\\n　バーベナ学園の入学式の\\n　思い出ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This one is 'Verbena Academy.' It's the memory of the entrance ceremony at Verbena Academy.\"",
+   "status": "done"
   },
   {
    "id": "sc182_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これが、楓の思い出……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is one of Kaede's memories...\"",
+   "status": "done"
   },
   {
    "id": "sc182_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へー、こんなカードに\\n　なってるのね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh, so they turn into cards like this.\"",
+   "status": "done"
   },
   {
    "id": "sc182_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「持ち運びやすさも\\n　意識してみました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I even kept portability in mind♪\"",
+   "status": "done"
   },
   {
    "id": "sc182_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓らしいといえば\\n　らしいのですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I guess you could say that's just like Kaede, yes indeed...\"",
+   "status": "done"
   },
   {
    "id": "sc182_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　これで次の世界の扉が\\n　開いたのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So for now, this means the door to the next world is open?\"",
+   "status": "done"
   },
   {
    "id": "sc182_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。これで別の思い出の\\n　中にも　いけるように\\n　なったはずです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. You should now be able to enter another memory.\"",
+   "status": "done"
   },
   {
    "id": "sc182_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの思い出……\\n　実にゾクゾクするね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan's memories... What a truly delicious thrill...\"",
+   "status": "done"
   },
   {
    "id": "sc182_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹はダメ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc182_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なぜに！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-Whyever not!?\"",
+   "status": "done"
   },
   {
    "id": "sc182_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうリムちゃん。\\n　でも、解放した際、\\n　その場にいる人たちは\\n　みんな見ることになって\\n　しまうので……あの、\\n　本当に恥かしいので、\\n　すぐ忘れて下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you, Rim-chan. But when a memory is released, everyone who is there will end up seeing it... Um, it's truly embarrassing, so please forget it right away, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc182_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ稟くん。\\n　この思い出を見てみて\\n　下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, Rin-kun. Please have a look at this memory.\"",
+   "status": "done"
   }
  ]
 }

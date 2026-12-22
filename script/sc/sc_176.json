@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今夜は特別な夜だから……\\nそんなことを、明確に口に\\n出したわけじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because tonight is a special night... Not that either of us actually came out and said so.",
+   "status": "done"
   },
   {
    "id": "sc176_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど俺たちは\\nどちらとなく、\\n一緒のベッドで眠りたい\\nという気持ちを抱いていて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But neither one of us, it seemed, had any wish to say good night.",
+   "status": "done"
   },
   {
    "id": "sc176_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに\\n「俺の部屋に来ていいか」と\\n楓が訪ねてきたときの\\n気持ちは……ほんとうに、\\n例えようもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Kaede turned up at my door, hugging a blanket, and bashfully asked if she could come into my room and talk... there are truly no words for how I felt.",
+   "status": "done"
   },
   {
    "id": "sc176_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……何か、\\n　嬉しいことがあったん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... Did something nice happen?\"",
+   "status": "done"
   },
   {
    "id": "sc176_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "吐息さえ届く距離から、\\n楓は俺の顔をじっと\\n見つめている。\\nこの状況が嬉しくなくて\\nなんだというんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We're sitting on the floor with our backs against the bed, shoulder to shoulder, and Kaede is looking intently at my face. If this doesn't count as something nice, I don't know what does.",
+   "status": "done"
   },
   {
    "id": "sc176_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思わず笑ってしまった\\n俺を見て、楓も笑う。\\n同じ布団の中で感じる\\n楓の体温は、それ自体が\\n安らぎとなって身体に\\n染み込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't help laughing, and seeing that, Kaede laughs, too. The warmth of the blanket we share was a comfort all by itself, and it soaked right into me.",
+   "status": "done"
   },
   {
    "id": "sc176_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これから楓と、いつも\\n　こうしてられると思ったら\\n　幸せ過ぎてさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was just thinking that from now on, I can always be with you like this, Kaede, and it made me too happy.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ま、毎日一緒でも\\n　大丈夫ですか。\\n　うっとうしく\\n　ありませんか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...E-Even if we're together every day, will that be all right? Won't I get on your nerves?\"",
+   "status": "done"
   },
   {
    "id": "sc176_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなわけない。\\n　それこそ３６５日一緒で\\n　お願いしたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No way. In fact, I'd like to request all 365 days of the year.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そ、そんなこと\\n　ばかりしていたら、\\n　私……稟くんが\\n　好きすぎて、どうなって\\n　しまうのか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I-If we did nothing but this, I... I would love you so much, Rin-kun, I don't know what would become of me...\"",
+   "status": "done"
   },
   {
    "id": "sc176_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうしてくれてもいい。\\n　その代わり、俺も同じだけ\\n　いろいろするけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Love me as much as you want. But in return, I'm going to love you just as much back.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い……いろいろ……\\n　はうぅぅ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"J... Just as much... Hauuu...\"",
+   "status": "done"
   },
   {
    "id": "sc176_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうにしつつも、\\n楓は俺から全く目を\\nそらさない。\\nあまりの可愛さに、\\n俺はその身体を自分の方に\\n少し抱き寄せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Embarrassed as she is, Kaede doesn't take her eyes off me for a second. She was so adorable that I put an arm around her shoulders and drew her a little closer.",
+   "status": "done"
   },
   {
    "id": "sc176_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「可愛いな……楓は。\\n　こんな子に好きになって\\n　もらえて、俺はほんとに\\n　幸せ者だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're adorable, Kaede... To have a girl like you fall in love with me, I'm one lucky guy.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私こそ、稟くんに\\n　好きになってもらえて……\\n　本当に良かったです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm the lucky one, Rin-kun. I'm truly glad... that you fell in love with me.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これからも、稟くんの\\n　ためにめいっぱい\\n　頑張りますね。\\n　ずっとずっと、\\n　一緒です♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll keep on doing my very, very best for you, Rin-kun. We'll be together forever and ever♪\"",
+   "status": "done"
   },
   {
    "id": "sc176_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。ずっと一緒だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Together forever.\"",
+   "status": "done"
   },
   {
    "id": "sc176_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日という日までは、\\n素直に口にすることの\\nできなかった気持ち。\\nそれを俺たちは、\\n飽きることなく伝え合い\\n続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The feelings that, until today, we could never put honestly into words. We went on telling them to each other, never growing tired of it.",
+   "status": "done"
   },
   {
    "id": "sc176_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それだけ長い間、\\n我慢してきたのだから。\\n今の俺たちには、\\n時間がどれだけあっても\\n足りなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After all, that's how long we'd both been holding them back. For the two of us now, no amount of time would have been enough.",
+   "status": "done"
   },
   {
    "id": "sc176_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがて楓は、話し疲れて\\n俺より先に眠ってしまった。\\n安心しきった寝顔を\\n見ているうちに、\\n俺の目蓋も重くなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Eventually, worn out from talking, Kaede fell asleep before I did. As I watched her sleeping face, so completely at ease, my own eyelids started to get heavy, too.",
+   "status": "done"
   },
   {
    "id": "sc176_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りん……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... kun...\"",
+   "status": "done"
   },
   {
    "id": "sc176_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寝言でさえ俺を\\n呼んでくれる。\\nその愛しさに、\\n俺も想いを何かの形にして\\n返したくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even in her sleep, she calls for me. It's so endearing that I want to give my feelings some kind of shape, too, and return them to her.",
+   "status": "done"
   },
   {
    "id": "sc176_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそっと楓の頭の下に、\\n自分の腕を差し入れた。\\nひと晩はつらいかも\\nしれないが……\\n今はそうしたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gently tucked the blanket around Kaede and let her rest her head against my arm. It may be rough going for a whole night... but right now, that's what I want to do.",
+   "status": "done"
   },
   {
    "id": "sc176_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "間近で楓の寝息を聞きながら\\n……その柔らかい髪に指を\\n通して。\\n愛しい人の傍らで、俺も\\nいつしか眠りについた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Listening to the sound of Kaede's breathing as she slept... and brushing a stray lock of soft hair from her face, I fell asleep as well before I knew it, sitting there at the side of the girl I love.",
+   "status": "done"
   }
  ]
 }

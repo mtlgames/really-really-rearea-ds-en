@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「失礼しまーす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse meee.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "前を歩いていて、なんとなく\\n気になった部屋。そこに楓が\\nいるとは到底思えなかった\\nけれど、とりあえず覗いて\\nみることにした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd been walking past this room when it caught my attention for no real reason. I seriously doubted Kaede would be in there, but I decided to take a peek anyway.",
+   "status": "done"
   },
   {
    "id": "sc030_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはーい、\\n　もしかして入部希望者？\\n　ああ、大丈夫。\\n　我が光陽学園料理クラブは\\n　老若男女に優しいクラブ。\\n　男の子にだって大歓迎っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, yeees, are you here to join, by any chance? Oh, don't worry. Our Koyo Academy Cooking Club is kind to everybody, young or old, man or woman. Boys are more than welcome!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ、や・さ・し・く・\\n　教えてあげちゃう♪\\n　あ、何を教えちゃうかは\\n　企業秘密よ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In fact, we'll teach you eeever so kindly♪ Oh, but what we'll be teaching you is a trade secret.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ここ、\\n　家庭科室ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So this is... the home ec room?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "中にいたのは想像以上に\\n異常にテンションの高い、\\n先輩らしい女子だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Inside was a girl, an upperclassman by the look of her, whose energy level was abnormal beyond anything I could have imagined.",
+   "status": "done"
   },
   {
    "id": "sc030_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですか、って……\\n　もしかして知らずに\\n　来たの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you mean, 'so this is'...? Don't tell me you came in without knowing.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、男子はここほとんど\\n　使わないですから……\\n　今一つ記憶が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, boys hardly ever use this room... so my memory's a little fuzzy...\"",
+   "status": "done"
   },
   {
    "id": "sc030_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ確かにねえ。\\n　となるとぉ……\\n　うん、決定」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess that's true. In that caaase... yep, it's decided!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は〜い、男子入部希望者\\n　一名ご案なーい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay, one boy who wants to join, coming right uuup♪\"",
+   "status": "done"
   },
   {
    "id": "sc030_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はあ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Excuse me!?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、亜沙、\\n　よくやった！\\n　そいつは上玉上玉！\\n　断じて逃がすなー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, Asa, nice work! That one's a prize catch, a prize catch! Don't you dare let him get awaaay!!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、時雨先輩、\\n　そんな無理やり……\\n　かわいそうですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sh-Shigure-senpai, you can't just force him... The poor boy.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ……確かに\\n　かっこいいけど……\\n　でもどこかで見たこと\\n　ある気がするのよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooh... he is kinda cool... but I get the feeling I've seen him somewhere before...\"",
+   "status": "done"
   },
   {
    "id": "sc030_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こらこら、そうやって\\n　知ってるフリするのは\\n　ルール違反……だけど\\n　確かに見たことあるような\\n　気がするわね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey now, pretending you know him is against the rules... although, now that you mention it, I feel like I've seen him too.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でしょでしょ？\\n　ねえ、君。\\n　お名前ぷりーず」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right, right? Hey, you. Your name, pleeease.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あの……\\n　土見稟、ですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Um... It's Rin Tsuchimi...\"",
+   "status": "done"
   },
   {
    "id": "sc030_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "名前を出した瞬間、\\nみんなの顔が固まった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant I gave my name, everyone's face froze.",
+   "status": "done"
   },
   {
    "id": "sc030_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわ、土見稟って、\\n　あの土見稟よねっ。\\n　芙蓉楓にケンカ売ってる。\\n　へぇ〜君がそうなんだあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, Rin Tsuchimi, as in THE Rin Tsuchimi? The one picking a fight with Kaede Fuyou? Wooow, so that's you, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　この前も廊下で睨み\\n　あってたの見ました。\\n　確かにこの人です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, I saw them glaring at each other in the hall the other day. It's definitely him.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へぇ〜、\\n　君って有名人なんだ。\\n　ちなみにボクは時雨亜沙。\\n　これからよろしくね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooh, so you're famous, huh? By the way, I'm Asa Shigure. Nice to meetcha♪\"",
+   "status": "done"
   },
   {
    "id": "sc030_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「といいつつ入部届を\\n　書かせようとするのは\\n　いかがなものかと\\n　思うんですが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have to question the way you're saying that while trying to make me fill out a membership form.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきも言ったでしょ。\\n　我が光陽学園料理クラブは\\n　老若男女に優しいクラブ。\\n　男の子にだって大歓迎っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told you before, didn't I? Our Koyo Academy Cooking Club is kind to everybody, young or old, man or woman. Boys are more than welcome!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ、や・さ・し・く・\\n　教えてあげちゃう♪\\n　教えたいっていうのも、\\n　ものによっては\\n　受け入れちゃう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In fact, we'll teach you eeever so kindly♪ And if there's something you wanna teach us, we might just take you up on it, depending on what it is♪\"",
+   "status": "done"
   },
   {
    "id": "sc030_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず手厚く\\n　遠慮しておきます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll have to decline, with my very warmest regards.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "危険に関してはやたらと\\n鋭敏になっている俺の直感が\\n最大レベルで叫んでいる。\\n逃げろ、と。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My instincts, which have become awfully keen when it comes to danger, were screaming at maximum volume. Run, they said.",
+   "status": "done"
   },
   {
    "id": "sc030_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあほら、遠慮しないで。\\n　今の時代、男子だって\\n　料理の一つくらいは\\n　必要よ。それとも、\\n　洗濯でも掃除でも、\\n　何か一つくらい得意な\\n　家事あったりする？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aw, c'mon, don't be shy. These days even a boy needs to be able to cook a dish or two. Or is there some other housework you're good at? Laundry, cleaning, anything?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、得意と\\n　いいますかむしろ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I wouldn't say good at, more like the opposite...\"",
+   "status": "done"
   },
   {
    "id": "sc030_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺のその言葉に、\\n先輩の目がキランと輝いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those words, the senpai's eyes went bling.",
+   "status": "done"
   },
   {
    "id": "sc030_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったらなおさらっ！\\n　我が光陽学園料理クラブは\\n　入部希望者は決して\\n　拒みません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then that's all the more reason! Our Koyo Academy Cooking Club never, ever turns away anyone who wants to join!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、\\n　俺入部拒否者ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I'm someone who wants to not join.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫。\\n　ボクが、すぐに\\n　その苦痛を喜びに\\n　変えてあげちゃう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't you worry. I'll have that suffering of yours turned into joy in no time♪\"",
+   "status": "done"
   },
   {
    "id": "sc030_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やたらと悩ましく\\n　言わないで下さいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please don't say it like you're running a cult!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "叫ぶや否や、俺は全速力で\\n家庭科室を飛び出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words were barely out before I shot out of the home ec room at full speed.",
+   "status": "done"
   },
   {
    "id": "sc030_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、こらちょっと\\n　待ったーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah, hey, hold it right theeere!!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「断固拒否しまーすっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I firmly refuuuse!!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "背後から聞こえる複数の\\n呼び声。女の子に必要と\\nされるのは悪い気分じゃ\\nないが……遊び道具と\\nしてなら、ごめんこうむる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Several voices called after me. It's not a bad feeling to be wanted by girls... but if it's as their toy, I'll pass, thank you very much.",
+   "status": "done"
   },
   {
    "id": "sc030_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『家事』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Housework\"",
+   "status": "done"
   },
   {
    "id": "sc030_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分一人の分だけでいいもの\\nはどうしても手を抜きがちの\\n妥協しがちになるわけでして\\n……得意だと胸を張るには\\nまだまだ経験が足りません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When it only has to be good enough for one, you do tend to cut corners and settle for less, you see... I'm afraid I still lack the experience to puff out my chest and call myself good at it.",
+   "status": "done"
   },
   {
    "id": "sc030_0039",
@@ -605,8 +605,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc030_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、このタイミングで\\n　戻るということが\\n　どういうことか、\\n　俺は分かってるん\\n　だろうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, do I actually understand what it means to come back here at a time like this?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かってなきゃ\\n　こないわよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You wouldn't have come if you didn't, right?\"",
+   "status": "done"
   },
   {
    "id": "sc030_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくです……\\n　いや、自分の好奇心の\\n　強さに、思わず\\n　拍手しそうですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How very true... Honestly, I'm so impressed by my own curiosity that I could applaud.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ……\\n　はい、入部届」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then... here you go, one membership form.\"",
+   "status": "done"
   },
   {
    "id": "sc030_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダッシュで\\n　逃げろおおおおおっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"RUUUUUN FOR IT!!\"",
+   "status": "done"
   },
   {
    "id": "sc030_0045",
@@ -695,8 +695,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

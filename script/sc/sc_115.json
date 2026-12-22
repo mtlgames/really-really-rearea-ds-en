@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い、遅くなった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry we're late.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、お帰りなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Welcome home, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "玄関の開く音に気付いて\\nいたのか、パタパタと\\n奥の方から楓が姿を見せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She must have heard the front door open, because Kaede came pattering out from the back of the house.",
+   "status": "done"
   },
   {
    "id": "sc115_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃんも、\\n　お久しぶりです。\\n　いらっしゃい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's been a while, Sakura-chan. Please come in.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。\\n　お久しぶりだね。\\n　お邪魔します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. It has been a while. Thanks for having me.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜はその顔をまだ赤らめた\\nままで、明らかにぎこちない\\n返事を返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's face was still red, and her reply was unmistakably stiff.",
+   "status": "done"
   },
   {
    "id": "sc115_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、桜ちゃん\\n　どうかしたんですか？\\n　元気ないみたいですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, is something the matter with Sakura-chan? She doesn't seem very lively.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうか？\\n　元々大人しい方だし、\\n　あんなもんだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You think? She's always been on the quiet side. That's about normal for her, right?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう……かも\\n　しれませんね。\\n　みんなもう来てますから、\\n　リビングに行ってて\\n　下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I suppose... it might be. Everyone's already here, so please go on into the living room.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "再びパタパタとキッチンへ\\n向かう楓。さすがに何が\\nあったかなんて言うわけにも\\nいかないもんなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede pattered off to the kitchen again. Yeah, I could hardly tell her what had happened.",
+   "status": "done"
   },
   {
    "id": "sc115_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃまあ、\\n　リビングな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, living room it is.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……\\n　お、お邪魔、します……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... Th-Thanks for... having me...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本日二度目のその言葉と\\n共に、桜は俺の顔を見ない\\nようにしながら上がって\\nいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With those words, for the second time today, Sakura stepped up into the house, taking care not to look at my face.",
+   "status": "done"
   },
   {
    "id": "sc115_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅くなりましたあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry we're laaate.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってましたあ。\\n　土見第二夫人のご到着ー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We've been waaaiting! Now arriving, the second Mrs. Tsuchimi!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いよっ、ご両人っ！\\n　まずは駆けつけ、\\n　キスを三回ほどばかり〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Woo-hoo, the happy couple! Latecomers have to catch up, so let's start you off with three quick kisses!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうも当たり前に\\n　Ａ級美少女と現れるのを\\n　見ると、今ここに生卵が\\n　あれば、という欲望が\\n　溢れてたまらないね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Seeing you stroll in with a grade-A beauty as if it were perfectly normal, I find myself overflowing with one desire: if only I had a raw egg in my hand right now...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ささ、お二人とも\\n　こちらの席へどうぞ〜\\n　ですわ。右隣は楓さん用に\\n　空けてありますから、\\n　ご安心下さいませね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come, come, do take these seats, you two. The one on the right is being kept free for Kaede-san, so please don't worry.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えっとぉ、\\n　稟くん……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ummm, Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にするな。\\n　この皆様のテンションが\\n　妙に高いのはいつもの\\n　ことだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't let it bother you. This crowd is always weirdly wound up.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　桜は座っててくれ。\\n　俺は楓の手伝いしてくる。\\n　一人で持ってこれる量でも\\n　ないだろうしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, you sit down, Sakura. I'll go give Kaede a hand. There's no way she can carry all that by herself.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、だったら私が\\n　行ってきます。\\n　稟くんが行っても、\\n　どーせ何も触らせて\\n　もらえないもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, then I'll go. Even if you went, Rin-kun, she wouldn't let you touch a single thing anyway.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスと笑いながらの\\nそのお言葉は、さすがに\\n俺達の関係を知り尽くして\\nいるものだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She said it with a little giggle, and it was the remark of someone who knew every last thing about how Kaede and I work.",
+   "status": "done"
   },
   {
    "id": "sc115_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……すみません、\\n　お願いします……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm sorry. If you would, please...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーい。\\n　お願いされます♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay. Consider it done♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この場の雰囲気のため\\nだろうか、さっきまでの\\n気まずさは、もうどこかに\\n霧散していた。\\n荷物だけ置いて出て行く\\n桜は、いつも通りの\\n桜だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it was the mood in the room, but the awkwardness from before had already melted away. The Sakura who put down her bag and headed out was the same Sakura as ever.",
+   "status": "done"
   },
   {
    "id": "sc115_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今回は、この特殊な\\n　テンションに感謝かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Guess I should be grateful for the weird energy this time.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみにー、土見くん。\\n　知ってるー？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the waaay, Tsuchimi-kun. Did you knooow?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニンマリと笑いながら、\\n麻弓が身体を擦り寄せてる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi sidled up to me with a great big smirk.",
+   "status": "done"
   },
   {
    "id": "sc115_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界って、\\n　一夫多妻制なんだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They say that in the Realm of Gods, a man can have as many wives as he likes.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、いいな、いいなあ。\\n　それいい、稟ちゃんっ。\\n　そうしたらぁ、ボクも\\n　混ぜてね。\\n　三番目でいいからぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooh, nice, that's so nice. I love it, Rin-chan! In that case, count me in, too, okaaay? I don't mind being number three.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ、シナを作って\\n　肩見せないっ。\\n　ブラ紐が見えそうですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You there, no batting your eyelashes while you unzip your bag! I can practically see the cat pajamas in it.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ〜、稟ちゃんに\\n　下着見られたぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Karehaaa, Rin-chan saw my cat pajamas!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みみ見てませんてばっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I d-d-did not see anything!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よしよし、ですわ。\\n　亜沙ちゃん。ちなみに今の\\n　場合ですと『見られた』と\\n　いうよりも『見せた』と\\n　いうべきですわね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There, there, Asa-chan. Although in this case, I do believe the correct phrase is not 'he saw them' but 'I showed them to him'♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、妙に冷静ー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wooow, you're weirdly calm about this.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかしいとは\\n　思わないかい、稟。\\n　一昔前の俺様ならば、\\n　殺意というものがこうも\\n　簡単に湧き出すものだ\\n　なんて、夢にも思って\\n　いなかったはずなのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Doesn't it strike you as odd, Rin? Not so long ago, the great Itsuki would never have dreamed that the urge to kill could well up this easily.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、えらく爽やかな\\n　笑顔でメリケンサックを\\n　手にはめるのはどうかと\\n　思うぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What strikes me as odd is you slipping on brass knuckles with such a refreshing smile.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ならば、可愛らしく\\n　こんな照れ表情なんて\\n　どうだい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, how about an adorable bashful look, like so?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、堕ちた……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, there she goes...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そんな……\\n　まさかお二人が……\\n　そ、それは未知への入り口\\n　ですわ！まままあっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, it can't be... To think that the two of them... Th-This is the doorway to the unknown! My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーあ。\\n　どうするの、あれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-oh. What're you gonna do about that?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうする、あれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you going to do about that?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうするんだい、あれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you intend to do about that?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうも出来んだろ……\\n　どう考えたって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's nothing I can do about it... No matter how you look at it.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ♪\\n　稟さんったら……\\n　すごいですのねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My♪ Why, Rin-san... how very dashing of you!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何がだ！\\n何がなんですか、\\nカレハ先輩ー！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dashing how!? What exactly am I doing in there, Kareha-senpai!?",
+   "status": "done"
   },
   {
    "id": "sc115_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すいません、\\n　お待たせしました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry to have kept you waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだまだきま……す。\\n　ねえ、\\n　何かあったの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's plenty more on the... way. Um, did something happen here...?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ええ、ありましたともさ、\\nいっぱい。色々と……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh yes, something happened, all right. Lots of things. All sorts of things...",
+   "status": "done"
   },
   {
    "id": "sc115_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "開始十分と経たずに\\nこの有様。\\n俺は深く深く溜息をついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not even ten minutes in, and we were already in this state. I heaved a deep, deep sigh.",
+   "status": "done"
   },
   {
    "id": "sc115_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも実感湧かないわよね。\\n　あれからもう一年だ\\n　なんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It just doesn't feel real, though, does it? A whole year already.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓はもう一年あるんじゃ\\n　ないのかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't you still have another year of it to go, Mayumi?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「失礼ね。先生たち拝み\\n　倒してなんとか追加課題で\\n　パスしたんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How rude. I got down on my knees to the teachers, and they let me pass if I did extra assignments.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、そこまで\\n　やったのか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You went that far...?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……ちなみに、\\n　その課題の問題を\\n　解いたのは私です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Incidentally, I was the one who solved the problems in those assignments.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓はもう一年あった方が\\n　世界のためじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wouldn't the world be better off if Mayumi did do another year?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙せんぱーい。\\n　土見くんがいじめるー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpaaai! Tsuchimi-kun's picking on meee!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあまあ、稟ちゃん。\\n　世の中はね、\\n　頭がいい人じゃなくて、\\n　要領がいい人が勝てる\\n　ようになってるのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, now, Rin-chan. See, the world's set up so that it's not the smart people who win. It's the people who know how to work the system.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「世界の真理、ですわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It is simply the truth of the world♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界生まれのカレハ先輩が\\n　人間界の嫌な真理を\\n　覚えないで下さいよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You were born in the Realm of Gods, Kareha-senpai. Please don't go learning the nasty truths of the Human Realm...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "汚してはいけないものを\\n汚してしまった気分だ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I felt as though we'd tainted something that should never be tainted...",
+   "status": "done"
   },
   {
    "id": "sc115_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、実際早かったよね、\\n　この一年。\\n　全然そんな気しないなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it really did go by fast, this past year. It doesn't feel like that long at all.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん。\\n　バーベナではこの一年、\\n　どんなことがあったの\\n　かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun. What sort of things happened at Verbena this year?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「難しいところだなあ。\\n　色々ありすぎて何から\\n　言えばいいのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's a tough one. So much happened that I don't know where to start.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹や麻弓と同じクラスに\\n　なったことで始まって、\\n　正直この二人には色々と\\n　問題起こされたしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It began with ending up in the same class as Itsuki and Mayumi, and frankly, those two got me into all kinds of trouble.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういいながらも自然と\\n口元がほころんでしまう\\nということは、俺も\\nその問題を楽しんできたって\\nことなんだろうな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even as I said it, I could feel myself starting to smile. I guess that means I'd been enjoying the trouble, too.",
+   "status": "done"
   },
   {
    "id": "sc115_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもこの一年、\\n　稟くんは何が一番心に\\n　残ってますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But out of this whole year, Rin-kun, what has stayed with you the most?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー……なんだろうなあ。\\n　なんというか色々\\n　ありすぎて、一番と\\n　いわれると困るな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm... I wonder. So much happened that it's hard to pick just one.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓はあるのか？\\n　一番って言い切れるもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How about you, Kaede? Is there anything you'd call your number one?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、私もたくさん\\n　ありすぎて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, there are so many for me, too...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃんや樹くんたちと\\n　同じクラスになれたこと\\n　……撫子先生が担任に\\n　なってくれたこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Getting to be in the same class as Mayumi-chan and Itsuki-kun... Having Nadeshiko-sensei as our homeroom teacher...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夏休みに、体育祭……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Summer vacation, the sports festival...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「文化祭のことは……\\n　ちょっとはずかしかった\\n　ですけど、忘れられま\\n　せんね。メイド服も\\n　着ましたし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The culture festival was... a little embarrassing, but I'll never forget it. I even wore a maid outfit...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、稟くん的には\\n　亜沙先輩の衣装の方が\\n　よかったみたいで\\n　残念です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it's a shame that you seem to have liked Asa-senpai's costume better, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやあれはだな、\\n　普段見られない方向の\\n　格好というポイントが\\n　やたらと高かったため\\n　で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, that was only because she scored so ridiculously high for wearing something you'd never normally see on her...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ。\\n　稟くんがメイド服を着た\\n　私を誉めてくれたことも、\\n　ちゃんと覚えています\\n　から♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all right. I haven't forgotten that you complimented me in my maid outfit, too, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それから、誕生日に\\n　稟くんからもらった\\n　プレゼント……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then there's the present you gave me for my birthday, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません。\\n　私から言い出したのに、\\n　やっぱり一番、\\n　選べそうにないです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. I'm the one who brought it up, but I really don't think I can choose a number one after all.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って、\\n楓は困ったように\\n笑ってみせる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Kaede gave a helpless little smile.",
+   "status": "done"
   },
   {
    "id": "sc115_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一番の思い出なんてさ、\\n　なくていいってこと\\n　なのかもな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe that means we don't need to have a number one memory.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは言い換えれば、\\nそれだけたくさんの思い出が\\nあるということ。心から\\n喜ばしいと思えること。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Put another way, it meant that we had just that many memories. That was something to be glad of from the bottom of my heart.",
+   "status": "done"
   },
   {
    "id": "sc115_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "出来ることなら、\\n一年後もまた、\\n同じことを言えますように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If possible, I hoped we'd be able to say the same thing again a year from now.",
+   "status": "done"
   },
   {
    "id": "sc115_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、俺様の一番は\\n　決まっているけどね。\\n　楓ちゃんと出会えた\\n　ことさっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, for the great Itsuki, number one is already decided. It's having met you, Kaede-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同時に楓のワーストも\\n　決まったわね。\\n　緑葉くんと出会っちゃった\\n　ことなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that settles Kaede's worst memory, too. It's having met you, Midoriba-kun, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふん。\\n　言ってくれるね麻弓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmph. You do have a tongue on you, Mayumi...\"",
+   "status": "done"
   },
   {
    "id": "sc115_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふん。真実を示して\\n　あげただけなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmph. I was only pointing out the truth, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「れでぃーごーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Reaaady, go!\"",
+   "status": "done"
   },
   {
    "id": "sc115_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも俺様の歴史に\\n　とって下から数えた方が\\n　早いものにはすべて麻弓の\\n　存在が関わってるん\\n　だけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For a start, everything that ranks near the bottom in the history of the great Itsuki has Mayumi mixed up in it somewhere.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ところがどっこい、\\n　私の歴史にとっても\\n　まったく同じなのよねえ、\\n　これどういうことなの\\n　かしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, whaddaya know, it's exactly the same with my history. Now, why do you suppose that is?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして始まる熾烈な舌戦。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so began a fierce war of words.",
+   "status": "done"
   },
   {
    "id": "sc115_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それって、二人が一緒に\\n　なると何かが起こるって\\n　いう意味じゃないの\\n　かな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Doesn't that just mean that something always happens when the two of them get together...?\"",
+   "status": "done"
   },
   {
    "id": "sc115_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　あいつら分かってて\\n　やってるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry. They know that perfectly well. That's why they do it.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「来年も、楽しい一年に\\n　なりそうですね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It looks like next year is going to be a fun one, too♪\"",
+   "status": "done"
   },
   {
    "id": "sc115_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓の言葉に、\\n自然と頷けてしまえる\\n俺がいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I found myself nodding quite naturally at Kaede's words.",
+   "status": "done"
   },
   {
    "id": "sc115_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "それにしても、亜沙先輩の\\nコスプレ……か。\\nいろいろと俺の想像を越えて\\nいて、今もちょっと現実感が\\nないんだけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Still, Asa-senpai in costume... huh. It went beyond anything I'd imagined, in all kinds of ways. Even now it doesn't feel quite real.",
+   "status": "done"
   },
   {
    "id": "sc115_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、多分ストレリチア\\n　よりは面白いこといっぱい\\n　あったんじゃないかなって\\n　思うよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I bet you had a lot more fun things happen than we did at Strelitzia.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナでの出来事、\\n　どんなことがあったの\\n　かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder what sort of things went on at Verbena.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、いっぱいあったのは\\n　事実だなあ。正直、\\n　色々ありすぎて何から\\n　言えばいいのやら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's true that a lot happened. Honestly, so much happened that I don't know where to start.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、この調子なら\\n　今年もきっとイベント\\n　満載よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, at this rate, I bet this year's gonna be jam-packed, too.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと今年も、\\n　楽しいことだらけの年に\\n　なりますわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am certain this year will be full of delightful things as well.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺的には、頭の痛いこと\\n　だらけになりそうな予感が\\n　するんですけどね。\\n　去年の通りなら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Personally, I have a feeling it's going to be full of headaches. If last year's anything to go by.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ、稟くん。\\n　去年で慣れた分、今年は\\n　きっと楽になってます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It'll be all right, Rin-kun. You got used to it last year, so I'm sure this year will be easier on you.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "……それ大丈夫じゃない\\nから、楓……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...That's not what I'd call all right, Kaede...",
+   "status": "done"
   },
   {
    "id": "sc115_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くそう。これ、結構本気で\\n　悔しいんだが……\\n　俺、当日忙しくて\\n　亜沙先輩に会いに\\n　行けなかったんだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dammit. I'm honestly pretty upset about this... I was so busy that day, I never got to go and see Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから亜沙先輩の衣装は\\n　もちろん見てないし……\\n　亜沙先輩と二人きりに\\n　なんてなれてるはずが\\n　ない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So of course I never saw Asa-senpai's costume... and there's no way I could've ended up alone with her.\"",
+   "status": "done"
   },
   {
    "id": "sc115_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、無理してでも見に\\n　行っておくべきだった\\n　かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, maybe I really should've gone to see it, even if I had to force the time.\"",
+   "status": "done"
   }
  ]
 }

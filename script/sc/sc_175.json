@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "花火が光っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The fireworks were shining.",
+   "status": "done"
   },
   {
    "id": "sc175_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バチバチと音を立てながら、\\nあの日と同じように眩しく\\n光っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Crackling and popping, they shone just as dazzlingly as they had that day.",
+   "status": "done"
   },
   {
    "id": "sc175_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは紛れも無い、\\n幼かったあのときと\\n同じ風景。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was, beyond any doubt, the same scene as back then, when we were small.",
+   "status": "done"
   },
   {
    "id": "sc175_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はあの頃よりも\\n成長してしまったけれど、\\nそれでもまた、同じように\\nここにいる。二人一緒に、\\n約束の場所にいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We've grown up since those days, and still, here we are again, just the same. The two of us together, in the place of our promise.",
+   "status": "done"
   },
   {
    "id": "sc175_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのときと同じだよ。\\n　夏の夜。この場所でさ、\\n　花火をやりながら\\n　約束した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's the same as back then. A summer night. We were right here, playing with fireworks, when we made our promise.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉に目を見開き、\\n驚きに身体をわななかせる\\n楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my words, Kaede's eyes go wide, and her whole body trembles with surprise.",
+   "status": "done"
   },
   {
    "id": "sc175_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……覚えて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... You remember...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「忘れようがないだろ、\\n　あんな大事な約束」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How could I forget? A promise that important.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って俺は苦笑した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it with a wry smile.",
+   "status": "done"
   },
   {
    "id": "sc175_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日、\\nこの場所でかわした、\\n何気ない約束。\\nけれど、\\n何気ないからこそ、\\n純粋で大切な約束。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A casual promise, exchanged in this place on that day. But because it was so casual, it was a pure and precious one.",
+   "status": "done"
   },
   {
    "id": "sc175_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かわした指きり。\\n絡めた小指の感触だって\\nまだ覚えている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The pinky swear we made. I can still remember the feel of our little fingers linked together.",
+   "status": "done"
   },
   {
    "id": "sc175_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「忘れているって……\\n　忘れられているって……\\n　思って、いました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought... you had forgotten... I thought it had been... forgotten...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "驚きに顔を硬直させたまま、\\n楓は呟くように言葉を\\n漏らす。\\nそんな言葉を、俺は首を\\n振って否定した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her face still frozen in surprise, Kaede lets the words slip out in a murmur. I shook my head to deny them.",
+   "status": "done"
   },
   {
    "id": "sc175_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逆だよ。\\n　むしろ、\\n　あの約束があったから、\\n　俺は今ここにいる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's the other way around. It's because of that promise that I'm here now.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の方こそ……\\n　忘れているって思ってた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought you were the one... who'd forgotten, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私にとって、\\n　あの約束は……\\n　最後の繋がり……\\n　でした……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To me, that promise was... the last thing... that connected us...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今度は楓が、\\n首を振って俺の言葉を\\n否定する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now it's Kaede's turn to shake her head and deny my words.",
+   "status": "done"
   },
   {
    "id": "sc175_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さく震えるその声は\\n弱々しくて……けれど強く、\\nしっかりと楓の想いが\\nこもっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her voice, trembling slightly, was frail... and yet it was strong, and full of everything Kaede felt.",
+   "status": "done"
   },
   {
    "id": "sc175_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分が本当に\\n　許せなくて……\\n　稟くんの傍にいては\\n　いけないって思って……\\n　何度も……\\n　何度も諦めようと\\n　思いました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I truly couldn't forgive myself... I thought that I mustn't be by your side, Rin-kun... Over and over... over and over, I tried to give up...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、あの約束が\\n　あったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But because we had that promise...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束を守らなきゃ\\n　いけないからって\\n　自分を騙して……\\n　私は稟くんの傍に\\n　いたんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I fooled myself, saying that I had to keep our promise... and I stayed by your side, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの傍に\\n　いられるための……\\n　最後の繋がりだったん\\n　です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was the last connection I had... that let me be by your side, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どれだけ俺を想って\\nいてくれていたんだろう。\\n信じられないくらいに\\n強い楓の想いが、\\nその言葉から伝わってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much must she have cared for me all this time? Kaede's feelings, so strong I can hardly believe it, reach me through those words.",
+   "status": "done"
   },
   {
    "id": "sc175_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして伝わってくる\\nからこそ、目の前の\\nこの少女を手放したくない。\\n何よりも、誰よりも\\nいとおしく感じる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And because they reach me, I don't want to let go of this girl in front of me. She's dearer to me than anything, than anyone.",
+   "status": "done"
   },
   {
    "id": "sc175_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は、\\n自分の想いをもう一度、\\nただ素直に紡ぐ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So once more, I simply and honestly put my own feelings into words.",
+   "status": "done"
   },
   {
    "id": "sc175_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が俺に示してくれた\\n気持ちに負けないくらい、\\n強く強く、届けと祈って。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Strongly, so strongly, so as not to lose to the feelings Kaede has shown me. Praying that they'll reach her.",
+   "status": "done"
   },
   {
    "id": "sc175_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺は今まで、\\n　ずっとこの約束を\\n　守ってきた。\\n　だけど、これからも、\\n　あのときの約束を\\n　守りたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I've kept this promise all this time. But I want to go on keeping the promise we made back then, from now on, too.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓と、ずっと\\n　一緒にいたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I want us to be together forever, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺は楓を受け入れたい。\\n　そして、楓に受け入れて\\n　ほしい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I want to accept you, Kaede. And I want you to accept me, too...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の想いに、\\n楓は辛そうな顔で俯いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the face of my feelings, Kaede looked down with a pained expression.",
+   "status": "done"
   },
   {
    "id": "sc175_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてわずかな逡巡。\\nそこにどれだけの想いと\\n考えとを詰め込んでいたの\\nだろう、小さな声で、\\n懸命に言葉を搾り出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then, a brief hesitation. How many thoughts and feelings must she have packed into it? In a small voice, she struggles to wring out the words.",
+   "status": "done"
   },
   {
    "id": "sc175_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分が……\\n　許せなかったんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I couldn't... forgive myself...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私のことを考えて、\\n　私のために自分を犠牲に\\n　してくれていた稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You were thinking of me, Rin-kun. You sacrificed yourself for my sake.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その稟くんを、\\n　ただ拒絶し続けていた\\n　私……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And all I ever did was reject you, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、\\n　楓は分かってくれただろ。\\n　俺が何かを\\n　言うまでもなく、\\n　自分で分かってくれた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you understood in the end, Kaede. I didn't have to say a thing. You understood all on your own.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の言葉に、\\nけれど楓は自らを嘲笑する\\nような笑みを浮かべて\\n頭を振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But at those words of mine, Kaede smiled as though she were mocking herself, and shook her head.",
+   "status": "done"
   },
   {
    "id": "sc175_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は稟くんが好きです。\\n　だから、稟くんのお世話を\\n　したかった。\\n　し続けてきました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I love you, Rin-kun. That's why I wanted to look after you, Rin-kun. That's why I've always done it.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、気付いて\\n　しまったんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But then I realized something...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんへの想いは\\n　本物なのに、\\n　でもその裏で、\\n　違う考えを持つ\\n　自分がいたんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My feelings for you are real, Rin-kun, and yet, behind them, there was another me who was thinking something different.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんを愛して、そして\\n　稟くんに愛してもらえれば\\n　それが自分への許しになる\\n　んじゃないかって、そう\\n　思ってる自分が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who thought that if I loved you, Rin-kun, and if you would love me back, Rin-kun, then perhaps that would mean I was forgiven...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その心が、\\n想いが涙になって、\\n言葉と一緒に楓の瞳から\\n溢れ出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her heart, her feelings turn to tears, and spill from Kaede's eyes together with her words.",
+   "status": "done"
   },
   {
    "id": "sc175_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんへの想いを……\\n　稟くんの想いを！\\n　私自身への、許しを\\n　得るための道具みたいに\\n　している自分が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who was treating my feelings for you, Rin-kun... and your feelings for me, Rin-kun! As if they were just tools to win forgiveness for myself!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんに愛されることで、\\n　自分を許してもらおうと\\n　している私が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who was trying to be forgiven by having you love me, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、\\n　私は許せなかった……！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that is what I couldn't forgive...!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはきっと、\\n自分自身に対する断罪。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It must be a judgment she has passed upon herself.",
+   "status": "done"
   },
   {
    "id": "sc175_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何も悪くなかったはずの\\n幼い楓を、何も悪くない\\n今の楓が罰している。\\n自分自身を許せないでいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Kaede of today, who has done nothing wrong, is punishing the little Kaede who was never at fault either. She can't forgive herself.",
+   "status": "done"
   },
   {
    "id": "sc175_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "誰も許してくれなかった\\nから、自分も自分を\\n許せない。許したくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because nobody ever forgave her, she can't forgive herself, either. She doesn't want to.",
+   "status": "done"
   },
   {
    "id": "sc175_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の、楓自身に対する\\n……断罪。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's judgment... upon Kaede.",
+   "status": "done"
   },
   {
    "id": "sc175_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうしなければ、\\n　一緒にいられないように\\n　思ったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because I felt that if I didn't, I couldn't be together with you...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は止めることの\\n出来なくなった涙を\\n拭うこともせず、\\n声にならない声と一緒に\\n俺の胸に飛び込んできた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without even wiping away the tears she could no longer stop, Kaede flung herself against my chest with a cry that never became a voice.",
+   "status": "done"
   },
   {
    "id": "sc175_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそんな楓を、\\n正面から受け止める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I caught Kaede, head-on.",
+   "status": "done"
   },
   {
    "id": "sc175_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「怖いんです……\\n　稟くんに嫌われてしまう\\n　ことが……\\n　稟くんにだけは……\\n　嫌われたくないんです！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm scared... of you coming to hate me, Rin-kun... You're the one person, Rin-kun... I don't want to be hated by!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんにとって、\\n　わたしが少しでも必要で\\n　いたかった……\\n　不必要だって思われたく\\n　なかった……！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wanted you to need me, Rin-kun, even if only a little... I didn't want you to think you had no need of me...!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was crying.",
+   "status": "done"
   },
   {
    "id": "sc175_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉おばさんを失ってから、\\n俺の嘘に騙されてしまって\\nから、本当の自分の心に\\n気付いてしまってから……\\nきっと、ずっと泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ever since she lost Momiji-san, ever since my lie deceived her, ever since she noticed what was truly in her heart... I'm sure she had been crying all along.",
+   "status": "done"
   },
   {
    "id": "sc175_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分の心を引き裂いて、\\n俺のために尽くして。\\n俺の気持ちを受け入れては\\nいけないとかたくなに\\nなって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tearing her own heart apart, devoting herself to me. Stubbornly convinced that she mustn't accept my feelings.",
+   "status": "done"
   },
   {
    "id": "sc175_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど……そんな日々も。\\n今こうして抱きしめている\\nことが、終わりへと導く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But... even those days are coming to an end. The two of us, holding each other like this, will lead them there.",
+   "status": "done"
   },
   {
    "id": "sc175_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは……稟くん、\\n　は……私を許して\\n　くれますか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... will you... Rin-kun, will you... forgive me...?\"",
+   "status": "done"
   },
   {
    "id": "sc175_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙に濡れた瞳が俺を\\n見つめる。不安と怯えで\\n震えきったその瞳が、\\nただ言葉を求めて\\n俺を見つめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Eyes wet with tears gaze at me. Trembling with worry and fear, those eyes gaze at me, asking only for words.",
+   "status": "done"
   },
   {
    "id": "sc175_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I smiled.",
+   "status": "done"
   },
   {
    "id": "sc175_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思うまま、素直に笑った。\\n優しく、楓を包み込める\\nように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I smiled honestly, just as I felt. Gently, as if to wrap Kaede up in it.",
+   "status": "done"
   },
   {
    "id": "sc175_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「許すも、許さないもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's nothing to forgive or not forgive.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一緒にいるって誓った。\\n　俺はそれを、守り続けてた\\n　だけなんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I swore we'd be together. All I did was keep on keeping that promise.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "傷ついた楓のすべてを\\n受け止めて、今の俺の中に\\nあるすべてを、土見稟の\\n想いのすべてを、\\nしっかりと送り返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I take in everything about the wounded Kaede, and I give back everything that's inside me now, all the feelings of Rin Tsuchimi, making sure that they reach her.",
+   "status": "done"
   },
   {
    "id": "sc175_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「泣かなくていい。\\n　俺の傍でずっと、\\n　笑っててくれれば……\\n　それだけで、\\n　他に何もいらないんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You don't have to cry. If you'll just stay by my side and keep smiling... then I don't need anything else.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... kun...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その顔がわずかに微笑んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was the faintest smile on her face.",
+   "status": "done"
   },
   {
    "id": "sc175_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は涙に濡れたまま、\\nそれでも確かに\\n笑ってくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Still wet with tears, Kaede smiled at me. She truly did.",
+   "status": "done"
   },
   {
    "id": "sc175_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もう一度、\\n　約束しようか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Shall we make our promise one more time?\"",
+   "status": "done"
   },
   {
    "id": "sc175_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのときと\\n　同じ約束を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The same promise we made back then.\"",
+   "status": "done"
   },
   {
    "id": "sc175_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はい……はいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes... Yes!\"",
+   "status": "done"
   },
   {
    "id": "sc175_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "守られてきた約束。\\n忘れることのなかった約束。\\nそれをまた明日に繋ぐ\\nために、俺達は笑顔を\\n見せ合う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A promise that was kept. A promise that was never forgotten. To carry it on into tomorrow once again, we show each other our smiles.",
+   "status": "done"
   },
   {
    "id": "sc175_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのときと同じ場所で、\\nあのときと同じ想いで、\\nあのときと同じ言葉で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the same place as back then, with the same feelings as back then, in the same words as back then.",
+   "status": "done"
   },
   {
    "id": "sc175_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと、一緒に\\n　いてくれないか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Will you stay with me... together forever...?\"",
+   "status": "done"
   },
   {
    "id": "sc175_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと、一緒に\\n　いてください……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please stay with me... together forever...\"",
+   "status": "done"
   },
   {
    "id": "sc175_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのときと同じ、約束を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The same promise as back then.",
+   "status": "done"
   }
  ]
 }

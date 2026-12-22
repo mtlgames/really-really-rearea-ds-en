@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん……あの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun... um...\"",
+   "status": "done"
   },
   {
    "id": "sc202_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、言いたいことは\\n　分かるから、変に気を\\n　遣わないでいいぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I know what you want to say, so there's no need to tiptoe around me.\"",
+   "status": "done"
   },
   {
    "id": "sc202_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃあ、はっきり\\n　聞いちゃうけど……\\n　これって、本当のこと、\\n　なのよね……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then I'll come right out and ask you... This really happened... didn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc202_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当にはっきりしてるな\\nこいつは。\\n俺ははっきりと頷き、\\nその答えを示す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She really does come right out with it. I gave a clear nod, and that was my answer.",
+   "status": "done"
   },
   {
    "id": "sc202_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ああ、本当だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah. It really happened.\"",
+   "status": "done"
   },
   {
    "id": "sc202_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、ですが、\\n　それでは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But then, that would mean...\"",
+   "status": "done"
   },
   {
    "id": "sc202_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、今のを見たかぎりで\\n　は、稟は間接的に\\n　楓ちゃんのお母さんを、\\n　ということになるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, going by what we just saw, it would mean that Rin was indirectly the one who took Kaede-chan's mother from her.\"",
+   "status": "done"
   },
   {
    "id": "sc202_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ち、違います！\\n　それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's wrong! That was...\"",
+   "status": "done"
   },
   {
    "id": "sc202_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すべてを、あの時の\\n俺達を知っている桜が、\\n叫ぶように樹の言葉を\\n否定しようとする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura, who knows everything, who knew us back then, all but shouted as she tried to deny what Itsuki had said.",
+   "status": "done"
   },
   {
    "id": "sc202_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど樹は、最初から\\n信じてないとばかりに\\nいつもの口調で話を続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Itsuki went on in his usual tone, as if he'd never believed it in the first place.",
+   "status": "done"
   },
   {
    "id": "sc202_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けど、本当にそうだと\\n　すれば、今の楓ちゃんの\\n　稟に対する態度が\\n　説明つかない。\\n　何かあるんだろ、稟？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However, if that were really so, there would be no explaining how Kaede-chan treats Rin today. There's something more to it, isn't there, Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc202_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、この記憶が\\n　あったんだ。\\n　多分もう一つあるだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, this memory was in here. There's probably one more to go with it.\"",
+   "status": "done"
   },
   {
    "id": "sc202_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もう少し、\\n　隠し通せるつもりだったん\\n　だけどな。\\n　そういうわけには\\n　いかなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I meant to keep it hidden a little longer. But I guess that wasn't going to happen.\"",
+   "status": "done"
   },
   {
    "id": "sc202_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、真相編を\\n　乞うご期待ってところね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, stay tuned for the thrilling conclusion, where all is revealed. Something like that, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc202_0014",
@@ -230,8 +230,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「……大丈夫。稟だもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's fine. It's Rin.\"",
+   "status": "done"
   }
  ]
 }

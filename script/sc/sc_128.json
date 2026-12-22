@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣いていた。\\n楓は俺を見ながら、\\nまるで泣いてるみたい\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was crying. As she looked at me, it was almost as if Kaede were crying.",
+   "status": "done"
   },
   {
    "id": "sc128_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで……あなたは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why... did you...\"",
+   "status": "done"
   },
   {
    "id": "sc128_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも俺に、なんとか\\n問い詰めようとして……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, she tried somehow to get the answer out of me...",
+   "status": "done"
   },
   {
    "id": "sc128_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを知ることの意味に\\n気付いて、言葉を\\n飲み込んでしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then she realized what it would mean to know it, and swallowed her words.",
+   "status": "done"
   },
   {
    "id": "sc128_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、ゆっくりと\\n後ずさっていく楓。\\n一歩下がる度に、\\n一歩真実に近づいて、\\nその顔が、強張っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And slowly, Kaede began to back away. With every step back, she came one step closer to the truth, and her face grew more and more rigid.",
+   "status": "done"
   },
   {
    "id": "sc128_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「違う、\\n　そんなことないっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, that is not true!\"",
+   "status": "done"
   },
   {
    "id": "sc128_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがて逃げ場を失ったかの\\nように、自分に無理やり\\n言い聞かせるかのように\\n叫ぶ楓。\\nけれど、その声を聞いて\\nくれる人は他には\\nいなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At last, as if she'd run out of places to escape to, as if she were forcing herself to believe it, Kaede cried out. But there was no one else there to hear her.",
+   "status": "done"
   },
   {
    "id": "sc128_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どんなに泣いても、\\n叫んでも、\\n事実は変わらない。\\nそれでも楓は首を振り、\\nただ一人懸命にそれを\\n否定して……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "However much she cried, however much she screamed, the facts wouldn't change. Still Kaede shook her head, all alone, trying desperately to deny it...",
+   "status": "done"
   },
   {
    "id": "sc128_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その場から逃げ出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she ran away.",
+   "status": "done"
   },
   {
    "id": "sc128_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc128_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てて追おうと\\n手を伸ばし走りだす。\\nけれども楓との差は\\n縮まらない。\\nそれどころかどんどんと\\n広がっていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I reached out and ran after her in a panic. But I couldn't close the distance to Kaede. It only grew wider and wider.",
+   "status": "done"
   },
   {
    "id": "sc128_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "既に視界の中に\\n収めることすら難しいほどに\\n小さくなったその背中に、\\n最後に一度だけ呼びかけ……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her back was already so small that I could barely keep it in sight. I called out to her one last time...",
+   "status": "done"
   },
   {
    "id": "sc128_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、目を覚ました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I woke up.",
+   "status": "done"
   },
   {
    "id": "sc128_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに楓が立っていた。\\nただ静かで、冷たい瞳が\\n俺を見ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was standing there. Eyes that were only quiet, and cold, were looking at me.",
+   "status": "done"
   },
   {
    "id": "sc128_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはあの時、あの冷たい\\n雨の中で見たのと同じ目。\\nあの時の目で俺を見ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They were the same eyes I'd seen that day, in that cold rain. She was looking at me with the eyes she had back then.",
+   "status": "done"
   },
   {
    "id": "sc128_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あなたも、\\n　私と同じですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You are the same as I am.\"",
+   "status": "done"
   },
   {
    "id": "sc128_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてその視線と同じ、\\n静かな言葉が、けれども\\nナイフの刃みたいに\\n鋭い言葉が流れてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then came words as quiet as that gaze, and yet as sharp as the blade of a knife.",
+   "status": "done"
   },
   {
    "id": "sc128_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私があなたを知らない\\n　ように……あなたも、\\n　あの時の私を知らない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just as I do not know you... you do not know who I was then.\"",
+   "status": "done"
   },
   {
    "id": "sc128_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは真っ直ぐな\\n拒絶の言葉。\\n俺と楓、二人の過去が\\n交わらないことを示す、\\n別離の言葉。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They were words of outright rejection. Words of parting, to tell me that our pasts, Kaede's and mine, would never meet.",
+   "status": "done"
   },
   {
    "id": "sc128_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、ここまでです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then this is as far as we go.\"",
+   "status": "done"
   },
   {
    "id": "sc128_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寂しげに、けれども\\nはっきりと言い捨てると、\\n楓は振り返りもせずに\\nその場を立ち去っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She said it sadly, but with finality, and Kaede walked away without once looking back.",
+   "status": "done"
   },
   {
    "id": "sc128_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓の背中を、\\n俺はかけられる言葉一つ\\nなく、ただ見送った……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't have a single word to say to her. I just watched Kaede's back as she went...",
+   "status": "done"
   },
   {
    "id": "sc128_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あなたがあの時の\\n　私を知らないように、\\n　私もあなたを知らない。\\n　ただ、それだけです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just as you do not know who I was then, I do not know you. That is all it is.\"",
+   "status": "done"
   },
   {
    "id": "sc128_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かな拒絶の意思だけを\\n残して、楓は静かにその場を\\n立ち去っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving behind nothing but her clear rejection, Kaede quietly walked away.",
+   "status": "done"
   },
   {
    "id": "sc128_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな後ろ姿を、\\n俺は言葉一つなく\\n見送っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched her go without a single word.",
+   "status": "done"
   }
  ]
 }

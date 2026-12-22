@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ様です、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work today, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc206_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、なんとか。\\n　でも予想通りだったよ、\\n　記憶の内容」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I managed it somehow. It was just what I expected, though. The memory, I mean.\"",
+   "status": "done"
   },
   {
    "id": "sc206_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「『約束』ですか。\\n　でもこの思い出まで\\n　解放されるということは、\\n　あとはもう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'The Promise,' wasn't it? But if even this memory is being set free, then all that's left now is...\"",
+   "status": "done"
   },
   {
    "id": "sc206_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかしたのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is something the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc206_0004",
@@ -80,8 +80,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「いえ、\\n　なんでもありません。\\n　では、この思い出を\\n　解放しちゃいましょう。\\n　きっと次の世界が\\n　出てきますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's nothing. Now then, let's set this memory free. I'm sure that the next world will appear when we do.\"",
+   "status": "done"
   }
  ]
 }

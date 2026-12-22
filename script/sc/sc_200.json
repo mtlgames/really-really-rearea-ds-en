@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、思い出って、\\n　あとどれくらい残って\\n　るんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, about how many memories are left?\"",
+   "status": "done"
   },
   {
    "id": "sc200_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。多分あと１０\\n　くらいだと思います。\\n　今の調子なら、\\n　本当にすぐですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me see. I think there are probably about ten more. At the rate we're going, it really won't be long now.\"",
+   "status": "done"
   },
   {
    "id": "sc200_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あと１０くらい、か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"About ten more, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc200_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……やっぱりさ、\\n　あの思い出、\\n　あるんだろうな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That memory's bound to be one of them, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc200_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……間違いなく、\\n　あると思います……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I think it is, without a doubt...\"",
+   "status": "done"
   },
   {
    "id": "sc200_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは俺達にとっての\\n空白期間。\\n俺達にとっての小さな呪縛。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For us, it was a blank period. For us, it was a small curse.",
+   "status": "done"
   },
   {
    "id": "sc200_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの思い出をここで\\n解放するということは、\\nきっと皆にも知られることに\\nなるんだろうな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If we set that memory free here, everybody's bound to find out about it...",
+   "status": "done"
   },
   {
    "id": "sc200_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉も同じこと思っている\\nようだった。\\n少し辛そうに俺を見る。\\nが、それも一瞬。\\nすぐに笑顔に変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji seemed to be thinking the same thing. She gave me a slightly pained look. But that lasted only an instant, and then it turned into a smile.",
+   "status": "done"
   },
   {
    "id": "sc200_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、丁度いいです。\\n　あれは、始まりですから。\\n　あの時の思いを忘れない\\n　ようにしないと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it's just as well. That was the beginning, after all. We mustn't forget how we felt back then.\"",
+   "status": "done"
   },
   {
    "id": "sc200_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは強がりなんかじゃ\\nない、本当の意味での\\n笑顔だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She wasn't putting on a brave face. It was a smile in the truest sense.",
+   "status": "done"
   },
   {
    "id": "sc200_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今の楓が、あの時のすべてを\\n受け入れて、そして\\n乗り越えたことに対する証。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was proof that the Kaede of today had accepted everything from back then and overcome it.",
+   "status": "done"
   },
   {
    "id": "sc200_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ。\\n　だって、今は稟くんが\\n　いてくれるんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all right. After all, I have you with me now, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc200_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこまでも強く頷く彼女に、\\n俺もしっかり頷き返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She nodded, as strong as could be, and I gave her a firm nod in return.",
+   "status": "done"
   },
   {
    "id": "sc200_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか。分かった。\\n　じゃあ俺は、全力で楓の\\n　思い出を集めるだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. Got it. Then all I have to do is give everything I've got to gathering Kaede's memories.\"",
+   "status": "done"
   },
   {
    "id": "sc200_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　お願いしますね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. I'm counting on you♪\"",
+   "status": "done"
   },
   {
    "id": "sc200_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれが楓にとっての\\n呪縛でなく、ただの思い出に\\nなったというのなら、\\nそれは喜ばしいことだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it's no longer a curse to Kaede, just a memory and nothing more, then that's something to be glad about.",
+   "status": "done"
   },
   {
    "id": "sc200_0016",
@@ -260,8 +260,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "過去の思い出を持って、\\n新しい思い出を作れば\\nいいだけなんだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All we have to do is take the memories of the past with us, and go on making new ones.",
+   "status": "done"
   }
  ]
 }

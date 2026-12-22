@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみにだ、稟。\\n　ここに一枚の写真がある」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Incidentally, Rin, I have here a certain photograph.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟が恐れ多くも見逃して\\n　しまった亜沙先輩とカレハ\\n　先輩の見目麗しい文化祭\\n　での写真なんだが……\\n　見たいかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It shows Asa-senpai and Kareha-senpai in all their loveliness at the culture festival, a sight you had the audacity to miss, Rin... Would you like to see it?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、そこ！\\n　写真撮影禁止だった\\n　はずなのにどこで\\n　入手したのよっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, you there! Photos were supposed to be banned! Where'd you get your hands on that!?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご安心下さい、亜沙先輩。\\n　ちゃんと合法的に、\\n　裏の盗撮集団から\\n　購入したものです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rest assured, Asa-senpai. I purchased it quite legally, from an underground ring of secret photographers.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこが合法的なのよ。\\n　ちゃんとマージンよこしな\\n　さいよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What part of that is legal!? You'd better give me my cut.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙ちゃん、\\n　ツッコミどころはそこで\\n　いいですの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-chan, is that really the part you wish to object to?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……で、見返りは？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So, what do you want for it?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、もしくは\\n　桜ちゃんの光陽学園時代の\\n　水着写真。\\n　つまりはスク水写真」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A photo of Kaede-chan or Sakura-chan from their Koyo Academy days. The school play, to be precise. The one with the giant radish costumes.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪いが断る。\\n　お前は絶対に裏ルートで\\n　撒き散らすからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, no deal. I know you'd spread it all over the black market.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かってないね、稟。\\n　そんな貴重なものを、なぜ\\n　にわざわざどこの馬の骨\\n　とも分からん奴に見せてや\\n　らなければいけないのさ。\\n　見ていいのはあくまでも\\n　俺様だけだよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You don't understand, Rin. Why should I go out of my way to show something so precious to some nobody off the street? The only one allowed to see it is the great Itsuki!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人とも怯えてるから\\n　却下だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're scaring them both. Request denied.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうあっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauagh!!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、当たり前なのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, what did you expect? So there!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、写真はいい考え\\n　よね。せっかくなんだし、\\n　最後に進級記念写真、\\n　撮らない？次も一緒の\\n　クラスとは限らないし……\\n　あまり会わなくなっちゃう\\n　かもしれないじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A photo's a good idea, though. Since we're all here, why don't we finish up by taking one to celebrate moving up a year? There's no guarantee we'll be in the same class again... and we might not see each other as much.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……麻弓、知恵熱でも\\n　出したのか？\\n　お前にしては信じられない\\n　くらいにまともで納得\\n　出来る意見じゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mayumi, did you think so hard you gave yourself a fever? Coming from you, that's an unbelievably decent and sensible idea.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時々思うんだけど、\\n　土見くんって私に対して\\n　結構辛辣な事言うわよね。\\n　それこそ好きな女の子を\\n　いじめる小学生みたいに\\n　……ああ、もしかして\\n　やっぱり？楓ごめんね！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, sometimes I think you're pretty harsh with me, Tsuchimi-kun. Just like a grade-school boy who picks on the girl he likes... Oh! Don't tell me, is that it after all? Kaede, I'm so sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、近づくな。\\n　時には見ないであげる\\n　ことが幸せな人も\\n　いるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, stay back. Some people are happier if you do them the kindness of not looking.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい、分かりました。\\n　中途半端な同情も\\n　厳禁ですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, I understand. Half-hearted sympathy is strictly forbidden, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うーわー、楓まで。\\n　散々な言われようなの\\n　ですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoooa, not you too, Kaede. You're all being so mean to me, yes indeed...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはい、そこ。\\n　家政婦は見た！暴れる絶稟\\n　幼馴染な正妻とそこに割り\\n　入る不倫妻、はもういい\\n　から。記念写真撮るなら\\n　撮っちゃいましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, okay, you lot. That's enough of 'The Housekeeper Saw It All! Rin on the Rin-page: The Childhood-Sweetheart Wife and the Other Woman Who Barged In!' If we're taking a photo, let's take it already.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「暴れる絶稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"On the Rin-page...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこに割り入る\\n　不倫妻……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The other woman who barged in...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「幼馴染な正妻……\\n　だそうです稟くん。\\n　ぽーっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The childhood-sweetheart wife... That's what she called me, Rin-kun. Bluuush♪\"",
+   "status": "done"
   },
   {
    "id": "sc116_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、そこ突っ込むところ\\nだから楓さんっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, Kaede-san, that's the part where you're supposed to object!",
+   "status": "done"
   },
   {
    "id": "sc116_0026",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃまあ、\\n　記念写真いくのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All righty then, time for our commemorative photo, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓の声に合わせて、一箇所\\nにまとまった俺達は視線を\\n向ける。ちなみに、麻弓が\\n持っているのは光陽学園\\n卒業式のためだけに、\\n幹夫おじさんが買った\\n最高級品だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Mayumi's call, we all squeezed together and looked her way. The camera in her hands, by the way, was a top-of-the-line model that Mikio-san had bought purely for our graduation from Koyo Academy.",
+   "status": "done"
   },
   {
    "id": "sc116_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの部屋にあった\\nものを、勝手に強引に\\n持ち出して使用中。まあ、\\n娘の記念写真だと言えば、\\n問答無用で納得してくれる\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It had been in his room, and we'd made off with it without asking. Well, if we told him it was for a photo of his daughter, he'd forgive us on the spot.",
+   "status": "done"
   },
   {
    "id": "sc116_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、土見くん、\\n　もっとくっついて。\\n　入らないから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, Tsuchimi-kun, squeeze in closer. You won't fit in the picture.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まて。入らないも\\n　何も俺は中心……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold on. What do you mean, I won't fit? I'm in the middle...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりこうしろって\\n　いうことよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What she means is, do this.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ！\\n　あ、亜沙先輩！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek! A-Asa-senpai!?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？楓イヤ？\\n　稟ちゃんに肩抱かれるの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? You don't like it, Kaede? Having Rin-chan's arm around your shoulders?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなこと\\n　絶対ありませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That is absolutely not true!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でわぁ、稟さんも、\\n　もっと楓さんとくっついて\\n　あげませんと♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Theeen you must move a little closer to Kaede-san as well, Rin-san♪\"",
+   "status": "done"
   },
   {
    "id": "sc116_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、分かりましたから\\n　押さないで下さい……\\n　って、樹！どさくさに\\n　紛れて首を締めるなっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, I get it, so please stop pushing... Hey, Itsuki! Don't use the confusion to strangle me!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに、気にすることは\\n　ないよ。ただ俺様も稟を\\n　見習って、その肩を\\n　抱いているだけさっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, don't let it trouble you. The great Itsuki is merely following your example, Rin, and putting an arm around your shoulders!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、入ってる！\\n　マジで入ってるっ！\\n　チョークチョーク！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You've got it locked in! It's seriously locked in! I'm choking! Choking!!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめだよ、緑葉くん。\\n　楓ちゃんの邪魔しちゃ。\\n　馬に蹴られて死んじゃう\\n　からね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You mustn't, Midoriba-kun. Don't get in Kaede-chan's way. People who come between sweethearts get kicked to death by horses, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「止めないでくれるかい、\\n　桜ちゃん！\\n　俺様には分かるんだ！\\n　俺様は今この時、この幸せ\\n　独り占め男を亡き者にする\\n　ために生まれてきたん\\n　だって！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you kindly not stop me, Sakura-chan!? I understand it now! I was born for this very moment, to rid the world of this man who hogs all the happiness for himself!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまり……\\n　お前を殺して俺も死ぬ、\\n　ということですわね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words... 'I'll kill you, and then myself.' That is what you mean, isn't it♪\"",
+   "status": "done"
   },
   {
    "id": "sc116_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "謎はすべて解けたとばかりに\\n自信いっぱいで、手をぽん、\\nと叩くカレハ先輩。\\nちょっと待て。この人が\\nこういう態度を取るという\\nことは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Brimming with confidence, as if every mystery had been solved, Kareha-senpai clapped her hands together. Wait a second. When she acts like this, it can only mean...",
+   "status": "done"
   },
   {
    "id": "sc116_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、それはありま\\n　せんっ。この俺様の過去と\\n　未来と今に誓って\\n　その汚名だけは全力で\\n　拒否しますっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it is not! I swear by my past, my future and my present that I reject that slander with all my might!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……残念ですわ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, my... What a pity...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹よ、よくぞ気が\\n付いた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good catch, Itsuki...",
+   "status": "done"
   },
   {
    "id": "sc116_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　稟くん続きだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, Rin-kun, where were we?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「続きよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, where were we?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「続きなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Where were we, indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー……やっぱりやらなきゃ\\nだめっぽいですねえ、\\nこれは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh... Looks like I'm not getting out of this one...",
+   "status": "done"
   },
   {
    "id": "sc116_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……\\n　お、お邪魔します……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... P-Pardon the intrusion...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうぞ\\n　いらっしゃいませ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please, make yourself at home...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだこのカップル……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is with this couple...?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言わないで\\n下さい桜さん……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Please don't say that, Sakura-san...",
+   "status": "done"
   },
   {
    "id": "sc116_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん……\\n　熱く、ないですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun... It isn't too... warm for you, is it...?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、全然」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, not at all.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I see...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、幸せそうな\\n　顔しちゃってるわよねー、\\n　楓ったら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wooow, would you look at that happy face! Oh, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's not...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあこれ以上いじめると、\\n　楓、湯気出して倒れちゃい\\n　そうだから、もう撮っちゃ\\n　いましょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if we tease her any more, Kaede's gonna blow steam and keel over, so let's just take it already.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いじめるのは、その後で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We can tease her after that.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に鬼ですね\\n　あなた……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really are a monster, you know that...?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　いくのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, here we go, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "セルフタイマーをセットし、\\n大急ぎで俺達の中へと\\n混ざる麻弓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi set the self-timer and dashed over to join us.",
+   "status": "done"
   },
   {
    "id": "sc116_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてシャッターが\\n確かに音を立てた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the shutter gave a good, clear click.",
+   "status": "done"
   },
   {
    "id": "sc116_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナ一学年、\\n　最後の思い出だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So that's our last memory of first year at Verbena.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。いい思い出が\\n　出来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. We've made a lovely memory.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って笑うみんなの\\n前で、だが麻弓は一冊の\\n本を取り出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone was smiling at that. But then, right in front of us, Mayumi pulled out a book.",
+   "status": "done"
   },
   {
    "id": "sc116_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今のくらいで満足するのは\\n　ちょっと早いわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a little early to be satisfied with just that.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言いながら浮かべた\\nニンマリ笑いに戦慄を\\n覚えたのは俺だけか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Was I the only one who shuddered at the smirk that came with those words?",
+   "status": "done"
   },
   {
    "id": "sc116_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、\\n　今度は何を企んだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you plotting this time?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「人聞き悪いわねえ。\\n　普段頑張る健気な楓の\\n　ために、このような\\n　豪華商品を用意して\\n　みましたあっ、\\n　なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What a nasty way to put it. For our sweet, hardworking Kaede, I've prepared this deluxe prize, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc116_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「豪華絢爛！\\n　土見稟バーベナ一年生時\\n　写真集ー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In all its dazzling glory! The Rin Tsuchimi Photo Book: First Year at Verbena!!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はブホッと思わず盛大に、\\n口に含んでいた紅茶を\\n噴き出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Pffft! I sprayed out a spectacular mouthful of tea.",
+   "status": "done"
   },
   {
    "id": "sc116_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くんの\\n　ですかっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Of Rin-kun!?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん、ちょっと\\nキャラ違いませんか……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san, aren't you a little out of character...?",
+   "status": "done"
   },
   {
    "id": "sc116_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この麻弓＝タイムの\\n　あらゆるコネを利用して、\\n　あっちからこっちこっち\\n　からあっちと手に入れた\\n　至高の土見くん写真を\\n　余すところなく\\n　完全網羅っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Using every last connection that I, Mayumi Thyme, possess, I've gathered the finest Tsuchimi-kun photos from here, there and everywhere, and it's got every single one of them!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからといって、\\n　んな写真集作れる\\n　ほどの枚数、\\n　普通ないだろっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, normally there wouldn't be enough photos of me to fill a whole book!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん、実は本当に\\n　分かってなかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan, did you seriously not know?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come again?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、知らぬが\\n　仏とも言いますし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, they do say that ignorance is bliss.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、この一点に\\n　おいては、稟も俺様と\\n　肩を並べられるという\\n　ことだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, on this one point, even you can stand shoulder to shoulder with the great Itsuki, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おい、本当になんの\\n　話を……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, seriously, what are you all talking about...?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……私でも\\n　噂くらいは聞いたことが\\n　あるんだよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... Even I've heard the rumors, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そんな呆れた風に\\n　言われても……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you don't have to sound so exasperated about it...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、少なくとも本人の\\n　預かり知らぬところで、\\n　無数の写真が飛び交って\\n　いた、ということよ。\\n　それこそ写真集の一冊や\\n　二冊じゃすまないくらい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, the point is, countless photos have been flying around without the man himself knowing a thing about it. Enough that one or two photo books wouldn't even begin to cover it.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓、知ってたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede, did you know about this?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっとぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なぜ目を逸らす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Why are you looking away?",
+   "status": "done"
   },
   {
    "id": "sc116_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、頑張る\\n　尽くしッ娘、楓のために\\n　作ってみました。\\n　土見稟・厳選写真集っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And so I made this for our devoted, hardworking Kaede. Rin Tsuchimi: The Handpicked Photo Collection!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりは盗撮写真集\\n　かい！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, it's a book of secretly taken photos!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仕方ないじゃない。\\n　土見くん、あまり写真に\\n　積極的じゃないんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I had no choice. You're not exactly eager to have your picture taken, Tsuchimi-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普通の人間は日常生活で\\n　まで写真集が作れるほどの\\n　写真を撮らんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Normal people don't take enough photos of their daily lives to fill a book!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　人の盗撮写真を当たり前の\\n　ように差し出すな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. Don't hand over secret snapshots of a person as if it were the most natural thing in the world.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一生懸命作ったのよぉ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I worked so haaard on it.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一生懸命作ることで\\n　盗撮が無罪になるなら、\\n　今頃うちは楓目当ての\\n　パパラッチで埋め尽くされ\\n　てるだろうに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If working hard on it made it legal, there'd be a paparazzo after Kaede in every corner of our house by now.\"",
+   "status": "done"
   },
   {
    "id": "sc116_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううぅ……折角、\\n　楓のために頑張って\\n　集めたのにぃ。\\n　しょうがないわね。\\n　土見くんがそこまで\\n　言うなら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu... And after I went to all that trouble collecting them for Kaede, too... Oh, well. If you're going to be like that about it, Tsuchimi-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan!!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ガシっと麻弓の両肩を\\nしっかり掴み、\\n楓がズズイっと迫り寄る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede clamped both hands onto Mayumi's shoulders and loomed in close.",
+   "status": "done"
   },
   {
    "id": "sc116_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「課題だとか、\\n　い〜っぱい写させて\\n　あげましたよねっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I let you copy my assignments sooo many times, didn't I!?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0105",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あげましたよねっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Didn't I!!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Here you go...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待ておい麻弓っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, wait, Mayumi!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、私だって命は\\n　惜しいのですよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, even I value my life, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こ、こいつ、楓に迫力負け\\nして譲り渡しやがった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sh-She actually caved to Kaede's sheer intensity and handed it over...",
+   "status": "done"
   },
   {
    "id": "sc116_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの……写真集……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A photo book... of Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc116_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本気でウットリとした\\n表情で、俺の写真集を手に\\n取る楓。\\n宝物だとでもいうように、\\n力いっぱい抱き締める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a look of genuine rapture, Kaede took the photo book of me into her hands. Then she hugged it with all her might, as if it were a treasure.",
+   "status": "done"
   },
   {
    "id": "sc116_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幹夫おじさん……\\n楓に対する見方が\\n少し変わりそうです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san... I think the way I see Kaede may be about to change a little...",
+   "status": "done"
   },
   {
    "id": "sc116_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ折角だし、\\n　稟ちゃん写真集お披露目会\\n　へと移行しましょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, since we've got it, let's move on to the grand unveiling of the Rin-chan photo book!\"",
+   "status": "done"
   },
   {
    "id": "sc116_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse me?\"",
+   "status": "done"
   },
   {
    "id": "sc116_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「異議なし、ですわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No objections here♪\"",
+   "status": "done"
   },
   {
    "id": "sc116_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "問答無用の天然果汁１００％\\nな笑顔が俺を貫く。\\nそして、その場の空気が\\n俺の反対を決して許して\\nくれていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Their smiles, made from 100% natural fruit juice, ran me straight through, no questions asked. And the mood in the room was never going to allow any objection from me.",
+   "status": "done"
   },
   {
    "id": "sc116_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かくて進級記念パーティー\\nは、最後の最後にとんでも\\nないものを見て閉幕と\\n相成りました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so, with one last look at something outrageous, our party to celebrate moving up a year came to a close...",
+   "status": "done"
   },
   {
    "id": "sc116_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この日のことは、正直\\nあまり語りたくない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To be honest, I'd rather not say much more about that day...",
+   "status": "done"
   }
  ]
 }

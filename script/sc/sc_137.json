@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしもし芙蓉ですが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello, Fuyou residence.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "鳴り響く電話に慌てて\\n飛びつけば、聞きなれた声が\\n飛び込んできた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The phone was ringing. I made a dive for it, and a familiar voice came flying out at me.",
+   "status": "done"
   },
   {
    "id": "sc137_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、稟くんだ。\\n　凄い、一撃必中だね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, it's you, Rin-kun. Amazing, a hit on the very first shot♪\"",
+   "status": "done"
   },
   {
    "id": "sc137_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと、俺に用があった、\\n　に訳せばいいのかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uhh, do I translate that as 'You're the one I wanted to talk to'?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あったり、だよ♪\\n　こんばんわ、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Correct♪ Good evening, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、こんばんは。\\n　どうした、桜が俺に\\n　電話なんて珍しいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, good evening. What's up, Sakura? It's not often you call me.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。実はね、\\n　ちょっと協力してほしい\\n　ことがあるんだけど、\\n　明日って暇かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm. The thing is, there's something I'd like you to help me with. Are you free tomorrow?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日か？ちょっと待った。\\n　ええと…………ああ、\\n　特に用事はないな。\\n　何があるんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tomorrow? Hang on a second. Let's see......... Yeah, I've got nothing in particular on. What's happening?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の彼氏に\\n　なって下さいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please be my boyfriend!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0009",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……だめ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...No?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、ダメ、\\n　というかその……まさか、\\n　いきなり電話で告白される\\n　とは思わなかったから、\\n　かなり驚いた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's not a no, it's more like... I never expected somebody to confess to me over the phone out of nowhere, so I'm pretty stunned.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？\\n　告白って……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Confess...?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0015",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……きゃあんっ！！\\n　あ、あの、ごめんねっ。\\n　そ、そういうつもりじゃ\\n　ないの！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Eeek!! U-Um, I'm sorry! Th-That's not how I meant it!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ならどういうつもりが\\nあるというんだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So how else could she have meant it, I wonder...",
+   "status": "done"
   },
   {
    "id": "sc137_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのね、明日\\n　木漏れ日通りの\\n　おもちゃ屋さんで、\\n　カップルフェアっていうの\\n　があって、カップルで\\n　いくと、ぬいぐるみとか\\n　安くなるんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You see, the toy store on Komorebi Street is having something called a Couples' Fair tomorrow, and if you go as a couple, plush toys and things are cheaper.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前々から欲しかった\\n　ぬいぐるみがあるのっ！！\\n　おっきいのっ！\\n　ギュってダッコ\\n　出来るのっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's a plush I've been wanting for ages and ages!! A big one!! One you can really squeeze in your arms!!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけどね、だけどね、\\n　私のお小遣いじゃあ\\n　やっぱり厳しくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you see, but you see, it's just too much for my allowance...\"",
+   "status": "done"
   },
   {
    "id": "sc137_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、出来たら\\n　稟くんに付き合って\\n　ほしいのっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So if you possibly could, I'd like you to come with me, Rin-kun!!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、実に桜らしいといえば\\n桜らしいか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if anything is typical of Sakura, I suppose this is...",
+   "status": "done"
   },
   {
    "id": "sc137_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、俺に彼氏役？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And you want me to play the boyfriend?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だって……彼氏役の\\n　人って考えたら……\\n　稟くんしか思いつかな\\n　かったんだもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-Because... when I thought about who could play my boyfriend... you were the only one I could think of, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc137_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やっぱり……\\n　演技でも彼氏を名乗って\\n　もらうんだし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I mean... even if it's only acting, he'd be calling himself my boyfriend, so...\"",
+   "status": "done"
   },
   {
    "id": "sc137_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なるほど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I see.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな桜の言葉に、\\n自然と顔が赤くなる。\\n声の調子からいって、\\n恐らく向こうも同じだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hearing that from Sakura, I could feel my face going red all by itself. From the sound of her voice, it was probably the same on the other end.",
+   "status": "done"
   },
   {
    "id": "sc137_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それであの……\\n　へ、返答やいかにっ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So, um... Wh-What say you, good sir?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「了解しました。\\n　一日彼氏、務めさせて\\n　いただきます、お姫様」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Understood. It will be my honor to serve as your boyfriend for a day, princess.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やったっ。\\n　ありがとうね、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yay! Thank you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　明日のお昼に光陽公園で。\\n　お願いしまーす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then I'll see you tomorrow at noon, in Koyo Park. I'm counting on you!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう待ちきれないという\\nほどに明るい声を残し、\\n電話は切れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, in a voice so bright that she clearly couldn't wait another minute, she hung up.",
+   "status": "done"
   },
   {
    "id": "sc137_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カップルフェアねえ。\\n　目的がぬいぐるみという\\n　あたり間違いなく桜だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A Couples' Fair, huh? The fact that she's in it for a plush toy makes it Sakura beyond any doubt.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、誰でもいいという\\nわけでない彼氏役。\\nそれに選ばれたとなれば、\\n素直に喜んで受けましょう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, she'd said she wouldn't want just anybody to play her boyfriend. If I was the one chosen for the job, I'd simply be glad and accept.",
+   "status": "done"
   },
   {
    "id": "sc137_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　お待たせしましたっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, sorry to keep you waiting!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんか、やたらと\\n　元気いっぱいだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're awfully full of energy today.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろんですっ。\\n　だって、今日念願叶って、\\n　ついにあの子が私の部屋に\\n　来るかもしれないんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course I am! After all, today my dearest wish might come true, and that little one might finally be coming to live in my room.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、今日は私、\\n　一日稟くんの彼女さん\\n　だしね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And besides, today I'm your girlfriend for the whole day, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しさいっぱいの笑顔を\\n浮かべて、桜が俺に\\n飛びついてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a smile brimming over with happiness, Sakura threw her arms around me.",
+   "status": "done"
   },
   {
    "id": "sc137_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、桜？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これくらいした方が、\\n　カップルらしくない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't it more couple-like if we go this far?\"",
+   "status": "done"
   },
   {
    "id": "sc137_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうは言われても、\\nこちとら今までカップル\\n経験なんて無いわけで。\\nまあ、それは桜も同じだから\\nこそ、何かずれているん\\nだろうけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's all very well, but I had zero experience at being half of a couple. Then again, neither did Sakura, which was probably why something about this was a little off.",
+   "status": "done"
   },
   {
    "id": "sc137_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "にしても、ここまで\\nはしゃぐ桜も珍しい。\\n余程欲しくてたまらなかった\\nぬいぐるみなんだろうな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, it was rare to see Sakura this excited. She must have been dying to have that plush.",
+   "status": "done"
   },
   {
    "id": "sc137_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、早いとこ\\n　買いに行っちゃおう。\\n　売り切れたらバカらしい\\n　しな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, let's go and buy it, quick. We'd look pretty silly if it sold out.\"",
+   "status": "done"
   },
   {
    "id": "sc137_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、そうだね。\\n　まずは確保しなくちゃっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, you're right. First of all, we have to secure it!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜はごく自然に俺の手を\\n握ると、そのまま走り出す。\\nいやちょっと待って下さい\\n桜さん？\\nあなたの持久力に合わせ\\nますと、私、大変なことに\\nなるんですけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura took my hand as if it were the most natural thing in the world and broke into a run. Er, one moment, please, Sakura-san? If I am to match that stamina of yours, I'm going to be in serious trouble.",
+   "status": "done"
   },
   {
    "id": "sc137_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらほら、行くよ稟くん♪\\n　このままお店まで\\n　全力疾走ーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, come on, let's go, Rin-kun♪ Full speed ahead, all the way to the store!\"",
+   "status": "done"
   },
   {
    "id": "sc137_0048",
@@ -740,8 +740,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「ま、マジですかーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Seriouslyyy!?\"",
+   "status": "done"
   }
  ]
 }

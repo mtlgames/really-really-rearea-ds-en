@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、やっぱり\\n　まとめられちゃったの\\n　かしらねえ、私たち」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wellll, I guess they went and lumped us all together after all, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc118_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様と楓ちゃんとの\\n　未来を、運命が祝福して\\n　いるのかもしれないな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Perhaps fate is giving its blessing to the future that Kaede-chan and the great Itsuki will share.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「安心しろ、それだけは\\n　決してありえない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry. That's the one thing that will never, ever happen.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありえたとしても\\n　やり直しなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And even if it did, we'd make them do it over, so there!\"",
+   "status": "done"
   },
   {
    "id": "sc118_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "天が許そうが地が許そうが、\\n他のすべてが決して許さない\\nから安心しろ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Heaven may allow it and the earth may allow it, but everything else in existence never will. So don't you worry.",
+   "status": "done"
   },
   {
    "id": "sc118_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、またこうして\\n　みんな一緒です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But this way, we're all together again.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな……一緒だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... We're together.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんといっても。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After all...",
+   "status": "done"
   },
   {
    "id": "sc118_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、さすがに\\n　今日くらいは全員無遅刻で\\n　揃ってるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good. Today of all days, at least, everyone's here and nobody's late.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このお方まで一緒な\\nくらいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...we're even together with this fine lady.",
+   "status": "done"
   },
   {
    "id": "sc118_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、ちなみに、だ。\\n　恐らくはこの学年で一番\\n　問題となるであろう二人を\\n　このクラスで預からせて\\n　もらった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, by the way. I've taken charge of the two who will most likely be the biggest problems in this year. They're in this class.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあそれが誰かは\\n　言わずとも全員理解して\\n　いるとは思うが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I trust you all know who I mean without my having to say it.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つっちー、楓。\\n　すまんがお前達は\\n　お目付け役だ。\\n　その二人の面倒、\\n　しっかり頼むぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tsucchi, Kaede. Sorry, but you two are their minders. I'm counting on you to keep those two in line.\"",
+   "status": "done"
   },
   {
    "id": "sc118_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なるほど……\\n　こういう手も\\n　あったのな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see... So that's how they worked it out...\"",
+   "status": "done"
   },
   {
    "id": "sc118_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今年も楽しい一年に\\n　なりそうですね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It looks like this is going to be another fun year♪\"",
+   "status": "done"
   },
   {
    "id": "sc118_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ま、それだけは\\n間違いないか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, that much is certain.",
+   "status": "done"
   },
   {
    "id": "sc118_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まったく……進級記念\\nパーティーの時の記念写真は\\nなんだったのやら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good grief... So what was that commemorative photo at our party even for?",
+   "status": "done"
   },
   {
    "id": "sc118_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれはあれでいいもの\\nだけどさ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not that it isn't a nice thing to have.",
+   "status": "done"
   }
  ]
 }

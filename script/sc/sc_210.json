@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "数日ぶりの学園は、\\n通学路と同じ。\\n妙に新鮮な感じがした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After several days away, school was just like the road to it. It felt strangely fresh.",
+   "status": "done"
   },
   {
    "id": "sc210_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大勢の生徒達で賑わう\\n校門も、どこかいつもと\\n違って見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even the school gate, bustling with crowds of students, looked somehow different from usual.",
+   "status": "done"
   },
   {
    "id": "sc210_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだか知らないが、\\n　やたらと久しぶりな\\n　感じがするなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't know why, but it feels like it's been an awfully long time.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「実際は一週間も\\n　休んでないんです\\n　けどね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We weren't actually away for even a week, though...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、それだけこの学園に、\\n俺達が慣れ親しんでいると\\nいうことか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I guess that just shows how attached the two of us have grown to this school.",
+   "status": "done"
   },
   {
    "id": "sc210_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とはいえ中間試験も\\n　近いわけだし、遅れを\\n　取り戻さないとな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That said, midterms are coming up, so we've got to make up for lost time.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。頑張りましょうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Let's do our best, shall we?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心機一転。\\n新たな家族も増えたこと\\nだし、気合を入れ直して\\n新しい毎日を送るとしよう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Time to turn over a new leaf. We've got a new member of the family, too, so I'll pull myself together and live each new day to the fullest!",
+   "status": "done"
   },
   {
    "id": "sc210_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は〜ろ〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hel-looo!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと希望に燃えた\\n瞬間響いた声に、\\n俺は条件反射ともいうべき\\n速度で反応すると身構えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was still burning with hope when that voice rang out, and I reacted with what you could only call the speed of a conditioned reflex. I braced myself.",
+   "status": "done"
   },
   {
    "id": "sc210_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この声はっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That voice!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "間違いない！\\n緑の髪の小悪魔っ！！\\n背後からの攻撃を警戒し、\\nだからといって側面を留守に\\nすることもなく周囲の気配を\\n探る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No mistake! The green-haired little devil!! I guarded against an attack from behind, without leaving my flanks open either, and probed the area for any sign of her.",
+   "status": "done"
   },
   {
    "id": "sc210_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、そんな俺の反応を\\nものの見事に裏切って……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she betrayed my every expectation, and beautifully, too...",
+   "status": "done"
   },
   {
    "id": "sc210_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えい。おっはよ、\\n　稟ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hup! Mornin', Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その人は、俺の腕に\\nぎゅうっと抱きついた。\\n腕に押し当てられた\\n二つの胸が大きく形を\\n変えるものの、\\n亜沙先輩はまるで気にせず\\n笑っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She threw both arms around mine and squeezed. It was a bone-crushing hug, and I could hear my elbow creak, but Asa-senpai just laughed as if it were nothing.",
+   "status": "done"
   },
   {
    "id": "sc210_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん、なに？\\n　どうかした？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm, what? Something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ。今日は\\n　いつもとパターン\\n　違うんですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No. It's just that you're not following the usual pattern today...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　ひょっとして叩いた方が\\n　点数高かった？\\n　うわー、やっぱり稟ちゃん\\n　そっちかあ……判断ミス」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Don't tell me I'd have scored more points with a slap on the back? Aw, man, so that's what you're into after all, Rin-chan... Bad call on my part.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね稟ちゃん\\n　今の無し。\\n　もう一回やり直ーすっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, Rin-chan, that one didn't count. I'm gonna take it from the toooop!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本気で落胆した顔を\\n浮かべると、俺の腕から\\n離れようとする亜沙先輩。\\nいや、ちょっと待てっ！\\nなぜにそっちの考えに\\n行き着く！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looking genuinely crestfallen, Asa-senpai started to let go of my arm. Whoa, hold on a second! How on earth did you arrive at that conclusion!?",
+   "status": "done"
   },
   {
    "id": "sc210_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しないでいいです！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please don't!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あら。\\n　遠慮しないでいいのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh? No need to be shy.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てて否定する俺に\\n亜沙先輩は笑うと、\\nすかさずまた抱きついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai laughed at my frantic denial and promptly latched on to me again.",
+   "status": "done"
   },
   {
    "id": "sc210_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのう……\\n　亜沙先輩……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Umm... Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今一つ状況の掴めない中、\\n困ったように尋ねる楓。\\n亜沙先輩はそんな楓の顔を\\nしっかりと見据え……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede asked it with a troubled look, not quite able to grasp what was going on. Asa-senpai looked Kaede squarely in the face...",
+   "status": "done"
   },
   {
    "id": "sc210_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時雨亜沙、\\n　宣戦布告しちゃいます♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Asa Shigure, hereby declare war♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と可愛くウインクを\\n一つ送った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...and gave her a cute wink.",
+   "status": "done"
   },
   {
    "id": "sc210_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん争奪戦、\\n　ボクも参加ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm joining the battle for Rin-chan, too!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お待ち下され女王陛下。\\nそれ何かおかしいです\\nからっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I beg you to wait, Your Majesty. Something about that is not right!",
+   "status": "done"
   },
   {
    "id": "sc210_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあの、争奪戦も\\n　何も既に俺は楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, um, what battle? I'm already with Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんは黙って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan, hush.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0034",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんね、似てるの。\\n　ボクがこの三世界で\\n　一番尊敬してる人に。\\n　そのことを意識しだし\\n　たら、もう止まらなく\\n　なっちゃった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, Rin-chan's a lot like someone. The person I respect most in all the three realms. And once I started noticing that, I just couldn't stop...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、ごめんね、楓。\\n　ボクも本気で戦うから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, sorry, Kaede. I'm gonna fight for real, too.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔はいつも通りの\\n楽しげな笑顔だったけれど、\\nその言葉は冗談じゃ\\nなかった。\\n間違いなく本心だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She had the same cheerful smile as always, but those words were no joke. She meant them, without a doubt.",
+   "status": "done"
   },
   {
    "id": "sc210_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あの、\\n　そこに俺の意思は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, excuse me, but don't my wishes come into this at...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "乾いた笑いを浮かべて\\n言う俺に、亜沙先輩は\\nニッコリ笑顔。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it with a dry laugh, and Asa-senpai beamed at me.",
+   "status": "done"
   },
   {
    "id": "sc210_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなものはない。\\nその笑顔が何より雄弁に\\n語っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They do not. That smile said it more eloquently than anything.",
+   "status": "done"
   },
   {
    "id": "sc210_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは……な、\\n　なんというか……亜沙先輩\\n　らしいですよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahaha... Th-That's, how should I put it... very much like you, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな亜沙先輩に、\\n楓も引きつった笑みをただ\\n浮かべる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede, for her part, could only give Asa-senpai a strained smile.",
+   "status": "done"
   },
   {
    "id": "sc210_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、その笑みが、\\n唐突に満面の笑顔へと\\n変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then, all of a sudden, that smile changed into a radiant one.",
+   "status": "done"
   },
   {
    "id": "sc210_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、私だって\\n　絶対に負けません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I have no intention of losing, either. Absolutely not.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh my.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までの楓だったら、\\nこんなときには絶対に\\n出なかったはずのその\\n表情に、俺も亜沙先輩も\\n思わず驚きの声を漏らす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was an expression that the Kaede I'd known until now would never have worn at a moment like this. Both Asa-senpai and I let out a sound of surprise.",
+   "status": "done"
   },
   {
    "id": "sc210_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ついさっき、\\n　稟くんに誓ったばかり\\n　なんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all, I made a vow to Rin-kun only a little while ago.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、覚悟して\\n　おいて下さいね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please be prepared, Asa-senpai♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、そんな俺達の様子に\\n少しも動じることなく、\\nきっぱりと言い切った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede wasn't the least bit fazed by our reaction, and she said it flat out.",
+   "status": "done"
   },
   {
    "id": "sc210_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、\\n　よく言った楓っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right! Well said, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな楓に、\\n同じく満面の笑みを浮かべる\\n亜沙先輩。\\n俺も素直に笑ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Asa-senpai gave Kaede a radiant smile of her own. I couldn't help but smile, too.",
+   "status": "done"
   },
   {
    "id": "sc210_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「挑戦者として、\\n　正々堂々あらゆる手段を\\n　使って勝ちに行くから\\n　ね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As the challenger, I'm gonna fight fair and square and use every trick in the book to win♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「非常に難しい正々堂々\\n　ですねそれは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's an extremely difficult kind of fair and square...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然背後から鉄パイプの\\n一つくらいは持って\\n暴れてきそうだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wouldn't put it past her to come at us from behind, swinging a steel pipe or something.",
+   "status": "done"
   },
   {
    "id": "sc210_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「頑張ってくれよ、楓。\\n　俺達の約束のために」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Give it your best, Kaede. For the sake of our promise.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　お任せ下さい、稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Just leave it to me, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこにあるのは最高の笑み。\\n俺が求めたその少女が、\\n俺のために笑ってくれる。\\nそれはきっと最高の幸せ。\\n一度失い、だけどまた手に\\n入れた俺達だけの幸せ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there it was, the greatest smile of all. The girl I'd longed for, smiling for me. I'm sure there's no greater happiness than that. A happiness that's ours alone, one we lost once, and then won back again.",
+   "status": "done"
   },
   {
    "id": "sc210_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "道の向こうからやってくる\\n友人達の姿が見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could see our friends coming toward us from down the road.",
+   "status": "done"
   },
   {
    "id": "sc210_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "シアがいて、ネリネがいて、\\n麻弓がいて、樹がいて、\\nカレハ先輩がいて。\\n家に帰ればプリムラが、\\n少し足を向かわせれば桜が。\\nそしていま、\\nこの隣には亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's Sia, there's Nerine, there's Mayumi, there's Itsuki, there's Kareha-senpai. Primula's waiting when we go home, and Sakura's only a short walk away. And right now, here beside us, there's Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc210_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな大勢の友人達が、\\n俺達と一緒に笑ってくれる。\\nこれからもきっと笑って\\nくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All those friends, laughing together with us. And I'm sure they'll go on laughing with us from now on, too.",
+   "status": "done"
   },
   {
    "id": "sc210_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日も、明日も、明後日も、\\nきっと変わらない日々を\\n心に抱いて。\\nそして昨日の思い出に\\n変えて。\\nずっと一緒に積み重ねて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today, tomorrow, and the day after that, we'll hold these unchanging days in our hearts. And we'll turn them into yesterday's memories. Piling them up, together forever.",
+   "status": "done"
   },
   {
    "id": "sc210_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺と同じ思い出を持つ君に。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To you, who share the same memories as me.",
+   "status": "done"
   },
   {
    "id": "sc210_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "君と同じ思い出を持つ俺へ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To me, who shares the same memories as you.",
+   "status": "done"
   },
   {
    "id": "sc210_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからも同じ思い出を。\\n君と俺がいる思い出を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May we go on sharing the same memories. Memories that have you and me in them.",
+   "status": "done"
   },
   {
    "id": "sc210_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、そんな俺の反応を\\nものの見事に裏切って……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she betrayed my every expectation, and beautifully, too...",
+   "status": "done"
   },
   {
    "id": "sc210_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えい。\\n　おっはよ、稟ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hup! Mornin', Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その人は、俺の腕に\\nぎゅうっと抱きついた。\\n思いきり柔らかいものを\\n押し当てつつも、\\n亜沙先輩はまるで気にせず\\n笑っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She threw both arms around mine and squeezed. She was putting everything she had into it, and my bones were creaking, but Asa-senpai just laughed as if it were nothing.",
+   "status": "done"
   },
   {
    "id": "sc210_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど俺達は、\\nそんな亜沙先輩の姿を見て、\\nただ驚きだけしか浮かばな\\nかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when we saw what Asa-senpai looked like, astonishment was all that the two of us could manage.",
+   "status": "done"
   },
   {
    "id": "sc210_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai!?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、ええ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-Whaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　なに？\\n　どうかした？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? What? Something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかしたもなにも、\\n　その髪……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you mean, something wrong? Your hair...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああこれ。\\n　うん、ちょっとした\\n　イメチェン。\\n　稟ちゃん、こっちの方が\\n　好きそうだったから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, this. Yeah, just a little makeover. 'Cause it seemed like you'd like it better this way, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリと笑う亜沙先輩。\\nそれは、記憶世界の中で\\n見た、まさに理想の\\n亜沙先輩の姿で……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai beamed at us. She looked just as she had in the memory world, the very picture of the ideal Asa-senpai...",
+   "status": "done"
   },
   {
    "id": "sc210_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日までは間違いなく\\nショートだった亜沙先輩。\\nけれど今は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Until yesterday, Asa-senpai's hair had been short, no doubt about it. But now...",
+   "status": "done"
   },
   {
    "id": "sc210_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "腰まで伸びたその髪に、\\n俺はなんとか驚きを\\n飲み込む。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now it reached all the way down to her waist. Somehow, I managed to swallow my surprise.",
+   "status": "done"
   },
   {
    "id": "sc210_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「イ、イメチェンって\\n　……本物……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A m-makeover...? Is that real...?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、色々ありまして、\\n　髪の長さに関しては、\\n　結構自由になるのよね、\\n　ボク」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, for all sorts of reasons, I'm pretty free to choose how long my hair is, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、好みの長さとか\\n　あったら言って♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So if there's a length you like, just say the word♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じ、自由になるって、\\n　どういう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"F-Free to choose? What do you mean by...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "可能性として考えられる\\nものは一つしかない。\\nそして、その一つなら、\\n確かに可能かもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was only one possibility I could think of. And if it was that one, then yes, it might well be doable.",
+   "status": "done"
   },
   {
    "id": "sc210_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔法……ですか……？\\n　でも、亜沙先輩は\\n　人間だし、そんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is it... magic...? But you're human, Asa-senpai, so how could...?\"",
+   "status": "done"
   },
   {
    "id": "sc210_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、亜沙先輩は\\n大の魔法嫌いなはずで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, Asa-senpai is supposed to hate magic with a passion...",
+   "status": "done"
   },
   {
    "id": "sc210_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうよね。\\n　今回は二人の過去も\\n　見ちゃったし……\\n　二人には権利あるわよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good point. I got to see the past you two share this time, too... so I guess you've got a right to know.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は言うと、\\nフムと思案し、\\nそして笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Asa-senpai gave a \"hmm,\" thought it over, and then smiled.",
+   "status": "done"
   },
   {
    "id": "sc210_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今度は、ボクの秘密を\\n　教えてあげる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Next time, I'll tell you my secret.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺と楓に、過去という\\n秘密があったように、\\nこの人にも何かがあるん\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede and I had a secret called the past. Maybe there's something of the kind in her life, too.",
+   "status": "done"
   },
   {
    "id": "sc210_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "苦しい何かを背負って、\\nそれでも笑っているの\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she's carrying something painful on her back, and smiling in spite of it.",
+   "status": "done"
   },
   {
    "id": "sc210_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その顔をジッと見つめる\\n俺に、亜沙先輩はペロリと\\n舌を出して、そして楓の\\n顔をしっかり見据えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stared at her face, and Asa-senpai stuck out her tongue at me. Then she looked Kaede squarely in the face.",
+   "status": "done"
   },
   {
    "id": "sc210_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, that being said, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時雨亜沙、\\n　宣戦布告しちゃいます♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Asa Shigure, hereby declare war♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのまま可愛くウインクを\\n一つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And with that, she gave her a cute wink.",
+   "status": "done"
   },
   {
    "id": "sc210_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん争奪戦、\\n　ボクも参加ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm joining the battle for Rin-chan, too!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お待ち下されプリンセス。\\nそれ何か狂ってますからっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I beg you to wait, Princess. Something about that is insane!",
+   "status": "done"
   },
   {
    "id": "sc210_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあの、争奪戦も何も\\n　既に俺は楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, um, what battle? I'm already with Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんは黙って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan, hush.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0099",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんね、似てるの。\\n　ボクがこの三世界で\\n　一番尊敬してる人に。\\n　そのことを意識し\\n　だしたら、もう止まらなく\\n　なっちゃった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, Rin-chan's a lot like someone. The person I respect most in all the three realms. And once I started noticing that, I just couldn't stop...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、ごめんね、楓。\\n　ボクも本気で戦うから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, sorry, Kaede. I'm gonna fight for real, too.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔はいつも通りの\\n楽しげな笑顔だったけれど、\\nその言葉は冗談じゃ\\nなかった。\\n間違いなく本心だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She had the same cheerful smile as always, but those words were no joke. She meant them, without a doubt.",
+   "status": "done"
   },
   {
    "id": "sc210_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あの、\\n　そこに俺の意思は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, excuse me, but don't my wishes come into this at...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "乾いた笑いを浮かべて言う\\n俺に、亜沙先輩はニッコリ\\n笑顔。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it with a dry laugh, and Asa-senpai beamed at me.",
+   "status": "done"
   },
   {
    "id": "sc210_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなものはない。\\nその笑顔が何より雄弁に\\n語っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They do not. That smile said it more eloquently than anything.",
+   "status": "done"
   },
   {
    "id": "sc210_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは……な、\\n　なんというか……亜沙先輩\\n　らしいですよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahaha... Th-That's, how should I put it... very much like you, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな亜沙先輩に、\\n楓も引きつった笑みをただ\\n浮かべる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede, for her part, could only give Asa-senpai a strained smile.",
+   "status": "done"
   },
   {
    "id": "sc210_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、その笑みが、\\n唐突に満面の笑顔へと\\n変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then, all of a sudden, that smile changed into a radiant one.",
+   "status": "done"
   },
   {
    "id": "sc210_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、私だって\\n　絶対に負けません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I have no intention of losing, either. Absolutely not.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh my.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までの楓だったら、\\nこんなときには\\n絶対に出なかったはずの\\nその表情に、俺も亜沙先輩も\\n思わず驚きの声を漏らす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was an expression that the Kaede I'd known until now would never have worn at a moment like this. Both Asa-senpai and I let out a sound of surprise.",
+   "status": "done"
   },
   {
    "id": "sc210_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ついさっき、\\n　稟くんに誓ったばかり\\n　なんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all, I made a vow to Rin-kun only a little while ago.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、覚悟して\\n　おいて下さいね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please be prepared, Asa-senpai♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、そんな俺達の様子に\\n少しも動じることなく、\\nきっぱりと言い切った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede wasn't the least bit fazed by our reaction, and she said it flat out.",
+   "status": "done"
   },
   {
    "id": "sc210_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、\\n　よく言った楓っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right! Well said, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc210_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな楓に、\\n同じく満面の笑みを浮かべる\\n亜沙先輩。\\n俺も素直に笑ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Asa-senpai gave Kaede a radiant smile of her own. I couldn't help but smile, too.",
+   "status": "done"
   },
   {
    "id": "sc210_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「挑戦者として、\\n　正々堂々あらゆる手段を\\n　使って勝ちに行くから\\n　ね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As the challenger, I'm gonna fight fair and square and use every trick in the book to win♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「非常に難しい正々堂々\\n　ですねそれは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's an extremely difficult kind of fair and square...\"",
+   "status": "done"
   },
   {
    "id": "sc210_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然背後から釘バットの\\n一つくらいは持って暴れて\\nきそうだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wouldn't put it past her to come at us from behind, swinging a nail bat or something.",
+   "status": "done"
   },
   {
    "id": "sc210_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、頑張ってくれよ、\\n　楓。俺達の約束のために」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But give it your best, Kaede. For the sake of our promise.\"",
+   "status": "done"
   },
   {
    "id": "sc210_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。お任せ下さい、\\n　稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Just leave it to me, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc210_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこにあるのは最高の笑み。\\n俺が求めたその少女が、\\n俺のために笑ってくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there it was, the greatest smile of all. The girl I'd longed for, smiling for me.",
+   "status": "done"
   },
   {
    "id": "sc210_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはきっと最高の幸せ。\\n一度失い、だけどまた手に\\n入れた俺達だけの幸せ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sure there's no greater happiness than that. A happiness that's ours alone, one we lost once, and then won back again.",
+   "status": "done"
   },
   {
    "id": "sc210_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "道の向こうからやってくる\\n友人達の姿が見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could see our friends coming toward us from down the road.",
+   "status": "done"
   },
   {
    "id": "sc210_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "シアがいて、\\nネリネがいて、\\n麻弓がいて、\\n樹がいて、\\nカレハ先輩がいて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's Sia, there's Nerine, there's Mayumi, there's Itsuki, there's Kareha-senpai.",
+   "status": "done"
   },
   {
    "id": "sc210_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "家に帰ればプリムラが、\\n少し足を向かわせれば桜が。\\nそしていま、\\n隣には亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula's waiting when we go home, and Sakura's only a short walk away. And right now, beside us, there's Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc210_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かけがえのない人たちが、\\n一緒に笑ってくれる。\\nそんな尊い時間をいつまでも\\n続けたい……守りたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "People nobody could ever replace, laughing together with us. I want these precious times to go on forever... I want to protect them.",
+   "status": "done"
   },
   {
    "id": "sc210_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当のことはただ一つしか\\nない……けれど間違っても、\\nいつだって俺たちは\\n答え合わせができる。\\n正しい答えを導き出すことが\\nできるから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There is only ever one truth... But even if we get it wrong, we can always check our answers together. Because we can work our way to the right one.",
+   "status": "done"
   },
   {
    "id": "sc210_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ここにいる理由も、\\n手をつなぐ理由も。\\n決して見失うことはない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The reason we're here, and the reason we hold hands. We'll never lose sight of them.",
+   "status": "done"
   },
   {
    "id": "sc210_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから……これからも。\\n同じ思い出を積み重ねて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So... from now on, too, we'll keep piling up the same memories.",
+   "status": "done"
   },
   {
    "id": "sc210_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光の射す未来へと、\\n歩いてゆける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And we can walk on, into a future filled with light.",
+   "status": "done"
   }
  ]
 }

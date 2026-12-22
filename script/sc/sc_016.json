@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この道を抜けられれば\\n　家まですぐなんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we could just get through this street, we'd be almost home.\"",
+   "status": "done"
   },
   {
    "id": "sc016_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、稟くん……\\n　あそこに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But Rin-kun... over there...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、やっぱり\\n　隠れてるかあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, so there is somebody hiding.\"",
+   "status": "done"
   },
   {
    "id": "sc016_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こっそりと窺った\\nマンションの屋上に、\\n夕日に染められた人影が\\nはっきり見えた。\\n間違いない。\\nバーベナの制服を着ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sneaked a look. On the roof of an apartment building, a figure stood out clearly, dyed by the setting sun. No doubt about it. That was a Verbena uniform.",
+   "status": "done"
   },
   {
    "id": "sc016_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこのマンション、\\n　屋上への出口、鍵か\\n　かってたよな確か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That building... I'm pretty sure they keep the door to the roof locked...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いったいどうやって\\n登ったんだか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How on earth did he get up there...?",
+   "status": "done"
   },
   {
    "id": "sc016_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「通信機みたいなのを持って\\n　ますね……潜入工作同好会\\n　の方でしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He's holding something like a radio... Perhaps he's from the Infiltration Club...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでそんな\\n嫌な同好会が存在するんだ\\nうちの学園は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why does our school have a club as nasty as that...?",
+   "status": "done"
   },
   {
    "id": "sc016_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここを抜けようとすると、\\n　すぐに通報されます\\n　ね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we try to get through here, he'll report us right away...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc016_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes...?\"",
+   "status": "done"
   },
   {
    "id": "sc016_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「目が合っちゃった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our eyes just met...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc016_0013",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逃げましょうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's run!\"",
+   "status": "done"
   },
   {
    "id": "sc016_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は一目散に、\\nただ一目散に駆け出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We ran for all we were worth, and then we ran some more.",
+   "status": "done"
   },
   {
    "id": "sc016_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全力で、彼らの気配が\\nただ消えるまで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Flat out, until there was no trace of them left...",
+   "status": "done"
   },
   {
    "id": "sc016_0017",
@@ -275,8 +275,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc016_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、\\n　まだいますね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're still there after all...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だな……他にも\\n　まだ隠れてそうだし、\\n　この道は無理か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... And there are probably more of them hiding. This street's no good...\"",
+   "status": "done"
   },
   {
    "id": "sc016_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はその場で振り返ると、\\n静かにそこを立ち去った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We turned around on the spot and quietly left.",
+   "status": "done"
   },
   {
    "id": "sc016_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見つからないよう、\\nただ祈りながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All the while praying that nobody would spot us.",
+   "status": "done"
   },
   {
    "id": "sc016_0022",
@@ -350,8 +350,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまで来ると、\\n　ようやく終わったって感じ\\n　になりますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that we've made it this far, it finally feels like it's over, doesn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見上げた空には、\\n黒い帳と撒き散らされた\\n無数の星明り。そして、\\n一際大きな銀の円。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up at a black curtain of night, scattered with countless points of starlight. And, larger than all the rest, one silver circle.",
+   "status": "done"
   },
   {
    "id": "sc104_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "色々あった、バーベナでの\\n初の文化祭も、もう終わり。\\n残すはこの後夜祭だけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A lot had happened, but my first culture festival at Verbena was over too. All that was left was the closing party tonight.",
+   "status": "done"
   },
   {
    "id": "sc104_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りーんちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc104_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の腕を取り、\\n寄り添ってくる亜沙先輩。\\nさっきからずっと上機嫌な\\nままだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai took my arm and snuggled up to me. She'd been in high spirits this whole time.",
+   "status": "done"
   },
   {
    "id": "sc104_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへ……今日はいい\\n　思い出が出来ちゃったな。\\n　稟ちゃん、可愛いん\\n　だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ehehe... I made some really good memories today. You're just too cute, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すいません……\\n　あんまり緊張して、\\n　何していいか\\n　わからなくて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sorry... I was so nervous, I had no idea what to do.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、ボクもすごいこと\\n　言っちゃってたね。\\n　キスできるところ、\\n　他にもあるとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But hey, I said some pretty wild stuff too, huh? Like how there are other places you could kiss me...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……っ、た、確かに\\n　大胆でしたね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ngh, th-that was pretty bold, yes...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、こんなことを\\n言えてしまう素直さも、\\nやっぱり亜沙先輩の魅力の\\n一つか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then again, being honest enough to come out and say things like that is one of Asa-senpai's charms, I guess.",
+   "status": "done"
   },
   {
    "id": "sc104_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、とりあえず\\n　急ぎましょう。\\n　後夜祭、もう始まって\\n　ますし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, let's hurry. The closing party's already started...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……きゃあっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... Eeek!\"",
+   "status": "done"
   },
   {
    "id": "sc104_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寄り添った俺と足が絡まり、\\n亜沙先輩はバランスを崩して\\nしまい……俺はとっさに\\n反応して受け止めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Pressed up beside me, Asa-senpai got her feet tangled with mine and lost her balance... I reacted on instinct and caught her.",
+   "status": "done"
   },
   {
    "id": "sc104_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫、ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you... all right?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……大丈夫」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... I'm all right.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だから……\\n　このまま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm all right, so... just stay like this...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "胸にかかった重みが、\\n不意に少しだけ強くなる。\\n亜沙先輩がその力を抜いて、\\n俺にすべてを預けてくれたん\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The weight against my chest suddenly grew just a little heavier. Asa-senpai must have let herself relax and trusted all of it to me.",
+   "status": "done"
   },
   {
    "id": "sc104_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し肌寒さを感じる\\n気温の中、密着する\\n亜沙先輩の体温。\\nそしてその重みが気持ち\\nいい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The air had a slight chill to it, so the warmth of Asa-senpai leaning on me, and the weight of her, felt nice.",
+   "status": "done"
   },
   {
    "id": "sc104_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の気持ちが伝わって\\nいるのか、亜沙先輩もただ\\n気持ちよさそうに、俺の胸で\\n微笑んでいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she could tell how I felt, because Asa-senpai just smiled against my chest, looking perfectly content.",
+   "status": "done"
   },
   {
    "id": "sc104_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん……\\n　あったかいよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan... you're so warm.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩ほど\\n　じゃないですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not as warm as you are, Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことない。\\n　稟ちゃんほどじゃ\\n　ないもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuh-uh. I'm not as warm as you, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことありますよ。\\n　亜沙先輩のが上です。\\n　絶対」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, you are. You're warmer, Asa-senpai. Definitely.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ないったらないっ。\\n　稟ちゃんウィナーッ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Am not, am not, am not! Rin-chan is the winner!\"",
+   "status": "done"
   },
   {
    "id": "sc104_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえいえ、\\n　絶対ありますってっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no, you definitely are!\"",
+   "status": "done"
   },
   {
    "id": "sc104_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mrrrgh...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mrrrgh...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はくだらないことを\\n言い合い、見つめあい、\\nそして同時に吹き出して\\nしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We traded a few more rounds of this nonsense, stared each other down, and then both burst out laughing at the same moment.",
+   "status": "done"
   },
   {
    "id": "sc104_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どっちもあったかい、\\n　でいいわよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's just say we're both warm, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええ、問題ないです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, no objections here.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "互いに互いの想いを認め合う\\n俺達。が、その途端、\\n亜沙先輩は不満そうに\\n俺を見た。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so we each accepted how the other felt. But the moment we did, Asa-senpai gave me a dissatisfied look.",
+   "status": "done"
   },
   {
    "id": "sc104_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、何か不満\\n　だったりします？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai, are you unhappy about something?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うう〜……別に\\n　不満とかいうわけじゃ\\n　ないんだけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuugh... It's not that I'm unhappy or anything, but...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまでくると\\n　どうしても贅沢に\\n　なっちゃうのよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Once you've got this much, you can't help getting greedy, y'know?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう一声、\\n　何かほしいなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd kinda like just a little something more...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あの……何を？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, well... more of what?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もうちょっと\\n　愛をぷりーず？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...A little more love, pleeease?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愛ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Love, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのね、ボクとしては、\\n　もっともっと稟ちゃんが\\n　愛してくれてるんだって\\n　実感したいの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See, what I want is to really, really feel how much you love me, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうすれば、\\n　ボクも、もっともっと\\n　稟ちゃんのこと愛して\\n　あげられるから。\\n　愛してあげたいから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'Cause then I can love you even more and more right back, Rin-chan. 'Cause I want to love you more.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなことを言われて\\nグッとこない男は正直\\n逆にどうかと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Any guy who could hear that and not feel his heart skip has something wrong with him, frankly.",
+   "status": "done"
   },
   {
    "id": "sc104_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと拗ね気味の\\nその言葉に応えられるかは\\n微妙だが、とりあえずは\\nこんな感じで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wasn't sure I could live up to that slightly sulky request, but I figured I'd start with something like this.",
+   "status": "done"
   },
   {
    "id": "sc104_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は亜沙先輩の頬へと\\n左手を持っていくと\\n優しく撫でる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I reached out my left hand to Asa-senpai's cheek and stroked it gently.",
+   "status": "done"
   },
   {
    "id": "sc104_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……こんな恥かしい\\n　こと、本当に好きな人に\\n　しか出来ませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I could only do something this embarrassing with someone I really love, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへ〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ehehe...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうやら充分満たせた\\nらしい。\\n嬉しそうに笑うその姿は、\\nまさに自分の顔を擦り寄せて\\nくる猫そのものだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently that was plenty. Smiling away so happily, she was the spitting image of a cat rubbing its face against you.",
+   "status": "done"
   },
   {
    "id": "sc104_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんの手、\\n　優しいから好き」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I love your hands, Rin-chan. They're so gentle.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺の手くらいで喜んで\\n　くれるなら、いくらでも\\n　撫でますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If my hands are all it takes to make you happy, I'll pat you as much as you like.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その言葉、\\n　本気にしちゃうぞ♪\\n　これからも突然お願い\\n　しちゃうんだから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm gonna hold you to that, y'know♪ I'll be asking out of the blue from now on, too♪\"",
+   "status": "done"
   },
   {
    "id": "sc104_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「してくれないと、\\n　ちょっと寂しいですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd be a little lonely if you didn't.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかぁ……えへへ〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh yeah...? Ehehe...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ここまできっちり\\n　しっかり見せ付けられて\\n　しまうと、ネタにするだけ\\n　こっちの負け、って感じが\\n　しちゃうのよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, when you rub it in our faces this thoroughly, it kinda feels like I'd be the one losing if I made a story out of it.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あれ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少しくらいは周囲の目を\\n　気にした方がいいんじゃ\\n　ないかい、稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Perhaps you ought to pay a little more attention to who is watching, Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん……\\n　いえ、お二人が幸せなら\\n　私は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun... No, as long as the two of you are happy, I...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙ちゃんと\\n　稟さんが……まあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-chan and Rin-san are... Oh, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc104_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くーん。せめて人前では\\n　ガマンしようよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kuuun. You could at least hold back in front of other people.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いかん、すっかり忘れてた。\\nここ、もう生徒指導室じゃ\\nなかったんだよな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Crap, I completely forgot. We weren't in the student guidance room anymore...",
+   "status": "done"
   },
   {
    "id": "sc104_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか稟……学園内で\\n　及んだりはしていない\\n　だろうねえ。\\n　男女関係究極の行為に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Surely, Rin... you didn't go so far as to do it on academy grounds? That ultimate act of romance, the forbidden school kiss?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どきーっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Gulp!\"",
+   "status": "done"
   },
   {
    "id": "sc104_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、亜沙先輩……\\n　その『どきーっ！』は\\n　いったい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Asa-senpai... What exactly do you mean by 'Gulp'...?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あははは。おいおい、\\n　樹。今日のこの学園の、\\n　どこにそんなことをやれる\\n　場所があるんだよ。\\n　さすがに衆人環視の中で\\n　そんなこと出来るほど\\n　俺達も焦ってないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahahaha. Come on, Itsuki. Where in this academy could anyone get away with that today? Even we're not in such a rush that we'd do it with the whole world watching.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうですよねっ！\\n　そんな場所ありません\\n　よねっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, of course! There isn't any place like that, is there!\"",
+   "status": "done"
   },
   {
    "id": "sc104_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、亜沙先輩、\\n　信じていいんですよねっ！\\n　私、信じなくちゃだめ\\n　ですよねっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, Asa-senpai, I can believe you, can't I!? I have to believe you, don't I!?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なぜそこで世にも空虚な\\n　微笑みが浮かぶ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And why does that come with the emptiest smile the world has ever seen?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩が嘘つく\\n　ときって、いつも\\n　笑ってますよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai, you always smile when you're lying, don't you...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「信頼って大事よ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Trust is important, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ……きっと普段とは\\n　違って稟さんにされるが\\n　ままの可愛らしい\\n　亜沙ちゃんが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh... I am certain Asa-chan was not her usual self at all, blushing ever so adorably as Rin-san held her in his arms...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc104_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……こっちはごまかし\\nようないな、\\nどう考えても……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Yeah, there was no talking our way out of it with this one. None whatsoever...",
+   "status": "done"
   },
   {
    "id": "sc104_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc104_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　終わっちゃいましたね。\\n　光陽祭」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's it, then. The Koyo Festival's over.\"",
+   "status": "done"
   },
   {
    "id": "sc104_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうね。\\n　稟ちゃんと回る、\\n　最初の光陽祭……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. The first Koyo Festival I got to go around with you, Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc104_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、中々に素敵な\\n　思い出残せたかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I think we got some pretty wonderful memories out of it, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc104_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いたずらっぽく笑う\\n亜沙先輩に、俺も思わず\\n笑い返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai gave me a mischievous grin, and I couldn't help grinning back.",
+   "status": "done"
   },
   {
    "id": "sc104_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナに来て初の\\n文化祭はもう終わる。\\nだけど、本当に笑顔で\\n終われる楽しい文化祭\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My first culture festival at Verbena was coming to an end. But it was a fun one, the kind you can truly finish with a smile.",
+   "status": "done"
   },
   {
    "id": "sc104_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

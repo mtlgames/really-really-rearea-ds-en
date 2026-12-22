@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがに遅くなったなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, it really has gotten late.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ガランとした廊下を昇降口の\\n方へと歩く。\\nさっきの先生の顔と声とを\\n思い出し、つい顔が緩んで\\nしまうのをどうにか堪えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I walked down the deserted hallway toward the entrance. Thinking back on Sensei's face and voice just now, I felt a grin coming on and barely managed to fight it off.",
+   "status": "done"
   },
   {
    "id": "sc048_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は特に見たいテレビも\\n　なかったはずだし、\\n　早めに寝るかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't think there's anything on TV I want to watch today. Maybe I'll turn in early.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　稟ちゃんまだいたんだ、\\n　珍しいわね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? You're still here, Rin-chan? That's unusual.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほとんど人の存在の\\nなくなった学園内。\\nその内と外とを分かつ\\n場所に、この時間にしては\\n珍しい人の姿を見かける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was hardly a soul left in the school. And there, at the spot that divides inside from outside, I came across someone you don't often see at this hour.",
+   "status": "done"
   },
   {
    "id": "sc048_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩？\\n　ああ、部活ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai? Oh, were you at your club?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ピンポーン。\\n　今日の煮魚はかなりの\\n　出来だったから、\\n　個人的に大満足」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ding-dong! Today's simmered fish came out really well, so I'm one very satisfied customer.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん残ってるって\\n　知ってたら、食べて\\n　もらったんだけどなー、\\n　残念」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I'd known you were still around, Rin-chan, I'd have had you try some. Aww, too bad.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うーん、それは\\n　俺的にもかなり残念です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm, yeah, I'd call that a pretty big loss for me, too.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうそう、それで\\n　どうだったのかなー？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, sooo? How'd it go, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は？\\n　何がです？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come again? How did what go?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「またまたー。\\n　決まってるじゃない、\\n　二人の王女様のことよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, c'mon, you know exactly what. The two princesses, of course!\"",
+   "status": "done"
   },
   {
    "id": "sc048_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "興味しんしん１２０％。\\n買ってもらったオモチャの\\n箱を開けるのを待ちわびて\\nいる子供のような目で、\\n俺の回答を待つ亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Curiosity level: 120%. Asa-senpai waited for my answer with the eyes of a kid who can't wait to open the box with her new toy.",
+   "status": "done"
   },
   {
    "id": "sc048_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、チラっと\\n　見たけど、極上よねー。\\n　極上も極上」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Boy, I only got a quick peek, but they're top class, aren't they? The toppest of the top.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、想像以上の\\n　美少女なんだもん。\\n　楓に勝るとも劣らない\\n　極上。この幸せ者ー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Seriously, they're even prettier than I imagined! Top class, every bit a match for Kaede. You lucky dog, you♪\"",
+   "status": "done"
   },
   {
    "id": "sc048_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「想像って、亜沙先輩、\\n　二人のこと知ってたん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Than you imagined? You already knew about them, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、噂くらいで\\n　だけどね。\\n　乙女としてはやっぱり\\n　憧れちゃうじゃない。\\n　王女様って存在には」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, just from rumors. Any girl's gonna look up to them, right? I mean, princesses!\"",
+   "status": "done"
   },
   {
    "id": "sc048_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと意外だ。\\n亜沙先輩から他の種族に\\n関しての話題が出るなんて、\\n多分初めてだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was a bit of a surprise. It was probably the first time I'd ever heard Asa-senpai bring up the subject of the other races.",
+   "status": "done"
   },
   {
    "id": "sc048_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に、魔族のお姫様は、\\n　大人しくて、慎み深くて、\\n　まさに貴族のお嬢様、\\n　って話だったし。\\n　子供の頃からずっと\\n　夢見てたんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Especially the devil princess. They said she was quiet and modest, a noble young lady through and through. I've been dreaming about her ever since I was a kid.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夢見てたって言うわり\\n　には、全然お姫様らしく\\n　ないですね、亜沙先輩」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For someone who's been dreaming about it, you're not very princess-like at all, Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だってほら、\\n　似合わないじゃない、\\n　ボクにお姫様なんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, c'mon, it just wouldn't suit me. Me, a princess?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分で言いますか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're saying that about yourself...?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんの反論もなく、\\n素直に笑う亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai didn't object at all. She just laughed.",
+   "status": "done"
   },
   {
    "id": "sc048_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……意外に似合いそうな\\n気もするんだけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Actually, I get the feeling it might suit her surprisingly well.",
+   "status": "done"
   },
   {
    "id": "sc048_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『魔族の王女』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Devil Princess\"",
+   "status": "done"
   },
   {
    "id": "sc048_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見る者すべてを虜にする美貌\\nの持ち主。大人しく、慎み深\\nいその少女は、まさに貴族の\\n女性の象徴…と魔族の間で噂\\nされている。亜沙だけは知っ\\nてたようだが……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her beauty captivates all who set eyes on her. Quiet and modest, the girl is the very symbol of a noblewoman... or so go the rumors among the devils. Only Asa seems to have known about her, though...?",
+   "status": "done"
   },
   {
    "id": "sc048_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、ボクは\\n　これから買い物という\\n　一大任務があるんで、\\n　お先に失礼ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, I've got a very important mission to carry out, namely the shopping, so I'll be heading off first.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩はチャーミングな\\n挨拶を残し、文化部の\\n人間とは思えない軽やかな\\nステップで昇降口を出て\\n行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that charming goodbye, Asa-senpai went out through the entrance, with a step so light you'd never take her for a member of a culture club.",
+   "status": "done"
   },
   {
    "id": "sc048_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当、元気な人だよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She really is a bundle of energy.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その余韻の残る立ち去り方に\\n思わずこっちも笑みが\\nこぼれる。\\nまったくもって、周囲に\\n笑顔をばらまく人だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She'd left such a cheerful mood behind her that I couldn't help smiling, too. She truly does scatter smiles wherever she goes.",
+   "status": "done"
   },
   {
    "id": "sc048_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを思いながら\\n自分の下駄箱へと手を\\n伸ばした瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And just as I was reaching for my shoe locker with that thought in mind...",
+   "status": "done"
   },
   {
    "id": "sc048_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やった、稟はっけーん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yay, I found Rin♪\"",
+   "status": "done"
   },
   {
    "id": "sc048_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩とは別方向の、\\n元気な声がこだました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Another cheerful voice rang out, cheerful in quite a different way from Asa-senpai's.",
+   "status": "done"
   },
   {
    "id": "sc048_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ネリネ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nerine?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見れば、転校したての\\n魔界の姫が、元気に\\nこちらへと駆けてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up to see the princess of the Realm of Devils, fresh from her transfer, running happily toward me.",
+   "status": "done"
   },
   {
    "id": "sc048_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　さっき帰って\\n　なかったっけか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Didn't you go home a while ago?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。ちょっと\\n　忘れ物取りにね。\\n　ついでに、校舎見学で\\n　回ってたの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, but I forgot something, so I came back for it. And I was taking a little tour of the school while I was at it.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、カバン無かった\\n　からもう諦めてたのに、\\n　こんな所で会えちゃうん\\n　だもん。\\n　やっぱり運命よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your bag was gone, Rin, so I'd already given up, and then I run into you right here. It's gotta be fate!\"",
+   "status": "done"
   },
   {
    "id": "sc048_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一緒に帰ろ、稟♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's walk home together, Rin♪\"",
+   "status": "done"
   },
   {
    "id": "sc048_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして昼間と同じように\\n絡められる手。\\n昼間のような視線はない。\\nオレンジ色の明かりの中、\\n俺とネリネだけが佇む世界。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she linked her arm through mine, just as she had that afternoon. This time there were no glares. In the orange light, it was a world with only Nerine and me standing in it.",
+   "status": "done"
   },
   {
    "id": "sc048_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうだな。帰るか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sure. Let's go home.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に断る理由は浮かばな\\nかった。\\n押し当てられた身体に、\\nその存在を感じつつ、\\n俺はネリネと一緒に歩を\\n進める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't think of any particular reason to say no. Arm in arm with Nerine, very much aware that she was there, I started walking.",
+   "status": "done"
   },
   {
    "id": "sc048_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこかで帰り道が分かれる\\nまでの短い時間。\\n俺たちは互いの家路を、\\nただのんびりと歩いて……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It would only be a little while, until our ways home parted somewhere. We strolled along at an easy pace, each on our own way home, and walked...",
+   "status": "done"
   },
   {
    "id": "sc048_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "歩いて……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And walked...",
+   "status": "done"
   },
   {
    "id": "sc048_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "歩いて……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And walked...",
+   "status": "done"
   },
   {
    "id": "sc048_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、ネリネさん？\\n　あなたの家は\\n　いったい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Nerine-san? Where exactly is your house...?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、言ってなかったっけ？\\n　こ・こ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, didn't I tell you? Riiight here♪\"",
+   "status": "done"
   },
   {
    "id": "sc048_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ネリネは楽しそうに笑うと、\\n芙蓉家の隣を指差した。\\nそこには通称魔法ハウスと\\n呼ばれる二軒の家の片割れ、\\n一晩で建った西洋風の豪邸。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a merry laugh, Nerine pointed at the place next door to the Fuyou house. There stood one of the two buildings known as the Magic Houses: a Western-style mansion that had gone up overnight.",
+   "status": "done"
   },
   {
    "id": "sc048_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うそ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No way...\"",
+   "status": "done"
   },
   {
    "id": "sc048_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、こっちが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And by the way, this one here...\"",
+   "status": "done"
   },
   {
    "id": "sc048_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑顔のままで、ネリネが\\n反対側の隣を指差す。\\nそこには同じく魔法ハウスの\\n片割れ、和風の豪邸。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Still smiling, Nerine pointed at the place on the other side. There stood the other Magic House, a Japanese-style mansion.",
+   "status": "done"
   },
   {
    "id": "sc048_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、まさか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, you can't mean...\"",
+   "status": "done"
   },
   {
    "id": "sc048_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の予想を\\n肯定する如く……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if to confirm my suspicions...",
+   "status": "done"
   },
   {
    "id": "sc048_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、稟くん、\\n　今お帰りですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun! Are you just getting home?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "中から元気いっぱいの\\n美少女が姿を見せた。\\nたまに地が出るのか、\\nお嬢様らしいナチュラルな\\n礼儀正しさが言葉に出る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A beautiful girl brimming with energy came out of it. Maybe it's her true nature showing, but now and then the natural good manners of a well-bred young lady slip into the way she talks.",
+   "status": "done"
   },
   {
    "id": "sc048_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいなあ、リンちゃん。\\n　稟くんと一緒で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lucky you, Lin-chan, getting to walk with Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc048_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアだって、\\n　明日にでも一緒に\\n　帰ればいいじゃない。\\n　これから時間は\\n　たくさんあるんだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So walk home with him tomorrow or something, Sia! We've got loads of time from now on.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかあ……\\n　そうだよね。\\n　もう一緒にいるん\\n　だもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, yeah... You're right. We get to be together now, don't we?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、そうしよっと。\\n　稟くん、明日から\\n　よろしくお願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, that's what I'll do! Rin-kun, I look forward to walking with you, starting tomorrow.\"",
+   "status": "done"
   },
   {
    "id": "sc048_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "丁寧に頭を下げてくるシア。\\n俺はやけに冷たい汗を背中に\\n感じながら、左右の豪邸を\\n呆然と眺める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia bowed politely. I could feel an oddly cold sweat running down my back as I stared, dumbfounded, at the mansions to our left and right.",
+   "status": "done"
   },
   {
    "id": "sc048_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……マジで？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Seriously?\"",
+   "status": "done"
   },
   {
    "id": "sc048_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もはやそんな言葉しか\\n出てこなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was the only word I had left.",
+   "status": "done"
   }
  ]
 }

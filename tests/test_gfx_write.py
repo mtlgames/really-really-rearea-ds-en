@@ -1,0 +1,62 @@
+"""nitrocell.py and gfx_flat.py: what they write reads back, and nothing else moves."""
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import gfx  # noqa: E402
+import gfx_flat  # noqa: E402
+import gfx_survey  # noqa: E402
+import nitrocell  # noqa: E402
+import nitrogfx  # noqa: E402
+
+PT = "data/pt.bin"
+
+
+def looks(entry: bytes, but=()):
+    t = nitrogfx.Tiles(entry)
+    return {c: t.cell(objs)[0].tobytes() for c, objs in enumerate(t.cells()) if objs and c not in but}
+
+
+# a plate label with a twin, a plain label, one whose pieces other labels share, a 256-colour linear bank
+@pytest.mark.parametrize("i, cells, text, width", [(307, [6, 27], [0, 1], 104), (170, [25], [0], 56), (170, [4], [0, 1], 72),
+                                                   (320, [63], [0, 1], 72)])
+def test_widen_leaves_the_other_cells_alone(i, cells, text, width):
+    e = gfx_survey.entry(PT, i)
+    text = text[:len(nitrogfx.Tiles(e).cells()[cells[0]])]
+    old = nitrogfx.Tiles(e).cells()[cells[0]]
+    out = nitrocell.widen(e, cells, text, width)
+    assert looks(out, cells) == looks(e, cells)
+    t = nitrogfx.Tiles(out)
+    new = t.cells()[cells[0]]
+    parts, left = [], width
+    while left > 0:
+        parts.append(new[len(parts)])
+        left -= parts[-1].w
+    assert left == 0 and len({o.tile for o in parts}) == len(parts)
+    assert min(o.x for o in parts) + width // 2 == min(old[k].x for k in text) + sum(old[k].w for k in text) // 2
+    for n, o in enumerate(parts):   # each part has pixels of its own
+        t.write(o.tile * nitrocell.STEP, np.full((16, o.w), n + 1, np.uint8))
+    assert looks(bytes(t.entry), cells) == looks(e, cells)
+    for n, o in enumerate(parts):
+        assert (t.read(o.tile * nitrocell.STEP, o.w, 16) == n + 1).all()
+
+
+@pytest.mark.parametrize("i", [321, 350, 773])
+def test_cut_roundtrip(i):
+    e = gfx_survey.entry(PT, i)
+    px, _ = gfx_flat.read_cut(i, e)
+    assert gfx_flat.write_cut(e, px) == e
+
+
+def test_bk_changes_only_the_blocks_that_changed():
+    e = gfx.load(gfx.BK + 437)
+    old = gfx.flat_picture(gfx.BK + 437, e).rgb()
+    new = old.copy()
+    new[80:96, 100:140] = (255, 255, 255)
+    back = gfx.flat_picture(gfx.BK + 437, gfx_flat.write_bk(e, old, new)).rgb()
+    assert np.abs(back[80:96, 100:140].astype(int) - 255).max() < 9
+    back[80:96, 100:140] = old[80:96, 100:140]
+    assert (back == old).all()

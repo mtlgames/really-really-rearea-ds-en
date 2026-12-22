@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「では、出発進行ー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All aboard, and off we go!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ホームルームの終了と\\n同時、麻弓はカバンを\\n手に取ると、出口の方を\\n指し示す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment homeroom ended, Mayumi grabbed her bag and pointed toward the exit.",
+   "status": "done"
   },
   {
    "id": "sc012_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん、遅れたりしたら\\n　全員分ジュース\\n　おごりなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tsuchimi-kun, if you're late, you're buying juice for everybody, so there!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこに！誰が！！\\n　なんで！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Late for where!? Says who!! And why!?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こいつは起きながらにして\\n夢でも見ているのか、\\nいきなり楽しそうに笑うと、\\n出口へと走り出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she was dreaming with her eyes open, because she suddenly laughed with delight and ran off toward the exit.",
+   "status": "done"
   },
   {
    "id": "sc012_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんだ？\\n　今日は感染型の\\n　ウイルスでも\\n　ばら撒かれてたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What was that? Did somebody spread some kind of infectious virus around today?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしそうだというなら、\\n　麻弓はむしろ撒く方だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If somebody did, Mayumi would be the one spreading it.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一分の隙もない説得力に\\n言葉もございません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So airtight an argument that I have nothing to add.",
+   "status": "done"
   },
   {
    "id": "sc012_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん。\\n　麻弓ちゃんと何か約束とか\\n　してたんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun? Did you make some sort of plans with Mayumi-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今、稟くんも行くからって\\n　麻弓ちゃんに誘われたん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan just invited me along, and she said you were coming too, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どう思う……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you make of it...?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「単なる逃避だね、今日は\\n　早く帰ると家の手伝いを\\n　させられると休み時間中\\n　嘆いてたからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Simple escapism. She spent every break today lamenting that if she goes home early, she'll be made to help out with the family business.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「納得」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Makes sense.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　麻弓ちゃんの家って\\n　銭湯でしたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that you mention it, Mayumi-chan's family runs a public bath, don't they?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、稟としても\\n　あまりここに長居はしない\\n　方がいいだろうし。\\n　好都合といえば\\n　好都合なんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'd say it's better for you not to linger here either, Rin. You could call it quite convenient, couldn't you?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「Ｋ３か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"K3, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昼休みの惨劇を思い出し、\\n思わず溜息が漏れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I recalled the tragedy of that lunch break, and a sigh slipped out before I knew it.",
+   "status": "done"
   },
   {
    "id": "sc012_0017",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これじゃないっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, not that part!!",
+   "status": "done"
   },
   {
    "id": "sc012_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あぶなかった……\\n　思わず惨劇に挑む\\n　ところだった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was close... I almost took on that tragedy all over again...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこか幸せそうな顔を\\n　していたことについて\\n　ツッコミがほしいかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you like me to comment on that dreamy little grin you were wearing?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「スルー推奨で\\n　お願いします……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd recommend letting it slide, please...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、稟くん\\n　どうしますか？\\n　私は稟くんが\\n　行くんでしたら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, what will you do, Rin-kun? If you're going, then I'll...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、逃避以上の下心が\\n本当にないというのなら、\\n放課後の寄り道くらいは\\n構わないだろう。\\n特に用事もないし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if she truly had no motive beyond running away, I didn't mind a little detour after school. It's not like I had anything else to do.",
+   "status": "done"
   },
   {
    "id": "sc012_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、いつも家事三昧の\\n楓にも、少しくらいは\\n遊んでもらわないと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, Kaede is always up to her ears in housework. I'd like her to have some fun once in a while, too.",
+   "status": "done"
   },
   {
    "id": "sc012_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな、たまには\\n　大勢で寄り道っていうのも\\n　悪くないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I guess it's not bad to stop off somewhere in a big group now and then.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ俺の逐電の意味も\\n含んで、行くというなら\\n徹底的に全力で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In fact, it would double as my own disappearing act. If we're going, let's go all the way, with everything we've got.",
+   "status": "done"
   },
   {
    "id": "sc012_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあさあさあさあ、\\n　遊ぶと決めたら\\n　ちゃきちゃき行くの\\n　ですよー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, come on, come on! Once you've decided to have fun, you've got to be snappy about it, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん、\\n　テンション高いですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan, you're in very high spirits, aren't you?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そりゃあ、家の仕事を\\n　ほったらかそうと\\n　いうんだしな、\\n　本人楽しくて\\n　仕方なかろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, she's about to blow off her family's work. She must be having the time of her life.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その後の悲劇を予想も\\n　していないあたりが、\\n　なんとも微笑ましいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's rather heartwarming how she hasn't foreseen the tragedy that comes afterward.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに麻弓の母上様は\\n　ブロック塀を素手で砕く、\\n　というデータは参考に\\n　なるので保持しておく\\n　ことをお薦めするよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Incidentally, Mayumi's honored mother can smash a concrete block wall with her bare hands. It's a useful piece of data, so I advise you to hold on to it.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あいつ、明日の太陽\\n　拝めるんだろうな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...She is going to live to see tomorrow's sun, right...?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん……そんなに\\n　辛いことがあったん\\n　でしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan... Did something so painful happen to her...?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ハンカチで、そっと目を\\n拭う楓。楓にここまで\\nさせるほどの悲しい未来が、\\n麻弓の頭上には輝いている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede gently dabbed at her eyes with a handkerchief. A future sad enough to drive Kaede to that was shining brightly above Mayumi's head.",
+   "status": "done"
   },
   {
    "id": "sc012_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからこそ、今だけでも\\n　俺様達でその事実を\\n　忘れさせてあげようじゃ\\n　ないかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which is exactly why, if only for now, yours truly and company should help her forget that fact!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「現実から\\n　逃避させることでっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By letting her escape from reality!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "友情のありがたみが、\\n嫌というほどに分かった\\n瞬間だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a moment that taught me the value of friendship, whether I wanted to learn it or not.",
+   "status": "done"
   },
   {
    "id": "sc012_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっほー、稟ちゃん、\\n　楓にその他後輩の\\n　みなさま〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heya, Rin-chan, Kaede, and all you other kouhai!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　亜沙先輩に、\\n　カレハ先輩？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Asa-senpai, and Kareha-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "前方、正門の辺りで\\n元気に手を振っている\\n姿があった。\\n長い緑の髪は言わずもがな、\\n我らが亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Up ahead, by the main gate, somebody was waving at us energetically. The long green hair says it all. It was our very own Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc012_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてもう一人。\\n流れる金髪が美しい、\\n亜沙先輩の親友、\\nカレハ先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there was one more. With beautiful, flowing blond hair, Asa-senpai's best friend, Kareha-senpai.",
+   "status": "done"
   },
   {
    "id": "sc012_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんにちわですわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A very good day to you all.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓も充分以上に目立つ\\n容貌の持ち主だけれど、\\nこの二人が揃うとさすがに\\n負ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede has more than enough good looks to stand out herself, but when these two are together, even she has to admit defeat.",
+   "status": "done"
   },
   {
    "id": "sc012_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見た目はもちろんのこと、\\n人を惹きつける何かを\\n周囲に放っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's not only their looks. They give off something that draws people in.",
+   "status": "done"
   },
   {
    "id": "sc012_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩達も\\n　今帰りですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you on your way home too, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぴんぽーん。\\n　稟ちゃんたちも？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ding-dooong. You guys too, Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええ、まあ。\\n　これからどこか遊びにでも\\n　行こうなんて話してた\\n　ところですけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, more or less. We were just talking about going somewhere to have some fun, though.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「良かったら、亜沙先輩も\\n　一緒にどうですか？最近\\n　遊びに行ってないーって、\\n　この前叫んでましたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you'd like, won't you come with us, Asa-senpai? You were shouting the other day that you haven't been out having fun lately, weren't you?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ屋上から発せられた\\nその声は、風に乗って\\n駅前まで届いたというから\\n恐ろしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The frightening thing is, they say that cry from the roof of Verbena was carried on the wind all the way to the station.",
+   "status": "done"
   },
   {
    "id": "sc012_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、それほど溜まって\\nいるんだろう亜沙先輩は、\\n楓の申し出に、申し訳\\nなさそうな苦笑を浮かべた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Asa-senpai, who had to be that starved for fun, answered Kaede's offer with an apologetic, wry smile.",
+   "status": "done"
   },
   {
    "id": "sc012_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時の亜沙ちゃんは、\\n　それはもう発情期の\\n　猫さんみたいに\\n　鬼気迫っていましたわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-chan was so ferocious that day, just like a kitty yowling at the moon in the dead of night.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ、そのたとえは\\n　ちょっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kareha, I'm not so sure about that comparison...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、必要とあらば\\n　いつでも準備は\\n　出来ていますよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai, should you ever need someone to yowl along with you, I am ready at any time!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「棺桶でも作ってなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Go get a coffin ready instead.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「発情期の猫さんのように\\n　激しい亜沙ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-chan, as fierce as a kitty yowling at the moon...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc012_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……カレハ先輩のこれ、\\n　ますます磨きかかって\\n　ませんか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is it just me, or has Kareha-senpai gotten even better at that...?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あははははははは……\\n　はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahahahahahaha... Haaah...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩も\\n大変なんですね……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So Asa-senpai has it rough, too...",
+   "status": "done"
   },
   {
    "id": "sc012_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、どうしますか？\\n　行くなら大歓迎ですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, what do you say? If you want to come, you're more than welcome.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー……ごめんっ。\\n　行きたいのは山々\\n　なんだけど、ボクの家、\\n　門限厳しいのよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh... Sorry! I'd love to go, I really would, but my family's strict about curfew.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今から遊びに行くと\\n　ちょっと辛いかなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I went out to have fun now, it'd be kinda tough...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は申し訳なさそうに\\n言うと、顔の前で\\n両手を合わせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai said it apologetically and put her hands together in front of her face.",
+   "status": "done"
   },
   {
    "id": "sc012_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「場合によっては\\n　週末外出禁止令とか\\n　出されちゃうから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I'm unlucky, I'll get slapped with a no-going-out-on-weekends order or something.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわ、ちょっとそれって\\n　厳しくないですか？\\n　もう子供でもないのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, isn't that a bit strict? It's not like you're a little kid anymore.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクもそう思うん\\n　だけどねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's what I think too, but, y'know...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困ったように笑う亜沙先輩。\\nなんというか、本人を\\n知っているだけに\\n笑えないものがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai gave a troubled smile. How should I put it... Since I know the person in question, I can't really laugh about it.",
+   "status": "done"
   },
   {
    "id": "sc012_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあごめんね、\\n　みんな。ほら、カレハ\\n　戻ってきなさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, sorry about this, everybody. Hey, Kareha, come back to us already!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、ダメですわ\\n　亜沙ちゃんっ！\\n　そんな、親子で\\n　稟さんを……っ。\\n　まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, you mustn't, Asa-chan! Mother and daughter together, spoiling Rin-san so terribly...! My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc012_0072",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……スタコラサッサだ\\n　ぜいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Feet, don't fail me now!\"",
+   "status": "done"
   },
   {
    "id": "sc012_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は振り返ると、\\nカレハ先輩を引きずりながら\\n逃げるように去っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai spun around and left as if she were fleeing the scene, dragging Kareha-senpai along behind her.",
+   "status": "done"
   },
   {
    "id": "sc012_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがだカレハ先輩……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha-senpai is really something...",
+   "status": "done"
   },
   {
    "id": "sc012_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも亜沙先輩のお母さん\\n　って厳しいのですよ。\\n　こんな時間で門限が\\n　どうだなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai's mother sure is strict, though, you know! Fussing about curfew at an hour like this.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩を見ている\\n　かぎりじゃあ、\\n　自由奔放バンザイ、\\n　ってイメージだけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Going by Asa-senpai herself, I'd have pictured something more along the lines of 'long live freedom!'\"",
+   "status": "done"
   },
   {
    "id": "sc012_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けれど俺様の中では、\\n　紅女史の如きスーツの\\n　似合う鋭い視線を持った\\n　美女、とイメージが\\n　固まったね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In the great Itsuki's mind, however, the image is now set in stone. A beauty with a piercing gaze who looks superb in a suit, much like Ms. Beni.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あら、珍しいじゃない。\\n　私と意見が合うなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's a rare one. You and me actually agreeing on something.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、なんだ。\\n　美女であることを\\n　否定はしない……\\n　でいいんだよな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, how do I put this. I won't deny that she's a beauty... That's fair to say, right?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、年齢から\\n　考えれば……\\n　ですよねえ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if you go by her age, then... I suppose so?\"",
+   "status": "done"
   },
   {
    "id": "sc012_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜麻さん、\\n　凄い方ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ama-san is an amazing person, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かになあ……\\n　初めて見た時の衝撃は、\\n　未だに忘れられん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She sure is... I still can't forget the shock I got the first time I saw her.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「綺麗ですし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's beautiful...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「スタイルもよくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She has a lovely figure...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「歌も凄く上手なんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And she's a wonderful singer, too.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に、大人の女性って\\n　感じです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She truly feels like a grown-up woman.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただ、ちょっと\\n　家族想いすぎるところが\\n　暴走気味なんですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's just that she cares about her family a little too much, and tends to get carried away.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "家族を愛するが故の厳しさ。\\nまあ、多少行き過ぎてる\\nような気もしなくはない\\nけれど、これも間違いなく\\n愛情の一つではある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Strict because she loves her family. Well, I can't say it doesn't go a bit too far, but it's definitely one form of love.",
+   "status": "done"
   },
   {
    "id": "sc012_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が覚えてる母さんとは\\n違った接し方ではある\\nけれど、それでも、\\nやっぱり少し羨ましい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's different from the way my mom treated me, as far as I remember. But even so, I'm still a little envious.",
+   "status": "done"
   },
   {
    "id": "sc012_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、どんなにねだった\\nところで、もう手に入るもの\\nじゃあないんだけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not that it's something I could ever have again, no matter how much I begged for it.",
+   "status": "done"
   },
   {
    "id": "sc012_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は吹っ切るように首を\\n左右に振ると、\\n木漏れ日通りへ向けて、\\nみんなと一緒に歩き始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I shook my head to clear it, and started walking toward Komorebi Street with everyone else.",
+   "status": "done"
   },
   {
    "id": "sc012_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、亜麻さん程に\\n　大人っぽくない母親のが\\n　少ないですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, there aren't many mothers out there who are less grown-up than Ama-san.\"",
+   "status": "done"
   },
   {
    "id": "sc012_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「修正完了、と」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that's another correction done.\"",
+   "status": "done"
   }
  ]
 }

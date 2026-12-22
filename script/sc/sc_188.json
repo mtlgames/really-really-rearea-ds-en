@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ね、ねえねえ稟くん……\\n　あの、今の思い出って……\\n　何か変じゃなかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, hey, Rin-kun... Um, that memory just now... wasn't there something weird about it?\"",
+   "status": "done"
   },
   {
    "id": "sc188_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私もそう思ったん\\n　ですけれど……今のは\\n　間違い、なのでは……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I thought so as well... Might that one not be... a mistake...?\"",
+   "status": "done"
   },
   {
    "id": "sc188_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、楓が土見くんを\\n　恨んでるってあたりが\\n　リアリティないのよね。\\n　騙すなら、もう少し上手く\\n　騙してくれないと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For starters, the idea of Kaede hating Tsuchimi-kun isn't even realistic. If you're going to trick us, you'll have to do a better job of it than that.\"",
+   "status": "done"
   },
   {
    "id": "sc188_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……今のは正真正銘、\\n　本物の楓さんの\\n　思い出です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What you just saw is Kaede-san's memory, genuine and true...\"",
+   "status": "done"
   },
   {
    "id": "sc188_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？\\n　だ、だって、今の……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? B-But that was...\"",
+   "status": "done"
   },
   {
    "id": "sc188_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今の思い出があったという\\n　ことは、きっとその答えも\\n　あると思いますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there is a memory like the one just now, then I'm sure the answer to it is there, too.\"",
+   "status": "done"
   },
   {
    "id": "sc188_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、人には\\n　色々あるってことだよ。\\n　私たちは黙ってその答えの\\n　提示される日を待とう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, everybody has their own story. Let's just wait quietly for the day we're shown the answer.\"",
+   "status": "done"
   },
   {
    "id": "sc188_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、大したことでも\\n　ないからあまり気に\\n　しないでくれ。\\n　それじゃあ、次の行動に\\n　移るとしようか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Anyway, it's no big deal, so don't let it bother you too much. Now, how about we move on to the next thing?\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ、今の……\\n　突然弾き出された……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What was that just now...? Did we just get thrown out...?\"",
+   "status": "done"
   },
   {
    "id": "sc195_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私にもよく分からな\\n　いんですが、その先に\\n　進めないように、何か\\n　ロックがかかってる\\n　みたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm not quite sure either, but it seems there's some kind of lock on it, so that we can't go any further.\"",
+   "status": "done"
   },
   {
    "id": "sc195_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ロックが？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A lock?\"",
+   "status": "done"
   },
   {
    "id": "sc195_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。大切で誰にも\\n　見せたくない記憶を、\\n　無意識のうちに守ってる\\n　みたいですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. It appears she is unconsciously protecting a memory that's precious to her, one she doesn't want to show to anyone...\"",
+   "status": "done"
   },
   {
    "id": "sc195_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かあのあとに\\n　起こることといえば……\\n　ああ、そういうことか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I remember right, what happens after that is... Ah, so that's it.\"",
+   "status": "done"
   },
   {
    "id": "sc195_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その先にある記憶に、\\n一つ心当たりがあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had a pretty good idea which memory lay beyond that point.",
+   "status": "done"
   },
   {
    "id": "sc195_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそれが、どれだけ\\n俺達にとって大切なものか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And how precious it was to the two of us.",
+   "status": "done"
   },
   {
    "id": "sc195_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな……\\n　あの記憶を守りたいって\\n　思うのはよく分かる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... I can understand all too well why she'd want to protect that memory...\"",
+   "status": "done"
   },
   {
    "id": "sc195_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、この先\\n　通れるようには\\n　なるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, will we be able to get through there eventually?\"",
+   "status": "done"
   },
   {
    "id": "sc195_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「恐らくは大丈夫だと\\n　思います。思い出の大半を\\n　修復出来れば、ロックを\\n　かけている意識も理解して\\n　くれるはずですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think it will most likely be all right. If we can repair most of the memories, the consciousness that is keeping it locked should come to understand.\"",
+   "status": "done"
   },
   {
    "id": "sc195_0010",
@@ -170,8 +170,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「まあ、記憶世界への扉\\n　そのものが消えてしまった\\n　もんな。どのみち、\\n　またあとで入ることに\\n　なるか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the door to that memory world has vanished altogether. We'll just have to go back in later, one way or another...\"",
+   "status": "done"
   }
  ]
 }

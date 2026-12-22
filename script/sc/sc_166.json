@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気が付けば、すっかり\\n日が暮れかかっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, the sun was already going down.",
+   "status": "done"
   },
   {
    "id": "sc166_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おかしい。紅女史に手伝いを\\n頼まれたときには、空は清々\\nしいまでの青色をしていた\\nはずなのに……まあ、\\n頼まれただけの仕事に夢中に\\nなってた俺も俺だけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's odd. When Ms. Beni asked me to help her out, the sky was still a refreshing blue... Then again, I'm the one who got so absorbed in a job I'd merely been asked to do.",
+   "status": "done"
   },
   {
    "id": "sc166_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえず、さっさと\\n帰るかな。楓が心配して\\nそうだし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, I'd better hurry home. Kaede's probably worried.",
+   "status": "done"
   },
   {
    "id": "sc166_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　先生、失礼します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Sensei, I'll be going now.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、こんな時間まで\\n　悪かったな。\\n　気をつけて帰ってくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right. Sorry for keeping you this late. Watch yourself on the way home.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　それじゃあ失礼します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will. Goodbye, then.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅女史への簡単な挨拶を\\n済ませると、俺は教室へと\\n向かって歩を進めた。\\nどうせならカバンも持って\\nきておけばよかったな。\\n失敗した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After that brief goodbye to Ms. Beni, I made my way back toward the classroom. I should have just brought my bag along in the first place. My mistake.",
+   "status": "done"
   },
   {
    "id": "sc166_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "扉を開いた瞬間、\\nやはり夕陽の色に染まった\\n部屋が視界に広がった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I opened the door, a room dyed in the colors of the sunset spread out before my eyes.",
+   "status": "done"
   },
   {
    "id": "sc166_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "静寂をいっぱいに\\n詰め込んだような\\nその部屋へと足を\\n踏み入れた途端……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a room that seemed to be filled to the brim with silence, and the instant I set foot in it...",
+   "status": "done"
   },
   {
    "id": "sc166_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん？\\n　まだ残ってたの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tsuchimi-kun? You're still here?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "意外さに満ちた言葉に\\n振り返れば、そこには\\nこれこそやっぱり意外。\\n机の上に座った麻弓の姿が\\nあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turned toward that voice, so full of surprise, and got a surprise of my own. There was Mayumi, sitting on top of a desk.",
+   "status": "done"
   },
   {
    "id": "sc166_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「珍しいわよね、\\n　土見くんがこんな時間まで\\n　残ってるなんて。\\n　まあ確かに、突然意味も\\n　なく残ったりする人では\\n　あるけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is a rare sight, Tsuchimi-kun staying at school this late. Well, I guess you are the type who'll suddenly stick around for no reason at all.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しそうに、大きく口を\\n開けて笑う麻弓。\\n机の上に立てられた足の\\n奥には、体育で穿いたままの\\nブルマがあるとはいえ……\\nあまりに大胆すぎる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi laughed merrily, her mouth wide open. With one foot planted on the desktop and an elbow on her knee, she looked like a pirate captain on a treasure chest... Zero elegance. Absolutely zero.",
+   "status": "done"
   },
   {
    "id": "sc166_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これでもまあ麻弓らしいの\\n一言で済んでしまうから、\\nある意味凄い奴だと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And yet you can sum even this up with a simple \"Well, that's Mayumi.\" In a way, I think that's quite a feat.",
+   "status": "done"
   },
   {
    "id": "sc166_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それとまったく同じ\\n　言葉を返してやるぞ。\\n　お気に入りのアニメか\\n　ドラマかバラエティの\\n　再放送はいいのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I could say exactly the same thing to you. Don't you have a rerun of some favorite anime or drama or variety show to get home to?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやまあ……\\n　これが語ると恥かしい\\n　ことながら……\\n　私、今日冬制服じゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, well... It's kinda embarrassing to talk about, but... I'm wearing my winter uniform today, see?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だな。まあ、今朝は\\n　結構寒かったし『気候に\\n　よっては各自の判断で\\n　制服を選んでもよい』とか\\n　あるだろ、うちの校則。\\n　というか声高らかに\\n　そう叫んでたろ、今朝」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you are. Well, it was pretty cold this morning, and our school rules do say something like 'Depending on the weather, students may choose their uniform at their own discretion.' You were shouting it at the top of your lungs this morning, in fact.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "教卓の上に上履きのまま\\n飛び乗り、天井を指差し\\nながら誇らしげに宣言して\\nいた姿を思い出す。\\nあれはまあ、実にあっぱれな\\n開き直りっぷリだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I remembered how she'd jumped up onto the teacher's desk, shoes and all, and proudly proclaimed it while pointing at the ceiling. As displays of utter shamelessness go, it was truly magnificent.",
+   "status": "done"
   },
   {
    "id": "sc166_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんだけどねえ……\\n　実のところ、今朝くらいの\\n　寒さなら私以外にも冬服\\n　着てる子いるって思ってた\\n　のよ。それで勢いよく\\n　突っ走ったんだけど……\\n　ほらねえ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's true, but... The thing is, when it's as cold as it was this morning, I figured there'd be other kids in winter clothes besides me. So I just charged right ahead, but... well, you saw, right?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全然まったく人っ子\\n　神っ子悪魔っ子一人、\\n　影も形も噂も幻も全く\\n　いなかったな、冬服。\\n　我がクラスの愛すべき\\n　誰かを除いて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not a single human soul, god soul, or devil soul. There wasn't a shape, a shadow, a rumor, or even a mirage of a winter uniform anywhere. Except on one beloved member of our class.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そそ。朝はよかったのよ。\\n　今言った通り勢いあったし\\n　……だけど帰りはねえ。\\n　一人ぼっちの冬服下校。\\n　際立った個性はただの\\n　異端なのです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right, right. The morning was fine. I had all that momentum, like I said... But going home is another story. One lonely winter uniform, walking home all by itself. When you stand out too much, you're nothing but a heretic, and that's a fact.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりは、帰りはみんなに\\n　混じって帰るのが恥ずかし\\n　かった。だからみんなが\\n　完全にいなくなるのを\\n　待っている、と」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, you were too embarrassed to go home along with everybody else. So you're waiting until every last one of them is gone.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "前言撤回。\\nただ勢いに任せて突っ走った\\nだけだ、こいつ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I take it back. She simply got carried away by her own momentum, this one.",
+   "status": "done"
   },
   {
    "id": "sc166_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あははぁ……まったく\\n　もってその通りで。\\n　ほんと運が良かったわよ。\\n　今日、なんの再放送も\\n　なくて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahahaaa... You are absolutely correct. I really lucked out, you know. There aren't any reruns on today.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その時はその時で、\\nきっとそれを理由とした\\n勢いで真っ先に帰っただ\\nろう、こいつなら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If there had been, she would surely have used that as her excuse, picked up some fresh momentum, and been the very first one out the door. That's Mayumi for you.",
+   "status": "done"
   },
   {
    "id": "sc166_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ理由が理由だし、\\n　ご愁傷様としかいえない\\n　が、とりあえず机の上で\\n　片膝立てるのはどうかと\\n　思うぞ。女の子がな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, given the reason, all I can offer is my condolences. But for starters, I don't think you should be sitting on a desk like a pirate captain. Not as a girl.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに見ているこっちの\\n方が恥ずかしくなってきた。\\nわざと視線をそらしつつ、\\nチクリと言ってやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By now I was getting embarrassed just from looking at her. I pointedly turned my eyes away as I got in my little jab.",
+   "status": "done"
   },
   {
    "id": "sc166_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その発言を聞いた瞬間、\\n麻弓の目が輝いた。\\n闇の光が。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant she heard that, Mayumi's eyes lit up. With the light of darkness.",
+   "status": "done"
   },
   {
    "id": "sc166_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日体育あったから、\\n　一応下はブルマのまんま\\n　なんだけどー、んふふ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, so you want me to act like a girl? I just so happen to have been practicing my supermodel pose, heheheh♪\"",
+   "status": "done"
   },
   {
    "id": "sc166_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じ、自分で言うな……\\n　ブルマとはいえ、かなり\\n　はしたない格好だぞ。\\n　簡単に見せていいのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Don't call it that yourself... Supermodel or not, that is one seriously undignified pose. Are you sure you should be letting people see it?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の女の子な部分に\\n　照れちゃってる土見くんに\\n　だけ、特別よ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a special showing just for you, Tsuchimi-kun, since you're getting all bashful over my overflowing elegance.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前なあ……俺は今、\\n　『恥らいを持とうね』\\n　という意味のお言葉を\\n　やんわりと伝えたつもり\\n　なんだが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now look, you... I thought I was gently conveying a message to you just now. Something along the lines of 'Let's have a little modesty, shall we?'\"",
+   "status": "done"
   },
   {
    "id": "sc166_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分から女の子を\\n　捨ててどうする」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you doing, throwing away your own girlishness?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に捨ててはないわよ。\\n　でもほら、たまに気になる\\n　じゃない。自分は女の子と\\n　してどうなんだろう。もし\\n　かしたら、魅力無いんじゃ\\n　ないだろーかー、って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not throwing it away. But come on, don't you wonder sometimes? Like, how am I doing as a girl? Could it be that I haven't got any charm at aaall?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見せるくらいなら減りも\\n　しないし、時々はこうして\\n　自分の魅力を再確認したく\\n　なるのです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not like striking a pose costs me anything, and every once in a while I just get the urge to reconfirm my own charms, yes indeed.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりは体のいい\\n　実験台か。まったく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, I'm a convenient guinea pig. Good grief.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからといって、\\n自分から喜んでブルマを\\n見せる年頃の女の子という\\nのもそうはいないと思うん\\nですが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, I really don't think there are many girls our age who would gladly strike a supermodel pose on top of a desk.",
+   "status": "done"
   },
   {
    "id": "sc166_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、なんだかんだ\\nいいつつも、結局は人を\\nからかっているだけな\\nわけで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, whatever she may say, in the end she's just pulling my leg...",
+   "status": "done"
   },
   {
    "id": "sc166_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ならいいだろ、\\n　のってやろうじゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, fine. I'll play along.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は意地悪く笑うと、\\nそらしていた視線を\\n麻弓の方に戻した。\\nブルマなら、直視しても\\n恥ずかしくは……いや、\\n恥かしいけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I grinned wickedly and turned my eyes back to Mayumi. It's only a silly pose. There's nothing embarrassing about facing it head-on... Okay, yes, there is.",
+   "status": "done"
   },
   {
    "id": "sc166_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓の女の子としての\\n自覚を促すために、\\n顔が赤くなるのを自覚し\\nながらじっと見続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To awaken Mayumi to her own girlhood, I kept right on staring, stern as a judge at a modeling contest, well aware that my face was turning red.",
+   "status": "done"
   },
   {
    "id": "sc166_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ち、ちょっと\\n　露骨すぎない？\\n　それさすがに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, aren't you being a little too blatant? That's kind of...\"",
+   "status": "done"
   },
   {
    "id": "sc166_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっちの実験に\\n　付き合ってるだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm just cooperating with your experiment.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc166_0044",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ね、ねえ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, um?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0046",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっぴり\\n　厳しいなって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is getting just a teensy bit rough...\"",
+   "status": "done"
   },
   {
    "id": "sc166_0048",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぎ、ぎぶあっぷ。\\n　ぎぶあーっぷっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I g-give up. I give uuup!!\"",
+   "status": "done"
   },
   {
    "id": "sc166_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめ、これもうだめ！\\n　とてもじゃないけど\\n　我慢出来るもんじゃ\\n　ないのです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no more, I'm done! There's no way anybody could put up with that, so there!\"",
+   "status": "done"
   },
   {
    "id": "sc166_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さしもの麻弓にも、\\nやはり羞恥心というものを\\n持っているらしい。\\n顔を赤く染めると、\\n降参とばかりに俺に\\n立ち上がるようにうながす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even Mayumi, it seemed, had a sense of shame after all. Red in the face, she waved at me to stand down, a picture of surrender.",
+   "status": "done"
   },
   {
    "id": "sc166_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。最初から\\n　やらなきゃいいものを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. You should never have started it.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、それなりに眼福では\\nあったけどな。男としては。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I'll admit it was decent entertainment. As pirate captains go.",
+   "status": "done"
   },
   {
    "id": "sc166_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもさ、普通ああやってる\\n　女の子に、あんな反撃って\\n　出来るものじゃないじゃ\\n　ない……やっぱり恋人の\\n　いる人は違うわよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you know, most guys couldn't launch a counterattack like that on a girl who's posing for them... I guess somebody who's already got a sweetheart really is different.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呆れた口調で言う麻弓。\\nだがちょっと待ってほしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi sounded appalled. But hold on just a minute.",
+   "status": "done"
   },
   {
    "id": "sc166_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「念のために言っておくが、\\n　普通の女の子はあんなこと\\n　しないからな。前提条件を\\n　間違えないでくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For the record, normal girls don't do things like that. Please don't get your basic premise wrong.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、そういうわけで\\n　俺は帰るから。お前も\\n　適当なところで帰った方が\\n　いいぞ。もう校内には\\n　ほとんど人残ってないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, that's that, so I'm going home. You should get going soon too. There's hardly anybody left in the building.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は言うと、当初の目標で\\nあった自分のカバンを\\n回収する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, I retrieved my bag, which was what I'd come here for in the first place.",
+   "status": "done"
   },
   {
    "id": "sc166_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうするわ。\\n　それじゃ、よいお休みを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll do that. Well then, have a nice day off!\"",
+   "status": "done"
   },
   {
    "id": "sc166_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は、まだ赤みの抜けない\\n顔で苦笑しつつ、出口へと\\n向かう俺を、小さく手を\\n振りながら見送っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi smiled wryly, her face still a little red, and gave me a small wave as I headed for the door.",
+   "status": "done"
   },
   {
    "id": "sc166_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、ただでさえ\\n　遅れてた予定がさらに\\n　遅れたな……さすがに\\n　こんな時間までかかると\\n　思ってなかったぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, I was already behind schedule, and now I'm even further behind... I really didn't think it'd take this long...\"",
+   "status": "done"
   },
   {
    "id": "sc166_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は『廊下を走るな』の\\n注意を守りつつ、けれども\\n早歩きで昇降口へと向かう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I headed for the school entrance, obeying the \"No running in the halls\" rule but walking as fast as I could.",
+   "status": "done"
   },
   {
    "id": "sc166_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、普段ならもう\\n少し疲れ果てた足取りで\\n帰るところだけれど、\\nさすがは休日の前日。\\n心が軽い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Normally I'd be trudging home on wearier feet than this, but that's the day before a holiday for you. My heart was light.",
+   "status": "done"
   },
   {
    "id": "sc166_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日は結構用事が\\n　つまってるからなあ。\\n　今日は早めに休むと\\n　するか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've got a pretty full schedule tomorrow. I think I'll turn in early tonight.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明日のスケジュールを\\n頭の中で反芻しつつ、俺は\\n今にもスキップの一つでも\\nやりな軽さで帰路についた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Running over tomorrow's plans in my head, I set off for home with a step so light that I might have broken into a skip at any moment.",
+   "status": "done"
   },
   {
    "id": "sc166_0066",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に見たいという\\n番組があるわけでもない。\\n俺はいつもより早めに\\nテレビの電源を切ると、\\n残っていた紅茶を一気に\\n飲み干した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There wasn't any show I particularly wanted to see. I switched off the TV earlier than usual and finished the rest of my tea in one gulp.",
+   "status": "done"
   },
   {
    "id": "sc166_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　俺はもう寝るな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'm off to bed.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　明日でしたね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right. It's tomorrow, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc166_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言ってソファーから\\n立ち上がる俺に、\\n楓が笑顔を向けてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede turned a smile on me as I got up from the sofa.",
+   "status": "done"
   },
   {
    "id": "sc166_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大変ですけど\\n　頑張って下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sure it will be hard work, but please do your best.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、それじゃお休み」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I will. Good night.\"",
+   "status": "done"
   },
   {
    "id": "sc166_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その笑顔に俺も笑顔で\\n応えると、そのまま\\nリビングを後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I answered her smile with one of my own and left the living room.",
+   "status": "done"
   }
  ]
 }

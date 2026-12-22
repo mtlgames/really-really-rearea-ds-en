@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "視界に映っていたものが、\\n少しずつ薄らいでいく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The things I had been seeing gradually fade away.",
+   "status": "done"
   },
   {
    "id": "sc177_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ真っ暗な、\\n黒一色の世界。\\n音も光も無い、\\n完全な闇の中に俺はいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A world of nothing but pitch black, one single color. I was in complete darkness, without sound or light.",
+   "status": "done"
   },
   {
    "id": "sc177_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なぜだろう。\\nこんなにも寂しい世界\\nなのに、なぜか少しも\\n不安に感じない。\\n寂しさも恐怖も微塵もなく、\\nむしろ穏やかですらある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder why. It's such a lonely world, and yet, for some reason, I don't feel the least bit uneasy. There isn't a trace of loneliness or fear. If anything, it's peaceful.",
+   "status": "done"
   },
   {
    "id": "sc177_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「不思議ですね。\\n　稟くんに見られて、\\n　とっても恥かしい\\n　思い出なのに……なのに、\\n　とっても嬉しいんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's strange, isn't it? It's such an embarrassing memory for you to see, Rin-kun... and yet, I'm so very happy.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に後ろから楓の声が\\n聞こえた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Suddenly, I heard Kaede's voice behind me.",
+   "status": "done"
   },
   {
    "id": "sc177_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この思い出が\\n　私の中にあることが\\n　嬉しくて……\\n　本当に、嬉しくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm happy that this memory is inside me... so truly happy...\"",
+   "status": "done"
   },
   {
    "id": "sc177_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その姿を求めて振り向いた\\n瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I turned around, looking for her...",
+   "status": "done"
   },
   {
    "id": "sc177_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "世界に、唐突に色がついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All at once, the world took on color.",
+   "status": "done"
   },
   {
    "id": "sc177_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは二度に渡って\\nあの約束をした場所。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the place where, twice over, we had made that promise.",
+   "status": "done"
   },
   {
    "id": "sc177_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺と楓が一緒にいる、\\n始まりとなった場所。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The place where it all began, where Kaede and I came to be together.",
+   "status": "done"
   },
   {
    "id": "sc177_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その場所に立ちながら、\\n楓は嬉しそうに微笑んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Standing in that place, Kaede smiled happily.",
+   "status": "done"
   },
   {
    "id": "sc177_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「子供の頃。\\n　あの日、この場所で、\\n　稟くんは約束をして\\n　くれました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When we were children. In this place, on that day, you made me a promise, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そしてまたこの場所で、\\n　稟くんは私を許して\\n　くれました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And in this place, once again, you forgave me, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんを、\\n　愛していたかった。\\n　永遠に、稟くんだけを\\n　愛していたかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wanted to love you, Rin-kun. I wanted to love you, and only you, for all eternity.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その想いだけは、\\n　例え何があっても\\n　汚したくなかった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Those feelings, if nothing else, I didn't want to see tainted, no matter what happened...\"",
+   "status": "done"
   },
   {
    "id": "sc177_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その想いだけは、\\n　例え何があっても\\n　私の真実。\\n　私のすべて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Those feelings, if nothing else, are my truth, no matter what happens. They are everything I am.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「罪滅ぼしなんかに\\n　したくなかった。\\n　稟くんが稟くんだから、\\n　稟くんであるから\\n　愛していたかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I didn't want them to be some kind of atonement. I wanted to love you because you are you, Rin-kun, and for no other reason.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この想いだけは、\\n　他のどんな感情にだって、\\n　現実にだって、\\n　染められたくなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"These feelings, if nothing else, I didn't want to see colored by any other emotion, or even by reality.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、許せなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why I couldn't forgive myself.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この想いを、\\n　過去を清算するための\\n　道具にしている自分が。\\n　愛しているから一緒に\\n　いたいのに、許される\\n　ために一緒にいようと\\n　している自分が」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The me who was using these feelings as a tool to settle the past. The me who loves you and wants to be with you, yet was trying to stay with you in order to be forgiven.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんに愛して貰える\\n　自分は、稟くんを\\n　心から愛している私で\\n　ありたかった。\\n　そうでなければ\\n　いけなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there was a me who could be loved by you, Rin-kun, I wanted it to be the me who loved you from the bottom of her heart. It had to be.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は言葉を切ると、\\n何かを考えるように\\n目をつぶり、\\nそしてまた開く。\\nそのまま正面から\\n俺を見つめると、\\nまた静かに言葉を紡いだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede broke off there, closed her eyes as if she were thinking something over, and opened them again. Then she looked straight at me, and quietly began to weave her words once more.",
+   "status": "done"
   },
   {
    "id": "sc177_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、今の私は\\n　どうなんでしょう……\\n　私は、どんな私で\\n　いるんでしょう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then what about the me of this moment...? Which me am I, I wonder...?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞いて、\\n　いいですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"May I... ask you something?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今、こうして稟くんの\\n　目の前にいるのは\\n　誰ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Who is this, standing here before your eyes right now, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんを愛している\\n　今の私は誰ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Who am I, the me of this moment, who loves you, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが迎えに\\n　来てくれた私は……\\n　誰……ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The me that you came all this way to bring back, Rin-kun... Who... am I...?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恐らくは、これが最後。\\n楓を取り戻す最も大事な\\n中枢。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is probably the last one. The core, the most vital part of all in getting Kaede back.",
+   "status": "done"
   },
   {
    "id": "sc177_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "行うことは今までと同じ。\\n俺の知る真実を、\\nキーワードという形で\\n突きつける。\\n認識させる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What I have to do is the same as it's always been. Take the truth I know, and hold it up to her in the form of a keyword. Make her recognize it.",
+   "status": "done"
   },
   {
    "id": "sc177_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、ようやく理解した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At last, I understood.",
+   "status": "done"
   },
   {
    "id": "sc177_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓がキーワードを\\n　全部消した理由が\\n　よく分かったよ。\\n　その質問相手じゃあ、\\n　キーワードなんて\\n　役に立たないよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Now I see why you erased all of the keywords, Kaede. Up against a question like that, no keyword's going to be any use.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の持っていたキーワード\\nの中に、この質問に\\n答えられるようなものは\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Among the keywords I'd been holding, there was nothing that could have answered this question.",
+   "status": "done"
   },
   {
    "id": "sc177_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして今までの記憶世界で、\\nあれ以上のキーワードを\\n得るのは不可能だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And in the memory worlds so far, it was impossible to get any better keywords than those.",
+   "status": "done"
   },
   {
    "id": "sc177_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なら、どうすればいいのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then what am I supposed to do?",
+   "status": "done"
   },
   {
    "id": "sc177_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「キーワードは、\\n　本当の楓を知っている\\n　外部の世界から来た者から\\n　入手する」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Keywords come from people who know the real Kaede, people who came here from the world outside.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして俺は、知ってる。\\n　初めて出会ったあの時\\n　から、俺はずっと楓を\\n　見てたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And I know her. Because ever since the day we first met, I've been watching you, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺たちにとって\\n　不幸だったあの数年間\\n　だって、俺は楓を\\n　見てたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even through those years that were so unhappy for the both of us, I was watching you, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『私が見ていた思い出は\\n　稟くんの思い出。\\n　稟くんの見ていた\\n　思い出は、私の思い出。\\n　絶対に、同じです』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'The memories I was seeing are your memories, Rin-kun. The memories you were seeing are my memories. They are the same. That's a certainty.'",
+   "status": "done"
   },
   {
    "id": "sc177_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『稟くんの中にいる私は、\\n　絶対に本当の私そのもの\\n　ですから……』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Because the me who lives inside you, Rin-kun, is the real me, exactly as I am. That's a certainty, too...'",
+   "status": "done"
   },
   {
    "id": "sc177_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺は楓と同じ思い出を\\n　持って、楓は俺と\\n　同じ思い出を持ってる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have the same memories as you, Kaede, and you have the same memories as me.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったら、\\n　俺が作ればいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, I just have to make one.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の中にあって、\\n俺が知っている楓の\\n思い出を使って……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Using the memories of Kaede that I know, the ones inside of me...",
+   "status": "done"
   },
   {
    "id": "sc177_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の中にある、\\n楓の知っている思い出を\\n呼び覚ます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll awaken the memories that Kaede knows, the ones inside of her.",
+   "status": "done"
   },
   {
    "id": "sc177_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の知る楓が間違っている\\nというなら、\\n楓はもう取り戻せない。\\n本当の姿を教えてやれない。\\nきっと今までのすべてが\\n無意味になる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If the Kaede I know is the wrong one, then I can never get Kaede back. I won't be able to show her who she really is. Everything we've done up to now will surely have been for nothing.",
+   "status": "done"
   },
   {
    "id": "sc177_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど俺には自信があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I was confident.",
+   "status": "done"
   },
   {
    "id": "sc177_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は俺にすべてを\\n見せてくれていた。\\n教えてくれていた。\\nなら、俺の知ってる楓が、\\n偽者のわけがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had shown me everything. She had told me everything. So there's no way the Kaede I know could be a fake.",
+   "status": "done"
   },
   {
    "id": "sc177_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心の中に、一人の\\n少女の姿を思い浮かべる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In my heart, I picture one particular girl.",
+   "status": "done"
   },
   {
    "id": "sc177_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉楓の姿を、\\n思い浮かべる！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I picture Kaede Fuyou!",
+   "status": "done"
   },
   {
    "id": "sc177_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『芙蓉楓』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede Fuyou\"",
+   "status": "done"
   },
   {
    "id": "sc177_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉楓。\\n土見稟が選んだ少女。\\n土見稟の隣に立つ少女。\\n土見稟と同じ思い出を\\n持つ少女。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou. The girl Rin Tsuchimi chose. The girl who stands beside Rin Tsuchimi. The girl who has the same memories as Rin Tsuchimi.",
+   "status": "done"
   },
   {
    "id": "sc177_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は……誰ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Who... am I...?\"",
+   "status": "done"
   },
   {
    "id": "sc177_0052",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "答えはもう\\nわかりきってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The answer is already perfectly clear.",
+   "status": "done"
   },
   {
    "id": "sc177_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あとはそれを\\n提示するだけだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All that's left is to show it to her.",
+   "status": "done"
   },
   {
    "id": "sc177_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "臆することはない。\\nつき進むんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's nothing to be afraid of. Just push on ahead.",
+   "status": "done"
   },
   {
    "id": "sc177_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかえり」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Welcome home.\"",
+   "status": "done"
   },
   {
    "id": "sc177_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede.\"",
+   "status": "done"
   }
  ]
 }

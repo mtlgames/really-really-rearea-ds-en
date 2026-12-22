@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの魔王のおじさんに\\n　しては比較的まともな\\n　家に見えるのは、\\n　やっぱりセージさんが\\n　抑えてるからなのかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For a house belonging to that King of Devils, it looks relatively normal. I guess that's because Sage-san keeps him in check...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと呟いた瞬間、\\nインターホンに反応がくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant I muttered that, the intercom responded.",
+   "status": "done"
   },
   {
    "id": "sc169_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟さまですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-sama, is that you!?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "妙に焦ったその口調に、\\n心の底から不吉な予感が\\nよぎる。\\nこれも経験の蓄積だろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounds strangely flustered, and an ominous feeling wells up from the bottom of my heart. This must be what they call accumulated experience.",
+   "status": "done"
   },
   {
    "id": "sc169_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ネリネ？\\n　何をそんなに慌てて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nerine? What are you in such a panic abou—\"",
+   "status": "done"
   },
   {
    "id": "sc169_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今すぐそこから\\n　逃げて下さーいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please run away from there this very instaaant!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなネリネの必死な\\n呼びかけを無にする声が、\\nなぜか上空から木霊した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, rendering Nerine's desperate plea useless, a voice echoed, for some reason, from the sky.",
+   "status": "done"
   },
   {
    "id": "sc169_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん、よく\\n　来てくれたねえっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My dear Rin-chan, how good of you to come!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恐らくは浮遊魔法でも\\n使っていたのだろう。\\n俺の視界の遥か上にいたら\\nしきそれは、声高らかに\\n笑い声を上げつつ、スーッと\\n降りてきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He must have been using levitation magic. Apparently he had been far above my line of sight, and now he came gliding smoothly down, laughing at the top of his lungs.",
+   "status": "done"
   },
   {
    "id": "sc169_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "虚を突いたつもりなのかも\\nしれないけれど、\\nなんというか、\\n魔力の無駄使いにも程が\\nあるだろうに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe he thinks he took me by surprise, but how should I put this... There has to be a limit to how much magic a person can waste.",
+   "status": "done"
   },
   {
    "id": "sc169_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、今夜は朝まで\\n　一緒に飲み明かそうじゃ\\n　ないか！！\\n　なあに、パパと呼んでも\\n　構わないんだよ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, tonight let us drink together until morning!! Come, come, you may even call me Papa!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、おじさんが意気揚々と\\n叫んだ瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But the moment he shouted that, in the highest of spirits...",
+   "status": "done"
   },
   {
    "id": "sc169_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「１・２・３！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"One, two, three!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはり高らかに響き渡る\\nもう一つの声！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Another voice, ringing out just as loudly!",
+   "status": "done"
   },
   {
    "id": "sc169_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「スピニングサンダーー\\n　キーーーック！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Spinning Thunderrr Kiiiiick!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはり意味も分からず\\nなぜか二階の窓から\\n飛び出す黒い影。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And, just as inexplicably, a dark shape came flying out of a second-floor window.",
+   "status": "done"
   },
   {
    "id": "sc169_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待ってくれないかい、\\n　ママ！\\n　これはネリネちゃんの\\n　ための……っ！！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, would you, Mama!? This is for our Nerine-chan's sa—!!!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのネリネちゃんが、\\n　こんなことを希望して\\n　いないんですよ、パパ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But our Nerine-chan doesn't wish for anything of the sort, Papa.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "半ば死体と化したおじさんを\\n足元に放置して、ニッコリ\\n笑うセージさん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving what is now more or less a corpse lying at her feet, Sage-san smiles sweetly.",
+   "status": "done"
   },
   {
    "id": "sc169_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません、稟くん。\\n　パパが暴走しちゃい\\n　まして」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do apologize, Rin-kun. Papa got a little carried away.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、旦那さん足蹴に\\nした上で、そんな爽やかに\\n言われましても……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, ma'am, when you say that so breezily after kicking your own husband into the ground...",
+   "status": "done"
   },
   {
    "id": "sc169_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……今のは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... What was that just now...?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にしないで下さい♪\\n　ただ、丸一日稟くんを\\n　結界で閉じ込めて、\\n　その間に裏で色々と\\n　画策を、っていうだけ\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please don't let it trouble you♪ He was only going to shut you up inside a barrier for one whole day, Rin-kun, and do a bit of scheming behind the scenes in the meantime, that's all.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、確かに大したこと\\n　ないですねー（棒読み）」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, well, that's certainly nothing to worry about, ha, ha, ha.\" (delivered in a perfect monotone)",
+   "status": "done"
   },
   {
    "id": "sc169_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、もちろんネリネちゃん\\n　が望んだわけじゃないです\\n　よ。現に、あたしはネリネ\\n　ちゃんに頼まれてパパを\\n　止めに来たんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, and of course it isn't something Nerine-chan asked for. In fact, I came to stop Papa because Nerine-chan begged me to.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ご安心下さい。\\n　パパが何をしようとも\\n　あたしがなんとか\\n　しますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So please rest easy. Whatever Papa may do, I will take care of it.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "な、何というか……\\n頼もしいなー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "H-How should I put this...? She sure is reliable.",
+   "status": "done"
   },
   {
    "id": "sc169_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまっ、\\n　ご無事でしたかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama! Are you unharmed!?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋の扉を開いた瞬間、\\n心配に顔を曇らせたネリネが\\n飛び込んでくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I opened the door to the room, Nerine came rushing up to me, her face clouded with worry.",
+   "status": "done"
   },
   {
    "id": "sc169_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、ネリネが\\n　セージさん動かしてくれた\\n　おかげでなんとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, you got Sage-san to step in, Nerine, so somehow I'm still in one piece...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、ネリネさん？\\n　あなたのその格好は\\n　いったい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, Nerine-san? What on earth is that outfit you're wearing?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、お母様と\\n　お揃いのメイド服です♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, it is a maid uniform that matches Mother's♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の疑問にニッコリ笑顔で、\\nそのスカートの裾をつまんで\\n答えてくれるネリネ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine answers my question with a beaming smile, pinching the hem of her skirt in a little curtsy.",
+   "status": "done"
   },
   {
    "id": "sc169_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、それは見れば\\n　分かるんですが……\\n　なぜ今その服を？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, yes, I can see that much... but why are you wearing it now?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、考えてみたんです。\\n　私が稟さまに選んで\\n　いただけなかった理由を。\\n　もちろん、稟さまに非は\\n　ありません。私が選ばれる\\n　だけの女性でなかったと\\n　いうことです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have given it some thought, Rin-sama. The reason why you did not choose me. Naturally, you are not at fault, Rin-sama. It is simply that I was not a woman worthy of being chosen.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして思いついたのは、\\n　私がやはり、欠点だらけ\\n　だったということです。\\n　炊事、洗濯、掃除、その他\\n　色々と……その、言って\\n　しまえば家事全般です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And what came to mind is that I am, after all, full of shortcomings. Cooking, laundry, cleaning, and various other things... Well, to put it plainly, housework in general.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですから、頑張って\\n　克服しようと思います。\\n　これからも、稟さまを\\n　好きでいるものとして、\\n　いつの日か、稟さまに\\n　選んで頂けるように……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I therefore intend to do my very best to overcome them. As someone who will go on loving you, Rin-sama, so that one day you might choose me...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あの……\\n　その気持ちは本気で\\n　嬉しいけれど、\\n　俺にはもう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, um... I'm honestly happy you feel that way, but I already have...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん分かってます。\\n　ですが、だからといって\\n　諦めてしまっては、\\n　そこでお終いですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course, I understand that. However, if I were to give up on that account, it would all be over then and there.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、二番目でも\\n　三番目でも、もっと後ろ\\n　でもいいんです。\\n　稟さまの傍にいることが\\n　出来るなら。だから私は、\\n　ネリネは諦めません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides, I would not mind being second, or third, or even further down the line, so long as I can be by your side, Rin-sama. And so I, Nerine, will not give up.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今よりもっともっと、\\n　稟さまの好みの女の子に\\n　なってみせますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I shall become a girl who is much, much more to your liking than I am now, Rin-sama.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう笑顔で言われると、\\n　俺は何も言えないな。\\n　あまり身勝手なことは\\n　いえないが応援してる。\\n　だけど、大変だぞ？\\n　家事のエキスパートって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When you say it with a smile like that, I'm out of arguments. I can't make any selfish promises, but I'm rooting for you. It'll be tough, though, you know? Becoming an expert at housework.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分が本当に果報者で\\nあることを思い知らされる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm made keenly aware of just how lucky a man I am.",
+   "status": "done"
   },
   {
    "id": "sc169_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただでさえ、俺が一番\\n愛してる人が、同じように\\n俺を愛してくれているのに、\\nネリネやシアみたいな子まで\\nが同じように俺を愛して\\nくれている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if it weren't enough that the person I love most loves me just the same, even girls like Nerine and Sia love me that way, too.",
+   "status": "done"
   },
   {
    "id": "sc169_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんなの期待を裏切らない\\nような、そんな人間に\\nならないとな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I have to become the kind of person who won't betray everyone's expectations...",
+   "status": "done"
   },
   {
    "id": "sc169_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご安心下さい。\\n　お母様はその道のプロ\\n　ですから。今も色々と\\n　教わっている最中です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please do not worry. Mother is a professional in that field. She is in the middle of teaching me all sorts of things.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見ていて下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please watch me.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ネリネは自信有り気に\\n言うと、小さなテーブルに\\n置かれた花を花瓶ごと持ち\\n上げる。\\nそれは確かに優雅な身の\\nこなしで、見ていて綺麗\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looking full of confidence, Nerine picks up the flowers from a small table, vase and all. Her movements really were graceful, a pleasure to watch.",
+   "status": "done"
   },
   {
    "id": "sc169_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「丁度、お水をあげようと\\n　思っていたんです♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was just about to give them some water♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそれをそのまま\\n隣のテーブルへ……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, as she went to carry them over to the next table...",
+   "status": "done"
   },
   {
    "id": "sc169_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "持っていこうとしたら\\n転んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She fell flat on her face.",
+   "status": "done"
   },
   {
    "id": "sc169_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃああっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kyaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc169_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ネ、ネリネ！？\\n　大丈夫か！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-Nerine!? Are you all right!?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私は……\\n　でも、またやっちゃい\\n　ましたぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I am fine... but I have gone and done it agaaain...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………また？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"......Again?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が動けば動くほど、家の\\n　破損率が増えていくんです\\n　……なぜなんでしょう？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The more I move about, the higher the rate of breakage in this house climbs... Why could that be?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……だ、誰だって\\n　最初はそんなもんだよ、\\n　……きっと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...E-Everyone's like that in the beginning... Probably.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てて適当なことを言い、\\nごまかしはするものの、\\n正直俺も聞きたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hastily say something suitable to smooth things over, but honestly, I'd like to know that, too.",
+   "status": "done"
   },
   {
    "id": "sc169_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでだ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why?",
+   "status": "done"
   },
   {
    "id": "sc169_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、あのリア様と\\n　同じ血を引いてるわけです\\n　から♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, she does share the same blood as that Ria-sama, after all♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この部屋のあらゆる家具に\\n　値札をつけてみました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have tried putting price tags on every piece of furniture in this room.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こっそり覗いた部屋の中は、\\nまさに臨戦態勢だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The room I sneaked a peek into was on a full war footing.",
+   "status": "done"
   },
   {
    "id": "sc169_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、お母様……\\n　それはまさか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Mother... You cannot possibly mean...\"",
+   "status": "done"
   },
   {
    "id": "sc169_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、正解です、\\n　そのまさか。\\n　もし壊したらその分だけ、\\n　ネリネちゃんのお小遣い\\n　から減らしていきますので\\n　頑張って下さいね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, correct—I very much do. If you break anything, the exact amount comes out of your allowance, Nerine-chan, so please do your best♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お母さま……\\n　先日壊したお母様の鏡の\\n　こと……怒ってますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mother... About your mirror, which I broke the other day... are you angry?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいえ、ぜーんぜん……\\n　怒っていませんよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh no, not in the leeeast... I'm not angry♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……怒って、ますよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You are angry... are you not?\"",
+   "status": "done"
   },
   {
    "id": "sc169_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあどうでしょう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, I wonder♪\"",
+   "status": "done"
   },
   {
    "id": "sc169_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……こめかみに浮かんだ\\n血管、怖すぎます……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...The vein standing out on her temple is truly terrifying...",
+   "status": "done"
   },
   {
    "id": "sc169_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……到底声をかけられる\\n　状態じゃないな、これは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...This is definitely not a situation where I can say anything.\"",
+   "status": "done"
   },
   {
    "id": "sc169_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はネリネの冥福を\\n祈りつつ、静かにその場を\\n去った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Praying for the repose of Nerine's soul, I quietly left the scene.",
+   "status": "done"
   }
  ]
 }

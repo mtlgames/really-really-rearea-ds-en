@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、すみません。\\n　今日も先に帰ってもらって\\n　いいですか。\\n　夕飯の支度までには\\n　帰りますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun. Would you mind going home ahead of me again today? I'll be back in time to get dinner ready.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "授業終了後、荷物を\\nまとめている俺の元に\\nやって来た楓は、\\n最近おなじみのセリフを\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Classes were over and I was packing up my things when Kaede came over and gave me what had lately become her usual line.",
+   "status": "done"
   },
   {
    "id": "sc071_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ここ一週間ばかし、\\n楓は急に学園に居残るように\\nなった。\\n一応理由なんかも聞いたりは\\nしたけれど、笑ってごまかす\\nだけで教えてくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For the past week or so, Kaede had suddenly started staying behind at school. I'd asked her why, of course, but she just laughed it off and wouldn't tell me.",
+   "status": "done"
   },
   {
    "id": "sc071_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓のことだし変なことを\\nしてるわけじゃないだろう\\nけれど、やっぱり少し気には\\nなるな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This was Kaede, so I doubted she was up to anything strange, but it did bother me a little.",
+   "status": "done"
   },
   {
    "id": "sc071_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、今日もか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What, today too?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい。すみません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes. I'm sorry.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここのところ毎日だけど、\\n　何かあったのか？\\n　なんだったら\\n　手伝うけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's been every day lately. Did something happen? If you like, I could help...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の発言に、\\n楓は胸の前で慌てて両手を\\n振って否定モードに入る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At that, Kaede frantically waved both hands in front of her chest and switched into full denial mode.",
+   "status": "done"
   },
   {
    "id": "sc071_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、本当になんでも\\n　ないんです！\\n　気にしないで下さいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, it's nothing, really! Please don't worry about it!\"",
+   "status": "done"
   },
   {
    "id": "sc071_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、\\n　それで気にするなと\\n　いうのも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You say that, but how am I supposed to not worry about it...?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えと、あの、\\n　でもですね、\\n　本当にその……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Er, um, but you see, it's really, um...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあまあ、稟くん。\\n　楓ちゃん困ってるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, now, Rin-kun. You're making things hard for Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ひょこっと現れた助け舟に、\\n楓は安堵の表情を見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rescue had popped up out of nowhere, and Kaede looked thoroughly relieved.",
+   "status": "done"
   },
   {
    "id": "sc071_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜は知ってるのか？\\n　楓が何をしてるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you know, Sakura? What Kaede's been doing?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、私も知らないよ。\\n　でも楓ちゃんのこと\\n　だから、なんとなくは\\n　分かるかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I don't know either. But this is Kaede-chan, so I suppose I have a rough idea.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "相変わらず鋭いなと思う。\\n場の空気を収めようと\\nしつつ、その空気や断片的な\\n情報から、その中心に自分で\\n辿りつくんだよな、桜は。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sharp as ever, I thought. While she's busy smoothing things over, Sakura reads the mood, collects the scraps of information, and finds her own way to the heart of the matter.",
+   "status": "done"
   },
   {
    "id": "sc071_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしこの学園で事件でも\\n起きたら、探偵役は決まり\\nなんじゃないだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If there's ever a mystery to solve at this school, I think we know who gets to play the detective.",
+   "status": "done"
   },
   {
    "id": "sc071_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、稟くんは安心して\\n　下校の方をどうぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you can put your mind at ease and proceed to the exit, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニコニコ笑いつつも、\\n人を出口の方へと押して\\nいく桜。\\nいいからとっとと帰って\\nください、そういうこと\\nらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura was all smiles, and all the while she was pushing me toward the door. In other words: that's enough out of you, kindly go home.",
+   "status": "done"
   },
   {
    "id": "sc071_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、分かったから\\n　押すなって……\\n　おい待った、今日の課題の\\n　プリントまだ入れて\\n　ないんだって……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay, I get it, stop pushing... Hey, wait, I haven't even packed today's homework handout yet...!\"",
+   "status": "done"
   },
   {
    "id": "sc071_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんが持って\\n　帰ってくれるから\\n　大丈夫だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan will bring it home for you, so there's no problem.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、今ちょっと\\n　カバンに入れるだけで……\\n　わ、分かりましたーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I just need a second to put it in my bag... A-All right, I'm going, ma'am!\"",
+   "status": "done"
   },
   {
    "id": "sc071_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、また明日ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See you tomorrow, then.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ウインク一つ残して\\n閉じられた扉。\\nどうやら完全に締め出されて\\nしまったらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She left me with a single wink, and the door closed. It seemed I had been well and truly shut out.",
+   "status": "done"
   },
   {
    "id": "sc071_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いったい\\n　なんなんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What on earth was that about...?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうやら女の子には\\n秘密がいっぱい、\\nというやつらしい。\\n俺はしばらく扉を眺めて\\nいたが、やがて素直に\\n家路につく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Girls are full of secrets, as they say, and this was apparently one of them. I stared at the door for a while, then gave in and headed home.",
+   "status": "done"
   },
   {
    "id": "sc071_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、秘密にしておきたい\\nっていうなら、そういう\\nことにしておくか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if she wants to keep it a secret, I'll leave it at that.",
+   "status": "done"
   },
   {
    "id": "sc071_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "久方ぶりの日曜日。\\n窓から見上げる空は気持ち\\nいいほどの快晴だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sunday, at long last. The sky outside my window was so clear it felt good just to look at.",
+   "status": "done"
   },
   {
    "id": "sc071_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏らしい抜けるような\\n日射しが、上空から\\nこれでもかとばかりに\\n降り注いでいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The piercing summer sunlight was pouring down from above as if it had something to prove.",
+   "status": "done"
   },
   {
    "id": "sc071_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、いい天気だなんて\\nのん気に言ってるときは、\\nだいたい暇を持て余してる\\nときだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Then again, when you're sitting around remarking on the nice weather, it usually means you have nothing to do.",
+   "status": "done"
   },
   {
    "id": "sc071_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんいますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, are you there?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、いるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I'm here.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "天からの救いとばかりに、\\n俺は機敏に反応する。\\n楓はそんな俺の様子を見て、\\n顔をほころばせてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I leaped at it like salvation from the heavens. Kaede saw the state I was in, and her face softened into a smile.",
+   "status": "done"
   },
   {
    "id": "sc071_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　もしよかったら\\n　なんですけれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, if it's all right with you...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私とデート、\\n　してくれませんか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you go on a date with me?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あ、ああ。\\n　すぐに準備するよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...S-Sure. I'll get ready right away.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さらりと言われて\\nしまったので、なんだか\\n流れで頷いてしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She'd said it so casually that I just went along and nodded.",
+   "status": "done"
   },
   {
    "id": "sc071_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "デート……楓から\\n誘われるなんて。\\n嬉しさは後からついてきて、\\n俺の胸を高鳴らせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A date... Kaede was asking me on one. The joy only caught up with me afterward, and then my heart began to race.",
+   "status": "done"
   },
   {
    "id": "sc071_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、どこに行くんだ？\\n　てっきり木漏れ日通りか\\n　光陽公園くらいかと\\n　思ってたんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, where are we going? I figured it would be Komorebi Street or Koyo Park or somewhere.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「折角の夏ですから。\\n　もう少しそれらしい\\n　ところです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's summer, after all. I thought we'd go somewhere a little more fitting.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニコニコと機嫌よさげに\\n歩いていく楓。しっかりと、\\n密着するように組まれた\\n楓の腕に引っ張られるように\\nして、俺はその目的地へと\\n向かっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede walked along, beaming, in high spirits. Her arm was linked firmly through mine, and she tugged me along toward this destination of hers.",
+   "status": "done"
   },
   {
    "id": "sc071_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は迷うことなく駅へと\\n入り、切符を買うとそのまま\\nホームへ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without any hesitation, Kaede went into the station, bought our tickets, and headed straight for the platform.",
+   "status": "done"
   },
   {
    "id": "sc071_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入ってきた電車に乗ると……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We boarded the train that pulled in, and then...",
+   "status": "done"
   },
   {
    "id": "sc071_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かに夏らしい場所で\\n降り立った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We got off at a place that was fitting for summer, all right.",
+   "status": "done"
   },
   {
    "id": "sc071_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……問題は、俺達が\\n　海に入る準備を\\n　してないことだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well... the problem is that neither of us came prepared for the sea.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏真っ盛りな日差しの下、\\n砂浜は当然水着姿の客で\\n賑わっている。\\n目的地を知らなかった俺が、\\nそんな用意をしている\\nわけもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Under the high summer sun, the beach was naturally packed with people who had come to swim. Not having known where we were going, I naturally hadn't brought anything of the kind.",
+   "status": "done"
   },
   {
    "id": "sc071_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「泳ぐだけが\\n　海じゃありませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's more to the sea than swimming, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はニッコリと\\n笑ったままで、\\n砂浜をゆっくり歩き出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the smile still on her face, Kaede set off slowly across the sand.",
+   "status": "done"
   },
   {
    "id": "sc071_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうやって、潮の香りの\\n　いっぱい含まれた風を\\n　浴びながら、ゆっくりと\\n　歩くんです。\\n　自分の想い人と一緒に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You walk along slowly, like this, in a breeze that's full of the scent of the sea. Together with the one you love.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「充分素敵ですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think that's plenty lovely, don't you?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺を見上げながら、\\nその身体をピッタリと\\n寄り添わせる楓。\\nその体温は、\\n真夏の日差しの中でも\\nまったく気にならない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked up at me and nestled close to my side. Even under the midsummer sun, I didn't mind her warmth in the least.",
+   "status": "done"
   },
   {
    "id": "sc071_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ、羨ましそうに\\n俺を見る男連中の目のほうが\\n余程気になる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What I did mind, considerably more, was the look in the eyes of all the envious men around us.",
+   "status": "done"
   },
   {
    "id": "sc071_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然この状況が\\n不快なはずもなく、\\nむしろ心地よいわけで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Needless to say, there was nothing unpleasant about the situation. Quite the opposite.",
+   "status": "done"
   },
   {
    "id": "sc071_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　泳ぎたいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you like to swim, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんがしたいっていう\\n　なら、水着のレンタル\\n　ありますけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you want to, Rin-kun, they do have swimwear for rent.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の水着姿には当然ながら\\n興味はある。けれどまあ、\\n今この状態でそれを望むと\\nいうのも何かつまらない\\n気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A swim with Kaede did have its appeal, of course. But wishing for that when things were already this good seemed like a waste somehow.",
+   "status": "done"
   },
   {
    "id": "sc071_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、今日はこのままで\\n　いいよ。泳がなくてもさ、\\n　充分気持ちいい。\\n　少し風強いかもしれない\\n　けどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, let's just stay like this today. It feels great even without swimming. Though the wind might be a little strong.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい♪\\n　それじゃあこのままで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay♪ Then let's stay just like this.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「風は、稟くんとこうして\\n　れば全然平気です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As for the wind, as long as I'm with you like this, Rin-kun, I don't mind it at all.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "積極的に預けられる楓の\\n身体。\\n触れ合った部分から確かに\\n伝わってくるその温もりを\\n感じながら、のんびりと\\n砂浜を歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede leaned on my arm without a trace of shyness. We strolled along the sand at our leisure, and I could feel how warm she was beside me.",
+   "status": "done"
   },
   {
    "id": "sc071_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもよりも若干高めの波。\\n恐る恐る立ち向かっては\\n逃げ帰る子供達の姿が\\n波打ち際に見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The waves were a little higher than usual. Down at the water's edge, children were timidly standing up to them, then running for their lives.",
+   "status": "done"
   },
   {
    "id": "sc071_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちは、シートだけ\\n借りると適当な場所に\\n陣取り、平和な風景を二人で\\n静かに眺め続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We rented just a beach mat, claimed a likely spot, and went on quietly watching the peaceful scene together.",
+   "status": "done"
   },
   {
    "id": "sc071_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の隣に座りながら、甘える\\nように寄り添ってくる楓。\\nそんな楓の肩を抱きながら、\\n潮風に髪を揺らす。\\nただそれだけの事なのに、\\n不思議と退屈には感じな\\nかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede sat next to me and snuggled up against me. I had my arm around her shoulders, and the sea breeze ruffled our hair. That was all we did, and yet, strangely, I was never bored.",
+   "status": "done"
   },
   {
    "id": "sc071_0064",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆっくりと太陽が\\n沈んでいく。\\n降り注ぐ茜色の光は徐々に\\nその赤みを増し、世界を\\n一色に染めていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Slowly, the sun was going down. The crimson light pouring over us grew steadily redder, until it had dyed the whole world a single color.",
+   "status": "done"
   },
   {
    "id": "sc071_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれからどれだけこうして\\nいたのかは分からない。\\nただこうやって肩を寄せて、\\n取り留めのない会話を\\n続けていただけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know how long we'd been sitting there. All we'd done was lean shoulder to shoulder and go on talking about nothing in particular.",
+   "status": "done"
   },
   {
    "id": "sc071_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気が付けば海水浴客達の\\n数は減り、両手の指で\\n数えられる位の家族しか\\n残っていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, the crowd of beachgoers had thinned out, and the only families left could be counted on two hands.",
+   "status": "done"
   },
   {
    "id": "sc071_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達もそろそろ\\n　帰ろうか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Should we think about heading home too?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't want to.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、もし私が言ったら、\\n　稟くんどうしますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If I were to say that, what would you do, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスと笑いながらの\\n楓の言葉に、思わずドキリと\\nさせられる。もしこのまま\\n最後の二人になり、誰からも\\n見られない夜が来たら、\\n俺は自分を抑えられる\\n自信が無い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede gave a little giggle, and her words made my heart skip a beat. If we ended up the last two people here, alone under the night sky, I had no confidence I could keep my feelings to myself.",
+   "status": "done"
   },
   {
    "id": "sc071_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺のそんな気持ちを\\n読み取ったのか、楓は\\nその頬を明らかに夕日の\\n明かりとは違う朱色に\\n染めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she'd read my mind, because Kaede's cheeks turned a shade of red that clearly had nothing to do with the sunset.",
+   "status": "done"
   },
   {
    "id": "sc071_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「帰りましょう……\\n　このままだと私、\\n　いやですって\\n　言っちゃいます……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's go home... If we stay like this, I really will say that I don't want to...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああ……\\n　そう、だな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... I guess... you're right...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本音を言うと、\\n少しだけ落胆した。\\n今の楓の言葉は、\\n突き詰めれば拒絶以外の\\nなにものでもないから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To be honest, I was a little disappointed. When you got right down to it, what Kaede had just said was nothing other than a refusal.",
+   "status": "done"
   },
   {
    "id": "sc071_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、そんな俺の考えを\\n否定するように、\\n楓は首を左右に振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But as if to deny what I was thinking, Kaede shook her head.",
+   "status": "done"
   },
   {
    "id": "sc071_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は構いません。\\n　稟くんとなら。\\n　だけど……今はまだ、\\n　稟くんの重荷になっちゃい\\n　ますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wouldn't mind staying. If it's with you, Rin-kun. But... right now, I would still only be a burden to you.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、拒絶どころか\\n間違えようのない\\n受け入れの言葉。\\nむしろ足りないのは\\n俺の覚悟。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Far from refusing me, those were unmistakably words of acceptance. If anything was lacking, it was my own resolve.",
+   "status": "done"
   },
   {
    "id": "sc071_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてやっぱり、\\n俺はその覚悟を\\n決められない。\\n楓の言葉に安堵を素直に\\n感じている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And sure enough, I couldn't find that resolve. I was honestly relieved by what Kaede had said.",
+   "status": "done"
   },
   {
    "id": "sc071_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当は……\\n　ずっとこうしたかった。\\n　力づくでもいいんです……\\n　稟くんに、その気に\\n　なってほしい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The truth is... I've always wanted to be with you like this. You could even sweep me off my feet... I just want you to feel the same way, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、稟くんのことが\\n　好きですから。\\n　稟くんのことだけを\\n　好きでいますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because I love you, Rin-kun. Because you're the only one I will ever love.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けど、いつか稟くんから\\n　誘ってくれたら、\\n　嬉しいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if someday you were the one to ask me, Rin-kun, that would make me happy.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……すみません、今のは\\n　気にしないで下さい。\\n　私の本心ですけれど……\\n　稟くんを苦しめたい\\n　わけじゃないんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... I'm sorry, please don't let what I just said worry you. It is how I truly feel, but... I don't want to cause you any pain, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たとえ稟くんが他の\\n　誰かを好きになっても、\\n　何もおかしくありません。\\n　だから、本当に気に\\n　しないで下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even if you fell in love with somebody else, Rin-kun, there would be nothing strange about it. So please, really, don't let it worry you.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寂しげながらも笑顔を\\n浮かべてくれる楓が、\\n本当に俺のことを案じて\\nくれているのが分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede gave me a smile, lonely as it was, and I could tell that she was truly thinking of me.",
+   "status": "done"
   },
   {
    "id": "sc071_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は、あえてそこで\\n話を切った。考えること\\nすらも終わりにする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I deliberately ended the conversation there. I ended even thinking about it.",
+   "status": "done"
   },
   {
    "id": "sc071_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ……\\n　帰るか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then... shall we go home...?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかな笑顔で、けれど\\n少し寂しげに答えると、\\n楓は静かに立ち上がった。\\nそれに続くようにして\\n俺も立ち上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede answered with a gentle smile that was also a little lonely, and quietly got to her feet. I stood up after her.",
+   "status": "done"
   },
   {
    "id": "sc071_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すかさず伸びた楓の手が、\\n再び俺の腕を取る。\\nそして素早く自分の腕を\\n絡めると、ピッタリと身体を\\n寄り添わせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At once Kaede's hand reached out and took my arm again. Quick as a flash, she'd linked her arm through mine and nestled close to my side.",
+   "status": "done"
   },
   {
    "id": "sc071_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺はそんな楓をやはり\\n拒否することもなく、\\n二人で砂浜を歩き出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't turn Kaede away, of course, and the two of us set off across the sand.",
+   "status": "done"
   },
   {
    "id": "sc071_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆっくりと夜の帳を\\n受け入れようとしている\\n赤い空。\\n昼間の喧騒が幻だった\\nみたいに静かになった、\\nただ波の音しか聞こえない\\n寂しげな砂浜。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A red sky, slowly making ready for the curtain of night. A lonely beach, so quiet that the bustle of the day might have been an illusion, with nothing to hear but the sound of the waves.",
+   "status": "done"
   },
   {
    "id": "sc071_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこには、もう両手で\\n数えられる程度の家族しか\\n残っていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The only families left there could be counted on two hands.",
+   "status": "done"
   },
   {
    "id": "sc071_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達も\\n　そろそろ行くか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Should we get going too?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ……\\n　帰るか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then... shall we go home...?\"",
+   "status": "done"
   },
   {
    "id": "sc071_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の言葉に、\\n楓は静かに同意した。\\nそのまま俺達は立ち上がり、\\n砂浜を歩き出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede quietly agreed. We got to our feet and set off across the sand.",
+   "status": "done"
   },
   {
    "id": "sc071_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "肩を寄せて、\\n互いの温もりを感じながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Shoulder to shoulder, feeling each other's warmth.",
+   "status": "done"
   },
   {
    "id": "sc071_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本音を言うと……あまり\\n　壊したくないんだよな、\\n　この記憶。\\n　楓が、俺を受け入れ\\n　ようとしてくれてる\\n　記憶だし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To be honest... I don't really want to break this memory. It's a memory where Kaede's trying to accept me, after all...\"",
+   "status": "done"
   },
   {
    "id": "sc071_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただ、それでもやっぱり\\n　違うからさ。このデート、\\n　誘ったのは俺からで……\\n　また誘うっていうなら、\\n　やっぱり俺の方からで\\n　なきゃおかしいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it's still not how it was. I was the one who asked her on this date... and if there's going to be another one, then it has to be me who does the asking.\"",
+   "status": "done"
   },
   {
    "id": "sc071_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……また、誘うから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'll ask you again.\"",
+   "status": "done"
   }
  ]
 }

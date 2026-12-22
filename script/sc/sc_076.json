@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　稟くんどうかしたの？\\n　さっき大急ぎで出て\\n　行ったのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Is something wrong, Rin-kun? You left in such a hurry just now.\"",
+   "status": "done"
   },
   {
    "id": "sc076_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "既に放課後。\\n一度は家庭科室へと\\n向かったものの、\\n重大な事に気付いて\\n戻ってきた教室には\\n桜の姿があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "School was already over for the day. I'd made it as far as the home ec room, realized something of grave importance, and come back to the classroom, where I found Sakura.",
+   "status": "done"
   },
   {
    "id": "sc076_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、なんだ……\\n　家庭科室に鍵かかって\\n　たんで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you see... the home ec room was locked, so...\"",
+   "status": "done"
   },
   {
    "id": "sc076_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのまま待つという\\n手もあったが、\\n家庭科室の前に男が一人と\\nいうのも、さすがにちょっと\\n気が引ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could have just waited there, but a guy standing all alone outside the home ec room is a bit much, even for me.",
+   "status": "done"
   },
   {
    "id": "sc076_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……稟くん、\\n　家庭科室に行ったの？\\n　な、なんで！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? You went to the home ec room, Rin-kun? Wh-Why!?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、そんな俺の言葉に桜が\\n突然驚きの声をあげた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But at those words, Sakura suddenly cried out in surprise.",
+   "status": "done"
   },
   {
    "id": "sc076_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや……時雨って\\n　いう先輩に、ちょっと話が\\n　あるからと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well... a senpai named Shigure said she wanted to talk to me about something...\"",
+   "status": "done"
   },
   {
    "id": "sc076_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時雨って、\\n　亜沙先輩のことだよねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By Shigure, you mean Asa-senpai, right!?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その名前に、桜は予想外の\\n反応を見せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's reaction to the name was not one I'd expected.",
+   "status": "done"
   },
   {
    "id": "sc076_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜、亜沙先輩のこと\\n　知ってるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura, do you know Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「知ってるも何も……\\n　あ、そうか、そういうこと\\n　なのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Know her? Of course I... Oh, I see. So that's what this is about...\"",
+   "status": "done"
   },
   {
    "id": "sc076_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は何かを言おうとして、\\nけれども何か自己解決した\\nらしくそこで言葉を止めて\\nしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura started to say something, but then she seemed to work it out all by herself, and stopped right there.",
+   "status": "done"
   },
   {
    "id": "sc076_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、どこか意地悪そうな\\n笑みを浮かべた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then a slightly wicked smile spread across her face.",
+   "status": "done"
   },
   {
    "id": "sc076_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。だとしたら私が何か\\n　言っちゃいけないよね。\\n　決めました。私は黙秘を\\n　貫きます♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hm. In that case, it wouldn't be right for me to say anything. I've made up my mind. I shall be exercising my right to remain silent♪\"",
+   "status": "done"
   },
   {
    "id": "sc076_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Pardon?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらほら、稟くん。\\n　約束があるんでしょ？\\n　こんなところでジっと\\n　してたら亜沙先輩待たせ\\n　ちゃうよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, come on, Rin-kun. You have an appointment, don't you? If you just stand around here, you'll keep Asa-senpai waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc076_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、桜？\\n　お、押すなってっ。\\n　桜さん？\\n　お前何を知って、って\\n　だから本当にっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Sakura? D-Don't push. Sakura-san? What do you know about thi— I said, seriously, stop!\"",
+   "status": "done"
   },
   {
    "id": "sc076_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーい、行って\\n　らっしゃいませー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay, have a lovely time♪\"",
+   "status": "done"
   },
   {
    "id": "sc076_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ピシャンと、\\n扉は閉じられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And with a clack, the door was slid shut.",
+   "status": "done"
   },
   {
    "id": "sc076_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんなんだ\\n　いったい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What on earth was that about...?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "つまりは、亜沙先輩に\\n会えってことか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In other words, go and see Asa-senpai, huh...",
+   "status": "done"
   },
   {
    "id": "sc076_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ仕方ないか。\\n　約束だしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, guess I've got no choice. I did promise.\"",
+   "status": "done"
   },
   {
    "id": "sc076_0022",
@@ -350,8 +350,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺はことさら大きく溜息を\\nつくと、その場を後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I heaved an especially loud sigh and walked away.",
+   "status": "done"
   },
   {
    "id": "sc076_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけでだ、やっぱり\\n　どうにも気になるので、\\n　何か知ってるなら\\n　教えてくれ、桜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And so, since it's still bugging me like crazy, if you know something, please tell me, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc076_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、何も知らない♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hm, I don't know a thing♪\"",
+   "status": "done"
   },
   {
    "id": "sc076_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お前、そこまで\\n　会心の笑みで、分かり\\n　きった嘘つくか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You'd tell a lie that obvious, with a smile that triumphant...?\"",
+   "status": "done"
   },
   {
    "id": "sc076_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもほら、知らないものは\\n　知らないわけだしね。\\n　もし何か分かったら\\n　教えてね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you see, what I don't know, I don't know. If you find anything out, be sure to tell me, okay♪\"",
+   "status": "done"
   },
   {
    "id": "sc076_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こら、だからちょっと\\n　待て、押すな！\\n　むしろ教えてほしいのは\\n　こっちの、って\\n　おぉーーい！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, I said hold on a second, don't push! If anything, I'm the one who wants to be tol— Heeeey!\"",
+   "status": "done"
   },
   {
    "id": "sc076_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ピシャンと、やっぱり\\n扉は閉じられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And with a clack, the door was, once again, slid shut.",
+   "status": "done"
   },
   {
    "id": "sc076_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……これは……どうやら\\n　本当に行くしか\\n　なさそうだな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well... looks like I really do have no choice but to go...\"",
+   "status": "done"
   },
   {
    "id": "sc076_0030",
@@ -470,8 +470,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "そしてこっちもやっぱり\\n深い溜息を一つ。\\n俺はその場を後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And, once again, I let out one deep sigh and walked away.",
+   "status": "done"
   }
  ]
 }

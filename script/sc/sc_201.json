@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます、\\n　みなさん。\\n　おかげさまで、思い出の\\n　方も大分解放出来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, everyone. Thanks to you, we have managed to set a great many of the memories free.\"",
+   "status": "done"
   },
   {
    "id": "sc201_0001",
@@ -35,8 +35,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「あと少し、\\n　よろしくお願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are only a few more to go, so please lend me your help.\"",
+   "status": "done"
   }
  ]
 }

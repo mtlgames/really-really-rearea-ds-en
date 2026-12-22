@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見上げた空はキレイに\\n晴れていて、星がたくさん\\n見えていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I looked up, the sky was all clear and beautiful, and I could see lots and lots of stars.",
+   "status": "done"
   },
   {
    "id": "sc070_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんは、これでも\\n昔と比べると全然見えなく\\nなったって言ってる。\\nボクが大人になったころ\\nにも、やっぱりもっと\\n見えなくなってるのかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My dad says you can hardly see any now, compared to the old days. When I'm grown up, I wonder if there'll be even fewer.",
+   "status": "done"
   },
   {
    "id": "sc070_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今あるものがなく\\nなっちゃう。\\nそれを考えると、\\nなんだか少し怖くなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Things that are here now, going away. When I thought about that, I got kind of scared.",
+   "status": "done"
   },
   {
    "id": "sc070_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このまま夜空を見てると、\\n星と一緒にボクも無く\\nなっちゃいそうで怖かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I kept looking at the night sky like this, it felt like I'd go away too, together with the stars, and that scared me.",
+   "status": "done"
   },
   {
    "id": "sc070_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then...",
+   "status": "done"
   },
   {
    "id": "sc070_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなボクを、この声が\\nこっちに引っ張ってくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That voice pulled me back over here.",
+   "status": "done"
   },
   {
    "id": "sc070_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、はい。\\n　花火たくさんもらって\\n　きたよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, Rin-kun. I got us lots of fireworks♪\"",
+   "status": "done"
   },
   {
    "id": "sc070_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "両手にたくさんの\\n花火を抱えて、楽しそうに\\n笑う楓。\\nその顔を見てるだけで、\\nボクも楽しくなってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had her arms full of fireworks, and she was smiling like she was having so much fun. Just looking at her face made me start having fun too.",
+   "status": "done"
   },
   {
    "id": "sc070_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとう。\\n　それじゃあ、\\n　半分は楓のだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks. Then half of them are yours, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは言って花火を受け\\n取ると、丁度半分くらいを\\n差し出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took the fireworks from her, and held out just about half of them.",
+   "status": "done"
   },
   {
    "id": "sc070_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを見た楓の顔が、\\n思い切り強張る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Kaede saw that, her face went all stiff.",
+   "status": "done"
   },
   {
    "id": "sc070_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……わ、わたしも\\n　やるの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? I-I have to do it too...?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もしかして、怖い？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Are you maybe scared?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……\\n　火がついてるから、\\n　自分で持つのは\\n　ちょっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... They're on fire, so holding one myself is a little...\"",
+   "status": "done"
   },
   {
    "id": "sc070_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "怯えた表情で、\\n素直に頷く楓。\\nその気持ちはちょっと\\n分かるような気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked frightened, and nodded without hiding it. I felt like I kind of knew how she felt.",
+   "status": "done"
   },
   {
    "id": "sc070_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクも初めて火のついた\\n花火を持つときは、\\n熱いんじゃないかって思って\\n怖かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The first time I held a lit sparkler, I thought it might be hot, and I was scared too.",
+   "status": "done"
   },
   {
    "id": "sc070_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　そんなに火が近づくまで\\n　持っていなければ\\n　いいんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. You just stop holding it before the fire gets that close.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、だから分かってる。\\nそんなの全然怖くないって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But that's how I know. I know it's not scary at all.",
+   "status": "done"
   },
   {
    "id": "sc070_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ、怖がってせっかくの\\n花火が出来ない方がよっぽど\\nもったいない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It'd be way more of a waste to be scared and not get to do the fireworks.",
+   "status": "done"
   },
   {
    "id": "sc070_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「綺麗な部分が\\n　終わっちゃったら、\\n　すぐに水の中にいれ\\n　ちゃえばいいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When the pretty part's over, you can just put it in the water right away.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……でも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... but...\"",
+   "status": "done"
   },
   {
    "id": "sc070_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ見てるだけじゃなくて、\\n一緒にやりたい。\\nだから色々といっては\\nみたけど、それでも楓は\\n怖がったままだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't want her to just watch, I wanted us to do it together. So I tried saying all kinds of things, but Kaede was still scared.",
+   "status": "done"
   },
   {
    "id": "sc070_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……しょうがないかな。\\nやっぱり、火って怖いもん。\\n熱いし、火傷したら\\n大変だし。火事になったら\\n死んじゃうかもしれないし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I guess it can't be helped. Fire really is scary. It's hot, and it's awful if you get burned. And if there's a fire in your house, you could even die.",
+   "status": "done"
   },
   {
    "id": "sc070_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「残念だけど、怖いなら\\n　仕方ないね。\\n　じゃあ、ボクのを見てて、\\n　もしやりたくなったら\\n　言ってよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's too bad, but if you're scared, it can't be helped. Then watch me do mine, and if you start to want to try it, tell me.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "火は怖いけど、\\n花火は大丈夫。\\nそう教えてあげてからじゃ\\nなきゃ無理だよね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Fire's scary, but fireworks are okay. I'd have to show her that first, or she'd never do it.",
+   "status": "done"
   },
   {
    "id": "sc070_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。りんくんの見てる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. I'll watch you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しそうに頷いてくれる\\n楓の前で、ボクは一本の\\n花火を選ぶと抜き取った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede nodded happily, and in front of her, I picked out one sparkler and pulled it from the bunch.",
+   "status": "done"
   },
   {
    "id": "sc070_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……綺麗だよね。\\n　ずっと見てるだけなのに、\\n　全然飽きないんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's so pretty. I'm only watching, but I don't get tired of it at all.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "パチパチと音を立てて、\\nたくさんの光が手に持った\\n花火の先からこぼれていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lots and lots of light came spilling out of the end of the sparkler in my hand, crackling and popping.",
+   "status": "done"
   },
   {
    "id": "sc070_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを、ニコニコと笑顔で\\n見てる楓。\\nあれからもう五本くらいに\\nこうして火をつけた。\\nそろそろ、かなり興味を\\n持ってくれたんじゃないかな\\nって思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was watching it with a big smile. I'd lit about five of them like this by now. I thought she must be getting pretty interested.",
+   "status": "done"
   },
   {
    "id": "sc070_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは、まだ火をつけた\\nばかりのその花火の柄の\\n部分を、そっと楓に向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd only just lit this one. I turned the handle end, very gently, toward Kaede.",
+   "status": "done"
   },
   {
    "id": "sc070_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……わたし、持つの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? You want me to hold it?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然差し出されたそれに、\\n楓が怯えを含んだ驚きを\\n見せる。ボクは笑って、\\nそれに答えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I held it out all of a sudden, Kaede was surprised, and a little frightened too. I smiled and answered her.",
+   "status": "done"
   },
   {
    "id": "sc070_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　ボクが今まで持ってた\\n　やつだから、安心だって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. It's the one I've been holding till now, so it's safe.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そう、だよね……\\n　りんくんが持ってた\\n　やつだもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, that's right... It's the one you were holding, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc070_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ不安そうにしながらも、\\nボクが持ってたっていう\\nことに少し安心してくれた\\nらしい。\\n恐る恐る手を伸ばすと、\\nそっと花火を摘む。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She still looked worried, but I think she felt a little safer because I'd been holding it. She put out her hand, really nervous, and softly took hold of the sparkler.",
+   "status": "done"
   },
   {
    "id": "sc070_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ほんとだ……\\n　大丈夫……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's true... It's okay...\"",
+   "status": "done"
   },
   {
    "id": "sc070_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全然熱くもないことに、\\n逆にちょっと驚いた顔の楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't hot at all, and Kaede looked a little surprised by that instead.",
+   "status": "done"
   },
   {
    "id": "sc070_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だろう。こういうのはさ、\\n　見てるだけよりも、\\n　みんなでやった方が\\n　楽しいから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See? With stuff like this, it's more fun if everybody does it than if you just watch.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、半分は楓の分だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, half of them are yours, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って楓の分の\\n花火を分けるボクに、\\n楓はいつもの明るい笑顔を\\n見せてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I split up the fireworks and gave Kaede her share, and she showed me her bright smile, the one she always has.",
+   "status": "done"
   },
   {
    "id": "sc070_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah♪\"",
+   "status": "done"
   },
   {
    "id": "sc070_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、\\n　最後なんだよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is the last one...\"",
+   "status": "done"
   },
   {
    "id": "sc070_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　楓のそれで、最後の一本」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. That one you've got is the very last, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たくさんあった花火も、\\nあっという間に楓が持ってる\\n一本でおしまい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd had so many fireworks, but in no time at all, the one Kaede was holding was all that was left.",
+   "status": "done"
   },
   {
    "id": "sc070_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さくて、ちょっと寂しい\\n感じのする光が、\\nその先っぽでパチパチ\\n弾けてる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A little light, kind of lonely, was crackling at the very end of it.",
+   "status": "done"
   },
   {
    "id": "sc070_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「綺麗だけど、\\n　寂しいね……これで\\n　終わっちゃうんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's pretty, but it's sad... It's going to be over.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少しずつ少しずつ、\\n楓の手の中で花火の光が\\n弱まっていく。\\nそれは見ているだけで、\\n何か寂しくなってしまう\\n光景だったけど……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Little by little, the light of the sparkler got weaker in Kaede's hand. Just looking at it made you feel sort of sad, but...",
+   "status": "done"
   },
   {
    "id": "sc070_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。だけどさ、\\n　またやればいいよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. But, you know, we can just do it again.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、最後じゃないから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because this isn't the last time.",
+   "status": "done"
   },
   {
    "id": "sc070_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また、こうやって一緒に。\\n　ずっとやっていけばさ、\\n　終わっちゃっても寂しく\\n　ないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Together like this, again. If we keep on doing it always, then it won't be sad even when it's over.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、また、\\n　一緒にやってくれる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Will you do it with me again, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん。呼んで\\n　くれれば何回だって。\\n　これから、ずっと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course. As many times as you ask me. From now on, always.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ何回だって、\\nいつだって、\\nずっとずっと出来るから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because we can still do it lots of times, anytime, always and always.",
+   "status": "done"
   },
   {
    "id": "sc070_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、わたしと\\n　ずっと一緒……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, are we going to be together forever...?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクの言葉に、楓が、\\nちょっと期待してくれてる\\nような目を向けてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I said that, Kaede looked at me with eyes that were hoping, just a little.",
+   "status": "done"
   },
   {
    "id": "sc070_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなの迷ったりも\\nしないし、言うことなんて\\n一つしかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't have to think about it at all, and there was only one thing to say.",
+   "status": "done"
   },
   {
    "id": "sc070_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから胸を張ってボクは\\n言い切った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I stuck out my chest and said it, loud and clear.",
+   "status": "done"
   },
   {
    "id": "sc070_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。どこにも行かない。\\n　ずっと一緒だよ。楓は？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I won't go anywhere. We'll be together forever. What about you, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc070_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。わたしも\\n　どこにも行かないっ。\\n　りんくんと、\\n　ずっと一緒だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah! I won't go anywhere either! We'll be together forever, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして同じように、\\n見たことないくらいに\\n嬉しそうな笑顔を浮かべて\\nくれる楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then Kaede smiled too. I'd never seen her look so happy.",
+   "status": "done"
   },
   {
    "id": "sc070_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな笑顔をボクのために\\n浮かべてもらえたのが\\nとっても嬉しい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It made me really, really happy that she smiled like that for me.",
+   "status": "done"
   },
   {
    "id": "sc070_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束だよ、りんくん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a promise, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "差し出される左手の小指に\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She held out the little finger of her left hand...",
+   "status": "done"
   },
   {
    "id": "sc070_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。約束」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. It's a promise.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクも当然小指を返して\\n絡ませて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And of course, I held out mine too, and hooked it around hers...",
+   "status": "done"
   },
   {
    "id": "sc070_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんもお母さんも\\nおじさんもおばさんも\\nみんなが笑ってくれてる\\nその場所で……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that place where my mom and dad, Mikio-san and Momiji-san, and everyone else were smiling...",
+   "status": "done"
   },
   {
    "id": "sc070_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと一緒にいてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please stay together with me forever.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　ずっと一緒にいるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'll stay together with you forever.\"",
+   "status": "done"
   },
   {
    "id": "sc070_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクたちは\\nその約束をした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We made that promise.",
+   "status": "done"
   },
   {
    "id": "sc070_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何があっても、\\nいつになっても、\\nボクは絶対に破らないし\\n忘れない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whatever happens, no matter how much time goes by, I'll never, ever break it, and I'll never forget it.",
+   "status": "done"
   },
   {
    "id": "sc070_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな約束を、\\nボクたちは、結んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was the promise the two of us made.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽町商店街。\\n通称、木漏れ日通り。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Koyo Town shopping district, better known as Komorebi Street.",
+   "status": "done"
   },
   {
    "id": "sc160_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園の設立と共に、\\n若者向けのショッピング\\nゾーンとして整備された\\nこの商店街は、平日は\\nもちろん、週末も大きな\\n賑わいを見せる町の\\n中心地だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Developed as a shopping zone for young people when Verbena Academy was founded, it's the heart of the town, bustling on weekdays and, of course, on weekends too.",
+   "status": "done"
   },
   {
    "id": "sc160_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "若者向けのショップは\\nもちろんのこと、地元住民\\n向けのスーパーなどの店も\\n多く、その利用価値は非常に\\n高い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides the shops for young people, it has plenty of supermarkets and other stores for the locals, which makes it a very handy place to have around.",
+   "status": "done"
   },
   {
    "id": "sc160_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "休みの日、暇を持て余した\\n若者がブラブラと時間を\\n潰すには、実に都合のいい\\n場所といえるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For young folks with a day off and too much time on their hands, you could hardly ask for a better place to wander around and kill some of it.",
+   "status": "done"
   },
   {
    "id": "sc160_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は特に何か理由が\\nあるというわけでもなく、\\n梅雨入り寸前の貴重な晴れの\\n日を、ただのんびりと\\n堪能していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had no particular reason for being there. I was simply taking it easy and savoring a sunny day, a precious thing with the rainy season just around the corner.",
+   "status": "done"
   },
   {
    "id": "sc160_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本屋で適当に気になった本を\\n立ち読みし、ＣＤショップで\\n何枚か新譜を試聴して、\\n次はどこにいこうかと考えを\\n巡らしたところで、目の前の\\nゲームセンターが目に入る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd stood in the bookstore reading whatever caught my eye, then listened to a few new releases at the CD shop. I was just wondering where to go next when I noticed the game arcade in front of me.",
+   "status": "done"
   },
   {
    "id": "sc160_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、最近あまり\\n　寄ってなかったな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, I haven't dropped in here much lately.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "店頭に並べられた\\nキャッチャーマシンを\\n懐かしく眺める。\\n可愛らしい動物のぬいぐるみ\\nがいっぱいに詰まっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gazed fondly at the crane machines lined up out front. They were packed full of cute plush animals.",
+   "status": "done"
   },
   {
    "id": "sc160_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かつてはかなりの人気を\\n誇ったキャッチャーマシン\\nだが、列を成していた人達の\\n姿は今はもう見当たら\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Crane machines were quite the craze once upon a time, but the people who used to line up for them were nowhere to be seen now.",
+   "status": "done"
   },
   {
    "id": "sc160_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん？\\n　今日はゲームセンターで\\n　遊んでるんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun? Are you spending the day at the arcade?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に投げかけられた、\\n聞き慣れた声に振り返れば、\\nスーパーの袋を三つほど手に\\nした楓が、不思議そうに首を\\n傾げていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A familiar voice spoke up out of nowhere. I turned around, and there was Kaede, some three supermarket bags in her hands, tilting her head in wonder.",
+   "status": "done"
   },
   {
    "id": "sc160_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？\\n　なんだ、\\n　買い物の帰りか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede? Oh, are you on your way back from shopping?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。お肉が安かった\\n　ので、少し奮発しちゃい\\n　ました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. The meat was on sale, so I splurged a little♪\"",
+   "status": "done"
   },
   {
    "id": "sc160_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って嬉しそうに\\n笑える楓は、既に主婦の\\n貫禄充分だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede can smile that happily over a thing like that. She already has all the dignity of a seasoned housewife.",
+   "status": "done"
   },
   {
    "id": "sc160_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは、\\n　ゲームセンターですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you going to the arcade, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、たまたま通り\\n　がかっただけだよ。\\n　キャッチャーマシンの\\n　人気も落ち着いた\\n　なあってね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I just happened to be passing by. I was thinking how the crane machine craze has really died down.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、数年前は\\n　もっと凄かったですよね。\\n　特に女の子とか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that you mention it, it was much more of a sight a few years ago, wasn't it? Especially all the girls...\"",
+   "status": "done"
   },
   {
    "id": "sc160_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、だいたい取れない\\n　ようになってるんだけど\\n　な。こういうのは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, these things are mostly rigged so you can't win anyway.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "過去の奮闘を思い出し、\\nケースの中を覗き込む。\\nそこには動物のぬいぐるみ\\nが、ぎゅうぎゅうに詰まって\\nいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Remembering my own past struggles, I peered into the case. It was crammed tight with plush animals.",
+   "status": "done"
   },
   {
    "id": "sc160_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「犬のぬいぐるみ、ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're plush dogs, aren't they?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「微妙な出来だよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The workmanship's kind of iffy, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あまり可愛くないものの、\\n妙に愛嬌のあるその顔に\\n憎みきれないこのもどか\\nしさ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They weren't all that cute, and yet those faces had an odd charm that made them impossible to hate. How maddening.",
+   "status": "done"
   },
   {
    "id": "sc160_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、特に用事がある\\n　わけでもなかったし、\\n　帰るか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's not like I had anything to do here. Shall we go home?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓の隣に並び立つと、\\nその手に持っている重そうな\\n荷物に手を伸ばす。\\nが、あっさりとかわされた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stepped up beside Kaede and reached for the heavy-looking bags in her hands. She dodged me with ease.",
+   "status": "done"
   },
   {
    "id": "sc160_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメですよ。稟くんに\\n　こんな荷物、持たせる\\n　わけにいきません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You mustn't. I can't possibly let you carry bags like these, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、楓さん……普通\\n　こういう荷物を持つのは\\n　男の役割なんですよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Kaede-san... You do know that carrying bags like these is normally the man's job?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「芙蓉家では、\\n　私の役割ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In the Fuyou house, it's my job.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "相変わらずだなあ、\\n楓は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Same old Kaede...",
+   "status": "done"
   },
   {
    "id": "sc160_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、あれなんだと思う？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, what do you think that is?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？\\n　どれですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes? Which one?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の視線に合わせて振り向く\\n楓。その瞬間、俺は楓の手に\\nしている袋へと手を伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede turned to follow my gaze. In that instant, I reached for the bags in her hands.",
+   "status": "done"
   },
   {
    "id": "sc160_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分、広告代わりですよ。\\n　お店の人、改装するって\\n　言ってましたから、在庫を\\n　減らしたいんでしょうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think it's a kind of advertising. The people at the shop said they were going to remodel, so they must want to reduce their stock.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、スイっと避けられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she slipped smoothly out of reach.",
+   "status": "done"
   },
   {
    "id": "sc160_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうか。\\n　ところでだ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see. By the way, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc160_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「荷物だったら大丈夫\\n　ですよ。私、結構力あるん\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's about the bags, I'm quite all right. I'm stronger than I look, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お前に力があるなら、\\n俺はオリンピックで重量\\n上げにでも出られるに\\n違いない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If you count as strong, then I could surely compete in Olympic weightlifting.",
+   "status": "done"
   },
   {
    "id": "sc160_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はスーパーの買い物\\n袋という、世にも微妙な\\nものを巡って、家に辿り\\n着くまで戦い続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so, over that most underwhelming of prizes, a few supermarket shopping bags, we fought on until we reached our front door.",
+   "status": "done"
   },
   {
    "id": "sc160_0037",
@@ -575,8 +575,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "そう……\\n男の尊厳を賭けて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yes... with my dignity as a man at stake.",
+   "status": "done"
   },
   {
    "id": "sc160_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「キャッチャーマシンか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A crane machine, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ここに入ってるぬいぐるみの\\n種類ってなんだったっけ。\\n思い立って近付くと、中には\\n犬のぬいぐるみが入って\\nいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of plushies did they have in here again? On a whim, I walked up to it. Inside were plush dogs.",
+   "status": "done"
   },
   {
    "id": "sc160_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他の動物が入ってることも\\nあったような……というか\\nこの犬のぬいぐるみ、初めて\\n見るものばかりだ。\\n最近入れ替えたのかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I feel like it used to have some other animal in it, too... Actually, I've never seen a single one of these plush dogs before. Maybe they changed them recently.",
+   "status": "done"
   },
   {
    "id": "sc160_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、今日は\\n　ゲームセンターですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you at the arcade today, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、ただ通りがかった\\n　だけ。楓は……買い物か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, just passing by. And you, Kaede... shopping, I see.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし俺としてはだ、\\n　楓のその綺麗な手が荷物の\\n　重みで傷つくのが非常に\\n　嫌なわけだが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Speaking for myself, however, I would absolutely hate to see those lovely hands of yours get hurt by the weight of those bags, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ。\\n　普段から家事で鍛えて\\n　ますから、これでも結構\\n　皮厚いんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll be fine. My hands get plenty of training from housework, so the skin is actually pretty tough, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お前は本当の意味で\\n手の皮の厚い人間を知らなさ\\nすぎだ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You have no idea what someone with truly tough hands is like, Kaede...",
+   "status": "done"
   },
   {
    "id": "sc160_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……しかしだったら\\n正攻法でいくしかあるまい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...But in that case, there's nothing for it but a frontal assault.",
+   "status": "done"
   },
   {
    "id": "sc160_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーっと！\\n　あれはなんだー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa! What on earth is thaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc160_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分、飛行機だと\\n　思いますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think it's probably an airplane.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あっさりスルー\\nされました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She brushed it right off...",
+   "status": "done"
   },
   {
    "id": "sc160_0050",
@@ -770,8 +770,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "土見稟・完敗……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin Tsuchimi: utterly defeated...",
+   "status": "done"
   },
   {
    "id": "sc160_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここのキャッチャーマシン\\n　にはネコのぬいぐるみが\\n　入ってた。\\n　そうでなきゃいけない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The crane machine here had plush cats in it. It has to be cats.\"",
+   "status": "done"
   },
   {
    "id": "sc160_0052",
@@ -800,8 +800,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「プリムラと俺が出会う\\n　きっかけだったんだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all, that's what brought Primula and me together.\"",
+   "status": "done"
   }
  ]
 }

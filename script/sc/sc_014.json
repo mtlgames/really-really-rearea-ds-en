@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここに入るのも結構\\n　久しぶりだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's been quite a while since we came in here, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんお気に入りの\\n　シューティングゲーム、\\n　なくなっちゃいました\\n　もんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They got rid of that shooting game you liked so much, didn't they, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "木漏れ日通りの中ほどに\\n存在するゲームセンター。\\n比較的最新のゲームが入る\\nせいか、若者達の人気も\\n高い。入り口から店内を\\n覗けば、同じ制服を着た\\n学生が数人見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The arcade about halfway down Komorebi Street. It gets fairly new games, which may be why it's so popular with young people. Peeking in from the entrance, I could see a few students in the same uniform as ours.",
+   "status": "done"
   },
   {
    "id": "sc014_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺も、頻繁ではないにせよ\\n暇な時なんかにはよく足を\\n向けている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stop by a lot when I've got time to kill, too, even if I'm not exactly a regular.",
+   "status": "done"
   },
   {
    "id": "sc014_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほほう。俺の記憶の\\n　中では、むしろ\\n　クレーンゲームを貯金箱\\n　扱いしていた楓さんの姿が\\n　色濃いんですけどねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oho. What stands out in my memory is more the sight of a certain Kaede-san treating the crane game like a piggy bank.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、結構意外なの\\n　ですよ。楓がゲームで\\n　浪費するなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, that's quite a surprise, you know! Kaede, of all people, blowing her money on games.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あれはその……\\n　景品がアクセサリーで、\\n　稟くんが……私に\\n　似合いそうだって\\n　言ってくれたので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That was, um... The prize was an accessory, and Rin-kun... told me he thought it would suit me, so...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……そういうものは、\\n　普通男がそれから一月の\\n　食事を水だけにしてでも\\n　手に入れて、麗しき女性に\\n　プレゼントするもの\\n　なんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... In such a case, isn't a man supposed to win it himself and present it to the lovely lady, even if he must live on nothing but water for a month afterward?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええい、おまえに言われる\\n　のもシャクだけど実際に\\n　そうしようとしたんだよ。\\n　そしたら楓が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Argh, it bugs me to hear it from you, but that's exactly what I tried to do. And then Kaede went...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメですっ。\\n　稟くんの生活をそんな\\n　理由で苦しくさせる\\n　わけにはいきませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You can't! I could never let your life become difficult for a reason like that, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけだ。\\n　以後コインの投入口を\\n　完全ガードした上に、\\n　どれだけ止めても\\n　聞く耳もたずゲームを\\n　続ける楓の姿は鬼気迫る\\n　ものがあったぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And there you have it. After that she totally blocked the coin slot, and kept on playing no matter how much I tried to stop her. I tell you, Kaede was downright ferocious.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だってあの……\\n　見て、ほしかったん\\n　です……稟くんが\\n　似合うって言ってくれた\\n　アクセサリーをつけた、\\n　私を……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, um... I wanted you to see it... I wanted you to see me wearing the accessory you said would suit me, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓のような美少女に\\nうつむきがちにそんなことを\\n言われてしまえば、\\n男としては黙るしかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When a beautiful girl like Kaede looks down and says a thing like that, all a man can do is shut up.",
+   "status": "done"
   },
   {
    "id": "sc014_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほどねえ。\\n　土見くんの見た鬼気迫る\\n　楓っていうのは、恋する\\n　乙女の姿だったわけね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I get it now. So the ferocious Kaede that Tsuchimi-kun saw was really a maiden in love.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんだったら鬼気\\n　迫ろうとも可憐で麗しく\\n　美しいに決まっている。\\n　稟、もちろん君はその\\n　ときめきハイスクールな\\n　姿を画像に収めているん\\n　だろうねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ferocious or not, Kaede-chan is bound to be sweet and lovely and beautiful. Rin, surely you captured that heart-throbbing high school moment in a picture!?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時々、間違った方向ながらも\\n心の底からこいつを尊敬\\nしたくなるのは、やっぱり\\n俺がおかしいからなん\\nだろうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sometimes I feel like respecting this guy from the bottom of my heart, even if he is headed in the wrong direction. Does that mean there's something wrong with me...?",
+   "status": "done"
   },
   {
    "id": "sc014_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういや、\\n　樹達とここに来るのって\\n　初めてだったな。\\n　お前らもハマってる\\n　ゲームなんかあるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, this is the first time I've been here with you two, Itsuki. Are there any games you guys are hooked on?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「決まっているじゃないか。\\n　男たるものはこういう店に\\n　足を踏み入れるならば\\n　最初に目指す台は\\n　ただ一種……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But of course. When a real man sets foot in an establishment like this, there is only one kind of machine he heads for first...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「脱衣麻雀！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Animal Impression Mahjong!!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そんな、空に\\n　指を突きつけてまで\\n　力説することじゃ\\n　ないだろう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That's really not something you need to preach about with your finger pointed at the sky...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹は俺の指摘に耳を貸さず、\\n駆け込むように店内へと\\n入っていった。\\nまあ、一番らしいといえば\\nらしいかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki paid no attention to my remark and practically ran into the arcade. Well, I suppose it's the most Itsuki-like choice there is.",
+   "status": "done"
   },
   {
    "id": "sc014_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ふと気付けば、顔を\\n赤らめた楓が、俺の裾を\\n引っ張っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I suddenly noticed Kaede tugging at the hem of my jacket, her face red.",
+   "status": "done"
   },
   {
    "id": "sc014_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんも……\\n　そういうゲームに\\n　興味あるんですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you... interested in that kind of game too, Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0024",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓のことだから、自宅で\\n　土見くん相手にリアルで\\n　やりそうよねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Knowing Kaede, she'd probably play it for real with Tsuchimi-kun at home, moos and oinks and all...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くんが、あの……\\n　望むんでしたらっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-If that's, um... what Rin-kun would like!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやいや、\\n　望まないって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no, I wouldn't like...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "天国の紅葉おばさん、\\n見守ってくれていますか。\\n最近楓の暴走が少し危険な\\n領域に入りかけていると\\n思うんですけども。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji-san up in heaven, are you watching over us? I believe that Kaede's enthusiasm has been getting a little out of hand lately.",
+   "status": "done"
   },
   {
    "id": "sc014_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、それじゃあ私も\\n　早いとこ入って台を\\n　占領しちゃわないと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, I'd better hurry in and grab a machine for myself, too.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓が占領するほど\\n　ハマってるゲームって\\n　いうと……体感系か？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A game you're so hooked on that you'd hog the machine, Mayumi... One of those motion games?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の質問に、麻弓は\\n指をチッチと振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi wagged a finger at my question. Tsk, tsk.",
+   "status": "done"
   },
   {
    "id": "sc014_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、脱衣麻雀！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Animal Impression Mahjong, of course!!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こいつらやっぱり似たもの\\n同士だ。まあマージャンは\\nたまにやれば面白いけど……\\n女の子が脱衣をつけるな、\\n脱衣を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "These two really are birds of a feather. I mean, mahjong is fun once in a while... but a girl shouldn't go adding barnyard noises to it. Seriously, leave the farm out of it.",
+   "status": "done"
   },
   {
    "id": "sc014_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉々として店内へと入って\\nいく麻弓を見送って、\\n俺もまたあとを追うように\\n足を向ける。が、そこで\\n不意に横のクレーンゲームに\\n目がいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched Mayumi go merrily into the arcade and was about to follow her when the crane game next to me suddenly caught my eye.",
+   "status": "done"
   },
   {
    "id": "sc014_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し大きめの、\\n猫のぬいぐるみ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A cat plush, a little on the large side.",
+   "status": "done"
   },
   {
    "id": "sc014_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　どうかしましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, is something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、景品にしては\\n　よく出来てると思ってさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, I was just thinking it's really well made for a prize.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「猫のぬいぐるみですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The cat plush?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと首を傾げながら、\\n楓は俺の隣でゲーム機の\\n中を覗き込む。\\nその顔が、途端に女の子の\\nそれに変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tilting her head a little, Kaede peered into the machine beside me. In an instant, her face turned into that of an ordinary girl.",
+   "status": "done"
   },
   {
    "id": "sc014_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当ですね。お店で\\n　売っててもおかしく\\n　ないくらい可愛い。\\n　最近の景品って\\n　凄いんですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. It's so cute, it wouldn't be out of place in a store. Prizes these days are amazing, aren't they?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、ここの店長って\\n　猫好きなのか？なんか\\n　やたらと猫関係が入ってる\\n　気がするんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You think the manager here likes cats, though? I get the feeling there's an awful lot of cat stuff in these machines.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんですか？\\n　私はあまり印象ないん\\n　ですけど、稟くんが\\n　そう言うんだったら、\\n　間違いないですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is there? I don't really have that impression, but if you say so, Rin-kun, then it must be true.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、猫ってそんなに\\n　珍しい題材でもないと\\n　思うんですけど、稟くん\\n　よく覚えてますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I don't think cats are all that unusual as a theme. I'm surprised you remember it so well, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、なんか\\n　懐かしくてさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it just kind of takes me back.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "頭の中に、一人の小さな\\n少女の姿が浮かぶ。\\nどんな顔かも思い出せない、\\n小さな女の子の姿。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The image of a little girl floated up in my mind. A small girl whose face I couldn't even recall.",
+   "status": "done"
   },
   {
    "id": "sc014_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「子供の頃、ここで結構\\n　大きな猫のぬいぐるみを\\n　取った覚えがあるんだよ。\\n　あれって、どんな柄だった\\n　かなぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I remember winning a pretty big cat plush here when I was a kid. What kind of pattern did that one have again...?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで確か、そのあと\\n　出会った子にあげたんだ\\n　よな。どんな子だった\\n　のかも思い出せないん\\n　だけどさ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then, I think, I gave it to a girl I met afterward. I can't even remember what she was like, though...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確か、年齢的には俺達と\\n大差無かったはず。\\nまだ大事にしてくれてたり\\nするんだろうか。\\nそれとも、とっくに捨て\\nられてしまっているん\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm pretty sure she wasn't much different from us in age. I wonder if she still treasures it. Or did it get thrown away a long time ago?",
+   "status": "done"
   },
   {
    "id": "sc014_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どっちにせよ、\\nもうずっと昔の話だ。\\nどんな柄の猫だったかも\\n覚えていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Either way, it's ancient history by now. I don't even remember what pattern the cat had.",
+   "status": "done"
   },
   {
    "id": "sc014_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『猫』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Cats\"",
+   "status": "done"
   },
   {
    "id": "sc014_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "木漏れ日通り内にあるゲーム\\nセンター。そこの店長は大の\\n猫好きのようだ。他の動物嫌\\nいなんじゃないだろうか？\\nと思ってしまうくらいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The arcade on Komorebi Street. Its manager seems to be a huge cat lover. So huge that you start to wonder if he hates every other animal.",
+   "status": "done"
   },
   {
    "id": "sc014_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、そんなほとんど\\n　思い出せない昔話しても\\n　仕方ないよな。\\n　俺達も中入ろうぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh well, no point going on about some old story I can barely remember. Let's go in too.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。でも稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. But, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また今度、聞かせて\\n　下さいね。ほんの少しで\\n　もいいですから、\\n　稟くんの昔話を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please tell me again sometime. Even just a little is fine. I'd like to hear your old stories, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大した話なんてないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't have any stories worth telling.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことありません。\\n　稟くんのお話なんです\\n　から」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's not true. They're your stories, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って笑う楓に\\n苦笑をしつつ、俺達は\\n店内へと入っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede smiled as she said it. I gave her a wry smile back, and we headed into the arcade.",
+   "status": "done"
   },
   {
    "id": "sc014_0059",
@@ -905,8 +905,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "すれ違ってしまった数年間。\\nいつの日か、その間の\\n思い出すらも埋められる\\nような、そんな予感を\\n抱きながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There were several years when the two of us kept missing each other. As we went in, I had a feeling that someday, we'd be able to fill in even the memories of that time.",
+   "status": "done"
   },
   {
    "id": "sc014_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……\\n　麻弓＝タイム一生の\\n　不覚なのですよ……\\n　まさか携帯の電源を\\n　切り忘れているなん\\n　てぇ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuugh... This is the blunder of Mayumi Thyme's lifetime, it really is... I can't believe I forgot to turn off my phone...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかもゲーム中で相手も\\n　確認せずに出る。\\n　自分の状況を完全に\\n　忘れてたようだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And what's more, you answered in the middle of a game without even checking who it was. It seems you completely forgot the situation you were in.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "話題の母上からの優しさに\\n溢れる電話に出てしまった\\n麻弓の姿はまさに死刑執行を\\n待つ死刑囚のようだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi had answered a call overflowing with kindness from the mother we'd heard so much about, and now she looked exactly like a prisoner on death row waiting for her execution.",
+   "status": "done"
   },
   {
    "id": "sc014_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しっかり連行するように\\n　とのお達しを受けて\\n　しまったんでね、\\n　悪いけれど俺様達はこれで\\n　失礼させてもらうよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've been given strict orders to march her straight home, you see. Sorry, but yours truly and his captive will have to take our leave here.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「途中で逃げられない\\n　ようにしっかりと送り\\n　届けろよ。これ以上罪が\\n　重くならないように、\\n　俺達からしてやれる\\n　最後の優しさだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Make sure you deliver her properly so she can't escape on the way. Keeping her crimes from getting any worse is the last kindness we can do for her.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん、お仕事\\n　頑張って下さいね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan, please do your best at work...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私を助け出してくれる\\n　白馬の王子様を大募集中\\n　なのですよ〜っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now urgently recruiting: one prince on a white horse to come and rescue meee!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこかの子牛が売られていく\\n歌をＢＧＭに、一人の少女が\\n連れられていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To the background music of a certain song about a calf being sold off to market, a lone girl was led away.",
+   "status": "done"
   },
   {
    "id": "sc014_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "悲しき結末の待つ道を、ただ\\n泣きながら連れられていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Down the road where a tragic ending awaited her she was led, with nothing left to do but weep.",
+   "status": "done"
   },
   {
    "id": "sc014_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は心の中でその歌を\\n高らかに歌いながら、\\n心の底から楽しそうな男の\\n背中を静かに見守っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Singing that song at the top of my lungs in my heart, I quietly watched the back of a man who was enjoying himself from the bottom of his.",
+   "status": "done"
   },
   {
    "id": "sc014_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん……\\n　大丈夫でしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan... I wonder if she'll be all right...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、あいつのことだ。\\n　きっとケロリと帰って\\n　くることだろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, this is Mayumi we're talking about. I'm sure she'll come back like nothing ever happened.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "母さんからの電話には\\nおてんば娘も勝てない……\\nなるほど、今日はいい弱点\\nを知ることができたな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even that tomboy is no match for a phone call from her mom... I see. I've learned about a handy weak point today.",
+   "status": "done"
   },
   {
    "id": "sc014_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　俺達も帰るか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, shall we go home too?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc014_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夕焼けに映える笑顔を\\n受けて、俺は帰路を\\n歩き出す。そしてその\\nすぐ横に楓が並んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her smile glowed in the sunset. I set off on the way home, and Kaede fell in right beside me.",
+   "status": "done"
   },
   {
    "id": "sc014_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "長く伸びる夕焼けに\\n映し出された二人の影。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The setting sun cast our two shadows long upon the ground.",
+   "status": "done"
   },
   {
    "id": "sc014_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "視界を照らすオレンジ色の\\n光のせいだろうか、\\n世界がどこかゆったりと\\n感じられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it was the orange light that filled my view, but the world seemed to be moving at a gentler pace.",
+   "status": "done"
   },
   {
    "id": "sc014_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはまるで、これから\\n穏やかな夜へと入る、\\nひっそりとした儀式の\\nようで……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was like some quiet ritual, leading us into the calm night that was about to begin...",
+   "status": "done"
   },
   {
    "id": "sc014_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見つけたぞ、土見稟！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We've found you, Rin Tsuchimi!!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0080",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……こいつら忘れてた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I forgot about these guys.",
+   "status": "done"
   },
   {
    "id": "sc014_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つーか、忘れてなきゃ\\n　おかしいよな、\\n　こんなのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, there'd be something wrong with me if I hadn't forgotten guys like this...\"",
+   "status": "done"
   },
   {
    "id": "sc014_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自然と引きつる俺の顔。\\n確認するように視線を横へ。\\nそこでは楓が、やはり\\n引きつった笑顔を\\n浮かべながら頷いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could feel my face stiffen. I glanced to the side to make sure of what I was seeing. There was Kaede, nodding with a smile every bit as stiff.",
+   "status": "done"
   },
   {
    "id": "sc014_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逃げるぞ楓！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Run for it, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc014_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……\\n　り、稟くん……！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... R-Rin-kun...!?\"",
+   "status": "done"
   },
   {
    "id": "sc014_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓の手を握ると\\n走り出す。学園とは違う、\\nどこまでも続く外の世界。\\n家に辿り着いてしまえば\\nこちらの勝ち。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I grabbed Kaede's hand and broke into a run. This was the outside world, and unlike the school, it went on forever. If we made it home, we'd win.",
+   "status": "done"
   },
   {
    "id": "sc014_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "それまでは、この手を\\n離さないでいたい……\\nなんていうふうに、\\n半分くらい本気で\\n思っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Until then, I don't want to let go of this hand... And I was about half serious when I thought that.",
+   "status": "done"
   }
  ]
 }

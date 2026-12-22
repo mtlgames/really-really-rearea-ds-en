@@ -63,8 +63,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ハイスコア更新！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New high score!\"",
+   "status": "done"
   },
   {
    "id": "mg_result_a_001",
@@ -75,8 +75,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ミニゲームに新要素が\\n　追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New features have been added to the minigames.\"",
+   "status": "done"
   },
   {
    "id": "mg_result_a_002",
@@ -87,8 +87,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「景品が追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New prizes have been added.\"",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_000",
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "がんばれ楓！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Go, Kaede!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_001",
@@ -111,8 +111,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "愛の力で走り抜けてくれ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Run all the way on the power of love!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_002",
@@ -123,8 +123,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　楓！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Run toward tomorrow, Kaede!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_003",
@@ -135,8 +135,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "楓を一番愛してるぞ〜！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love you the most, Kaedeee!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_004",
@@ -147,8 +147,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "光の速さで駆け抜けろ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Race through at the speed of light!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_005",
@@ -159,8 +159,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_006",
@@ -171,8 +171,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "病んでても好きだ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love you even when you go yandere!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_007",
@@ -183,8 +183,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_008",
@@ -195,8 +195,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_009",
@@ -207,8 +207,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_010",
@@ -219,8 +219,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "亜沙先輩　大好きです！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love you, Asa-senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_011",
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "がんばってください\\n亜沙先輩！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good luck, Asa-senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_012",
@@ -243,8 +243,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "今日は俺が\\n先輩を料理しちゃうぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today it's my turn to cook for you, senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_013",
@@ -255,8 +255,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　先輩！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Run toward tomorrow, senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_014",
@@ -267,8 +267,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "区役所に婚姻届を\\n出しに行こう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's go hand in our marriage papers at the ward office!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_015",
@@ -279,8 +279,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_016",
@@ -291,8 +291,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_017",
@@ -303,8 +303,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May my feelings reach you!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_018",
@@ -315,8 +315,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_019",
@@ -327,8 +327,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_020",
@@ -339,8 +339,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "桜　愛してるよ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love you, Sakura!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_021",
@@ -351,8 +351,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　桜！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Run toward tomorrow, Sakura!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_022",
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "桜は俺の嫁！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura is my waifu!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_023",
@@ -375,8 +375,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_024",
@@ -387,8 +387,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急ごう！俺たちの\\n未来はすぐそこだ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's hurry! Our future is just ahead!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_025",
@@ -399,8 +399,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "走ってる桜の姿に\\nキュンキュンしちゃう♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seeing Sakura run makes my heart go pitter-patter♪",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_026",
@@ -411,8 +411,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_027",
@@ -423,8 +423,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_028",
@@ -435,8 +435,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_029",
@@ -447,8 +447,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May my feelings reach you!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_030",
@@ -459,8 +459,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "亜沙先輩　大好きです！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love you, Asa-senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_031",
@@ -471,8 +471,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "がんばってください\\n亜沙先輩！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good luck, Asa-senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_032",
@@ -483,8 +483,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "今日は俺が\\n先輩を料理しちゃうぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today it's my turn to cook for you, senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_033",
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　先輩！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Run toward tomorrow, senpai!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_034",
@@ -507,8 +507,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "区役所に婚姻届を\\n出しに行こう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's go hand in our marriage papers at the ward office!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_035",
@@ -519,8 +519,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_036",
@@ -531,8 +531,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_037",
@@ -543,8 +543,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May my feelings reach you!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_038",
@@ -555,8 +555,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_039",
@@ -567,8 +567,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_040",
@@ -579,8 +579,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張れ、ネリネー！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Go, Nerineee!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_041",
@@ -591,8 +591,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急ぎすぎて転ぶなよー\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't rush so much that you trip!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_042",
@@ -603,8 +603,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm on your side, Nerine!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_043",
@@ -615,8 +615,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "その美声を響かせろ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let that beautiful voice ring out!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_044",
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "一緒に走っていこう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's run together!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_045",
@@ -639,8 +639,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_046",
@@ -651,8 +651,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_047",
@@ -663,8 +663,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May my feelings reach you!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_048",
@@ -675,8 +675,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_049",
@@ -687,8 +687,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_050",
@@ -699,8 +699,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ファイト、ネリネー！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You can do it, Nerineee!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_051",
@@ -711,8 +711,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急ぎすぎて転ぶなよー\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't rush so much that you trip!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_052",
@@ -723,8 +723,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm on your side, Nerine!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_053",
@@ -735,8 +735,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "手加減してやれよー\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Go easy on them, okay?",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_054",
@@ -747,8 +747,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "一緒に走っていこう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's run together!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_055",
@@ -759,8 +759,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I like girls who run fast...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_056",
@@ -771,8 +771,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, jump into my arms!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_057",
@@ -783,8 +783,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "May my feelings reach you!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_058",
@@ -795,8 +795,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do your best and I'll give you a kiss.",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_059",
@@ -807,8 +807,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry or you'll be late!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_060",
@@ -819,8 +819,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "あなたは絶対に\\n許しません…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I will never, ever forgive you...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_061",
@@ -831,8 +831,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "あなたは誰にも\\n渡しません…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I will not let anyone else have you...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_062",
@@ -843,8 +843,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "クケケケケケケケケケ！！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Keh keh keh keh keh keh keh!!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_063",
@@ -855,8 +855,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "あははは\\n稟君が悪いんだよ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahahaha, this is all your fault, Rin-kun, you know?",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_064",
@@ -867,8 +867,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "見せてください\\n最後の悪あがきを…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Please show me your final, futile struggle...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_065",
@@ -879,8 +879,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "もうゴールしても\\n良いよね？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can reach the goal now, can't I?",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_066",
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "足りない足りない足りない\\nだからあなたが欲しい…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not enough not enough not enough, so I want you...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_067",
@@ -903,8 +903,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "あの女の匂いがする…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can smell that woman on you...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_068",
@@ -915,8 +915,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "ごめんなさいごめんなさい\\nごめんなさいごめんなさい\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sorry I'm sorry I'm sorry I'm sorry",
+   "status": "done"
   },
   {
    "id": "mg_cheer_dash_069",
@@ -927,8 +927,8 @@
    "speaker": "",
    "box": "mg_cheer_dash",
    "jp": "走っても走っても\\n前進してない気がする…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I run and run, but I don't feel like I'm getting anywhere...",
+   "status": "done"
   },
   {
    "id": "mg_result_b_000",
@@ -939,8 +939,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ハイスコア更新！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New high score!\"",
+   "status": "done"
   },
   {
    "id": "mg_result_b_001",
@@ -951,8 +951,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ミニゲームに新要素が\\n　追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New features have been added to the minigames.\"",
+   "status": "done"
   },
   {
    "id": "mg_result_b_002",
@@ -963,8 +963,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「景品が追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New prizes have been added.\"",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_000",
@@ -975,8 +975,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "美味しくなーれ♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Turn out yummy♪",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_001",
@@ -987,8 +987,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "稟くんへの愛を込めて！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Made with all my love for Rin-kun!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_002",
@@ -999,8 +999,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "たくさん食べてくださいね♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Please eat lots and lots♪",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_003",
@@ -1011,8 +1011,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "お料理さん良い味出してね♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Bring out your best flavor, Mr. Food♪",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_004",
@@ -1023,8 +1023,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "美味し〜よ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's deliiicious!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_005",
@@ -1035,8 +1035,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "うっうっうまうま！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ooh, ooh, yummy-yummy!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_006",
@@ -1047,8 +1047,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "これはきっと旨いぞぉぉ〜！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is gonna be so goooood!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_007",
@@ -1059,8 +1059,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "もっと輝けぇぇぇ！！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Shine brighterrrrr!!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_008",
@@ -1071,8 +1071,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "味の文明開化やぁ〜！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's the dawn of a new civilization of flavor!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_009",
@@ -1083,8 +1083,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "リムちゃんもいっぱい食べて！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You eat lots too, Rim-chan!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_010",
@@ -1095,8 +1095,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "こんなの食べれる人の\\n気が知れないわ…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't imagine what kind of person could eat this...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_011",
@@ -1107,8 +1107,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "これを食べる人\\n不幸になれ！！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A curse on whoever eats this!!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_012",
@@ -1119,8 +1119,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "この料理名を\\n「絶望スープ」と名づけよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I shall name this dish \"Soup of Despair\".",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_013",
@@ -1131,8 +1131,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "クケケケケケケケケケ！！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Keh keh keh keh keh keh keh!!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_014",
@@ -1143,8 +1143,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "もしかしてこの鍋\\n空っぽですか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Could it be that this pot is empty?",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_015",
@@ -1155,8 +1155,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "お前から\\n挽き肉だぁぁぁ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You're the first one I'm turning into minceeee!!",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_016",
@@ -1167,8 +1167,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "満月の夜はなんだか\\n胸騒ぎがします…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nights with a full moon make me strangely uneasy...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_017",
@@ -1179,8 +1179,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "これが最後の晩餐…\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is the last supper...",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_018",
@@ -1191,8 +1191,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "このお肉一体何の\\nお肉なのかしらねぇ…？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now, I wonder what kind of meat this meat could be...?",
+   "status": "done"
   },
   {
    "id": "mg_cheer_cook_019",
@@ -1203,8 +1203,8 @@
    "speaker": "",
    "box": "mg_cheer_cook",
    "jp": "見えないの？\\nこの鍋の中のものが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Can't you see it? The thing inside this pot.",
+   "status": "done"
   },
   {
    "id": "mg_result_c_000",
@@ -1215,8 +1215,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ハイスコア更新！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New high score!\"",
+   "status": "done"
   },
   {
    "id": "mg_result_c_001",
@@ -1227,8 +1227,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ミニゲームに新要素が\\n　追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New features have been added to the minigames.\"",
+   "status": "done"
   },
   {
    "id": "mg_result_c_002",
@@ -1239,8 +1239,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「景品が追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New prizes have been added.\"",
+   "status": "done"
   },
   {
    "id": "mg_result_d_000",
@@ -1251,8 +1251,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ハイスコア更新！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New high score!\"",
+   "status": "done"
   },
   {
    "id": "mg_result_d_001",
@@ -1263,8 +1263,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「ミニゲームに新要素が\\n　追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New features have been added to the minigames.\"",
+   "status": "done"
   },
   {
    "id": "mg_result_d_002",
@@ -1275,8 +1275,8 @@
    "speaker": "",
    "box": "mg_result",
    "jp": "「景品が追加されました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"New prizes have been added.\"",
+   "status": "done"
   },
   {
    "id": "mg_prize_ui_000",
@@ -1287,8 +1287,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "\\n\\n\\n\\n必要コイン　　…？？？？？？枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": " \\n\\n\\n\\nCost: ?????? coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_ui_001",
@@ -1299,8 +1299,8 @@
    "speaker": "",
    "box": "mg_prize_confirm",
    "jp": "　　この景品と\\n　交換しますか？\\nはい\\nいいえ\\n",
-   "en": "",
-   "status": "todo"
+   "en": " Trade your coins\\n for this prize?\\nYes\\nNo",
+   "status": "done"
   },
   {
    "id": "mg_prize_ui_002",
@@ -1323,8 +1323,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０１\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 01\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_001",
@@ -1335,8 +1335,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０２\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 02\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_002",
@@ -1347,8 +1347,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０３\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 03\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_003",
@@ -1359,8 +1359,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０４\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 04\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_004",
@@ -1371,8 +1371,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０５\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 05\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_005",
@@ -1383,8 +1383,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０６\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 06\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_006",
@@ -1395,8 +1395,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０７\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 07\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_007",
@@ -1407,8 +1407,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＯＴ　０８\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-OT 08\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_008",
@@ -1419,8 +1419,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０１\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 01\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_009",
@@ -1431,8 +1431,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０２\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 02\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_010",
@@ -1443,8 +1443,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０３\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 03\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_011",
@@ -1455,8 +1455,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０４\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 04\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_012",
@@ -1467,8 +1467,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０５\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 05\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_013",
@@ -1479,8 +1479,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０６\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 06\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_014",
@@ -1491,8 +1491,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０７\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 07\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_015",
@@ -1503,8 +1503,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０８\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 08\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_016",
@@ -1515,8 +1515,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＳＬ　０９\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-SL 09\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_017",
@@ -1527,8 +1527,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＴＴ　０１\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-TT 01\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_018",
@@ -1539,8 +1539,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＴＴ　０２\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-TT 02\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_019",
@@ -1551,8 +1551,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＴＴ　０３\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-TT 03\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_020",
@@ -1563,8 +1563,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＴＴ　０４\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-TT 04\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_021",
@@ -1575,8 +1575,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネーブル作品のレア画像\\nＴＹＰＥ−ＴＴ　０５\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rare image from a Navel title\\nTYPE-TT 05\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_022",
@@ -1587,8 +1587,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０１\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 01\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_023",
@@ -1599,8 +1599,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０２\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 02\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_024",
@@ -1611,8 +1611,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０３\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 03\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_025",
@@ -1623,8 +1623,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０４\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 04\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_026",
@@ -1635,8 +1635,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０５\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 05\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_027",
@@ -1647,8 +1647,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０６\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 06\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_028",
@@ -1659,8 +1659,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０７\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 07\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_029",
@@ -1671,8 +1671,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０８\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 08\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_030",
@@ -1683,8 +1683,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　０９\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 09\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_031",
@@ -1695,8 +1695,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　１０\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 10\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_032",
@@ -1707,8 +1707,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　１１\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 11\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_033",
@@ -1719,8 +1719,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "リアリアスロットのパネルの\\n画像・拡大版　１２\\n　\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Image from a ReaRea Slots panel,\\nenlarged version 12\\n\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_034",
@@ -1731,8 +1731,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "購入すると、スロットに\\n新規パネルが追加されるよ。\\nこれは「漢」パネル。\\n漢なら即買いだ！！\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Buy this to add a new panel\\nto the slots.\\nThis is the \"Man\" panel.\\nIf you're a real man, buy it now!!\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_035",
@@ -1743,8 +1743,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "購入すると、スロットに\\n新規パネルが追加されるよ。\\nこれは「西」パネル。\\nファンなら即買いだ！\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Buy this to add a new panel\\nto the slots.\\nThis is the \"Nishi\" panel.\\nIf you're a fan, buy it now!\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_036",
@@ -1755,8 +1755,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "購入すると、スロットに\\n新規パネルが追加されるよ。\\nこれは「鈴」パネル。\\nファンなら即買いだ！！\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Buy this to add a new panel\\nto the slots.\\nThis is the \"Suzu\" panel.\\nIf you're a fan, buy it now!!\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_037",
@@ -1767,8 +1767,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "購入すると、スロットに\\n新規パネルが追加されるよ。\\nこれは「病」パネル。\\nナイスボート！\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Buy this to add a new panel\\nto the slots.\\nThis is the \"Sick\" panel.\\nNice boat!\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_038",
@@ -1779,8 +1779,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_039",
@@ -1791,8 +1791,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_040",
@@ -1803,8 +1803,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_041",
@@ -1815,8 +1815,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "新しいパズルが遊べる\\nようになるよ！\\nどんなパズルかは\\n買ってからのお楽しみ♪\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lets you play a new puzzle!\\nWhat kind of puzzle?\\nThat's a surprise for after\\nyou buy it♪\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_042",
@@ -1827,8 +1827,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "箱の中には何が入って\\nいるのだろうか…\\n開けるも開けないも\\nあなたの自由です。\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What could be inside this box...?\\nTo open it or not to open it:\\nthe choice is yours.\\n\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_043",
@@ -1839,8 +1839,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "箱の中には何が入って\\nいるのだろうか…\\n開けるも開けないも\\nあなたの自由です。\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What could be inside this box...?\\nTo open it or not to open it:\\nthe choice is yours.\\n\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_044",
@@ -1851,8 +1851,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "箱の中には何が入って\\nいるのだろうか…\\n開けるも開けないも\\nあなたの自由です。\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What could be inside this box...?\\nTo open it or not to open it:\\nthe choice is yours.\\n\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_045",
@@ -1863,8 +1863,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "地獄からの呼び声のような\\n魔性の魅力を持つＣＤ。\\n決して他言するべからず…\\n　\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A CD with a devilish allure, like\\na voice calling from hell.\\nNever breathe a word of it to anyone...\\n\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_046",
@@ -1875,8 +1875,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "世界の破滅を予感させる\\nヤンデレの極み。\\n夜に聞くと悪魔が来るとか…\\n　\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The ultimate in yandere, hinting at\\nthe end of the world.\\nThey say that if you listen at night,\\na devil will come...\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_047",
@@ -1887,8 +1887,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "スロットに関する情報満載！\\n今回は設定に関する情報が\\n記載されてるよ！\\n　\\n必要コイン　　…　　　１００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Packed with info about the slots!\\nThis volume tells you about\\nthe machine settings!\\n\\nCost: 100 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_048",
@@ -1899,8 +1899,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "スロットに関する情報満載！\\n今回は設定別攻略法を\\nどどんと紹介だ！\\n　\\n必要コイン　　…　　　５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Packed with info about the slots!\\nThis volume proudly presents\\na strategy for each setting!\\n\\nCost: 500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_049",
@@ -1911,8 +1911,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "スロットに関する情報満載！\\n今回は設定を底上げする裏技！\\nホールでは決して使わないでね♪\\n　\\n必要コイン　　…　　３５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Packed with info about the slots!\\nThis volume: a secret trick to raise\\nthe setting! Please never use it\\nin a real parlor♪\\nCost: 3500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_050",
@@ -1923,8 +1923,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "楓からみんなへの\\nオーディオコメンタリーだよ。\\n楓からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Kaede\\nto all of you.\\nKaede has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_051",
@@ -1935,8 +1935,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "楓からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Kaede\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_052",
@@ -1947,8 +1947,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "桜からみんなへの\\nオーディオコメンタリーだよ。\\n桜からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Sakura\\nto all of you.\\nSakura has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_053",
@@ -1959,8 +1959,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "桜からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Sakura\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_054",
@@ -1971,8 +1971,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "亜沙からみんなへの\\nオーディオコメンタリーだよ。\\n亜沙からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Asa\\nto all of you.\\nAsa has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_055",
@@ -1983,8 +1983,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "亜沙からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Asa\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_056",
@@ -1995,8 +1995,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "プリムラからみんなへの\\nオーディオコメンタリーだよ。\\nプリムラからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Primula\\nto all of you.\\nPrimula has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_057",
@@ -2007,8 +2007,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "プリムラからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Primula\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_058",
@@ -2019,8 +2019,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "撫子からみんなへの\\nオーディオコメンタリーだよ。\\n撫子からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Nadeshiko\\nto all of you.\\nNadeshiko has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_059",
@@ -2031,8 +2031,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "撫子からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from\\nNadeshiko to all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_060",
@@ -2043,8 +2043,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "麻弓からみんなへの\\nオーディオコメンタリーだよ。\\n麻弓からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Mayumi\\nto all of you.\\nMayumi has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_061",
@@ -2055,8 +2055,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "麻弓からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Mayumi\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_062",
@@ -2067,8 +2067,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "樹からみんなへの\\nオーディオコメンタリーだよ。\\n樹からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Itsuki\\nto all of you.\\nItsuki has a message for you.\\nPlease give it a listen.\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_063",
@@ -2079,8 +2079,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "樹からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Itsuki\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_064",
@@ -2091,8 +2091,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "シアからみんなへの\\nオーディオコメンタリーだよ。\\nシアからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Sia\\nto all of you.\\nSia has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_065",
@@ -2103,8 +2103,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "シアからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Sia\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_066",
@@ -2115,8 +2115,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネリネからみんなへの\\nオーディオコメンタリーだよ。\\nネリネからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Nerine\\nto all of you.\\nNerine has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_067",
@@ -2127,8 +2127,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ネリネからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Nerine\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_068",
@@ -2139,8 +2139,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "カレハからみんなへの\\nオーディオコメンタリーだよ。\\nカレハからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Kareha\\nto all of you.\\nKareha has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_069",
@@ -2151,8 +2151,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "カレハからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Kareha\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_070",
@@ -2163,8 +2163,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "亜麻からみんなへの\\nオーディオコメンタリーだよ。\\n亜麻からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Ama\\nto all of you.\\nAma has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_071",
@@ -2175,8 +2175,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "亜麻からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Ama\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_072",
@@ -2187,8 +2187,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "セージからみんなへの\\nオーディオコメンタリーだよ。\\nセージからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Sage\\nto all of you.\\nSage has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_073",
@@ -2199,8 +2199,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "セージからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Sage\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_074",
@@ -2211,8 +2211,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "紅葉からみんなへの\\nオーディオコメンタリーだよ。\\n紅葉からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Momiji\\nto all of you.\\nMomiji has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_075",
@@ -2223,8 +2223,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "紅葉からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Momiji\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_076",
@@ -2235,8 +2235,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "幹夫からみんなへの\\nオーディオコメンタリーだよ。\\n幹夫からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Mikio\\nto all of you.\\nMikio has a message for you.\\nPlease give it a listen.\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_077",
@@ -2247,8 +2247,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "幹夫からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Mikio\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_078",
@@ -2259,8 +2259,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "稟からみんなへの\\nオーディオコメンタリーだよ。\\n稟からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Rin\\nto all of you.\\nRin has a message for you.\\nPlease give it a listen.\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_079",
@@ -2271,8 +2271,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "稟からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Rin\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_080",
@@ -2283,8 +2283,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "神王からみんなへの\\nオーディオコメンタリーだよ。\\n神王からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from the\\nKing of Gods to all of you.\\nThe king has a message for you.\\nPlease give it a listen.\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_081",
@@ -2295,8 +2295,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "神王からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from the\\nKing of Gods to all of you.\\nBest heard after No. 1!\\n\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_082",
@@ -2307,8 +2307,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "魔王からみんなへの\\nオーディオコメンタリーだよ。\\n魔王からのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from the\\nKing of Devils to all of you.\\nThe king has a message for you.\\nPlease give it a listen.\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_083",
@@ -2319,8 +2319,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "魔王からみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　１５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from the\\nKing of Devils to all of you.\\nBest heard after No. 1!\\n\\nCost: 1500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_084",
@@ -2331,8 +2331,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ツボミからみんなへの\\nオーディオコメンタリーだよ。\\nツボミからのメッセージ、\\n受け取ってやってください。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An audio commentary from Tsubomi\\nto all of you.\\nTsubomi has a message for you.\\nPlease give it a listen.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_085",
@@ -2343,8 +2343,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "ツボミからみんなへの\\nオーディオコメンタリーその２。\\n１を聞いてから聞くこと推奨！\\n　\\n必要コイン　　…　　３０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Audio commentary No. 2 from Tsubomi\\nto all of you.\\nBest heard after No. 1!\\n\\nCost: 3000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_086",
@@ -2355,8 +2355,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nＫ３（きっときっと楓ちゃん）\\nなら持ってなきゃ、な一品。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nA must-have for every member of\\nK3 (Kitto Kitto Kaede-chan).\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_087",
@@ -2367,8 +2367,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n桜の声で目覚める朝は\\nいつもとは違うはず。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nA morning when you wake to Sakura's\\nvoice is sure to feel different.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_088",
@@ -2379,8 +2379,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n隠れファンに妬まれないよう\\n隠れてこっそり聞いてね。\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nListen to it in hiding, or her hidden\\nfans will be jealous of you.\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_089",
@@ -2391,8 +2391,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nＰ３（プリムラぷりぷりちー）\\nな君は即買おう！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIf you're one of P3 (Pretty Pretty\\nPrimula), buy it right now!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_090",
@@ -2403,8 +2403,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n撫子をまっさきに選んだ君は\\n年上好きと見た！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nYou went straight for Nadeshiko?\\nThen you must like them older!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_091",
@@ -2415,8 +2415,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nこれで目覚めれば苦痛も胸も\\n小さくなること間違いなし！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWake up to this, and your troubles and\\nyour homework are sure to shrink!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_092",
@@ -2427,8 +2427,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nプレイボーイを目指す君は\\n彼女を起こすときの参考に！\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nFuture playboys, take notes for when\\nyou have to wake your girlfriend!\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_093",
@@ -2439,8 +2439,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nＳ３（好き好きシアちゃん）の\\nお墨付きだ！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt has the seal of approval of\\nS3 (Suki Suki Sia-chan)!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_094",
@@ -2451,8 +2451,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nＲ３（らんらんリンちゃん）に\\n入会したいなら買うべし！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIf you want to join R3 (Ran Ran\\nLin-chan), you'd better buy it!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_095",
@@ -2463,8 +2463,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n朝日と共に時計も\\n「まままぁ」と発光するぞ！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWhen the sun comes up, the clock\\nlights up too, with a \"My, my, my\"!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_096",
@@ -2475,8 +2475,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n亜麻さんは実はとっても\\n歌が上手いんだよ！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nDid you know? Ama-san is actually\\na really good singer!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_097",
@@ -2487,8 +2487,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\nメイドなだけあって親切丁寧に\\n起こしてくれるはず！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nShe is a maid, after all, so she's sure\\nto wake you kindly and politely!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_098",
@@ -2499,8 +2499,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n最も母性に満ち溢れた声に\\n思わず「お母さん」と呼ぶかも？\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt's the most motherly voice of all.\\nYou might just call her \"Mom\"!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_099",
@@ -2511,8 +2511,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n紅葉バージョンとセットで\\nお買い求めください。\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nPlease buy it as a set with\\nthe Momiji version.\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_100",
@@ -2523,8 +2523,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n特に女性に大人気！？\\n　\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nEspecially popular with women!?\\n\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_101",
@@ -2535,8 +2535,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n朝から気合を入れたいときは\\nこれで決まり！！\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nWhen you want to start the morning\\nall fired up, this is the one!!\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_102",
@@ -2547,8 +2547,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n本来ならママしか聞けない\\nボイスを独占収録！！\\n必要コイン　　…　　１０００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nAn exclusive recording of a voice\\nthat only Mama normally gets to hear!!\\nCost: 1000 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_103",
@@ -2559,8 +2559,8 @@
    "speaker": "",
    "box": "mg_prize_desc",
    "jp": "光陽町で人気沸騰中の\\n目覚まし時計！\\n「きゃきゃきゃあ」と発光する\\nのでお取り扱いには注意！\\n必要コイン　　…　　２５００枚\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The alarm clock that's all the rage\\nin Koyo Town!\\nIt lights up with an \"Eek, eek, eek\",\\nso please handle it with care!\\nCost: 2500 coins",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_104",
@@ -2571,8 +2571,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０１　　　００１",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 01 No. 001",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_105",
@@ -2583,8 +2583,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０２　　　００２",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 02 No. 002",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_106",
@@ -2595,8 +2595,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０３　　　００３",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 03 No. 003",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_107",
@@ -2607,8 +2607,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０４　　　００４",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 04 No. 004",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_108",
@@ -2619,8 +2619,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０５　　　００５",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 05 No. 005",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_109",
@@ -2631,8 +2631,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０６　　　００６",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 06 No. 006",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_110",
@@ -2643,8 +2643,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０７　　　００７",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 07 No. 007",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_111",
@@ -2655,8 +2655,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０８　　　００８",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 08 No. 008",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_112",
@@ -2667,8 +2667,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０９　　　００９",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 09 No. 009",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_113",
@@ -2679,8 +2679,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１０　　　０１０",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 10 No. 010",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_114",
@@ -2691,8 +2691,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１１　　　０１１",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 11 No. 011",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_115",
@@ -2703,8 +2703,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１２　　　０１２",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 12 No. 012",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_116",
@@ -2715,8 +2715,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１３　　　０１３",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 13 No. 013",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_117",
@@ -2727,8 +2727,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１４　　　０１４",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 14 No. 014",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_118",
@@ -2739,8 +2739,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１５　　　０１５",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 15 No. 015",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_119",
@@ -2751,8 +2751,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１６　　　０１６",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 16 No. 016",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_120",
@@ -2763,8 +2763,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１７　　　０１７",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 17 No. 017",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_121",
@@ -2775,8 +2775,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１８　　　０１８",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 18 No. 018",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_122",
@@ -2787,8 +2787,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１９　　　０１９",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 19 No. 019",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_123",
@@ -2799,8 +2799,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２０　　　０２０",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 20 No. 020",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_124",
@@ -2811,8 +2811,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２１　　　０２１",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 21 No. 021",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_125",
@@ -2823,8 +2823,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２２　　　０２２",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 22 No. 022",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_126",
@@ -2835,8 +2835,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０１　　　０２３",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 01 No. 023",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_127",
@@ -2847,8 +2847,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０２　　　０２４",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 02 No. 024",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_128",
@@ -2859,8 +2859,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０３　　　０２５",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 03 No. 025",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_129",
@@ -2871,8 +2871,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０４　　　０２６",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 04 No. 026",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_130",
@@ -2883,8 +2883,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０５　　　０２７",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 05 No. 027",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_131",
@@ -2895,8 +2895,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０６　　　０２８",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 06 No. 028",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_132",
@@ -2907,8 +2907,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０７　　　０２９",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 07 No. 029",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_133",
@@ -2919,8 +2919,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０８　　　０３０",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 08 No. 030",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_134",
@@ -2931,8 +2931,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　０９　　　０３１",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 09 No. 031",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_135",
@@ -2943,8 +2943,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　１０　　　０３２",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 10 No. 032",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_136",
@@ -2955,8 +2955,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　１１　　　０３３",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 11 No. 033",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_137",
@@ -2967,8 +2967,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット画像　１２　　　０３４",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 12 No. 034",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_138",
@@ -2979,8 +2979,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット新パネルＡ　　　０３５",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel A No. 035",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_139",
@@ -2991,8 +2991,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット新パネルＢ　　　０３６",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel B No. 036",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_140",
@@ -3003,8 +3003,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット新パネルＣ　　　０３７",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel C No. 037",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_141",
@@ -3015,8 +3015,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "スロット新パネルＤ　　　０３８",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel D No. 038",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_142",
@@ -3027,8 +3027,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パズル　画像０１　　　　０３９",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 01 No. 039",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_143",
@@ -3039,8 +3039,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パズル　画像０２　　　　０４０",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 02 No. 040",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_144",
@@ -3051,8 +3051,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パズル　画像０３　　　　０４１",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 03 No. 041",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_145",
@@ -3063,8 +3063,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パズル　画像０４　　　　０４２",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 04 No. 042",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_146",
@@ -3075,8 +3075,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱１　　　０４３",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 1 No. 043",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_147",
@@ -3087,8 +3087,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱２　　　０４４",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 2 No. 044",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_148",
@@ -3099,8 +3099,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱３　　　０４５",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 3 No. 045",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_149",
@@ -3111,8 +3111,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ヤンデレＣＤ　０１　　　０４６",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere CD 01 No. 046",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_150",
@@ -3123,8 +3123,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ヤンデレＣＤ　０２　　　０４７",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere CD 02 No. 047",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_151",
@@ -3135,8 +3135,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パチスロ攻略王０１　　　０４８",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 01 No. 048",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_152",
@@ -3147,8 +3147,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パチスロ攻略王０２　　　０４９",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 02 No. 049",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_153",
@@ -3159,8 +3159,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "パチスロ攻略王０３　　　０５０",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 03 No. 050",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_154",
@@ -3171,8 +3171,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "楓ＣＤ　０１　　　　　　０５１",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede CD 01 No. 051",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_155",
@@ -3183,8 +3183,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "楓ＣＤ　０２　　　　　　０５２",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede CD 02 No. 052",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_156",
@@ -3195,8 +3195,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "桜ＣＤ　０１　　　　　　０５３",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura CD 01 No. 053",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_157",
@@ -3207,8 +3207,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "桜ＣＤ　０２　　　　　　０５４",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura CD 02 No. 054",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_158",
@@ -3219,8 +3219,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "亜沙ＣＤ　０１　　　　　０５５",
-   "en": "",
-   "status": "todo"
+   "en": "Asa CD 01 No. 055",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_159",
@@ -3231,8 +3231,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "亜沙ＣＤ　０２　　　　　０５６",
-   "en": "",
-   "status": "todo"
+   "en": "Asa CD 02 No. 056",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_160",
@@ -3243,8 +3243,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "プリムラＣＤ　０１　　　０５７",
-   "en": "",
-   "status": "todo"
+   "en": "Primula CD 01 No. 057",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_161",
@@ -3255,8 +3255,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "プリムラＣＤ　０２　　　０５８",
-   "en": "",
-   "status": "todo"
+   "en": "Primula CD 02 No. 058",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_162",
@@ -3267,8 +3267,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "撫子ＣＤ　０１　　　　　０５９",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko CD 01 No. 059",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_163",
@@ -3279,8 +3279,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "撫子ＣＤ　０２　　　　　０６０",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko CD 02 No. 060",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_164",
@@ -3291,8 +3291,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "麻弓ＣＤ　０１　　　　　０６１",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi CD 01 No. 061",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_165",
@@ -3303,8 +3303,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "麻弓ＣＤ　０２　　　　　０６２",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi CD 02 No. 062",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_166",
@@ -3315,8 +3315,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "樹ＣＤ　０１　　　　　　０６３",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki CD 01 No. 063",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_167",
@@ -3327,8 +3327,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "樹ＣＤ　０２　　　　　　０６４",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki CD 02 No. 064",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_168",
@@ -3339,8 +3339,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "シアＣＤ　０１　　　　　０６５",
-   "en": "",
-   "status": "todo"
+   "en": "Sia CD 01 No. 065",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_169",
@@ -3351,8 +3351,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "シアＣＤ　０２　　　　　０６６",
-   "en": "",
-   "status": "todo"
+   "en": "Sia CD 02 No. 066",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_170",
@@ -3363,8 +3363,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネリネＣＤ　０１　　　　０６７",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine CD 01 No. 067",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_171",
@@ -3375,8 +3375,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ネリネＣＤ　０２　　　　０６８",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine CD 02 No. 068",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_172",
@@ -3387,8 +3387,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "カレハＣＤ　０１　　　　０６９",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha CD 01 No. 069",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_173",
@@ -3399,8 +3399,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "カレハＣＤ　０２　　　　０７０",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha CD 02 No. 070",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_174",
@@ -3411,8 +3411,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "亜麻ＣＤ　０１　　　　　０７１",
-   "en": "",
-   "status": "todo"
+   "en": "Ama CD 01 No. 071",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_175",
@@ -3423,8 +3423,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "亜麻ＣＤ　０２　　　　　０７２",
-   "en": "",
-   "status": "todo"
+   "en": "Ama CD 02 No. 072",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_176",
@@ -3435,8 +3435,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "セージＣＤ　０１　　　　０７３",
-   "en": "",
-   "status": "todo"
+   "en": "Sage CD 01 No. 073",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_177",
@@ -3447,8 +3447,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "セージＣＤ　０２　　　　０７４",
-   "en": "",
-   "status": "todo"
+   "en": "Sage CD 02 No. 074",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_178",
@@ -3459,8 +3459,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "紅葉ＣＤ　０１　　　　　０７５",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji CD 01 No. 075",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_179",
@@ -3471,8 +3471,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "紅葉ＣＤ　０２　　　　　０７６",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji CD 02 No. 076",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_180",
@@ -3483,8 +3483,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "幹夫ＣＤ　０１　　　　　０７７",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio CD 01 No. 077",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_181",
@@ -3495,8 +3495,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "幹夫ＣＤ　０２　　　　　０７８",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio CD 02 No. 078",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_182",
@@ -3507,8 +3507,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "稟ＣＤ　０１　　　　　　０７９",
-   "en": "",
-   "status": "todo"
+   "en": "Rin CD 01 No. 079",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_183",
@@ -3519,8 +3519,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "稟ＣＤ　０２　　　　　　０８０",
-   "en": "",
-   "status": "todo"
+   "en": "Rin CD 02 No. 080",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_184",
@@ -3531,8 +3531,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "神王ＣＤ　０１　　　　　０８１",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods CD 01 No. 081",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_185",
@@ -3543,8 +3543,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "神王ＣＤ　０２　　　　　０８２",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods CD 02 No. 082",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_186",
@@ -3555,8 +3555,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "魔王ＣＤ　０１　　　　　０８３",
-   "en": "",
-   "status": "todo"
+   "en": "King of Devils CD 01 No. 083",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_187",
@@ -3567,8 +3567,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "魔王ＣＤ　０２　　　　　０８４",
-   "en": "",
-   "status": "todo"
+   "en": "King of Devils CD 02 No. 084",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_188",
@@ -3579,8 +3579,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ツボミＣＤ　０１　　　　０８５",
-   "en": "",
-   "status": "todo"
+   "en": "Tsubomi CD 01 No. 085",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_189",
@@ -3591,8 +3591,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "ツボミＣＤ　０２　　　　０８６",
-   "en": "",
-   "status": "todo"
+   "en": "Tsubomi CD 02 No. 086",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_190",
@@ -3603,8 +3603,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　楓　　　　　　０８７",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Kaede No. 087",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_191",
@@ -3615,8 +3615,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　桜　　　　　　０８８",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sakura No. 088",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_192",
@@ -3627,8 +3627,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　亜沙　　　　　０８９",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Asa No. 089",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_193",
@@ -3639,8 +3639,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　プリムラ　　　０９０",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Primula No. 090",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_194",
@@ -3651,8 +3651,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　撫子　　　　　０９１",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Nadeshiko No. 091",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_195",
@@ -3663,8 +3663,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　麻弓　　　　　０９２",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Mayumi No. 092",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_196",
@@ -3675,8 +3675,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　樹　　　　　　０９３",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Itsuki No. 093",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_197",
@@ -3687,8 +3687,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　シア　　　　　０９４",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sia No. 094",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_198",
@@ -3699,8 +3699,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　ネリネ　　　　０９５",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Nerine No. 095",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_199",
@@ -3711,8 +3711,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　カレハ　　　　０９６",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Kareha No. 096",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_200",
@@ -3723,8 +3723,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　亜麻　　　　　０９７",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Ama No. 097",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_201",
@@ -3735,8 +3735,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　セージ　　　　０９８",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sage No. 098",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_202",
@@ -3747,8 +3747,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　紅葉　　　　　０９９",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Momiji No. 099",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_203",
@@ -3759,8 +3759,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　幹夫　　　　　１００",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Mikio No. 100",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_204",
@@ -3771,8 +3771,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　稟　　　　　　１０１",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Rin No. 101",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_205",
@@ -3783,8 +3783,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　神王　　　　　１０２",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: King of Gods No. 102",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_206",
@@ -3795,8 +3795,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　魔王　　　　　１０３",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: King of Devils No. 103",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_207",
@@ -3807,8 +3807,8 @@
    "speaker": "",
    "box": "mg_prize_title",
    "jp": "目覚まし　ツボミ　　　　１０４",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Tsubomi No. 104",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_208",
@@ -3819,8 +3819,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_209",
@@ -3831,8 +3831,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_210",
@@ -3843,8 +3843,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０３　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 03",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_211",
@@ -3855,8 +3855,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０４　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 04",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_212",
@@ -3867,8 +3867,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０５　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 05",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_213",
@@ -3879,8 +3879,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０６　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 06",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_214",
@@ -3891,8 +3891,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０７　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 07",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_215",
@@ -3903,8 +3903,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０８　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 08",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_216",
@@ -3915,8 +3915,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０９　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 09",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_217",
@@ -3927,8 +3927,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１０　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 10",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_218",
@@ -3939,8 +3939,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 11",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_219",
@@ -3951,8 +3951,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 12",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_220",
@@ -3963,8 +3963,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１３　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 13",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_221",
@@ -3975,8 +3975,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１４　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 14",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_222",
@@ -3987,8 +3987,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１５　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 15",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_223",
@@ -3999,8 +3999,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１６　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 16",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_224",
@@ -4011,8 +4011,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１７　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 17",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_225",
@@ -4023,8 +4023,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１８　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 18",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_226",
@@ -4035,8 +4035,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１９　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 19",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_227",
@@ -4047,8 +4047,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２０　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 20",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_228",
@@ -4059,8 +4059,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 21",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_229",
@@ -4071,8 +4071,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Navel CG 22",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_230",
@@ -4083,8 +4083,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_231",
@@ -4095,8 +4095,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_232",
@@ -4107,8 +4107,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０３　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 03",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_233",
@@ -4119,8 +4119,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０４　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 04",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_234",
@@ -4131,8 +4131,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０５　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 05",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_235",
@@ -4143,8 +4143,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０６　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 06",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_236",
@@ -4155,8 +4155,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０７　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 07",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_237",
@@ -4167,8 +4167,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０８　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 08",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_238",
@@ -4179,8 +4179,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　０９　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 09",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_239",
@@ -4191,8 +4191,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　１０　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 10",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_240",
@@ -4203,8 +4203,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　１１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 11",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_241",
@@ -4215,8 +4215,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット画像　１２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Slot Image 12",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_242",
@@ -4227,8 +4227,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット新パネルＡ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel A",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_243",
@@ -4239,8 +4239,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット新パネルＢ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel B",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_244",
@@ -4251,8 +4251,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット新パネルＣ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel C",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_245",
@@ -4263,8 +4263,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "スロット新パネルＤ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "New Slot Panel D",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_246",
@@ -4275,8 +4275,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パズル　画像０１　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_247",
@@ -4287,8 +4287,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パズル　画像０２　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_248",
@@ -4299,8 +4299,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パズル　画像０３　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 03",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_249",
@@ -4311,8 +4311,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パズル　画像０４　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzle: Image 04",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_250",
@@ -4323,8 +4323,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 1",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_251",
@@ -4335,8 +4335,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 2",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_252",
@@ -4347,8 +4347,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱３　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere Pandora's Box 3",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_253",
@@ -4359,8 +4359,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ヤンデレＣＤ　０１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_254",
@@ -4371,8 +4371,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ヤンデレＣＤ　０２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Yandere CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_255",
@@ -4383,8 +4383,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パチスロ攻略王０１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_256",
@@ -4395,8 +4395,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パチスロ攻略王０２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_257",
@@ -4407,8 +4407,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "パチスロ攻略王０３　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Pachislot Strategy King 03",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_258",
@@ -4419,8 +4419,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "楓ＣＤ　０１　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_259",
@@ -4431,8 +4431,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "楓ＣＤ　０２　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_260",
@@ -4443,8 +4443,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "桜ＣＤ　０１　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_261",
@@ -4455,8 +4455,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "桜ＣＤ　０２　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_262",
@@ -4467,8 +4467,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "亜沙ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Asa CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_263",
@@ -4479,8 +4479,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "亜沙ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Asa CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_264",
@@ -4491,8 +4491,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "プリムラＣＤ　０１　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Primula CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_265",
@@ -4503,8 +4503,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "プリムラＣＤ　０２　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Primula CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_266",
@@ -4515,8 +4515,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "撫子ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_267",
@@ -4527,8 +4527,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "撫子ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_268",
@@ -4539,8 +4539,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "麻弓ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_269",
@@ -4551,8 +4551,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "麻弓ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_270",
@@ -4563,8 +4563,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "樹ＣＤ　０１　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_271",
@@ -4575,8 +4575,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "樹ＣＤ　０２　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_272",
@@ -4587,8 +4587,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "シアＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sia CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_273",
@@ -4599,8 +4599,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "シアＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sia CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_274",
@@ -4611,8 +4611,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネリネＣＤ　０１　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_275",
@@ -4623,8 +4623,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ネリネＣＤ　０２　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_276",
@@ -4635,8 +4635,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "カレハＣＤ　０１　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_277",
@@ -4647,8 +4647,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "カレハＣＤ　０２　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_278",
@@ -4659,8 +4659,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "亜麻ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ama CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_279",
@@ -4671,8 +4671,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "亜麻ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ama CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_280",
@@ -4683,8 +4683,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "セージＣＤ　０１　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sage CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_281",
@@ -4695,8 +4695,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "セージＣＤ　０２　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sage CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_282",
@@ -4707,8 +4707,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "紅葉ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_283",
@@ -4719,8 +4719,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "紅葉ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_284",
@@ -4731,8 +4731,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "幹夫ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_285",
@@ -4743,8 +4743,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "幹夫ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_286",
@@ -4755,8 +4755,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "稟ＣＤ　０１　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Rin CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_287",
@@ -4767,8 +4767,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "稟ＣＤ　０２　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Rin CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_288",
@@ -4779,8 +4779,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "神王ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_289",
@@ -4791,8 +4791,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "神王ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_290",
@@ -4803,8 +4803,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "魔王ＣＤ　０１　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "King of Devils CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_291",
@@ -4815,8 +4815,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "魔王ＣＤ　０２　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "King of Devils CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_292",
@@ -4827,8 +4827,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ツボミＣＤ　０１　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Tsubomi CD 01",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_293",
@@ -4839,8 +4839,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "ツボミＣＤ　０２　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Tsubomi CD 02",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_294",
@@ -4851,8 +4851,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　楓　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Kaede",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_295",
@@ -4863,8 +4863,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　桜　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sakura",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_296",
@@ -4875,8 +4875,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　亜沙　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Asa",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_297",
@@ -4887,8 +4887,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　プリムラ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Primula",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_298",
@@ -4899,8 +4899,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　撫子　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Nadeshiko",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_299",
@@ -4911,8 +4911,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　麻弓　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Mayumi",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_300",
@@ -4923,8 +4923,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　樹　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Itsuki",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_301",
@@ -4935,8 +4935,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　シア　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sia",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_302",
@@ -4947,8 +4947,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　ネリネ　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Nerine",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_303",
@@ -4959,8 +4959,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　カレハ　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Kareha",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_304",
@@ -4971,8 +4971,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　亜麻　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Ama",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_305",
@@ -4983,8 +4983,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　セージ　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Sage",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_306",
@@ -4995,8 +4995,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　紅葉　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Momiji",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_307",
@@ -5007,8 +5007,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　幹夫　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Mikio",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_308",
@@ -5019,8 +5019,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　稟　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Rin",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_309",
@@ -5031,8 +5031,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　神王　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: King of Gods",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_310",
@@ -5043,8 +5043,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　魔王　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: King of Devils",
+   "status": "done"
   },
   {
    "id": "mg_prize_desc_311",
@@ -5055,8 +5055,8 @@
    "speaker": "",
    "box": "mg_prize_list",
    "jp": "目覚まし　ツボミ　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Alarm Clock: Tsubomi",
+   "status": "done"
   }
  ]
 }

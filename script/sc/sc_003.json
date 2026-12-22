@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "聞きなれた声が俺を呼ぶ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A familiar voice was calling me.",
+   "status": "done"
   },
   {
    "id": "sc003_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、もう朝ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, it's morning.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、あの日から\\n一日たりとも休むことなく\\n聞こえる優しい声。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a gentle voice, one I'd heard every day since that day, without a single day's rest.",
+   "status": "done"
   },
   {
    "id": "sc003_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ぼんやりとした意識の\\n中で、今日もまた\\nその時間が来たことを\\nゆっくりと認識する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In my hazy mind, I slowly realized that the time had come again today.",
+   "status": "done"
   },
   {
    "id": "sc003_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmm...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分を繋ぎとめようと\\nするまぶたの重みに\\n必死で抗い、ゆっくり\\n目を開けば……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I fought desperately against the weight of my eyelids, which were trying to hold me back, and slowly opened my eyes...",
+   "status": "done"
   },
   {
    "id": "sc003_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思わず見とれてしまいそうな\\n笑顔を浮かべた美少女の\\n姿がそこにはあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There stood a beautiful girl, with a smile so lovely that I almost forgot myself staring at it.",
+   "status": "done"
   },
   {
    "id": "sc003_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんまり気持ちよさそうな\\n　寝顔だったんで、起こすの\\n　ためらっちゃいそう\\n　でした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You looked so comfortable sleeping there that I almost couldn't bring myself to wake you.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "えへっ、と可愛らしく舌を\\n出し、少女は少しだけ\\nつまみ上げた掛け布団から\\n指を離す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a cute little \"Ehe\", the girl stuck out her tongue and let go of the blanket, which she'd lifted by just a corner.",
+   "status": "done"
   },
   {
    "id": "sc003_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……ここ、は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Is this...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見慣れた光景であるはず\\nなのに、今一つ何かが\\nしっくりとこない。\\n俺は目の前の少女の姿を\\n確認するように声を出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It should have been a familiar sight, but somehow something didn't quite fit. I spoke up as if to make sure of the girl in front of me.",
+   "status": "done"
   },
   {
    "id": "sc003_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界か魔界にでも行く\\n　夢でも見てたんですか？\\n　ここは人間界、芙蓉家。\\n　稟くんと私、それから\\n　私のお父さんの家ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Were you dreaming that you'd gone off to the Realm of Gods or the Realm of Devils? This is the Human Realm, the Fuyou house. It's the home of you, me, and my father, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しげにクスクスと声を\\n出す少女の姿に、自分の\\n知っているその姿を\\n重ね合わせ、俺は心の中で\\n安堵した。そして、\\nその名前を声にしてみる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl giggled, clearly enjoying herself. I matched her with the girl I knew and felt relieved deep down. Then I tried saying her name out loud.",
+   "status": "done"
   },
   {
    "id": "sc003_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、だよな……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're Kaede... right?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。楓です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. I'm Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、あの、突然そんな\\n　ことを聞くなんて……\\n　も、もしかして寝癖とか\\n　ついたりしてますか私？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, um, for you to ask me that all of a sudden... D-Don't tell me I have bed hair or something?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言うが早いか、大慌てで\\n髪の毛を触りまくる楓。\\nそのせいでせっかくの綺麗な\\n髪がどんどんくしゃくしゃに\\nなっていく……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No sooner had she said it than Kaede started frantically patting at her hair. Thanks to that, her lovely hair was getting messier by the second...",
+   "status": "done"
   },
   {
    "id": "sc003_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、そんな楓の姿に\\n小さく笑うと、そのまま\\nベッドの上で身体を\\n起こした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I laughed a little at the sight of Kaede, then sat up in bed.",
+   "status": "done"
   },
   {
    "id": "sc003_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ今、現在進行中で\\n　大変なことになってるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anything, it's turning into a disaster right now, as we speak.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、きゃああああ！\\n　み、見ないで下さい、\\n　稟くん！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, eeeeek! P-Please don't look, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を真っ赤に染めて、\\n一瞬で部屋から逃げ出す楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her face bright red, Kaede fled the room in an instant.",
+   "status": "done"
   },
   {
    "id": "sc003_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……いや、\\n　そこまでするほど\\n　でも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Er... no, it's not bad enough to go that far...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、ダメです！\\n　こんなだらしない格好、\\n　他の誰に見られても、\\n　稟くんにだけはっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, it is! I don't care who else sees me looking this sloppy, but not you, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、朝ご飯の準備\\n　出来てますから、\\n　早く降りてきて\\n　下さいねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-Breakfast is ready, so please come down soon, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普段の楓からは\\n考えられない、ドタバタと\\nした階段を下りる音。\\nそれでもきっちり伝えるべき\\nことを残していくあたり、\\nさすがは楓というべきか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then came the sound of her clattering down the stairs, which was unthinkable for the usual Kaede. Still, she'd made sure to leave me the message she had to deliver. That's Kaede for you, I suppose.",
+   "status": "done"
   },
   {
    "id": "sc003_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "未だ余韻の残る部屋の中、\\n俺は静かに周囲を見回した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the commotion still hanging in the air, I quietly looked around the room.",
+   "status": "done"
   },
   {
    "id": "sc003_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何か違和感みたいなの\\n　を感じるんだけども……\\n　特に何もないよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Something feels kind of off... but there's nothing in particular, is there...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなつぶやきと一緒に、\\n自然とベッドから降りる\\n俺の身体。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I muttered that, my body got out of bed on its own.",
+   "status": "done"
   },
   {
    "id": "sc003_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか……\\n　今日は入学式だから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, right... Today's the entrance ceremony, so...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日から始まるバーベナの\\n学生としての生活。\\n特に意識していたわけじゃ\\nないけれど、意外に緊張して\\nいたのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My life as a Verbena student would begin today. I hadn't been thinking about it much, but maybe I was more nervous than I'd realized.",
+   "status": "done"
   },
   {
    "id": "sc003_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、今まで満喫していた\\n春休みが終わるという\\nだけでも、充分な変化か。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, just having the spring break I'd been enjoying to the fullest come to an end was change enough.",
+   "status": "done"
   },
   {
    "id": "sc003_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これからの魔法世界を\\n　生きる若者達を育てる\\n　学園、だったかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'An academy to raise the young people who will live in the magical world of tomorrow', was it?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入学案内のパンフレットに\\n書かれていた言葉を\\n思い出す。\\n魔法なんて、使ったことも\\n見たこともない身としては\\n今一ピンとこない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I recalled the words from the admission brochure. As someone who had never used magic or even seen it, they didn't really click for me.",
+   "status": "done"
   },
   {
    "id": "sc003_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "枕元に用意されていた\\nバーベナ学園の冬服。\\nそれは、今までとは違う\\n生活へと踏み出す\\nパスポートのようにも\\n感じられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Verbena Academy winter uniform had been laid out by my pillow. It felt a bit like a passport for setting out into a life different from the one I'd had until now.",
+   "status": "done"
   },
   {
    "id": "sc003_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんて、考えすぎか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, I'm overthinking it.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔法の存在が明らかに\\nなったのなんて、昨日今日の\\n話じゃない。\\nすでに何年もの時間が\\n経過している。\\nそれを気にしたところで\\n今更だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's not as if the existence of magic only came to light yesterday or today. Years have already gone by. It's a bit late to start worrying about it now.",
+   "status": "done"
   },
   {
    "id": "sc003_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は素直に着替えると、\\nダイニングルームへと\\n向かって部屋を出て行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I got changed like a good boy, left the room and headed for the dining room.",
+   "status": "done"
   },
   {
    "id": "sc003_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、稟くん起きたかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, you're up, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます。\\n　今日は随分ゆっくり\\n　なんですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning. You're taking it pretty easy today.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "下では、既に朝食を終えた\\nらしいおじさんが、\\n新聞を読みながら\\nのんびりとくつろいでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Downstairs, Mikio-san seemed to have finished his breakfast already and was relaxing with the newspaper.",
+   "status": "done"
   },
   {
    "id": "sc003_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉幹夫。\\n楓の実の父で、\\nこの家の家主。\\n両親のいない俺にとっても\\n父親同然の人だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio Fuyou. Kaede's real father, and the head of this house. To me, with no parents of my own, he's as good as a father.",
+   "status": "done"
   },
   {
    "id": "sc003_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしこの人がいなかったら、\\n俺は今こうして学生気分を\\n味わうことも出来なかった\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it hadn't been for him, I probably wouldn't be enjoying student life like this now.",
+   "status": "done"
   },
   {
    "id": "sc003_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の悲鳴が\\n　聞こえたけれど、\\n　何かあったのかい？\\n　大慌てで洗面所に\\n　走っていったみたい\\n　だけれど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard Kaede scream. Did something happen? She went running to the washroom in quite a panic.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、特に何かと\\n　いうようなことは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, nothing in particular.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何か事故を起こすなら、\\n　慌ただしい朝よりも、\\n　ゆっくりできる夜の方を\\n　推奨するけどねえ。\\n　なんなら、帰る時間を\\n　遅らせてもいいよ私は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you're planning on a dramatic confession of love, I'd recommend a nice, leisurely evening over a hectic morning, you know. I could even come home late for you, if you like.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大事な一人娘に何を\\n　起こさせたいんですか、\\n　あなたは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What exactly are you hoping will happen to your precious only daughter...?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大事な一人娘だからこそ、\\n　何か起こさせて\\n　あげたいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's because she's my precious only daughter that I want it to happen to her!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、いつも通り\\n豪快に笑うおじさん。\\nこの人は実の娘を\\nどう思っているのやら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Mikio-san gave his usual hearty laugh. I have to wonder what this man thinks of his own daughter.",
+   "status": "done"
   },
   {
    "id": "sc003_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃああ！\\n　稟くん、すみません\\n　お待たせしましたあっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeek! Rin-kun, I'm so sorry to keep you waiting!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てて入ってきた楓が、\\nすでに降りてきていた俺の\\n顔を見て悲鳴をあげる。\\nそのまま、全速力で\\nキッチンの中へと\\n飛び込んでいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede came rushing in, saw that I was already downstairs, and shrieked. Then she dove into the kitchen at full speed.",
+   "status": "done"
   },
   {
    "id": "sc003_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーい、そこまで\\n　ギリギリなわけじゃ\\n　ないから慌てないで\\n　平気だぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heeey, we're not cutting it that close. You don't have to rush.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメです！\\n　せっかく稟くんが\\n　起きてくれたのに、\\n　私のせいでその時間を\\n　無駄には出来ませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I do! You went to the trouble of getting up for me, Rin-kun, and I can't let that time go to waste because of me!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ー、私にもお茶の\\n　お替わりもらえるかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaedeee, could I get another cup of tea too?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの朝食の準備が\\n　終わるまで待ってて\\n　下さいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please wait until I've finished getting Rin-kun's breakfast ready!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "にこやかな、それでいて\\n有無を言わせない\\nはっきりとした口調。\\nおじさんは、やっぱりなあ\\nと苦笑すると、出した\\n湯飲みを引っ込めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her tone was cheerful, and yet so firm that it left no room for argument. Mikio-san gave a wry smile, as if to say, \"I thought as much,\" and took back the teacup he'd held out.",
+   "status": "done"
   },
   {
    "id": "sc003_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、まだ時間あるし、\\n　俺の後回しでもいいぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, there's still time, so you can leave me for later.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメですっ。\\n　稟くんのお世話をする私の\\n　楽しみを奪わないで\\n　下さいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I can't! Please don't take away my joy of looking after you, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'am...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓のこれは、\\n　もう一生変わらない\\n　だろうしねえ。\\n　バーベナでもよろしく\\n　世話されてやってくれよ、\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I doubt that side of Kaede will change as long as she lives. Be good and let her look after you at Verbena too, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんは世話される俺の\\n姿でも想像しているのか、\\n楽しそうに言うと、\\n見ていた新聞を\\n折りたたんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe he was picturing me being looked after. Mikio-san sounded amused as he said it, and he folded up the newspaper he'd been reading.",
+   "status": "done"
   },
   {
    "id": "sc003_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お待たせしました。\\n　お味噌汁、\\n　今温め直してますから、\\n　先に食べてて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you for waiting. I'm warming up the miso soup again now, so please go ahead and start.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すっかり馴染んだ\\nエプロン姿の楓が、\\n奥から現れる。\\nまだ制服に着替えていない\\nのは、おじさんの時間に\\n合わせたからだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede came out from the back in the apron that suited her so naturally by now. She hadn't changed into her uniform yet, probably because she'd been working around Mikio-san's schedule.",
+   "status": "done"
   },
   {
    "id": "sc003_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしまあ、\\n　早いもんだよな。\\n　俺達も今日からバーベナの\\n　一員か。\\n　受験勉強に燃えていた\\n　あの頃が懐かしい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, time sure flies. As of today, we're part of Verbena too. I kind of miss the days when we were burning the midnight oil for the entrance exams.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "茶碗を受け取りながら、\\n俺は地獄の数ヶ月を\\n思い起こす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I took my rice bowl from her, I thought back on those hellish months.",
+   "status": "done"
   },
   {
    "id": "sc003_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実際はそこまでやばかった、\\nというわけでもなかったが\\n決して安心出来るレベルと\\nいうわけではなく必死に\\nなっていた覚えがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In reality I hadn't been in that much danger, but I hadn't been at a level where I could relax, either, and I remember being desperate.",
+   "status": "done"
   },
   {
    "id": "sc003_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　頑張りましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You worked very hard, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その節は本っっ当に\\n　大変お世話に\\n　なりました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am truly, truuuly indebted to you for all your help back then...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "毎日毎晩、夜食やら飲み物\\nやら色々気を使わせた上に\\n勉強まで見てもらったりと、\\nここ半年ばかりの俺は、\\n端から見ればさぞかし\\n立派なダメ人間であった\\nことだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Day after day and night after night, I had her fussing over me with late-night snacks and drinks, and even had her help me study. To anyone watching, I must have been a magnificent good-for-nothing for the last six months.",
+   "status": "done"
   },
   {
    "id": "sc003_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「毎日毎晩、普段よりも\\n　たくさん稟くんのお世話が\\n　出来て幸せでした♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Day after day and night after night, I got to look after you even more than usual, Rin-kun. I was so happy♪\"",
+   "status": "done"
   },
   {
    "id": "sc003_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そこでそんな\\n　幸せそうな顔されちゃい\\n　ますと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, when you look that happy about it, I don't know what to...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、娘のこんな笑顔\\n　見られるというのは\\n　親としてたまらないねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, for a parent, there's nothing like seeing his daughter smile like this!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普通父親というのは、\\n娘のこういう行動に対し\\n危機感を抱くものなんじゃ\\nないかと思うんですがねえ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Normally, I'd think a father would feel a sense of crisis when his daughter acts this way.",
+   "status": "done"
   },
   {
    "id": "sc003_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、俺達の場合、\\nこうなった事情が事情では\\nあるからな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, in our case, there are reasons why things turned out like this.",
+   "status": "done"
   },
   {
    "id": "sc003_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おお、そうだ楓。\\n　私の部屋の電気が切れそう\\n　なんだけれど、\\n　買い置きあるかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right, Kaede. The light in my room is about to go. Do we have a spare?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、それが昨日、\\n　丁度脱衣所のを交換して\\n　切らしちゃったんです。\\n　帰りに買ってきますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, about that. I changed the one in the washroom just yesterday, and that was our last one. I'll buy some on the way home.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、だったら俺が\\n　行くよ。毎日全部の家事を\\n　やってくれてるんだ。\\n　今日くらいは早めに帰って\\n　休んでもいいだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, then I'll go. You do all the housework every single day. You could at least come home early and rest today, right?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメです！\\n　稟くんのお世話をするのは\\n　私にとって趣味であり\\n　仕事でありすべて\\n　なんですからっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No! Looking after you is my hobby, my job, and my everything, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやほら、\\n　俺も居候の身だし、\\n　少しくらいは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, you know, I'm only living here thanks to you two, so I should at least do a little...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの手を煩わせる\\n　くらいなら、そんな\\n　買い物しなくて\\n　いいですっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it means putting you to any trouble, Rin-kun, then we don't need to buy it at all!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあー、\\n　あの、楓さーん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uhhh, um, Kaede-saaan...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うんうん。初志貫徹。\\n　いい子に育ってくれた\\n　なあ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, yes. Sticking to her principles to the very end. What a fine girl you've grown into, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc003_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言うべきことは\\nそれだけですか、\\nおじさん……。\\nというかあなたの部屋の\\n電気でしょうに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is that really all you have to say, sir...? It's the light in YOUR room, for crying out loud...",
+   "status": "done"
   },
   {
    "id": "sc003_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けどな、\\n　今日は入学式と簡単な\\n　ホームルームだけだろ。\\n　一緒に帰るような友人も\\n　初日じゃいないし、俺も\\n　暇になっちゃうんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But look, today's just the entrance ceremony and a quick homeroom. I won't have any friends to walk home with on the first day, so I'll have nothing to do either.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「む〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmmph...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……分かりました。\\n　でも、稟くんは荷物とか\\n　持ったら絶対ダメですよ。\\n　それで、ただ稟くんの\\n　欲しいものだけを\\n　指定して下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...All right. But you absolutely must not carry any bags, Rin-kun. Please just point out the things that you would like.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこまでさせますか、\\n楓さん……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You'd go that far, Kaede-san...?",
+   "status": "done"
   },
   {
    "id": "sc003_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『買い物』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Shopping\"",
+   "status": "done"
   },
   {
    "id": "sc003_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉家における家事全般は\\n楓によって仕切られ、稟は\\n手を出すことすら許されな\\nい。稟は買い物に行く約束\\nを一つするにも多大な努力\\nを強いられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede runs every bit of the housework in the Fuyou home, and Rin isn't even allowed to lend a hand. Just getting her to promise that he can go shopping costs him a tremendous effort.",
+   "status": "done"
   },
   {
    "id": "sc003_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行って来ますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we're off.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、気をつけて\\n　行くんだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, take care on your way.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの見送りの声と\\n一緒に、背後のドアが開く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The door behind me opened, along with Mikio-san's voice seeing us off.",
+   "status": "done"
   },
   {
    "id": "sc003_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「準備できた……か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you rea... dy...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません。\\n　試しに一度着てみただけ\\n　だったんで、着替えに\\n　手間取っちゃいました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. I'd only tried it on once before, so it took me a while to get changed.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園。その服の\\nデザインが全国的に人気が\\n高いのは知っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Verbena Academy. I knew that its uniform was popular all over the country for its design.",
+   "status": "done"
   },
   {
    "id": "sc003_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は楓でどこで誰に\\n見せても恥ずかしくない\\n容姿と中身の持ち主。\\n当然似合うだろうとは\\n思っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede is Kaede, someone whose looks and character you could show off to anyone, anywhere. Of course I'd expected it to suit her.",
+   "status": "done"
   },
   {
    "id": "sc003_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん……\\n　その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun... Well...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに俺を見やる\\n上目遣い。\\nこれはあれだ。うん。\\n間違いなく俺に感想を\\n求めている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She looked up at me shyly. I know what this is. Yep. She's asking me what I think, no doubt about it.",
+   "status": "done"
   },
   {
    "id": "sc003_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もちろん、こんな楓の姿を\\n見てかける言葉なんて、\\nどう考えても一つしかない\\nわけだけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, seeing Kaede like this, there was only one thing I could possibly say to her, any way you looked at it...",
+   "status": "done"
   },
   {
    "id": "sc003_0101",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうか……\\n　しましたか？\\n　稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-Is something... the matter? Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I just...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0105",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでもない。\\n　行くか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's nothing. Shall we go?\"",
+   "status": "done"
   },
   {
    "id": "sc003_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……は、はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... Y-Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc003_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "頭の中にごく普通に浮かんだ\\nセリフを言おうとして、\\n結局照れくさくなって\\n引っ込めてしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd been about to say the words that had come to mind so naturally, but in the end I got embarrassed and swallowed them.",
+   "status": "done"
   },
   {
    "id": "sc003_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "逃げるように少し早足気味で\\n進む俺の後ろを、\\n楓がいかにも残念そうな\\n顔でついてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I walked on a little too fast, as if to run away, and Kaede followed behind me, looking thoroughly disappointed.",
+   "status": "done"
   },
   {
    "id": "sc003_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな俺達を、\\nきっとおじさんは楽しそうに\\n笑って見ていることだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Mikio-san was no doubt watching the two of us with an amused smile.",
+   "status": "done"
   },
   {
    "id": "sc003_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "……たった一言だって\\nいうのに……言えない\\nもんだな、やっぱり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It was only a few words... and I still couldn't say them. Figures.",
+   "status": "done"
   }
  ]
 }

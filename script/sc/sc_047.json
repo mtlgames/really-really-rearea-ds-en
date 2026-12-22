@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつからだろう……\\n授業中に撫子先生が\\n俺を当てたときは、\\n教室に残るっていう\\nルールができていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder when it started... Somewhere along the line it had become a rule that whenever Nadeshiko-sensei called on me in class, I'd stay behind afterward.",
+   "status": "done"
   },
   {
    "id": "sc047_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "分からないところがある、\\nとホームルームが終わった\\nあとに先生を呼びとめた\\nことがきっかけだった\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it began the time I stopped her after homeroom to say there was something I didn't understand.",
+   "status": "done"
   },
   {
    "id": "sc047_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、つっちー。こんな\\n　問題もわからないのか。\\n　ちゃんと教えているはず\\n　だぞ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's this, Tsucchi? You can't even solve a problem like this one? I'm quite sure I taught you how.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……面目ないです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ugh... I have no excuse.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふ……反省している\\n　ならいい。反省は人間を\\n　成長させる重要な要素\\n　だからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hehe... As long as you're reflecting on it, fine. Reflection is a vital part of how people grow.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生のご厚意には\\n　感謝してます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I really appreciate your kindness, Sensei.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にするな。\\n　これを解いたら\\n　終わりにしようか……\\n　職員室に戻って、\\n　仕事をしなければ\\n　ならない時間だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't mention it. Let's call it a day once you've solved this one... It's about time I got back to the staff room and did some work.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。今日も一日、\\n　お疲れ様です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Thank you for all your hard work today, too.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "問題を解き終わると\\n撫子先生は席を立ち、\\nにっこりと笑った。\\nいつもの厳しい表情からは\\n想像もつかない、\\n母性に満ちた微笑み。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I'd finished the problem, Nadeshiko-sensei stood up and gave me a big smile. It was a motherly smile, one you'd never imagine from her usual stern face.",
+   "status": "done"
   },
   {
    "id": "sc047_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ……？\\n　つっちー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What is it...? Tsucchi?\"",
+   "status": "done"
   },
   {
    "id": "sc047_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ……先生に担任して\\n　もらって、よかったなと\\n　思って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nothing... I was just thinking how glad I am to have you as my homeroom teacher.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうか……？\\n　そんなことは、年度の\\n　終わりに言うことじゃ\\n　ないのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-Is that so...? Isn't that the sort of thing you say at the end of the school year?\"",
+   "status": "done"
   },
   {
    "id": "sc047_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなときに撫子先生の\\n見せる表情が、俺はとても\\n好きだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was really fond of the look Nadeshiko-sensei got at times like this.",
+   "status": "done"
   },
   {
    "id": "sc047_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また何か分からないことが\\n　あったら聞いてくれ。\\n　休日でも、いちおう生徒の\\n　頼みなら聞いてやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there's anything else you don't understand, come and ask. Even on a day off, I'd make time if a student asked me to.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。でも、先生には\\n　ゆっくり休んでもらいたい\\n　ですし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'am. But I'd like you to get a proper rest, too, Sensei.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……優しいな、\\n　つっちーは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You're a kind boy, Tsucchi.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生もですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So are you, Sensei. Minus the boy part.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちはしばらくの間、\\n黙ったままで視線を交わす。\\nふたりの間を温かい空気が\\n流れて……少しでも長く\\n続くといいと、\\n願ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For a little while neither of us said anything. The air in the classroom was warm and peaceful... and I caught myself wishing it would stay that way just a bit longer.",
+   "status": "done"
   },
   {
    "id": "sc047_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「では……気を付けて\\n　帰るようにな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then... get home safely.\"",
+   "status": "done"
   },
   {
    "id": "sc047_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子先生を見送る。\\nカラカラと、教室のドアが\\n閉まっていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched Nadeshiko-sensei go. The classroom door rattled shut behind her.",
+   "status": "done"
   },
   {
    "id": "sc047_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなふうに勉強を教えて\\nもらえる限り、赤点の心配は\\nなさそうだな……\\nもちろん、あまり先生に\\n迷惑はかけられないけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As long as she keeps tutoring me like this, I guess I don't have to worry about failing grades... Of course, I can't go causing her too much trouble.",
+   "status": "done"
   }
  ]
 }

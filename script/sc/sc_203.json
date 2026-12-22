@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これが答えかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is the answer?\"",
+   "status": "done"
   },
   {
    "id": "sc203_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I guess so...\"",
+   "status": "done"
   },
   {
    "id": "sc203_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc203_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama...\"",
+   "status": "done"
   },
   {
    "id": "sc203_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんまり不甲斐なくて……\\n　見せたくはなかったけど、\\n　楓を傷付けてしまった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was so pathetic... I didn't want you to see that. I ended up hurting Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう？\\n　ボクには楓が救われてる\\n　ように見えたけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You think? To me, it looked like Kaede was being saved.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。私にも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. It looked that way to me, too.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫、稟。\\n　楓、幸せそう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's fine, Rin. Kaede looks happy.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、\\n　今のリムちゃんの言葉が\\n　答えよね。\\n　だって普段の楓、\\n　あんなに幸せそうだもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, I'd say what Rim-chan just said is the answer. I mean, look at Kaede any day of the week. She's always so happy.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。そうだよね。\\n　カエちゃん、\\n　本当幸せそうだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. That's right. Kae-chan looks really, truly happy!\"",
+   "status": "done"
   },
   {
    "id": "sc203_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私は、稟さまが\\n　素晴らしいことをしたん\\n　だと思いますっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I believe that what you did was wonderful, Rin-sama!\"",
+   "status": "done"
   },
   {
    "id": "sc203_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そう、だといいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I hope... you're right.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少なくとも、ここにいる\\n　全員がそう思っているん\\n　ですよ。もちろん、\\n　私も含めてです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At the very least, every single person here thinks so. And of course, that includes me.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは、間違いなく\\n　救ってくれたんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There is no doubt about it, Rin-kun. You truly did save her.\"",
+   "status": "done"
   },
   {
    "id": "sc203_0014",
@@ -230,8 +230,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "そう言って、\\n心から微笑んでくれる紅葉。\\nこんな笑顔を浮かべてくれて\\nいることが、その言葉の\\n確かな証に思えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji said it with a smile from the bottom of her heart. The fact that she could smile at me like this felt like solid proof of her words.",
+   "status": "done"
   }
  ]
 }

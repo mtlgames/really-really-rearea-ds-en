@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？\\n　珍しいな、こんな\\n　ところに一人で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede? It's not like you to be all alone in a place like this.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "放課後。\\n誰もいないその場所に、\\n一人佇む楓の姿を見かけ、\\n思わず声をかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After school. There was nobody around, only Kaede, standing there by herself. I called out to her without thinking.",
+   "status": "done"
   },
   {
    "id": "sc050_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……稟くん、\\n　まだ帰ってなかったん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh... Rin-kun, you haven't gone home yet?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ちょっと\\n　ブラリとね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, well, I was just wandering around.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、\\n　帰りづらいですか？\\n　シアちゃんとリンちゃんの\\n　件ありますし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is it hard for you to go home, after all? With everything about Sia-chan and Lin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、えらく鋭利な殺意が\\n　学園中に撒き散らかされ\\n　てるのは、さすがに\\n　身の危険を感じるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, with such razor-sharp bloodlust being scattered all over the school, I do feel I'm in a certain amount of physical danger.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然現れた、二人の\\n超美少女婚約者の話は、\\n一時限目が終わる頃には\\n学園中に広まっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The news about my two gorgeous fiancees, who had appeared out of nowhere, was all over the school by the time first period ended.",
+   "status": "done"
   },
   {
    "id": "sc050_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いったいどういう情報網が\\nこの学園内に広がっている\\nのかは知らないが、気付けば\\nトイレに行くだけで精神的\\nダメージを受けるほどの\\n包囲網が出来上がっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know what kind of information network runs through this place, but before I knew it I was so thoroughly surrounded that a simple trip to the restroom dealt mental damage.",
+   "status": "done"
   },
   {
    "id": "sc050_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ同じ男として、\\nその気持ちは痛いほどに\\n分かるものの、\\nだからといって自分がその\\n対象になるのは\\nご免こうむりたいところ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, as a fellow guy, I understand how they feel so well it hurts. That doesn't mean I'd care to be on the receiving end of it, though.",
+   "status": "done"
   },
   {
    "id": "sc050_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓はどうかしたのか？\\n　こんなところで……って、\\n　そうだよな。\\n　楓も当然思うよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What about you, Kaede? What are you doing out here...? Oh, right. Of course. You must have some thoughts about it, too...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……い、いえっ、\\n　私は違います。\\n　あの頃のことなら、\\n　私に何か言う資格なんて\\n　ありませんし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? N-No, that's not it. If this is about those days, I have no right to say anything...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それだけ言って、\\n俺はベンチに腰を下ろす。\\nあえてそれ以上何も言わず、\\n俺は空を見上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With just that, I sat down on the bench. I chose not to say anything more, and looked up at the sky.",
+   "status": "done"
   },
   {
    "id": "sc050_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……一つだけ\\n　聞かせてもらっても、\\n　いいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... would it be all right if I asked you just one thing?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に、楓が言葉を\\n投げかけてくる。\\nそれは、本当に聞いても\\nいいのだろうか。\\nそんな不安に満ちた\\n質問だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede spoke up out of the blue. Was this really something she was allowed to ask? The question was full of that worry.",
+   "status": "done"
   },
   {
    "id": "sc050_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんと……\\n　撫子先生の、関係……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You and... Nadeshiko-sensei, Rin-kun... What is she to you...?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが、撫子先生と……\\n　その、普通より少し深い\\n　関係なのは知ってます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know that you and Nadeshiko-sensei are... well, a little closer than most teachers and students, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私のせいで苦しい思いを\\n　してきた稟くんを、光陽\\n　学園時代からずっと支えて\\n　くれた人ですし、憧れても\\n　当然だと思います」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You suffered so much because of me, Rin-kun, and she's the one who has supported you all this time, ever since our days at Koyo Academy. I think it's only natural that you'd look up to her.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、あれだけ綺麗で、\\n　聡明で、スタイルも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And besides, she's so beautiful, and so wise, and so poised...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、はっきり\\n　教えて下さい……\\n　稟くん、撫子先生のことを\\n　どう思ってるんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So please, tell me clearly... Rin-kun, what do you think of Nadeshiko-sensei?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう尋ねる楓の目は\\n真剣で、だけど今にも\\n泣きそうだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's eyes were serious as she asked me this, and yet she looked as if she might burst into tears at any moment.",
+   "status": "done"
   },
   {
    "id": "sc050_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分の中にある何かを\\n必死に押しとどめて、\\n答えを聞こうとしている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was desperately holding back something inside herself, just to hear my answer.",
+   "status": "done"
   },
   {
    "id": "sc050_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、俺は答えるべき\\nなんだろうか。\\n答えていいんだろうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Should I be giving her one? Would it be right to...?",
+   "status": "done"
   },
   {
    "id": "sc050_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、どうなんだろう\\n　なあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well now, I wonder...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結局、俺は\\n答えない道を選ぶ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, I took the road of not answering.",
+   "status": "done"
   },
   {
    "id": "sc050_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今答えてしまっては、\\n楓との間にある細い\\n繋がりまで、断ち切って\\nしまうような気がしたから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had the feeling that if I answered now, I'd cut even the slender thread that connected me to Kaede.",
+   "status": "done"
   },
   {
    "id": "sc050_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、昔からお世話に\\n　なって、これからも\\n　お世話になる綺麗な\\n　お姉さん。そんな\\n　ところじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess she's like a big sister who's always been good to me, and who'll go on being good to me. Something along those lines.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そう、ですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I... see.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "落胆と安心。\\n相反する二つの想いの\\n混ざった返事を呟いて、\\n楓は小さく笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Disappointment and relief. With those two opposite feelings mixed together in her murmured reply, Kaede gave a small smile.",
+   "status": "done"
   },
   {
    "id": "sc050_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……光陽学園時代から\\nずっと、って楓が\\n言ってたな。\\n俺が撫子先生に会ったのは、\\nいつが初めてだった\\nっけ……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Ever since our days at Koyo Academy, Kaede said. When was it that I first met Nadeshiko-sensei, again...?",
+   "status": "done"
   },
   {
    "id": "sc050_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その場所に、楓の姿が\\nまだ残っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was still there, in that same place.",
+   "status": "done"
   },
   {
    "id": "sc050_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その顔には、如実に不安が\\n見て取れる。\\n俺の答えを聞くのが怖い。\\nだけど聞かなくては納得が\\n出来ない。そんなところか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The worry was plain to see on her face. She was afraid to hear my answer. But unless she heard it, she'd never be satisfied. That's about how it was.",
+   "status": "done"
   },
   {
    "id": "sc050_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は自分を落ち着かせる\\nように大きな深呼吸を一つ。\\nそして俺に向き直った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede took one deep breath, as if to calm herself. Then she turned to face me.",
+   "status": "done"
   },
   {
    "id": "sc050_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞かせて下さい。\\n　稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please tell me, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc050_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「答えは変わらないよ。\\n　昔から、そしてこれからも\\n　お世話になる人。\\n　それだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My answer's the same. She's someone who's looked after me, and who'll go on looking after me. That's all.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Really...?\"",
+   "status": "done"
   },
   {
    "id": "sc050_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそれだけ言うと楓に\\n背中を向けた。\\nこれ以上何かを言って\\nしまわないうちに、\\n少しでも早くこの場を\\n去ろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With nothing more than that, I turned my back on Kaede. I should get out of here as soon as I could, before I ended up saying anything else.",
+   "status": "done"
   },
   {
    "id": "sc050_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「紅薔薇先生みたいな人が\\n　本当に近くにいてくれて\\n　たら、俺も相談の一つ\\n　くらいはしてたのかもな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there really had been someone like Benibara-sensei close by, maybe even I would've gone to her for advice once or twice.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも残念ながら、\\n　あのひとと初めて\\n　出会ったのは\\n　バーベナ学園に\\n　入ってからなんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But unfortunately, I met her for the very first time after I got into Verbena Academy.\"",
+   "status": "done"
   },
   {
    "id": "sc050_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、あとどれだけ\\n　あることやらなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now then, I wonder how many more of these there are...\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへぇ、\\n　堪能しちゃいました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eheheh, that was lovely.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、顔赤らめながら\\n　そんなこと言われると、\\n　俺の方が激しく照れて\\n　しまうんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, when you blush while you're saying that, I'm the one who gets horribly embarrassed...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くんは堪能出来な\\n　かった？私のこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Didn't you enjoy it, Tsuchimi-kun? Being with me...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、それはもう存分に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no, I did. Very much so.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くんが男の子なんだ\\n　って感じちゃう瞬間よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's moments like this that make me realize what a romantic you are, Tsuchimi-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺が麻弓に女の子を\\n　感じる瞬間はちょっと\\n　違うぞ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The moments that make me think you're a romantic are a little different, Mayumi. Want to hear?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……皆まで\\n　言わないように……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You don't have to spell it all out...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあまあ、\\n　ちょっと休憩取りすぎ\\n　ちゃったし、そろそろ\\n　行くのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we've taken a bit too long a break, so it's about time we got going, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、扉の鍵を開ける\\n麻弓。確かにまあ、そろそろ\\n戻らないと、樹に何を\\n言われるか分からない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Mayumi unlocked the door. True, if we don't get back soon, there's no telling what Itsuki will say to us.",
+   "status": "done"
   },
   {
    "id": "sc099_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓と桜も、ボディガード役が\\nいない状態だしな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede and Sakura are without their bodyguard, too.",
+   "status": "done"
   },
   {
    "id": "sc099_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、そうだ。ちょっと\\n　寄り道していい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right. Can we make a little detour?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこにだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Where to?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ。随分意外な\\n　ところに寄るんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh. I wouldn't have expected you to stop by here.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあね、今年の文化祭をね\\n　ちゃんと見ておきたかった\\n　から……１−Ｂの一人と\\n　して参加した、今年の\\n　文化祭を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you know. I wanted to take a good look at this year's culture festival... The one I took part in as a member of Class 1-B.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何かあるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is something the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に何かあるっていう\\n　わけでもないんだけど……\\n　でも、こう見えて色々\\n　考えてもいるのですよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not really, nothing in particular... But I may not look it, but I do think about all kinds of things, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あと半年もしたら、\\n　私達ももう進級じゃない。\\n　そうなれば、土見くん\\n　とも、楓とも、緑葉くん\\n　とも、また違うクラスに\\n　なっちゃう可能性も\\n　あるわけでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In another six months, we'll be moving up a year. And then there's a chance I'll end up in a different class from you, Tsuchimi-kun, and from Kaede, and from Midoriba-kun, right?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったら、一緒のクラスの\\n　うちに騒いでおきたい\\n　なって思うのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So while we're all still in the same class, I want us to go wild together. Yes indeed.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あまり考えたくは\\n　ないけれど……\\n　その可能性も間違いなく\\n　あるんだよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I don't much like to think about it... but yeah, that could definitely happen...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういう意味で、\\n　今年の文化祭はやっぱり\\n　特別なのよね。\\n　たとえ来年も同じクラスに\\n　なれたとしても、それは\\n　あくまで結果でしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that sense, this year's culture festival really is special. Even if we get to be in the same class next year too, that's only how it happens to turn out, right?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしかしたら、\\n　この光景が土見くんと\\n　同じクラスメイトとして\\n　見る、最後の文化祭かも\\n　しれない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This might be the last culture festival I ever see as your classmate, Tsuchimi-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほどな。\\n　そう考えてみれば、\\n　確かに今見ることにも\\n　意味あるよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. When you think of it that way, there really is a point to looking at it now...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は、文化祭中にしては\\n似合わない顔でその光景を\\n眺めやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We gazed out over the scene with expressions that hardly suited the middle of a culture festival.",
+   "status": "done"
   },
   {
    "id": "sc099_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "次の文化祭がどういうものに\\nなるのか分からない。\\n誰と一緒にいられるのかすら\\nも分からない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We don't know what the next culture festival will be like. We don't even know who we'll be able to spend it with.",
+   "status": "done"
   },
   {
    "id": "sc099_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからこそ、今この時の\\n文化祭をしっかりと目に\\n焼き付ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's exactly why we burned this culture festival, this very moment, into our memories.",
+   "status": "done"
   },
   {
    "id": "sc099_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーしっ、決めたっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaall right, I've decided!\"",
+   "status": "done"
   },
   {
    "id": "sc099_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の横で、不意に\\n麻弓が大声を上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Right beside me, Mayumi suddenly shouted.",
+   "status": "done"
   },
   {
    "id": "sc099_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一学年最終日、みんな\\n　揃ってパーティーやろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"On the last day of our first year, we're all going to get together and have a party!\"",
+   "status": "done"
   },
   {
    "id": "sc099_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、クラスがどうだ、\\n　なんて忘れちゃうくらいに\\n　大騒ぎするの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And we'll make such a racket that we forget all about who's in which class.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これ、決定だからね。\\n　もう確定なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's decided, okay? It's already official, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc099_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーい、みんなに確認も\\n　何もせずですかー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hellooo, aren't you going to check with everybody firrrst?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、強制♪\\n　誰が何を言おうとも、\\n　やっぱり私は、私の好きな\\n　人たちと大騒ぎがしたいの\\n　ですよ。だから絶対\\n　引っ張って来る」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Attendance is mandatory, of course♪ No matter what anybody says, I want to go wild with the people I love. So I'll drag them there if I have to, so there!\"",
+   "status": "done"
   },
   {
    "id": "sc099_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「相変わらずの\\n　猪突猛進だなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still charging straight ahead like a wild boar, I see.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんて呆れたように\\n言いはしたものの、それは\\n本当に楽しそうだななんて、\\n俺も心の中で思っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it as if I were fed up with her, but in my heart I was thinking the same thing: that really does sound like fun.",
+   "status": "done"
   },
   {
    "id": "sc099_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのパーティー、\\n絶対に開催しよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We're going to have that party, no matter what.",
+   "status": "done"
   },
   {
    "id": "sc099_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『パーティ』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Party\"",
+   "status": "done"
   },
   {
    "id": "sc099_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓＝タイム主催、みんな\\n揃ってクラス編成のことも\\n忘れるくらいに大騒ぎ♪\\n強制参加とのご命令です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hosted by Mayumi Thyme. Everybody gets together and makes such a racket that they forget all about the class assignments♪ Attendance is mandatory, by order of the hostess.",
+   "status": "done"
   },
   {
    "id": "sc099_0037",
@@ -575,8 +575,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc099_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc099_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……ここに来ると、\\n　ちょっと恥かしい\\n　わよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... It's a little embarrassing to come back here, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc099_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ、記憶鮮明だし……\\n　あはは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, the memory's still so fresh... Ahaha...\"",
+   "status": "done"
   },
   {
    "id": "sc099_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だよな。\\n　まあ、ここでその思い出に\\n　浸るのもいいかもしれない\\n　けれど、今はまずいか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. It might be nice to stay here and bask in that memory, but now's not a good time, I guess.\"",
+   "status": "done"
   },
   {
    "id": "sc099_0042",
@@ -650,8 +650,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「早いとこ戻るとしようか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's hurry on back.\"",
+   "status": "done"
   }
  ]
 }

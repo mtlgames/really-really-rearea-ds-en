@@ -1,0 +1,668 @@
+# extras: slot cabinet, "Today's Itsuki", headings, captions, call-outs, costume blackboard, demo-movie name tags
+%slot	demo_name;box=;font=bold;size=11;fill=FFFFFF;erase=52524A;align=left
+%itsuki	start;size=13;fill=F6A4C5;line=7B7B7B;erase=clear
+%heading	start;size=13;fill=FFE6E6;line=834141;w1=1.2
+%hint	start;size=12;fill=FFFFFF;line=AC6262;w1=1.3
+%tag	start;size=11;fill=FFFFFF;line=BC7C51;w1=1;erase=row165
+%memorize	caption;line=FF7B5A;w1=1.4;erase=ink=FFFFFF+FF7B5A+FF835A+FF9C7B+FFBDA4+FFE6DE;tol=48
+%keepup	caption;erase=5A524A;line=39312C;w1=1
+%cheer	caption;font=regular;size=14;erase=ink=FFFFFF+CDC5BD;tol=56
+%call	callout;erase=BDBDBD
+%rental	start;font=regular;size=10;fill=D5E6E6;line=;rot=10;erase=none
+%cosplay	start;size=13;fill=FFF6FF;line=8B6A94;erase=none
+%outfits	start;size=10;fill=E6EEEE;line=316A83;erase=none
+%white	demo_name;box=;erase=FFFFFF
+%name_down	demo_name;box=;erase=none;rot=-5
+%name_up	demo_name;box=;erase=none;rot=5
+%spill	demo_name;box=
+
+# slot cabinet (256 px wide)
+350	8,3,70,15	slot	Coins
+350	128,3,110,15	slot	Since last bonus
+350	98,18,14,12	slot	\N
+350	8,31,90,15	slot	Total games
+350	176,45,13,14	slot;align=centre	×
+350	239,45,13,14	slot;align=centre	×
+# 351 is at the end of the file: its rows erase only the lettering, the ribbon reaches down into the same lines
+
+# headings
+14	86,8,86,14	heading;erase=tile7x14@70,8	Profiles
+bk441	82,5,97,19	heading;line=AC6A6A;erase=tile10x19@66,5	CG Gallery
+bk442	82,5,97,19	heading;line=AC6A6A;erase=tile10x19@66,5	CG Gallery
+bk443	82,4,94,16	heading;line=AC6A6A;erase=tile10x16@66,4	Profiles
+bk443	23,176,152,16	hint;w1=1.8;erase=ink=FFFFFF+AC6262+9C4A4A;tol=24	Pick who you want to see!
+bk444	176,69,36,14	tag	\N
+bk444	176,93,36,14	tag	\N
+bk444	176,117,36,14	tag	\N
+bk444	176,141,36,14	tag	\N
+bk444	160,69,68,14	tag;erase=none	Expression
+bk444	160,93,68,14	tag;erase=none	Outfit
+bk444	160,117,68,14	tag;erase=none	Pose
+bk444	160,141,68,14	tag;erase=none	Age
+
+# captions
+bk435	51,78,160,21	memorize	Memorize this picture!
+bk437	66,87,124,19	keepup	Keep it up ♪
+bk438	78,54,100,19	cheer	Go, Kaede!
+
+# running game call-outs
+bk439	104,33,40,13	call;erase=tile8x13@96,33	\N
+bk439	144,33,24,13	call;erase=tile8x13@176,33	\N
+bk439	104,33,64,13	call;erase=none	Player
+bk439	57,146,43,13	call	Obstacle
+bk439	124,173,45,13	call	Rin Doll
+
+# costume blackboard: the chalk and paint colours are filled in from the board around them
+%chalk	rental;erase=ink=FFFFFF+D5E6E6+B4CDCD;tol=34
+%paint	rental;erase=ink=FFFFFF+D5E6E6+B4CDCD+D5BDDE+AC94B4+8BACBD+5A94AC+316A83+8B6A94;tol=40
+bk308-309	4,65,19,18	rental;erase=tile19x1@4,83	\N
+bk308-309	23,65,22,11	rental;erase=tile22x1@23,74	\N
+bk308-309	22,76,90,19	rental;erase=tile90x1@22,74	\N
+# the one column of the copied row that had chalk in it
+bk308-309	26,65,5,30	rental;erase=tile5x1@26,96	\N
+# 307: only what shows between the people
+bk307	4,65,8,18	rental;erase=tile8x1@4,83	\N
+bk307	12,65,33,10	chalk	\N
+bk307	28,75,16,6	chalk	\N
+bk307	29,76,43,19	rental;erase=tile43x1@29,74	\N
+bk307	72,75,12,5	paint	\N
+bk307	84,76,5,19	paint	\N
+bk307	104,76,7,19	paint	\N
+bk307-309	2,61,34,16	rental;size=9	Rental
+bk307-309	32,66,58,18	cosplay	Cosplay
+bk307-309	87,69,31,14	outfits	Outfits
+
+# slot demo movie: stray letters sliding in from outside the arrow
+827	123,70,5,11	white;erase=row121	\N
+881	116,71,12,4	spill;erase=941000	\N
+881	118,75,10,7	spill;erase=941000	\N
+881	116,75,2,3	spill;erase=941000	\N
+881	113,73,3,2	spill;erase=941000	\N
+# name tags: white slices over the Japanese inside the arrow, then the name on the same centre (frame by frame)
+763	45,75,3,9	white	\N
+763	48,75,9,10	white	\N
+763	57,76,2,9	white	\N
+763	59,76,9,10	white	\N
+763	68,77,3,9	white	\N
+763	71,77,2,10	white	\N
+763	29,72,60,18	name_down	Kaede Fuyou
+764	59,76,9,10	white	\N
+764	68,77,3,9	white	\N
+764	71,77,9,10	white	\N
+764	80,78,2,9	white	\N
+764	82,78,5,10	white	\N
+764	43,73,60,18	name_down	Kaede Fuyou
+765	61,76,7,10	white	\N
+765	68,77,3,9	white	\N
+765	71,77,9,10	white	\N
+765	80,78,2,9	white	\N
+765	82,78,7,10	white	\N
+765	45,73,60,18	name_down	Kaede Fuyou
+766	62,76,6,10	white	\N
+766	68,77,3,9	white	\N
+766	71,77,9,10	white	\N
+766	80,78,2,9	white	\N
+766	82,78,8,10	white	\N
+766	46,73,60,18	name_down	Kaede Fuyou
+767	63,76,5,10	white	\N
+767	68,77,3,9	white	\N
+767	71,77,9,10	white	\N
+767	80,78,2,9	white	\N
+767	82,78,9,10	white	\N
+767	47,73,60,18	name_down	Kaede Fuyou
+768	64,76,4,10	white	\N
+768	68,77,3,9	white	\N
+768	71,77,9,10	white	\N
+768	80,78,2,9	white	\N
+768	82,78,9,10	white	\N
+768	91,79,1,9	white	\N
+768	48,73,60,18	name_down	Kaede Fuyou
+769	65,76,3,10	white	\N
+769	68,77,3,9	white	\N
+769	71,77,9,10	white	\N
+769	80,78,2,9	white	\N
+769	82,78,9,10	white	\N
+769	91,79,2,9	white	\N
+769	49,73,60,18	name_down	Kaede Fuyou
+770	66,76,2,10	white	\N
+770	68,77,3,9	white	\N
+770	71,77,9,10	white	\N
+770	80,78,2,9	white	\N
+770	82,78,9,10	white	\N
+770	91,79,3,9	white	\N
+770	50,73,60,18	name_down	Kaede Fuyou
+771	67,76,1,10	white	\N
+771	68,77,3,9	white	\N
+771	71,77,9,10	white	\N
+771	80,78,2,9	white	\N
+771	82,78,9,10	white	\N
+771	91,79,3,9	white	\N
+771	94,79,1,10	white	\N
+771	51,74,60,18	name_down	Kaede Fuyou
+772	68,77,3,9	white	\N
+772	71,77,9,10	white	\N
+772	80,78,2,9	white	\N
+772	82,78,9,10	white	\N
+772	91,79,3,9	white	\N
+772	94,79,2,10	white	\N
+772	52,74,60,18	name_down	Kaede Fuyou
+773	68,77,3,9	white	\N
+773	71,77,9,10	white	\N
+773	80,78,2,9	white	\N
+773	82,78,9,10	white	\N
+773	91,79,3,9	white	\N
+773	94,79,2,10	white	\N
+773	52,74,60,18	name_down	Kaede Fuyou
+774	69,77,2,9	white	\N
+774	71,77,9,10	white	\N
+774	80,78,2,9	white	\N
+774	82,78,9,10	white	\N
+774	91,79,3,9	white	\N
+774	94,79,3,10	white	\N
+774	53,74,60,18	name_down	Kaede Fuyou
+775	69,77,2,9	white	\N
+775	71,77,9,10	white	\N
+775	80,78,2,9	white	\N
+775	82,78,9,10	white	\N
+775	91,79,3,9	white	\N
+775	94,79,3,10	white	\N
+775	53,74,60,18	name_down	Kaede Fuyou
+776	70,77,1,9	white	\N
+776	71,77,9,10	white	\N
+776	80,78,2,9	white	\N
+776	82,78,9,10	white	\N
+776	91,79,3,9	white	\N
+776	94,79,4,10	white	\N
+776	54,74,60,18	name_down	Kaede Fuyou
+777	70,77,1,9	white	\N
+777	71,77,9,10	white	\N
+777	80,78,2,9	white	\N
+777	82,78,9,10	white	\N
+777	91,79,3,9	white	\N
+777	94,79,4,10	white	\N
+777	54,74,60,18	name_down	Kaede Fuyou
+778	70,77,1,9	white	\N
+778	71,77,9,10	white	\N
+778	80,78,2,9	white	\N
+778	82,78,9,10	white	\N
+778	91,79,3,9	white	\N
+778	94,79,4,10	white	\N
+778	54,74,60,18	name_down	Kaede Fuyou
+779	70,77,1,9	white	\N
+779	71,77,9,10	white	\N
+779	80,78,2,9	white	\N
+779	82,78,9,10	white	\N
+779	91,79,3,9	white	\N
+779	94,79,4,10	white	\N
+779	54,74,60,18	name_down	Kaede Fuyou
+780	71,77,9,10	white	\N
+780	80,78,2,9	white	\N
+780	82,78,9,10	white	\N
+780	91,79,3,9	white	\N
+780	94,79,5,10	white	\N
+780	55,74,60,18	name_down	Kaede Fuyou
+781	71,77,9,10	white	\N
+781	80,78,2,9	white	\N
+781	82,78,9,10	white	\N
+781	91,79,3,9	white	\N
+781	94,79,5,10	white	\N
+781	55,74,60,18	name_down	Kaede Fuyou
+782	71,77,9,10	white	\N
+782	80,78,2,9	white	\N
+782	82,78,9,10	white	\N
+782	91,79,3,9	white	\N
+782	94,79,5,10	white	\N
+782	55,74,60,18	name_down	Kaede Fuyou
+783	71,77,9,10	white	\N
+783	80,78,2,9	white	\N
+783	82,78,9,10	white	\N
+783	91,79,3,9	white	\N
+783	94,79,5,10	white	\N
+783	55,74,60,18	name_down	Kaede Fuyou
+784	71,77,9,10	white	\N
+784	80,78,2,9	white	\N
+784	82,78,9,10	white	\N
+784	91,79,3,9	white	\N
+784	94,79,5,10	white	\N
+784	55,74,60,18	name_down	Kaede Fuyou
+785	72,77,8,10	white	\N
+785	80,78,2,9	white	\N
+785	82,78,9,10	white	\N
+785	91,79,3,9	white	\N
+785	94,79,6,10	white	\N
+785	56,74,60,18	name_down	Kaede Fuyou
+786	72,77,8,10	white	\N
+786	80,78,2,9	white	\N
+786	82,78,9,10	white	\N
+786	91,79,3,9	white	\N
+786	94,79,6,10	white	\N
+786	56,74,60,18	name_down	Kaede Fuyou
+787	72,77,8,10	white	\N
+787	80,78,2,9	white	\N
+787	82,78,9,10	white	\N
+787	91,79,3,9	white	\N
+787	94,79,6,10	white	\N
+787	56,74,60,18	name_down	Kaede Fuyou
+788	79,77,1,10	white	\N
+788	80,78,2,9	white	\N
+788	82,78,9,10	white	\N
+788	91,79,3,9	white	\N
+788	94,79,9,10	white	\N
+788	103,80,2,9	white	\N
+788	105,80,2,10	white	\N
+788	63,75,60,18	name_down;fill=F09868	Kaede Fuyou
+828	42,78,4,10	white	\N
+828	46,78,2,9	white	\N
+828	48,77,9,10	white	\N
+828	57,77,3,9	white	\N
+828	60,76,9,10	white	\N
+828	26,73,60,18	name_up	Sakura Yae
+829	40,78,6,10	white	\N
+829	46,78,2,9	white	\N
+829	48,77,9,10	white	\N
+829	57,77,3,9	white	\N
+829	60,76,7,10	white	\N
+829	24,73,60,18	name_up	Sakura Yae
+830	39,78,7,10	white	\N
+830	46,78,2,9	white	\N
+830	48,77,9,10	white	\N
+830	57,77,3,9	white	\N
+830	60,76,6,10	white	\N
+830	22,73,60,18	name_up	Sakura Yae
+831	38,78,8,10	white	\N
+831	46,78,2,9	white	\N
+831	48,77,9,10	white	\N
+831	57,77,3,9	white	\N
+831	60,76,5,10	white	\N
+831	22,73,60,18	name_up	Sakura Yae
+832	37,78,9,10	white	\N
+832	46,78,2,9	white	\N
+832	48,77,9,10	white	\N
+832	57,77,3,9	white	\N
+832	60,76,4,10	white	\N
+832	20,73,60,18	name_up	Sakura Yae
+833	36,79,1,9	white	\N
+833	37,78,9,10	white	\N
+833	46,78,2,9	white	\N
+833	48,77,9,10	white	\N
+833	57,77,3,9	white	\N
+833	60,76,3,10	white	\N
+833	20,73,60,18	name_up	Sakura Yae
+834	35,79,2,9	white	\N
+834	37,78,9,10	white	\N
+834	46,78,2,9	white	\N
+834	48,77,9,10	white	\N
+834	57,77,3,9	white	\N
+834	60,76,2,10	white	\N
+834	18,73,60,18	name_up	Sakura Yae
+835	35,79,2,9	white	\N
+835	37,78,9,10	white	\N
+835	46,78,2,9	white	\N
+835	48,77,9,10	white	\N
+835	57,77,3,9	white	\N
+835	60,76,2,10	white	\N
+835	18,73,60,18	name_up	Sakura Yae
+836	34,79,3,9	white	\N
+836	37,78,9,10	white	\N
+836	46,78,2,9	white	\N
+836	48,77,9,10	white	\N
+836	57,77,3,9	white	\N
+836	60,76,1,10	white	\N
+836	18,73,60,18	name_up	Sakura Yae
+837	34,79,3,9	white	\N
+837	37,78,9,10	white	\N
+837	46,78,2,9	white	\N
+837	48,77,9,10	white	\N
+837	57,77,3,9	white	\N
+837	60,76,1,10	white	\N
+837	18,73,60,18	name_up	Sakura Yae
+838	33,79,1,10	white	\N
+838	34,79,3,9	white	\N
+838	37,78,9,10	white	\N
+838	46,78,2,9	white	\N
+838	48,77,9,10	white	\N
+838	57,77,3,9	white	\N
+838	16,74,60,18	name_up	Sakura Yae
+839	33,79,1,10	white	\N
+839	34,79,3,9	white	\N
+839	37,78,9,10	white	\N
+839	46,78,2,9	white	\N
+839	48,77,9,10	white	\N
+839	57,77,3,9	white	\N
+839	16,74,60,18	name_up	Sakura Yae
+840	33,79,1,10	white	\N
+840	34,79,3,9	white	\N
+840	37,78,9,10	white	\N
+840	46,78,2,9	white	\N
+840	48,77,9,10	white	\N
+840	57,77,3,9	white	\N
+840	16,74,60,18	name_up	Sakura Yae
+841	32,79,2,10	white	\N
+841	34,79,3,9	white	\N
+841	37,78,9,10	white	\N
+841	46,78,2,9	white	\N
+841	48,77,9,10	white	\N
+841	57,77,2,9	white	\N
+841	16,74,60,18	name_up	Sakura Yae
+842	32,79,2,10	white	\N
+842	34,79,3,9	white	\N
+842	37,78,9,10	white	\N
+842	46,78,2,9	white	\N
+842	48,77,9,10	white	\N
+842	57,77,2,9	white	\N
+842	16,74,60,18	name_up	Sakura Yae
+843	32,79,2,10	white	\N
+843	34,79,3,9	white	\N
+843	37,78,9,10	white	\N
+843	46,78,2,9	white	\N
+843	48,77,9,10	white	\N
+843	57,77,2,9	white	\N
+843	16,74,60,18	name_up	Sakura Yae
+844	32,79,2,10	white	\N
+844	34,79,3,9	white	\N
+844	37,78,9,10	white	\N
+844	46,78,2,9	white	\N
+844	48,77,9,10	white	\N
+844	57,77,2,9	white	\N
+844	16,74,60,18	name_up	Sakura Yae
+845	32,79,2,10	white	\N
+845	34,79,3,9	white	\N
+845	37,78,9,10	white	\N
+845	46,78,2,9	white	\N
+845	48,77,9,10	white	\N
+845	57,77,2,9	white	\N
+845	16,74,60,18	name_up	Sakura Yae
+846	32,79,2,10	white	\N
+846	34,79,3,9	white	\N
+846	37,78,9,10	white	\N
+846	46,78,2,9	white	\N
+846	48,77,9,10	white	\N
+846	57,77,2,9	white	\N
+846	16,74,60,18	name_up	Sakura Yae
+847	31,79,3,10	white	\N
+847	34,79,3,9	white	\N
+847	37,78,9,10	white	\N
+847	46,78,2,9	white	\N
+847	48,77,9,10	white	\N
+847	57,77,1,9	white	\N
+847	14,74,60,18	name_up	Sakura Yae
+848	31,79,3,10	white	\N
+848	34,79,3,9	white	\N
+848	37,78,9,10	white	\N
+848	46,78,2,9	white	\N
+848	48,77,9,10	white	\N
+848	57,77,1,9	white	\N
+848	14,74,60,18	name_up	Sakura Yae
+849	31,79,3,10	white	\N
+849	34,79,3,9	white	\N
+849	37,78,9,10	white	\N
+849	46,78,2,9	white	\N
+849	48,77,9,10	white	\N
+849	57,77,1,9	white	\N
+849	14,74,60,18	name_up	Sakura Yae
+850	31,79,3,10	white	\N
+850	34,79,3,9	white	\N
+850	37,78,9,10	white	\N
+850	46,78,2,9	white	\N
+850	48,77,9,10	white	\N
+850	57,77,1,9	white	\N
+850	14,74,60,18	name_up	Sakura Yae
+851	31,79,3,10	white	\N
+851	34,79,3,9	white	\N
+851	37,78,9,10	white	\N
+851	46,78,2,9	white	\N
+851	48,77,9,10	white	\N
+851	57,77,1,9	white	\N
+851	14,74,60,18	name_up	Sakura Yae
+852	31,79,3,10	white	\N
+852	34,79,3,9	white	\N
+852	37,78,9,10	white	\N
+852	46,78,2,9	white	\N
+852	48,77,9,10	white	\N
+852	57,77,1,9	white	\N
+852	14,74,60,18	name_up	Sakura Yae
+866	53,75,3,10	white	\N
+866	56,76,4,9	white	\N
+866	60,76,7,10	white	\N
+866	67,77,4,9	white	\N
+866	71,77,8,10	white	\N
+866	79,78,4,9	white	\N
+866	83,78,7,10	white	\N
+866	42,73,60,18	name_down	Asa Shigure
+867	55,75,1,10	white	\N
+867	56,76,4,9	white	\N
+867	60,76,7,10	white	\N
+867	67,77,4,9	white	\N
+867	71,77,8,10	white	\N
+867	79,78,4,9	white	\N
+867	83,78,7,10	white	\N
+867	90,79,2,9	white	\N
+867	44,73,60,18	name_down	Asa Shigure
+868	57,76,3,9	white	\N
+868	60,76,7,10	white	\N
+868	67,77,4,9	white	\N
+868	71,77,8,10	white	\N
+868	79,78,4,9	white	\N
+868	83,78,7,10	white	\N
+868	90,79,4,9	white	\N
+868	46,73,60,18	name_down	Asa Shigure
+869	63,76,4,10	white	\N
+869	67,77,4,9	white	\N
+869	71,77,8,10	white	\N
+869	79,78,4,9	white	\N
+869	83,78,7,10	white	\N
+869	90,79,4,9	white	\N
+869	94,79,6,10	white	\N
+869	52,74,60,18	name_down	Asa Shigure
+882	38,78,7,10	white	\N
+882	45,78,4,9	white	\N
+882	49,77,8,10	white	\N
+882	57,77,3,9	white	\N
+882	60,76,8,10	white	\N
+882	68,76,3,9	white	\N
+882	71,75,1,10	white	\N
+882	25,73,60,18	name_up	Primula
+883	36,79,1,9	white	\N
+883	37,78,8,10	white	\N
+883	45,78,4,9	white	\N
+883	49,77,8,10	white	\N
+883	57,77,3,9	white	\N
+883	60,76,8,10	white	\N
+883	68,76,2,9	white	\N
+883	23,73,60,18	name_up	Primula
+884	33,79,1,10	white	\N
+884	34,79,3,9	white	\N
+884	37,78,8,10	white	\N
+884	45,78,4,9	white	\N
+884	49,77,8,10	white	\N
+884	57,77,3,9	white	\N
+884	60,76,7,10	white	\N
+884	20,73,60,18	name_up	Primula
+885	28,79,6,10	white	\N
+885	34,79,3,9	white	\N
+885	37,78,8,10	white	\N
+885	45,78,4,9	white	\N
+885	49,77,8,10	white	\N
+885	57,77,3,9	white	\N
+885	60,76,2,10	white	\N
+885	15,74,60,18	name_up	Primula
+897	36,74,9,10	white	\N
+897	45,75,3,9	white	\N
+897	48,75,9,10	white	\N
+897	57,76,2,9	white	\N
+897	59,76,9,10	white	\N
+897	68,77,3,9	white	\N
+897	71,77,9,10	white	\N
+897	80,78,2,9	white	\N
+897	82,78,3,10	white	\N
+897	28,72,66,18	name_down	Mayumi Thyme
+898	48,75,9,10	white	\N
+898	57,76,2,9	white	\N
+898	59,76,9,10	white	\N
+898	68,77,3,9	white	\N
+898	71,77,9,10	white	\N
+898	80,78,2,9	white	\N
+898	82,78,9,10	white	\N
+898	91,79,3,9	white	\N
+898	94,79,3,10	white	\N
+898	40,73,66,18	name_down	Mayumi Thyme
+899	50,75,7,10	white	\N
+899	57,76,2,9	white	\N
+899	59,76,9,10	white	\N
+899	68,77,3,9	white	\N
+899	71,77,9,10	white	\N
+899	80,78,2,9	white	\N
+899	82,78,9,10	white	\N
+899	91,79,3,9	white	\N
+899	94,79,5,10	white	\N
+899	42,73,66,18	name_down	Mayumi Thyme
+900	53,75,4,10	white	\N
+900	57,76,2,9	white	\N
+900	59,76,9,10	white	\N
+900	68,77,3,9	white	\N
+900	71,77,9,10	white	\N
+900	80,78,2,9	white	\N
+900	82,78,9,10	white	\N
+900	91,79,3,9	white	\N
+900	94,79,8,10	white	\N
+900	44,73,66,18	name_down	Mayumi Thyme
+901	61,76,7,10	white	\N
+901	68,77,3,9	white	\N
+901	71,77,9,10	white	\N
+901	80,78,2,9	white	\N
+901	82,78,9,10	white	\N
+901	91,79,3,9	white	\N
+901	94,79,9,10	white	\N
+901	103,80,2,9	white	\N
+901	105,80,5,10	white	\N
+901	52,74,66,18	name_down	Mayumi Thyme
+913	44,78,2,10	white	\N
+913	46,78,3,9	white	\N
+913	49,77,8,10	white	\N
+913	57,77,3,9	white	\N
+913	60,76,9,10	white	\N
+913	69,76,2,9	white	\N
+913	71,75,9,10	white	\N
+913	80,75,3,9	white	\N
+913	83,74,6,10	white	\N
+913	26,72,80,18	name_up	Nadeshiko Benibara
+914	32,79,2,10	white	\N
+914	34,79,3,9	white	\N
+914	37,78,9,10	white	\N
+914	46,78,3,9	white	\N
+914	49,77,8,10	white	\N
+914	57,77,3,9	white	\N
+914	60,76,9,10	white	\N
+914	69,76,2,9	white	\N
+914	71,75,6,10	white	\N
+914	14,73,80,18	name_up	Nadeshiko Benibara
+915	30,79,4,10	white	\N
+915	34,79,3,9	white	\N
+915	37,78,9,10	white	\N
+915	46,78,3,9	white	\N
+915	49,77,8,10	white	\N
+915	57,77,3,9	white	\N
+915	60,76,9,10	white	\N
+915	69,76,2,9	white	\N
+915	71,75,4,10	white	\N
+915	12,73,80,18	name_up	Nadeshiko Benibara
+916	27,79,7,10	white	\N
+916	34,79,3,9	white	\N
+916	37,78,9,10	white	\N
+916	46,78,3,9	white	\N
+916	49,77,8,10	white	\N
+916	57,77,3,9	white	\N
+916	60,76,9,10	white	\N
+916	69,76,2,9	white	\N
+916	71,75,1,10	white	\N
+916	10,73,80,18	name_up	Nadeshiko Benibara
+917	19,80,4,10	white	\N
+917	23,80,3,9	white	\N
+917	26,79,8,10	white	\N
+917	34,79,3,9	white	\N
+917	37,78,9,10	white	\N
+917	46,78,3,9	white	\N
+917	49,77,8,10	white	\N
+917	57,77,3,9	white	\N
+917	60,76,4,10	white	\N
+917	2,74,80,18	name_up;fill=FFE6B4	Nadeshiko Benibara
+351	13,82,1,3	itsuki	\N
+351	14,81,1,4	itsuki	\N
+351	14,88,1,3	itsuki	\N
+351	15,81,1,11	itsuki	\N
+351	16,80,2,12	itsuki	\N
+351	18,80,1,7	itsuki	\N
+351	18,89,2,3	itsuki	\N
+351	19,80,1,8	itsuki	\N
+351	20,80,2,12	itsuki	\N
+351	22,83,2,3	itsuki	\N
+351	22,88,1,4	itsuki	\N
+351	23,87,1,4	itsuki	\N
+351	24,87,1,3	itsuki	\N
+351	29,88,1,3	itsuki	\N
+351	30,84,1,2	itsuki	\N
+351	30,87,1,4	itsuki	\N
+351	31,83,2,9	itsuki	\N
+351	33,84,1,7	itsuki	\N
+351	34,83,1,8	itsuki	\N
+351	35,83,1,7	itsuki	\N
+351	36,84,1,6	itsuki	\N
+351	37,87,1,3	itsuki	\N
+351	43,84,1,3	itsuki	\N
+351	44,78,1,3	itsuki	\N
+351	44,83,1,4	itsuki	\N
+351	45,78,1,4	itsuki	\N
+351	45,83,1,3	itsuki	\N
+351	46,78,1,8	itsuki	\N
+351	47,79,1,7	itsuki	\N
+351	47,89,1,3	itsuki	\N
+351	48,80,1,6	itsuki	\N
+351	48,88,1,4	itsuki	\N
+351	49,82,1,10	itsuki	\N
+351	50,83,1,7	itsuki	\N
+351	51,83,1,5	itsuki	\N
+351	58,85,1,5	itsuki	\N
+351	59,84,1,6	itsuki	\N
+351	60,83,2,8	itsuki	\N
+351	62,83,1,7	itsuki	\N
+351	63,83,1,6	itsuki	\N
+351	64,83,1,7	itsuki	\N
+351	65,84,1,7	itsuki	\N
+351	66,85,1,6	itsuki	\N
+351	71,82,1,3	itsuki	\N
+351	72,81,1,7	itsuki	\N
+351	73,82,1,9	itsuki	\N
+351	74,84,1,8	itsuki	\N
+351	75,87,1,5	itsuki	\N
+351	76,88,1,4	itsuki	\N
+351	80,81,1,3	itsuki	\N
+351	81,81,1,4	itsuki	\N
+351	82,81,1,6	itsuki	\N
+351	83,82,1,9	itsuki	\N
+351	84,84,1,8	itsuki	\N
+351	85,87,1,5	itsuki	\N
+351	88,83,1,2	itsuki	\N
+351	89,82,2,4	itsuki	\N
+351	91,82,1,3	itsuki	\N
+351	92,81,5,4	itsuki	\N
+351	96,88,2,3	itsuki	\N
+351	97,82,1,3	itsuki	\N
+351	98,82,1,4	itsuki	\N
+351	98,87,1,4	itsuki	\N
+351	99,82,1,9	itsuki	\N
+351	100,83,1,7	itsuki	\N
+351	101,85,1,4	itsuki	\N
+351	103,81,1,3	itsuki	\N
+351	103,85,1,1	itsuki	\N
+351	103,89,1,1	itsuki	\N
+351	104,81,1,6	itsuki	\N
+351	104,88,1,3	itsuki	\N
+351	105,79,1,13	itsuki	\N
+351	106,79,1,9	itsuki	\N
+351	106,89,1,3	itsuki	\N
+351	107,80,1,7	itsuki	\N
+351	107,89,7,4	itsuki	\N
+351	108,80,2,8	itsuki	\N
+351	110,80,1,7	itsuki	\N
+351	111,81,1,6	itsuki	\N
+351	6,79,116,17	itsuki;erase=none	Today's Itsuki

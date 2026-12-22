@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、それじゃあ朝の話\\n　通り、買い物していくか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay then, let's go do that shopping, like we said this morning.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、朝言った通り、\\n　稟くんは持っちゃ\\n　ダメですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But as I told you this morning, you're not allowed to carry anything, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こういう言葉を本気で\\n　言ってるから凄いん\\n　だよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's amazing is that she actually means it when she says things like that...\"",
+   "status": "done"
   },
   {
    "id": "sc009_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "上目遣いで、確認するように\\n言ってくる楓。\\nどうやったら少しでも荷物を\\n持てるか。\\n木漏れ日通りに向かいながら\\nでも考えるとしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked up at me as she said it, making sure I'd understood. How could I get to carry at least a little of it? I'd have to think that over on the way to Komorebi Street.",
+   "status": "done"
   },
   {
    "id": "sc009_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉に苦笑しながら、\\n俺は隣の少女と同じ方向へと\\n足を向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Smiling wryly at her words, I set off in the same direction as the girl beside me.",
+   "status": "done"
   },
   {
    "id": "sc009_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時間的に早いせいだろうか、\\n思ってたよりも\\n木漏れ日通りは空いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe because it was still early, Komorebi Street was emptier than I'd expected.",
+   "status": "done"
   },
   {
    "id": "sc009_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入学式だけしかない今日は、\\n当然のことながらバーベナの\\n制服もほとんど見かけない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With only the entrance ceremony on the schedule today, there were naturally hardly any Verbena uniforms around, either.",
+   "status": "done"
   },
   {
    "id": "sc009_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさんの部屋の\\n　電気だったよな。\\n　電器屋いくのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was the light for Mikio-san's room, right? Are we going to the electronics store?\"",
+   "status": "done"
   },
   {
    "id": "sc009_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、今丁度いなりやさん\\n　で、生活雑貨類の安売り\\n　やってるんです。\\n　そこでまとめて\\n　買っちゃおうかなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, Inariya is having a sale on household goods just now. I thought we might buy everything there at once.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「食材とかも買えますし、\\n　家計的にも優しい\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We can get groceries there too, and it's kinder to the household budget.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　荷物持ちなら任せて\\n　くれていいぞ。\\n　せっかくだし、\\n　まとめ買いしちゃおう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good idea. You can leave the carrying to me. Since we're here, let's stock up.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは荷物持ったら\\n　ダメですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're not allowed to carry anything, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc009_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリ笑顔で返ってくる\\nこの言葉。\\nうーん、流れ的に上手く受け\\n入れてくれないかと\\n期待したんだけどなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was the reply I got, along with a beaming smile. Hmm, and here I'd hoped she might just go with the flow and accept it...",
+   "status": "done"
   },
   {
    "id": "sc009_0014",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっといっぱい\\n　買っちゃいましたね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We bought a little too much, didn't we?\"",
+   "status": "done"
   },
   {
    "id": "sc009_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いっぱい買ったって\\n　分かってるなら、\\n　もう少し持たせてくれても\\n　いいんじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you know we bought too much, couldn't you let me carry a bit more of it?\"",
+   "status": "done"
   },
   {
    "id": "sc009_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分の持っている全体の\\n三分の一の量にも満たない\\nスーパーの袋を見ながら、\\n俺は楓をジト目で見やる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at the supermarket bag in my hand, which held less than a third of the total, and gave Kaede a reproachful stare.",
+   "status": "done"
   },
   {
    "id": "sc009_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どう見ても屈強に見えない\\n美少女に大量の荷物を\\n持たせ、楽をしている\\nダメ男の図……だよな、\\nこれって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A beautiful girl who doesn't look sturdy from any angle, loaded down with a mountain of shopping, and a good-for-nothing guy taking it easy... That's the picture here, isn't it...?",
+   "status": "done"
   },
   {
    "id": "sc009_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメです。\\n　本当は、その荷物だって\\n　私が持ちたいんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. If I had my way, I'd be carrying that bag as well.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "スーパーの前で三十分にも\\n及ぶ激戦はあまり\\n思い出したくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd rather not remember the fierce battle that dragged on for a full thirty minutes in front of the supermarket.",
+   "status": "done"
   },
   {
    "id": "sc009_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その量から、全部持つという\\n俺に対し、ダメです。\\n私が全部持つんです、\\nと譲らない楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seeing how much there was, I said I'd carry it all. \"No. I'm carrying everything,\" said Kaede, and she wouldn't budge.",
+   "status": "done"
   },
   {
    "id": "sc009_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必死の説得の末、\\nなんとか一つだけ持つことを\\n許可させたものの、\\n俺に対するこの尽くしっぷり\\nには本当に頭が下がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After some desperate persuasion I somehow got her to let me carry just one bag, but I'm truly humbled by how far she goes for my sake.",
+   "status": "done"
   },
   {
    "id": "sc009_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実のところそうなる予感は\\nしていたので、袋に詰める\\n際に重い物を一つにまとめて\\nおいた。それが俺の持ってる\\nこの袋だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As a matter of fact, I'd had a feeling it would turn out that way, so I'd put all the heavy things together when we were packing. In this very bag I'm holding.",
+   "status": "done"
   },
   {
    "id": "sc009_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は稟くんの好きな、\\n　なめこ汁作りますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm going to make your favorite nameko soup today, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しそうに言って、\\n門に手をかける楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede said it cheerfully as she put her hand on the gate.",
+   "status": "done"
   },
   {
    "id": "sc009_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、言うべき\\nだよなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really should say it, shouldn't I...?",
+   "status": "done"
   },
   {
    "id": "sc009_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "朝からずっと言おうと\\n思っていた言葉。\\n本当に簡単なひとことを\\n言うために、俺はどうして\\nこんなに躊躇しているのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words I'd been meaning to say ever since this morning. It's just one simple little sentence, so why am I hesitating this much?",
+   "status": "done"
   },
   {
    "id": "sc009_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのさあ、楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc009_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc009_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然の俺の呼びかけに、\\n楓は足を立ち止まらせる。\\nそして微笑みながら\\n振り返った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede stopped in her tracks when I suddenly called out to her. Then she turned around with a smile.",
+   "status": "done"
   },
   {
    "id": "sc009_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、なんだ、その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you know, um...\"",
+   "status": "done"
   },
   {
    "id": "sc009_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ええい、だから、今更\\nこの程度で照れてどうする！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Argh, come on, what am I getting shy for over something like this, after all these years!",
+   "status": "done"
   },
   {
    "id": "sc009_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、朝言い損ねたん\\n　だけどな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I missed my chance to say it this morning, but...\"",
+   "status": "done"
   },
   {
    "id": "sc009_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "似合ってるよな、制服。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That uniform suits you.",
+   "status": "done"
   },
   {
    "id": "sc009_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たったこれだけのことが\\n言えないなんて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To think I can't even say something as small as that.",
+   "status": "done"
   },
   {
    "id": "sc009_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が言って欲しいと\\n思ってるであろう言葉が\\nなかなか口から出てこない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words Kaede must be hoping to hear just won't come out of my mouth.",
+   "status": "done"
   },
   {
    "id": "sc009_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けど恥ずかしがって\\n楓を落胆させるのも\\n可哀想だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But it'd be cruel to let Kaede down just because I'm embarrassed.",
+   "status": "done"
   },
   {
    "id": "sc009_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう思い、俺は意を決して\\n楓に伝えることにした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that thought, I made up my mind to tell Kaede.",
+   "status": "done"
   },
   {
    "id": "sc009_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc009_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「似合ってるよな、制服」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That uniform suits you.\"",
+   "status": "done"
   },
   {
    "id": "sc009_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc009_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まったくもって予想外だった\\nのか、楓はらしからぬ\\n呆けた表情を見せて──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It must have taken her completely by surprise, because Kaede wore a blank look that wasn't like her at all—",
+   "status": "done"
   },
   {
    "id": "sc009_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Thank you♪\"",
+   "status": "done"
   },
   {
    "id": "sc009_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日一番の笑顔を、\\nその顔いっぱいに\\n開かせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then the best smile of the whole day blossomed all over her face.",
+   "status": "done"
   },
   {
    "id": "sc009_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見ているこっちが赤面して\\nしまいそうな、幸せ\\nいっぱいの満面の笑み。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A great big smile, so full of happiness that it nearly made me blush just looking at it.",
+   "status": "done"
   },
   {
    "id": "sc009_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "多少恥ずかしかったのは\\nあるけれど、それでも\\n言って良かったと、\\n今心から思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a little embarrassing, sure. But even so, I was glad from the bottom of my heart that I'd said it.",
+   "status": "done"
   }
  ]
 }

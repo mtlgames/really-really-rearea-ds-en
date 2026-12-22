@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、学園でな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, I'll see you at the school.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人ともしっかりと\\n　胸を張っていてくれよ。\\n　常に写真が狙っているぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold your heads up high, the pair of you! The camera will have you in its sights at all times.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あまりはしゃいで、\\n　追い出されないようにして\\n　下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please don't get so carried away that they throw you out, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何かあった時は、\\n　遠慮なく他人のフリ\\n　しますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anything happens, I won't hesitate to pretend I don't know you.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「安心しなさい。\\n　親というのはな、子供の\\n　ためならば多少の危険は\\n　覚悟の上だっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never you fear. For the sake of his children, a parent is prepared to face a little danger!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まったく自重する\\nつもりはない、と……\\nそういうことですな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In other words, he had no intention whatsoever of behaving himself... I see how it is.",
+   "status": "done"
   },
   {
    "id": "sc134_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、それよりも\\n　早く行った方がいいぞ。\\n　最後の登校だ。\\n　じっくりと噛みしめる\\n　ようにして行きなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come now, never mind that, you'd better get going. It's your last walk to school. Take your time and savor every step.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくもう。\\n　そうやって話を逸らすん\\n　ですから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly. There you go, changing the subject again...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、おじさんだしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's Mikio-san for you.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は苦笑しながら楓の肩を\\n叩く。\\nその意味を正確に察して、\\n楓は俺と一緒に歩き出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a wry smile, I patted Kaede on the shoulder. She understood exactly what I meant by it, and we set off together.",
+   "status": "done"
   },
   {
    "id": "sc134_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じ道を歩くことは\\nあっても、同じ意味で歩く\\nことはもうない。\\nおじさんの言う通り、これが\\n光陽学園への最後の登校だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We might walk the same road again, but it would never again mean the same thing. Mikio-san was right. This was our last walk to Koyo Academy.",
+   "status": "done"
   },
   {
    "id": "sc134_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に何か変化があった\\n　わけでもないのに、\\n　いつもと違う感じするな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not like anything's actually changed, but it feels different from usual, doesn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　当たり前だったものが、\\n　当たり前じゃなくなる……\\n　そのせいでしょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It does. The things we took for granted won't be there to take for granted anymore... Maybe that's why.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "学園へと近づくに連れて、\\n自然と同じ制服の人達が\\n増えていく。その誰もが、\\nいつもよりも少しゆっくりと\\n歩いているように見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The closer we got to school, the more people there were in the same uniform as ours. And every one of them seemed to be walking just a little slower than usual.",
+   "status": "done"
   },
   {
    "id": "sc134_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんな平然としているように\\n見えるけれど、きっと何かを\\n感じているんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They all looked perfectly calm, but I was sure they were feeling something, too.",
+   "status": "done"
   },
   {
    "id": "sc134_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "校門の前で、桜が壁に\\n寄りかかりながら俺達を\\n待っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In front of the school gate, Sakura was leaning against the wall, waiting for us.",
+   "status": "done"
   },
   {
    "id": "sc134_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日で最後だから。\\n　一緒に入ろうかなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's the last day, after all. I thought we could go in together.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな桜の笑顔を俺達も\\n笑顔で受け返し、三人揃って\\n学園の入り口をくぐる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We answered Sakura's smile with smiles of our own, and the three of us walked through the school entrance side by side.",
+   "status": "done"
   },
   {
    "id": "sc134_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、この廊下、\\n　何回走ったかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, I wonder how many times I've run down this hallway.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん親衛隊との\\n　激戦区だもんね。\\n　ところどころにその傷痕\\n　残ってるって噂だよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was the fiercest battleground in the war with Kaede-chan's fan club, after all. Rumor has it you can still find the scars here and there, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、いくらなんでも\\n　そんな破壊行動はした\\n　覚えないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold on, I don't remember doing anything that destructive.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すみません。\\n　私がしっかりしてない\\n　せいでいつも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm sorry. It was always because I wasn't firm enough with them...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前も言ったけど、\\n　楓が好きでやらせてること\\n　でもないし、楓は関係ない\\n　から安心しろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've told you before, it's not like you were making them do it for fun. It has nothing to do with you, Kaede, so relax.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それだけ魅力ある女の子の\\n　隣を、常に稟くんが独占\\n　してるってことだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It just means that Rin-kun always had the spot next to such a charming girl all to himself, doesn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかげ様で優越感には\\n　バッチリ浸らせて\\n　もらった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And thanks to that, I got to bask in all the smugness I could want.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかげさまで、\\n　幸せに浸れました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And thanks to that, I got to bask in happiness♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……クラスのみんなとも\\n　お別れなんですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's goodbye to everyone in our class, too, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓との別れを惜しむように\\nわらわらと集まってくる\\n男性陣。それを邪魔だと\\nばかりに押しのけやってくる\\n女性陣。そんなクラスメイト\\n達と挨拶をかわし、\\n楓は呟いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The boys came swarming up, reluctant to part with Kaede. The girls came shoving the boys aside as if they were in the way. Kaede traded farewells with our classmates, and then murmured that.",
+   "status": "done"
   },
   {
    "id": "sc134_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっか。\\n　バーベナ行くのも、\\n　ストレリチア行くのも、\\n　みんな希少種なんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. So the ones going to Verbena and the ones going to Strelitzia are both rare species.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんだよね。\\n　ストレリチア行く人って、\\n　他にいないみたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right. It looks like nobody else is going to Strelitzia.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナは、まだ数人いる\\n　みたいだけどな。\\n　けど、俺の知らないやつ\\n　ばかりだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I hear there are at least a few others for Verbena. But they're all people I don't know.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、\\n　みんなバラバラですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So everyone really is going their separate ways.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "曲がりなりにも国立である\\nバーベナを選択した時点で\\n覚悟はしていたけれど、\\nやっぱり気にはなる\\nもんだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Verbena was a national school, after all, for whatever that was worth, so I'd been ready for this from the moment I chose it. But it still weighed on my mind.",
+   "status": "done"
   },
   {
    "id": "sc134_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それから俺達は、\\n担任の先生からの指示を受け\\n卒業式への会場となる\\n体育館へと移動する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After that, we followed our homeroom teacher's instructions and moved to the gym, where the graduation ceremony would be held.",
+   "status": "done"
   },
   {
    "id": "sc134_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日でもう、本当に\\n　この学園ともお別れ\\n　ですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After today, it really is goodbye to this school, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に……\\n　おしまいなんだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It really is... the end, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日までは頭の中で理解して\\nいながらも、どこかまだ\\n遠くにあったおしまい。\\nそれが今、こうして身体で\\n感じられるところにある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Until yesterday, I'd understood it in my head, but the end had still been somewhere far away. And now here it was, close enough to feel with my whole body.",
+   "status": "done"
   },
   {
    "id": "sc134_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前だった日常が\\n過去に変わる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The everyday life we'd taken for granted was turning into the past.",
+   "status": "done"
   },
   {
    "id": "sc134_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供の頃にも、こんな感覚を\\n味わったことがある。\\nあの日、一気に大切な人達を\\n失った日。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd had this feeling once before, when I was a kid. That day. The day I lost people who were precious to me, all at once.",
+   "status": "done"
   },
   {
    "id": "sc134_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからも続くはずだった\\n日常が続かなくなった日。\\nあの日を知っているから、\\nこの感覚が少し怖い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The day when an everyday life that should have gone on forever stopped going on. Because I knew that day, this feeling scared me a little.",
+   "status": "done"
   },
   {
    "id": "sc134_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日ほどではないけれど、\\n今ある日常を失うことが、\\n怖い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't as bad as that day, but losing the everyday life I had now... scared me.",
+   "status": "done"
   },
   {
    "id": "sc134_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは楓も同じなのか、\\nただ寂しげに俯いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it was the same for Kaede. She just hung her head, looking lonely.",
+   "status": "done"
   },
   {
    "id": "sc134_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、行こっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, shall we go?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日、俺達の日常から\\n抜け出す少女が笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl who would slip out of our everyday life today smiled.",
+   "status": "done"
   },
   {
    "id": "sc134_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、行きましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's go, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日、一緒に日常を\\n失った少女が笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl who had lost her everyday life together with me that day smiled.",
+   "status": "done"
   },
   {
    "id": "sc134_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、行こうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, let's go.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だったら俺も、\\n笑えなくっちゃ\\nおかしいよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that case, it'd be strange if I couldn't smile, too.",
+   "status": "done"
   },
   {
    "id": "sc134_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ザアッ、と強めの風が\\n吹いて、無数の花びらが\\n空へと舞った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whoosh! A strong wind blew, and countless petals went dancing up into the sky.",
+   "status": "done"
   },
   {
    "id": "sc134_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "青空の中に散らばる\\n桃色の点描。\\nそんな光景を眺めながら\\n楓が眩しげに目を細める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dots of pink scattered across the blue. Kaede gazed at the scene, narrowing her eyes as if it dazzled her.",
+   "status": "done"
   },
   {
    "id": "sc134_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「終わっちゃいましたね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's over now, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寂しげながらも、\\nどこかスッキリとした声。\\n完全に終わったことで、\\n逆に区切りがついたのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounded lonely, but somehow refreshed, too. Maybe having it well and truly over had helped her draw a line under it.",
+   "status": "done"
   },
   {
    "id": "sc134_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつものこととはいえ、\\n　こういう式っていうのは\\n　退屈で面倒だよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know it's the same every time, but these ceremonies are such a boring pain.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、一つの儀式\\n　みたいなものですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it is a kind of ritual, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大きくアクビをする\\n俺に桜が小さく苦笑する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura gave a small, wry smile as I let out a huge yawn.",
+   "status": "done"
   },
   {
    "id": "sc134_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、大漁大漁。\\n　たっぷりと撮らせて\\n　もらったぞ、楓、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, what a haul, what a haul! I got my fill of pictures of you, Kaede, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん桜ちゃんもな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And of you, too, Sakura-chan, of course.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな俺達の姿を\\n見つけおじさんが満足\\nいっぱいの笑顔で現れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then Mikio-san spotted us and turned up, his face one big smile of satisfaction.",
+   "status": "done"
   },
   {
    "id": "sc134_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「現像に出せないような\\n　写真撮ったりしてないで\\n　しょうね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You didn't take any pictures too embarrassing to get developed, did you...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、娘が立派に\\n　成長した証だからねえ。\\n　撮れるものならもちろん\\n　撮ってるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well now, they'd be proof of how splendidly my daughter has grown! If I could have caught her snoring with her mouth wide open, then of course I did.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなシャッターチャンス\\n　があれば、の話だが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Provided such a photo opportunity came along, that is...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなチャンスのある\\n　卒業式なんて大問題です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A graduation ceremony with opportunities like that would be a serious problem.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「着替えがあるわけでも\\n　ないしね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not as if there's a nap time, either.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ、それを撮ろうと\\nしてる父親に対するツッコミ\\nはいらないんだろうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Shouldn't somebody be taking issue with the father who was trying to photograph it...?",
+   "status": "done"
   },
   {
    "id": "sc134_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、楓も桜ちゃんも\\n　人気があるんだねえ。\\n　やたらと大勢の男子に、\\n　その写真を焼き増しして\\n　くれないかと言われたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I must say, though, you're both very popular, Kaede, Sakura-chan. An awful lot of boys came and asked if I'd make them extra prints of those pictures.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、\\n　いい商売になるねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, there's good business to be had here!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん、まさか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad, you didn't...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおい。\\n　いくらなんでもそこまで\\n　落ちぶれてはいないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come, come. Even I haven't sunk as low as that.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、稟くんにだったら、\\n　それはもういくらでも\\n　無料でプレゼントする\\n　ところだがな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course, if it were for Rin-kun, why, I'd hand over as many as he likes, free of charge.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかね、稟くん。\\n　珠玉の一枚、選んで\\n　みないかね？\\n　稟くんが選んだ通りの\\n　ものを撮るぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How about it, Rin-kun? Won't you choose yourself one perfect gem of a shot? I'll take it exactly the way you want it.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん……\\n　晩御飯のおかず、\\n　減らします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad... I'm cutting down on your side dishes at dinner.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待ちなさい楓っ。\\n　人質作戦は世界的にも\\n　非人道的な行為と相場が\\n　決まっているんだぞっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, Kaede! Taking hostages is condemned the world over as an inhumane act, I'll have you know!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、私だったら\\n　稟くんになら写真持ってて\\n　ほしいけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if it were me, I'd want Rin-kun to have a picture of me.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと一緒に\\n　いられるもん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That way, we could be together all the time♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんだって、\\n　稟くんの写真、\\n　持ってるんでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You carry a picture of Rin-kun, too, don't you, Kaede-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、普通はそんなもん\\n持たないから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, normal people don't carry something like that.",
+   "status": "done"
   },
   {
    "id": "sc134_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, that's...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言いつつも慌てて自分の\\nポケットを押さえる楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even as she said it, Kaede hurriedly clapped a hand over her pocket.",
+   "status": "done"
   },
   {
    "id": "sc134_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……あの、楓さん？\\nもしかして？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Um, Kaede-san? Don't tell me...?",
+   "status": "done"
   },
   {
    "id": "sc134_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが、自分の大事な\\n　人達と、一生の記念になる\\n　写真を撮る、ということは\\n　決して間違いではない\\n　だろう？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But surely there's nothing wrong with taking a picture with the people you care about, to remember for the rest of your lives?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私なんかは、むしろ\\n　率先して残しておきたいと\\n　思うほうだがな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Speaking for myself, I'm the type who'd be first in line to have one.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かにそうですね。\\n　大事な記念なわけ\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's true. It's a precious memento, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　珠玉の一枚選んで\\n　いいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, may I choose my one perfect gem of a shot?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おお、いいとも。\\n　どんなのがいいかね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, by all means! What would you like?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最近急激に成長しつつ\\n　ある、楓の胸元なんか\\n　お薦めだよ。\\n　ようやく桜ちゃんに\\n　追いついてきたかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can recommend a nice full-length shot! The way Kaede's been shooting up lately, she's finally catching up to Sakura-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんでお父さんが\\n　知ってるんですかっ？\\n　最近、カップが一つ\\n　大きくなったって！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-How do you know about that, Dad!? That I just grew a whole centimeter!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、もしかして\\n　私のも……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, don't tell me you know mine, too...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「親というのは子供の成長に\\n　敏感なものさ。\\n　昔からずっと成長を\\n　見てきてるんだ、\\n　それくらいは\\n　見極められないと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A parent is sensitive to how a child grows, you see. I've watched you growing up all this time. If I couldn't judge that much at a glance, what sort of father would I be?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……普通は見極めないと\\n思いますけどね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I don't think fathers normally measure that by eye down to the centimeter, though.",
+   "status": "done"
   },
   {
    "id": "sc134_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃリクエストです。\\n　この場所で、この制服で、\\n　俺と楓と桜と、三人揃って\\n　笑ってる写真を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, here's my request. A picture taken right here, in these uniforms, with Kaede and Sakura and me, all three of us smiling together.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのリクエスト、\\n楓も桜も、小さく驚く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede and Sakura both looked a little surprised at that request.",
+   "status": "done"
   },
   {
    "id": "sc134_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……そういえば」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... Now that you mention it...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今までなかった、\\n　ですね……\\n　そんな写真……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We never had one, did we...? A picture like that...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二学年の途中まで、\\n決して笑い合うことが\\nなかった俺と楓。\\nその流れを引っ張って\\nしまっていたからだろうか。\\nその後も、三人一緒の写真を\\n撮ったことはなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Until partway through our second year, Kaede and I had never once smiled at each other. Maybe we'd let that carry over. Even afterward, we'd never taken a picture with all three of us in it.",
+   "status": "done"
   },
   {
    "id": "sc134_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつか撮れたら。\\nそう考えているうちに、\\n三人でいられる時間は\\n終わりの寸前まで来て\\nしまっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someday, I'd thought, we'll take one. And while I was thinking that, our time together as three had come right to the brink of its end.",
+   "status": "done"
   },
   {
    "id": "sc134_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最後の写真、\\n　なんですよね。\\n　お別れ、なんですから。\\n　桜ちゃんとも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This will be the last picture, won't it? Because this is goodbye. To Sakura-chan, too...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、寂しげな視線を\\n桜に向ける。\\n桜はそんな視線を真っ向から\\n受け止めて……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede turned a lonely gaze on Sakura. Sakura met that gaze head-on...",
+   "status": "done"
   },
   {
    "id": "sc134_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とニッコリ笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...and beamed at her.",
+   "status": "done"
   },
   {
    "id": "sc134_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっとぉ……\\n　もしかして、\\n　私、これでお別れの方が\\n　いいのかな……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Could it be that you'd rather this was goodbye for me...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、残念ながらお別れ\\n　でもなんでもないよ。\\n　これからだって何度でも、\\n　その気になれば好きな時に\\n　会えるんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'm sorry to disappoint you, but it isn't goodbye or anything like it. From now on, too, we can meet whenever we feel like it, as many times as we want.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かに今までとは\\n　大きく変わっちゃうけど、\\n　それでもなくなったりは\\n　しないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's true that things will be very different from before, but that doesn't mean they'll disappear.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、稟くんが好きで\\n　楓ちゃんが好きだから。\\n　二人が私を好きでいて\\n　くれるなら、私たちの間の\\n　関係は、ちゃんと今まで\\n　通りです♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I love you, Rin-kun, and I love you, Kaede-chan. So as long as the two of you love me, then things between us shall remain precisely as they have always been♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少しの寂しさもない、\\n気持ちのいい笑顔。\\nその笑顔に、\\n俺も大きく頷いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a lovely smile, without a trace of loneliness. I gave that smile a big nod.",
+   "status": "done"
   },
   {
    "id": "sc134_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お別れじゃなくて、\\n　始まりっていうべきかな。\\n　新しい関係の」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe we shouldn't call it goodbye, but a beginning. Of a new relationship.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、それ頂戴します。\\n　うん、新しい関係の\\n　始まり♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooh, I shall be taking that one, thank you. Yes, the beginning of a new relationship♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　それじゃあ、その記念\\n　すべき一枚目を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. Then let's take the very first picture to remember it by.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の言葉に、\\nおじさんは任せておけと\\n頷いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san nodded at Kaede's words, as if to say \"leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、それじゃあ\\n　珠玉の一枚、確かに\\n　撮らせてもらうよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All righty! One perfect gem of a shot, coming right up!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「三人とも、並んで並んで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Line up, line up, all three of you!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんまり離れると、\\n　フレームから出ちゃう\\n　よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we stand too far apart, we'll end up out of the frame, won't we?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？\\n　お、おい、二人共っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? H-Hey, you two!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　ですから、こうやって\\n　しっかりとくっつか\\n　ないと♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. So we have to stick close together, like this♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓と桜、二人は俺の腕を\\n取ると、思い切り身体を\\nくっつける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede and Sakura each took one of my arms and squeezed in as close as they could.",
+   "status": "done"
   },
   {
    "id": "sc134_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、実にいい絵だ。\\n　羨ましいねえ、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, now that's a fine picture. I do envy you, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、羨ましいじゃなくて\\n　ですねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-This isn't a matter of envy, sir...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、迷惑ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, are we bothering you...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね稟くん。\\n　ほんのちょっとだけ\\n　我慢して。私たちが、\\n　稟くんとこうして\\n　写りたいの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun. Please put up with it for just a little while. We want to be in a picture with you like this.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、そういう言い方は\\n実にズルイと思いますよ、\\n二人とも……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Putting it that way is really playing dirty, if you ask me. Both of you...",
+   "status": "done"
   },
   {
    "id": "sc134_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。我慢する\\n　どころか嬉しいから\\n　困ってるんだぞ。\\n　なんといっても両手に花で\\n　役得なわけだしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. Put up with it? The trouble is that I'm enjoying it. I've got a flower on each arm here. Talk about perks.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、お父さん、\\n　お願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, Dad, whenever you're ready.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うむ。\\n　ではいくぞ、\\n　３・２・１……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Very well! Here we go. Three, two, one...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0124",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……タイミング\\n　読めとしかいいようの\\n　無い風だな、今の……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...All I can say is, that gust of wind really needs to work on its timing...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、むしろ読んだから\\nなのか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hair everywhere, petals up every nose, and two almighty sneezes, right on the shutter. Or was its timing actually perfect?",
+   "status": "done"
   },
   {
    "id": "sc134_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お父さん！\\n　今の無しですっ！\\n　なかったことにして\\n　下さいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Dad! That one doesn't count! Please pretend it never happened!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、さすがに今のを\\n　残されてしまうのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, I'd really rather that one wasn't preserved for posterity...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや待った！\\n　首を、首を絞めないでくれ\\n　楓っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, wait! My neck! Don't wring my neck, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だったら今すぐに\\n　撮り直してくださいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Then please take it again, right this minute!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、それが、\\n　い、今のが最後の\\n　フィルムで！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, you see, th-that was the last of the film!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「撮り直し、\\n　もう……っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no taking it... again...!!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えーと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Uhh...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達の新しい関係。\\nその記念すべき最初の一枚。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our new relationship. The very first picture to remember it by.",
+   "status": "done"
   },
   {
    "id": "sc134_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまり、その写真を\\n　破棄すると、記念すべき\\n　一枚もさようなら、と」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, if we get rid of that photo, it's farewell to our precious memento, too.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "絶対に空気読んだよな、\\nさっきの風……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That wind definitely knew exactly what it was doing...",
+   "status": "done"
   },
   {
    "id": "sc134_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、とにかく、記念です\\n　から仕方ありません。\\n　でも、見ていいのは稟くん\\n　だけですからね……\\n　お父さんも禁止ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, it's a memento, so it can't be helped. But only Rin-kun is allowed to look at it, all right...? You're forbidden, too, Dad!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは\\n　見ていいんだね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So Rin-kun is allowed to look...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, he's Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うむ、約束しよう。\\n　というわけで、\\n　この写真はあとで稟くんに\\n　プレゼントだ。\\n　女としての楓と桜ちゃんを\\n　存分に堪能してくれ\\n　たまえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Very well, you have my word. And so, this photo shall be my present to Rin-kun later on. Do enjoy Kaede and Sakura-chan at their most magnificently windswept!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気楽にアルバムも\\n　開けないわけですか、\\n　俺は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I can't even open my own photo album without a care anymore?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "将来、誰かに見つかった時が\\n大変だな、これは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There'd be real trouble if somebody ever found this one.",
+   "status": "done"
   },
   {
    "id": "sc134_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　そろそろ本当に\\n　終わろうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, shall we really bring it to an end now?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう、だな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... I guess so...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の笑顔が、\\nその終了の口火を切る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was Sakura's smile that gave the signal for the end.",
+   "status": "done"
   },
   {
    "id": "sc134_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "門の中にいた卒業生達も、\\n気付けば大分減っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, there were a lot fewer graduates left inside the gate.",
+   "status": "done"
   },
   {
    "id": "sc134_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "伸びてきた桜の手が、\\n俺の手を強く握る。\\n微笑んだその顔に、\\n俺も思わずその手を\\n握り返した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura reached out and squeezed my hand tight. She was smiling, and without thinking, I squeezed back.",
+   "status": "done"
   },
   {
    "id": "sc134_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "触れるのは二度目の、\\n小さな桜の手のひら。\\n柔らかく、温かいそれは、\\n俺の手とは完全に\\n別物だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the second time I'd touched that small palm of Sakura's. Soft and warm, it was a completely different thing from my own hand.",
+   "status": "done"
   },
   {
    "id": "sc134_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そっと、楓が俺の横に立つ。\\nけれど手は伸ばしてこない。\\nまるでそれが桜だけの\\n権利みたいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede quietly came to stand beside me. But she didn't reach out her hand. It was as if that were Sakura's right, and hers alone.",
+   "status": "done"
   },
   {
    "id": "sc134_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも優しく笑う楓に、\\n俺も笑い返した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, Kaede was smiling gently, and I smiled back at her.",
+   "status": "done"
   },
   {
    "id": "sc134_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉家で、\\n初めて楓に出会った。\\nその後で桜を紹介された。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the Fuyou house, I met Kaede for the first time. After that, she introduced me to Sakura.",
+   "status": "done"
   },
   {
    "id": "sc134_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それから、不幸な一時期を\\n除いては、ずっと一緒だった\\n俺達。\\nその関係が、\\nちょっとだけ変わる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And except for one unhappy stretch, the three of us had been together ever since. Now that was going to change, just a little.",
+   "status": "done"
   },
   {
    "id": "sc134_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろから付いてくる\\nおじさんは、\\nそんな俺達を眩しそうに、\\n目を細めて眺めていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san followed along behind, watching us with his eyes narrowed, as though we were something dazzling.",
+   "status": "done"
   },
   {
    "id": "sc134_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして辿り着く校門で\\n俺達は立ち止まる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then we came to the school gate, and there we stopped.",
+   "status": "done"
   },
   {
    "id": "sc134_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「光陽学園での学生生活も、\\n　これでおしまいだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's the end of our school days at Koyo Academy.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "満面の笑みをその顔\\nいっぱいに桜が頷く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura nodded, with a smile that filled her whole face.",
+   "status": "done"
   },
   {
    "id": "sc134_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだ、稟くん。\\n　今度稟くんの名前\\n　貸してね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right. Rin-kun, let me borrow your name sometime, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺の名前？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My name?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの名前、\\n　つけてあげるって\\n　決めてるの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's something I've decided to give your name to, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと、ピッタリだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sure it'll be a perfect fit.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ははあ……\\n　何か企んでるな。\\n　いいぞ、自由に使って\\n　くれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aha... You're up to something, aren't you? Sure, use it however you like.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、ありがとう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Thank you♪\"",
+   "status": "done"
   },
   {
    "id": "sc134_0166",
@@ -2510,8 +2510,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉を合図に、\\n桜の手がゆっくりと離れる。\\n離れていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if those words were the signal, Sakura's hand slowly let go. It drew away from mine.",
+   "status": "done"
   },
   {
    "id": "sc134_0167",
@@ -2525,8 +2525,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たった今までそこにあった\\n温もりと感触とが、俺の手の\\nひらから消えていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The warmth and the touch that had been there until a moment ago faded from my palm.",
+   "status": "done"
   },
   {
    "id": "sc134_0168",
@@ -2540,8 +2540,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "変わらずにはいられない\\nのか、とふと思う。\\nけれどそれは……\\n前に進めなくするほどの\\nしがらみじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Things can't stay the way they are, can they? The thought suddenly crossed my mind. But that... wasn't the kind of tie that would hold us back from moving forward.",
+   "status": "done"
   },
   {
    "id": "sc134_0169",
@@ -2555,8 +2555,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑って、三人で。\\n未来へと進んでいくことに\\n変わりはない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd go on into the future, smiling, the three of us. That much wouldn't change.",
+   "status": "done"
   },
   {
    "id": "sc134_0170",
@@ -2570,8 +2570,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　今度は学校以外で、だね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, next time it'll be somewhere that isn't school, won't it?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0171",
@@ -2585,8 +2585,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　学校以外で、必ずまた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Somewhere that isn't school. We'll meet again for sure.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0172",
@@ -2600,8 +2600,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫です。\\n　電話だってし放題\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It'll be all right. We can call each other as much as we like, too.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0173",
@@ -2615,8 +2615,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　楓ちゃん、\\n　幹夫おじさま、\\n　さようなら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, Kaede-chan, Mikio-san, goodbye.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0174",
@@ -2630,8 +2630,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かろうじて繋ぎとめられて\\nいた『今までの』日常が、\\nその言葉と共に崩れていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The everyday life we'd had \"until now\" had only just been holding together, and with that word, it crumbled away.",
+   "status": "done"
   },
   {
    "id": "sc134_0175",
@@ -2645,8 +2645,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして駆け出す桜の姿。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Sakura broke into a run.",
+   "status": "done"
   },
   {
    "id": "sc134_0176",
@@ -2660,8 +2660,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、いとも容易く門を\\n抜けて……見えなくなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She slipped through the gate as if it were nothing at all... and was gone from sight.",
+   "status": "done"
   },
   {
    "id": "sc134_0177",
@@ -2675,8 +2675,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『名前』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Name\"",
+   "status": "done"
   },
   {
    "id": "sc134_0178",
@@ -2690,8 +2690,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつの日か、たいせつな人の\\n名前を、大切なものに……。\\n一緒にいられない代わりに、\\nぬいぐるみにつけた名前は、\\n大切な男の子の名前……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someday, I'll give the name of someone precious to something precious... Because we can't be together, I gave a plush toy a name, and it was the name of a boy who is precious to me...",
+   "status": "done"
   },
   {
    "id": "sc134_0179",
@@ -2705,8 +2705,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おしまい、ですね。\\n　終わっちゃいました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's the end, isn't it? It's all over now.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0180",
@@ -2720,8 +2720,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさに第一部完、だな。\\n　終わってみると\\n　本当にあっけない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Part One, the end, you might say. Now that it's over, it really does feel like an anticlimax.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0181",
@@ -2735,8 +2735,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、俺達も……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we should...\"",
+   "status": "done"
   },
   {
    "id": "sc134_0182",
@@ -2750,8 +2750,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "帰ろうか、と言おうとした\\nところで言葉が詰まる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...get going home, I was about to say, when the words caught in my throat.",
+   "status": "done"
   },
   {
    "id": "sc134_0183",
@@ -2765,8 +2765,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正面から俺を見つめ、\\nかしこまっている楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was facing me, looking straight at me, standing very formally.",
+   "status": "done"
   },
   {
    "id": "sc134_0184",
@@ -2780,8 +2780,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……本当に……\\n　ありがとうございました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... Thank you... so very much.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0185",
@@ -2795,8 +2795,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ？\\n　突然……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What's this, all of a sudden...?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0186",
@@ -2810,8 +2810,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの、\\n　おかげですから。\\n　私が今ここでこうして\\n　笑っていられる。\\n　全部、稟くんのおかげ\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's thanks to you, Rin-kun. That I can be here now, smiling like this. All of it is thanks to you.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0187",
@@ -2825,8 +2825,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "爽やかな笑顔で告げられる\\nお礼。\\nそこには、楓の素直な\\n気持ちがこめられていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She thanked me with a clear, fresh smile. Kaede's honest feelings were in every word.",
+   "status": "done"
   },
   {
    "id": "sc134_0188",
@@ -2840,8 +2840,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私からもお礼をいうよ、\\n　稟くん。ありがとう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me thank you as well, Rin-kun. Thank you.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0189",
@@ -2855,8 +2855,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この日を、\\n　こんなにも気持ちよく\\n　迎えられたのは、\\n　本当に君のおかげだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That we could greet this day with such glad hearts is truly thanks to you.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0190",
@@ -2870,8 +2870,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それを言ったら、\\n　生活能力のまるでない俺が\\n　ここまで来れたのは二人の\\n　おかげですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you put it that way, I have no life skills whatsoever, and it's thanks to the two of you that I made it this far.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0191",
@@ -2885,8 +2885,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この二人にこんな風に\\n改められると、むしろ\\nこっちの方がこそばゆい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Having these two turn so formal on me made me feel awkward, if anything.",
+   "status": "done"
   },
   {
    "id": "sc134_0192",
@@ -2900,8 +2900,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は二人の気持ちを\\n正面から受け止めて、\\nそして勢いよく頭を下げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took in what they both felt, facing them squarely, and then bowed my head with all the energy I had.",
+   "status": "done"
   },
   {
    "id": "sc134_0193",
@@ -2915,8 +2915,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから……これからも\\n　よろしくお願いしますっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So... please keep on looking after me!\"",
+   "status": "done"
   },
   {
    "id": "sc134_0194",
@@ -2930,8 +2930,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それを頼むのは、\\n　むしろ私達の方だよ。\\n　なあ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're the ones who ought to be asking you that. Isn't that so, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc134_0195",
@@ -2945,8 +2945,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　稟くん、これからも\\n　よろしくお願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Rin-kun, please keep on looking after us, too.\"",
+   "status": "done"
   },
   {
    "id": "sc134_0196",
@@ -2960,8 +2960,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "往来の真中で頭を下げあう\\n俺達。外からは、どれほど\\n滑稽に映るだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There we were, bowing to each other in the middle of the street. I could only imagine how comical we looked to everybody else.",
+   "status": "done"
   },
   {
    "id": "sc134_0197",
@@ -2975,8 +2975,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "けれどそれは決して\\n不快には思えなかった。\\n俺と楓の気持ちが同じなら\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But it didn't bother me in the least. Not if Kaede felt the same way I did...",
+   "status": "done"
   }
  ]
 }

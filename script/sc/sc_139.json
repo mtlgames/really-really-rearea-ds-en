@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねー、りんくん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that right, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜はそうぬいぐるみを\\n呼ぶと、ウットリとした\\n表情で顔を埋め……る？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Calling the plush by that name, Sakura buried her face in it with a look of pure bliss and... wait, what?",
+   "status": "done"
   },
   {
    "id": "sc139_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと待て桜っ。\\n　今なんて呼んだ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold it right there, Sakura! What did you just call it!?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくんはぁ、\\n　りんくんだよー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun iiis... Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前から決めてたんだもん。\\n　一番おっきくて、\\n　一番お気に入りの\\n　このコには、一番\\n　お気に入りの名前を\\n　あげようって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I decided a long time ago, you see. The very biggest and very favorite one of all was going to get my very favorite name of all.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あの、桜さん？\\n　いくら別物だと分かって\\n　いても、本気で恥ずかし\\n　いんですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Er, um, Sakura-san? I'm fully aware that we are two separate entities, but this is seriously embarrassing...\"",
+   "status": "done"
   },
   {
    "id": "sc139_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへ♪\\n　毎朝、起きたら\\n　名前呼ぶから返事してね。\\n　それから寝る時も」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ehe♪ I'm going to call your name every morning when I wake up, so be sure to answer me. And at bedtime, too.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まじめにご勘弁を……\\n　って、桜。お前さっき、\\n　一緒に寝るとか\\n　言ってたなっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Seriously, have mercy... Hey, wait, Sakura. Didn't you say something earlier about hugging it to sleep!?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん。\\n　ぎゅうって力いっぱい\\n　抱き締めて眠るの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course. I'm going to give it the biggest squeeze I can and drift off to dreamland.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふっかふかー、\\n　でぬっくぬくー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's so fluffy-wuffy and so toasty-woasty♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、り・ん・く・ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that right, Rin... kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どっちに向かって\\n　言ってますか桜さーんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which one of us are you talking to, Sakura-saaan!?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いかにもニンマリと\\nイタズラめいた笑みを\\n浮かべる桜。\\nこいつ、絶対わざと\\nやってるな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura was wearing a smug, mischievous grin. She was absolutely doing this on purpose.",
+   "status": "done"
   },
   {
    "id": "sc139_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、どっちかなぁ。\\n　稟くん、どっちがいい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, I wonder which. Which would you like it to be, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからだな桜さん。\\nあなたのそういう嬉しそうな\\n笑顔は、本気で男を落とすん\\nだという自覚を少々持って\\nいただけますか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Look, Sakura-san. I would appreciate it if you'd develop some small awareness that happy smiles like that one can make a guy fall for you for real.",
+   "status": "done"
   },
   {
    "id": "sc139_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、たっくさん\\n　満喫しました。\\n　続きは家で、りんくんと\\n　二人っきりで♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm, that was lots and lots of fun. The rest can wait until I'm home, just me and Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみませ〜ん、\\n　これお願いしまーす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse meee, I'd like this one, please!\"",
+   "status": "done"
   },
   {
    "id": "sc139_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は心底嬉しそうな笑顔で、\\nレジへと向かっていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a smile of heartfelt joy, Sakura headed for the cash register.",
+   "status": "done"
   },
   {
    "id": "sc139_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う〜ん。\\n　りんくんの香りだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmm. It has that new Rin-kun smell.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だからそういう\\n　言い方は本当に勘弁……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, I'm begging you, could you please not put it like that...\"",
+   "status": "done"
   },
   {
    "id": "sc139_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分と同じくらいなんじゃ\\nないかと思われる巨大な\\n固まりを抱き締めながら、\\n桜は上機嫌で歩いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura walked along in high spirits, hugging a gigantic bundle that looked to be about as big as she was.",
+   "status": "done"
   },
   {
    "id": "sc139_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が持とうかとも言ったの\\nだが、どうにも家まで自分で\\n持っていきたいらしい。\\nまあ、それだけ欲しかった\\nものなんだろうしな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd offered to carry it, but it seemed she wanted to take it all the way home by herself. Well, that's how badly she must have wanted it.",
+   "status": "done"
   },
   {
    "id": "sc139_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……よく潰れないよな、\\nほんと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It's a wonder it doesn't squash her. Really.",
+   "status": "done"
   },
   {
    "id": "sc139_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、カップルフェア\\n　っていっても、あれじゃあ\\n　買いに来たのがカップルか\\n　どうかなんて分からないん\\n　じゃないか？\\n　特にチェックもして\\n　なかったし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, they call it a Couples' Fair, but how can they tell if the people who come to buy something are really a couple? It's not like they checked or anything.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ？\\n　その意外そうな顔は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What? Why do you look so surprised...?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんって、\\n　変なところで鈍いよね。\\n　楓ちゃんの件だとか、\\n　私の気持ちが分かる\\n　くらいには鋭いくせに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're dense about the strangest things, aren't you, Rin-kun? Even though you're sharp enough to understand how I feel, and that business with Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だってさっきの\\n　店で何か気付くような\\n　ことあったか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I mean, did something happen in that store that I should've noticed?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はあ……普通、店内で\\n　あんな会話と態度とって\\n　れば、どこからどう見ても\\n　立派なカップルじゃない\\n　かなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haaah... If two people talk like that and act like that in a store, normally anybody would take them for a perfectly fine couple, don't you think?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少なくとも私は、\\n　恋人気分で楽しんでた\\n　けど？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, for one, was enjoying myself as if we were sweethearts, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうなのか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You were...?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "別に普段とあまり変わらない\\nつもりでいたんだけれど……\\nつまりはそれって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd thought I was acting pretty much the same as always... but in that case, that means...",
+   "status": "done"
   },
   {
    "id": "sc139_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、桜。\\n　ひょっとして、\\n　俺って普段も恋人同士に\\n　見られるような態度\\n　取ってるのか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Sakura. Do I maybe act in a way that makes people think I'm half of a couple all the time...?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわあ、今更発言。\\n　稟くんと楓ちゃん、\\n　誰がどう見ても、\\n　うやうやしく尽くす新妻と\\n　旦那様、だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, you're only asking that now? No matter who looks at you, Rin-kun, you and Kaede-chan are a husband and his devoted new bride.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「周囲の男女が\\n　みんな羨ましそうに\\n　見ていくもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All the boys and girls around you look so envious when they go by.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そ、そうだったのか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "S-So that's how it was...",
+   "status": "done"
   },
   {
    "id": "sc139_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、無理に変える必要も\\n　ないと思うけどね。だって\\n　それが稟くんの普通で、\\n　楓ちゃんの普通で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I don't think you need to force yourself to change. Because that's what's normal for you, Rin-kun, and what's normal for Kaede-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc139_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の普通でもあるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And it's what's normal for me, too.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何か変わったことを\\nしてきたわけでもない。\\nおかしなことをしてきた\\n覚えもない。\\nだったらそれは、間違っては\\nいないということ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's not like we'd done anything out of the ordinary. I couldn't remember doing anything strange. So that meant we weren't doing anything wrong.",
+   "status": "done"
   },
   {
    "id": "sc139_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達三人が、あくまで\\n望んでやってきたこと。\\nだったら確かに、今のままで\\nあることが、俺達であること\\nなのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was simply what the three of us had wanted to do all along. In that case, maybe staying just the way we were really was what made us who we are.",
+   "status": "done"
   },
   {
    "id": "sc139_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、稟くん。\\n　これから、あと一つ\\n　お願いいいかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, Rin-kun. Could I ask you for one more thing after this?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　俺に出来ること限定で\\n　よければ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? Sure, as long as it's limited to things I can actually do.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……バーベナ学園に\\n　行ってみたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'd like to go to Verbena Academy...\"",
+   "status": "done"
   },
   {
    "id": "sc139_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナに？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To Verbena?\"",
+   "status": "done"
   },
   {
    "id": "sc139_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん…………\\n　稟くんの通ってる\\n　学園に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes...... To the school you go to, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc139_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたら、桜の\\nいたかもしれないその場所。\\nけれど結局、俺と楓しか\\nいないその場所。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The place where Sakura might have been. The place where, in the end, there were only Kaede and me.",
+   "status": "done"
   },
   {
    "id": "sc139_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに桜が立つことで\\n何が得られるのか。\\n未練、後悔、ただの感傷。\\nそんな言葉じゃ済まない\\n何かが、俺達の間にはある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What could be gained by Sakura standing there? Lingering attachment, regret, plain sentimentality. There was something between us that words like those couldn't cover.",
+   "status": "done"
   },
   {
    "id": "sc139_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、今日は\\n　休日だし平気かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, it's a day off, so I guess it'll be all right.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし何かあったら\\n紅女史に頭を下げよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If anything happened, I'd just bow my head to Ms. Beni.",
+   "status": "done"
   },
   {
    "id": "sc139_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やったっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yay♪\"",
+   "status": "done"
   },
   {
    "id": "sc139_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただし、その『りん』くん\\n　持ったままな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"On one condition: you have to carry that 'Rin'-kun the whole time.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゅう……それは稟くん、\\n　いぢめだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kyuuu... That's just mean, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「冗談だよ。\\n　まあ、一旦荷物置いて\\n　きて、だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm kidding. Well, first we'd better drop off your things.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪それじゃあ、\\n　学園行くんだし、各自制服\\n　に着替えて集合ね。\\n　三十分後、バーベナ学園の\\n　正門前で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay♪ Then since we're going to a school, let's each change into our uniforms and meet up again. In thirty minutes, at the main gate of Verbena Academy.\"",
+   "status": "done"
   },
   {
    "id": "sc139_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこかの秘密基地に\\n潜入するみたいな楽しげな\\n笑顔で桜は言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura said it with a gleeful smile, as if we were about to infiltrate a secret base somewhere.",
+   "status": "done"
   },
   {
    "id": "sc139_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナというあの場所に、\\n桜は何を感じるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What would Sakura feel in that place called Verbena?",
+   "status": "done"
   },
   {
    "id": "sc139_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それとも、何も感じないん\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Or would she feel nothing at all?",
+   "status": "done"
   }
  ]
 }

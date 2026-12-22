@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　まだいるかだけでも\\n　確認しておくかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I should at least check whether she's still here at all...\"",
+   "status": "done"
   },
   {
    "id": "sc032_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他の場所を捜している間に、\\nあっさり戻ってきて帰って\\nしまった可能性も否定は\\n出来ない。\\nこれ以上捜すにも、まずは\\nカバンを確認してから……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't rule out that she'd come strolling back and gone home while I was searching elsewhere. Before I looked any further, I'd check for her bag, and then...",
+   "status": "done"
   },
   {
    "id": "sc032_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There she is.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までの俺の奮闘が\\nなかったかのように\\nあっさりと見つかった楓は、\\nそのまま教室の中へと\\n入っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was Kaede, found so easily that all my efforts so far might as well have never happened, and she walked right on into the classroom.",
+   "status": "done"
   },
   {
    "id": "sc032_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このチャンスを\\n逃してなるかとばかりに、\\n俺は慌てて教室の中へと\\n飛び込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Determined not to miss this chance, I rushed in after her.",
+   "status": "done"
   },
   {
    "id": "sc032_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寂しげな赤い部屋の中、\\nそこには一人の少女の姿しか\\n残っていなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that lonely red room, only a single girl remained.",
+   "status": "done"
   },
   {
    "id": "sc032_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだいたんですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You are still here...\"",
+   "status": "done"
   },
   {
    "id": "sc032_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "親の敵を見るような目で\\n俺を射抜く楓。\\nまあ、実際に親の敵なんだし\\n仕方ないよな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's eyes ran me through, as if she were looking at the one who killed her mother. Well, that's exactly what I am, so I can't really complain...",
+   "status": "done"
   },
   {
    "id": "sc032_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は降参とばかりに\\n両手を軽く掲げると、\\nゆっくり近づいていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I raised both hands a little in surrender and slowly walked toward her.",
+   "status": "done"
   },
   {
    "id": "sc032_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何か用ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you want something...?\"",
+   "status": "done"
   },
   {
    "id": "sc032_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　何かしようという\\n　つもりはないから、\\n　そう睨まないでくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not planning to do anything, so for starters, don't glare at me like that.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、\\n　俺のことについて\\n　じゃない。\\n　桜についてだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not even about me. It's about Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜……ちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura... -chan?\"",
+   "status": "done"
   },
   {
    "id": "sc032_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その名前に、楓の表情から\\nわずかながらに警戒心が\\n消える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At that name, a little of the wariness left Kaede's face.",
+   "status": "done"
   },
   {
    "id": "sc032_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　俺とは今のままで\\n　構わないからさ、\\n　桜とはもう少し昔みたいに\\n　してやってくれないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Things between you and me can stay the way they are. But with Sakura, could you go back to being a bit more like you used to be?\"",
+   "status": "done"
   },
   {
    "id": "sc032_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜と楓には、\\n距離を置く理由なんて\\n無いんだから。\\nそんな俺の思いを\\n真っ向から否定するように、\\n楓は強く俺を睨んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura and Kaede have no reason to keep their distance. As if to reject that thought of mine outright, Kaede glared at me hard.",
+   "status": "done"
   },
   {
    "id": "sc032_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……別に、私は敵対する\\n　つもりはありません。\\n　向こうが私を避けてる\\n　だけで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I have no particular intention of being her enemy. She is the one avoiding me...\"",
+   "status": "done"
   },
   {
    "id": "sc032_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分、同じ願いをしたら、\\n　本当にまったく同じ返答を\\n　してくるぞ、向こうも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I asked her the same thing, I bet I'd get exactly the same answer from her, too.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、\\n根本部分はかなり\\n似てるからな、\\nこの二人。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How do I put it... deep down, at the root of things, those two are a lot alike.",
+   "status": "done"
   },
   {
    "id": "sc032_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If...\"",
+   "status": "done"
   },
   {
    "id": "sc032_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の言葉に\\n答えるように、\\n楓が責めるような眼で、\\n声で言う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if in reply, Kaede spoke with accusing eyes and an accusing voice.",
+   "status": "done"
   },
   {
    "id": "sc032_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もし、\\n　私と桜ちゃんの関係が\\n　壊れてるというなら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If the friendship between Sakura-chan and me really is broken...\"",
+   "status": "done"
   },
   {
    "id": "sc032_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは、あなたが\\n　壊したんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then you are the one who broke it.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恐らくは、楓本人も\\n気にしていたんだろう。\\nその言葉は寂しげだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It must have been weighing on Kaede herself, too. There was loneliness in her words.",
+   "status": "done"
   },
   {
    "id": "sc032_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどそれは……\\nすべて、言葉通りに\\n俺のせいだと言っては\\nいない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she wasn't saying that all of it was my fault, not the way the words made it sound.",
+   "status": "done"
   },
   {
    "id": "sc032_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分を責めている。\\n俺の都合のいい想像かも\\nしれない……けれど、\\nそう感じたからこそ\\n胸が痛んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was blaming herself. Maybe I was only imagining what suited me... but because that was how it felt, my chest ached.",
+   "status": "done"
   },
   {
    "id": "sc032_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃんに、\\n　あなたが何も教えなければ\\n　良かったんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You should never have told Sakura-chan anything.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうすれば、\\n　何も変わらなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then nothing would have changed.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃんと私の関係を\\n　壊したのは、\\n　あなたですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who broke what Sakura-chan and I had is you.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かってる。\\n　だから……桜に対しては、\\n　壁を作らないで\\n　ほしいんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know. That's why... I don't want you to put up a wall between you and Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜は、俺のやって\\n　しまったことに\\n　何も関係ないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura has nothing to do with what I did, right?\"",
+   "status": "done"
   },
   {
    "id": "sc032_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は桜に何も言ってない。\\nけれど……楓のいうとおり、\\nどこかで事情を知って\\nしまったんだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I never said anything to Sakura. But... could she have found out about it somewhere, like Kaede says?",
+   "status": "done"
   },
   {
    "id": "sc032_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何も知らないで\\nいてくれたら、\\n俺達三人の関係も、\\n少しは違ったものに\\nなっていたかも\\nしれないのに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If only she'd gone on knowing nothing, things between the three of us might have turned out a little different...",
+   "status": "done"
   },
   {
    "id": "sc032_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　考えておくとだけ\\n　言っておきます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will say that I will think about it, and no more than that.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仮に今私が首を縦に\\n　振ったとしても、\\n　桜ちゃん自身が\\n　あなたの側にいることを\\n　望んでいます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even if I were to nod my head right now, Sakura-chan herself wishes to be at your side.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　意味ないですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So there would be no point.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はそう言い放つと、\\nカバンを手にし出口に\\n向かう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that parting shot, Kaede picked up her bag and headed for the door.",
+   "status": "done"
   },
   {
    "id": "sc032_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそのまま、\\n俺の方を振り返ることもなく\\n教室を出て行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she left the classroom without once looking back at me.",
+   "status": "done"
   },
   {
    "id": "sc032_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……桜は何も\\n　知らないのにな。\\n　それをきちんと\\n　伝えなきゃ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...But Sakura doesn't know anything. I have to make sure Kaede hears that.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嘆息しながら見る窓の外。\\n赤い夕日はもう沈み\\nかけていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sighed and looked out the window. The red evening sun had almost finished setting.",
+   "status": "done"
   },
   {
    "id": "sc032_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc032_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は一人教室で帰り支度を\\n進める少女に声をかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I called out to the girl who was alone in the classroom, getting ready to go home.",
+   "status": "done"
   },
   {
    "id": "sc032_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……桜ちゃんのこと\\n　だったら、私よりも\\n　桜ちゃんの方に\\n　言うべきですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If this is about Sakura-chan, you should be saying it to her rather than to me.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこか冷徹な響きを\\n含ませながら、楓は俺へと、\\nその視線だけを向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was something steely in Kaede's voice, and only her eyes turned toward me.",
+   "status": "done"
   },
   {
    "id": "sc032_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず考えては\\n　おきます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will think about it, for what it is worth.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はそれだけ言うと、\\nカバンを手に、\\n静かに教室を出て行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was all Kaede said. She took her bag and quietly left the classroom.",
+   "status": "done"
   },
   {
    "id": "sc032_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう簡単には\\n　行きそうもない、か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So it won't be that easy, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc032_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どちらに非があるでもない。\\nあるとするなら\\nそれは俺にだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Neither of them is at fault. If anyone is, it's me.",
+   "status": "done"
   },
   {
    "id": "sc032_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "非の無い者同士の、\\nこじれてしまった関係。\\nやっぱり一筋縄じゃあ\\nいかなそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Two people who did nothing wrong, and a friendship tied up in knots. This really isn't going to be simple to fix.",
+   "status": "done"
   },
   {
    "id": "sc032_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この時点で、俺は桜に\\n　何も言っていなかった。\\n　そればかりは、\\n　楓の記憶違いだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At this point in time, I hadn't told Sakura anything. That's one thing Kaede is remembering wrong.\"",
+   "status": "done"
   },
   {
    "id": "sc032_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて……これで\\n　またひとつ、元通りだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well... that's one more thing back the way it was.\"",
+   "status": "done"
   }
  ]
 }

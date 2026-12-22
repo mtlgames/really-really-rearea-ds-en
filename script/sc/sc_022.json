@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おめでとう、麻弓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Congratulations, Mayumi.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのときの爽やかな\\n樹の笑顔を、俺は生涯\\n忘れないだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't think I'll ever forget the refreshing smile Itsuki had on his face at that moment.",
+   "status": "done"
   },
   {
    "id": "sc022_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なによ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you want...?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「過去最短記録じゃ\\n　ないかい？\\n　試験終了後二日で\\n　補習確定」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't this your shortest time on record? Extra lessons confirmed a mere two days after exams ended.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、それ早すぎないか？\\n　やっと半分過ぎたとこ\\n　だろ。試験の返還」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that a bit too fast? They've only just handed back half of them.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううー、すべては\\n　秘密結社の陰謀！\\n　この麻弓＝タイムを\\n　陥れようとする闇の組織の\\n　しわざなのですよ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuugh, it's all a secret society's conspiracy! The work of a shadowy organization out to entrap me, Mayumi Thyme, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああー！\\n　見える、見えるわ……\\n　私が補習を受けてる\\n　うちに、女の子に囲まれて\\n　ハーレムを満喫する\\n　土見くんの姿がっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah! I can see it, I can see it now... While I'm stuck in extra lessons, Tsuchimi-kun is surrounded by girls, living it up in his harem!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど……\\n　確かに麻弓がいると、\\n　ピンク色の雰囲気には\\n　なりにくいからね。\\n　敵ながらあっぱれだ、稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... It's certainly hard to get a rosy mood going with Mayumi around. You may be my enemy, Rin, but I salute you.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ！\\n　感心するところじゃ\\n　ないからっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey! That's not something to be impressed by!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおい、麻弓も少しは\\n　シアを見習ってみたら\\n　どうだ？\\n　向こうもリーチみたい\\n　だけど前向きだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, Mayumi, why not try learning a little from Sia? She's one bad grade away too, but look how positive she is.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫、大丈夫ッス！\\n　あと一つ……\\n　あと一ついける……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay, it's okay, totally okay! Just one more... I can make it through one more...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ\\n　シアちゃん。\\n　苦手な教科は\\n　全部返ってきちゃい\\n　ましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You will be fine, Sia-chan. All of your weak subjects have already been handed back, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだよね、\\n　そうだよねっ。\\n　うん、いける！大丈夫！！\\n　お父さんの魔の手から、\\n　人間界を救ったッス！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right, that's so right! Yep, I can do this! It's okay!! I've saved the Human Realm from Dad's evil clutches, yes, sir!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんたちにも\\n　報告しなくちゃっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've gotta tell my moms, too!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアちゃん、\\n　頑張りました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You did splendidly, Sia-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc022_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……確かに前向き\\n　だけど……あれはまた\\n　特殊すぎない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...She's positive, all right... but isn't that kind of a special case?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「人間界を守るために\\n　一人孤独な戦いへと挑み\\n　勝利したシアちゃんっ。\\n　俺様ですらも、その光り\\n　輝く勇姿に涙を禁じえ\\n　ないっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dear Sia-chan, who took on a lonely battle all by herself to protect the Human Realm, and won! Even the great Itsuki can't hold back his tears at that shining, heroic figure!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、あれはあれで\\nどうかと思うけどな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, I have my doubts about that one, too...",
+   "status": "done"
   },
   {
    "id": "sc022_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ今更前向きになった\\n　ところで、麻弓の夏休みが\\n　半分程なくなるのはもう\\n　決定事項なわけだ。\\n　たまにはいいんじゃない\\n　かい、自分の力を見極める\\n　いい機会だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, getting positive at this point won't change the fact that about half of Mayumi's summer vacation is going to vanish. It might be good for you once in a while. A fine opportunity to find out the limits of your abilities.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふーん。いいのかしら、\\n　そんなこと言っちゃって。\\n　もし私が本気になって\\n　いたなら、あの\\n　ストレリチアだって楽勝で\\n　通過していたのですよ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heh-heeen. Are you sure you should be saying that? If I'd ever gotten serious, I could have passed even Strelitzia with ease, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「校門前をね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Passed it on the street, yes.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「オチを先読みされるほど\\n　切ないギャグは他にないの\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no gag so sad as one whose punch line gets read in advance, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ギャグだったのか……\\n　その時点でせつないな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was a gag...? Then it was sad to begin with.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんなレベルの学園行ける\\n　連中おかしいのですよー！\\n　きっと現実には存在しない\\n　都市伝説！ただの風説の\\n　流布に過ぎないのですよ！\\n　これぞバーベナ\\n　七不思議！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anybody who can get into a school at that level isn't normal! I bet they don't exist, they're just an urban legend! Nothing but the spreading of false rumors, so there! Behold, one of the Seven Wonders of Verbena!!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全国レベルの話を一学園の\\n　幽霊話に縮小しないで\\n　ほしいけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do wish you wouldn't shrink something on a national level down to one school's ghost story.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、俺達の\\n　知り合いが一人\\n　行ってるんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides, somebody we know goes there.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　桜はストレリチアだっけ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh yeah, Sakura's at Strelitzia, isn't she?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこ、全国から希望者の\\n　集まる名門なのよね。倍率\\n　かなり高かったような。\\n　一発合格とはさすが桜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a big-name school, y'know. Kids from all over the country want in, and I think the competition's pretty fierce. Getting in on the first try, that's Sakura for you.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、全国から集まる\\n　割には、寮がないのよね、\\n　あそこ。家から通える\\n　範囲で、桜ラッキーかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But for a place that draws people from all over the country, it doesn't have a dorm. Guess Sakura's lucky she can commute from home.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん、\\n　成績優秀ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan's grades are excellent, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……亜沙先輩？\\n　どうかしたんですか、\\n　二学年の教室になんて\\n　珍しいですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Asa-senpai? Is something up? It's not often we see you in a second-year classroom.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私から、料理の本を\\n　貸してほしいって\\n　頼んでたんです。\\n　期末試験終わったら、\\n　新しいメニューに\\n　挑戦してみようと\\n　思ってたので」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I asked her if I could borrow a cookbook. I was thinking of trying some new dishes once final exams were over.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで持ってきたん\\n　だけど、廊下で楓と\\n　バッタリ会いまして。\\n　ついでだし、試験結果に\\n　たそがれながら一喜一憂\\n　する稟ちゃんの顔でも見て\\n　いこっかなあ、って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I brought it over, and I bumped right into Kaede in the hallway. And I figured, while I'm here, why not take a peek at Rin-chan brooding over his exam results, riding the roller coaster of hope and despair?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たそがれる顔が\\n　ご所望でしたらどうぞ\\n　存分にご覧下さい。\\n　ほら、麻弓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's a wistful face you're after, please, look all you like. Go on, Mayumi, show her.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、桜の様子どうなの？\\n　最近会ってないんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But how's Sakura doing? I haven't seen her lately.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この前スーパーで\\n　偶然会ったんですけど、\\n　元気でした。\\n　頑張ってるみたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I ran into her at the supermarket the other day, and she was doing well. It sounds like she's working hard.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ストレリチアが\\n　安全圏だったような\\n　人材だもんねえ、\\n　試験も問題無しか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, a talent like her had Strelitzia in the bag, so I guess exams are no problem either.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあー、どこの化け物\\n　ですか、それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaah, what kind of monster is that...?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……今、\\n　選ばれた民と、そうでない\\n　民との明らかな境界線を、\\n　この目ではっきりと\\n　見てしまったの\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuugh... I have just seen it clearly with my own two eyes, the sharp line between the chosen people and the unchosen, yes indeed...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓は選択すらして\\n　もらえない民だけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Although you, Mayumi, are one of the people who aren't even up for choosing.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほほーう。どういう\\n　意味なのかしらねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh-hooo. And what might you mean by that, I wonder?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪いね、前言撤回するよ。\\n　今のを別の意味に\\n　捉えられる特異な人は、\\n　別な意味で選ばれてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My apologies, I take it back. Anyone peculiar enough to find another meaning in that has been chosen, in another sense.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、だ。\\n　お前も何度か会ったこと\\n　あるはずなんだがな。\\n　八重桜。文化祭でコスプレ\\n　までさせといて忘れたとか\\n　言うなよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, you've met her a few times yourself. Sakura Yae. You even made her dress up in a costume at the culture festival, so don't tell me you forgot.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……楓も同じくらいの\\n　成績だったから、十分\\n　行けたんだけどな。\\n　惜しまれつつバーベナに\\n　来てくれたわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well... Kaede's grades were about as good, so she could easily have gone there too. They were sorry to lose her, but she came to Verbena.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私は……最初から\\n　行く所決めてましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I had... already decided where I was going from the very start.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そりゃあねえ、\\n　あそこ女学院だし。\\n　稟ちゃんと一緒に\\n　通えないもんね、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, yeah, that place is a girls' school. You couldn't go there together with Rin-chan, could you, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Au, auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「世の中、逸材だらけ\\n　なのですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The world is just crawling with talent, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ストレリチアの\\n　レベルがかなり高いのは\\n　間違いないよ。\\n　麻弓なんかがその名前を\\n　語ることすらおこが\\n　ましいくらいにね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, there is no doubt that Strelitzia's level is remarkably high. So high that it's presumptuous for the likes of Mayumi even to speak its name.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ストレリチア、\\n　ストレリチア、\\n　ストレリチア〜〜ッ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Strelitzia, Strelitzia, STRELITZIAAA!!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふっ。正面から挑んで\\n　やったのですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hah. I took it on face to face, so there...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……今初めて、\\n　麻弓のこと少しだけ尊敬\\n　してもいいかと思った」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...For the first time ever, I thought it might be okay to respect you just a little, Mayumi.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同意だね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Agreed.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『ストレリチア女学院』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Strelitzia Girls' Academy\"",
+   "status": "done"
   },
   {
    "id": "sc022_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽町より電車で三十分ほど\\nの場所にある私立学院。プロ\\nの技術者を多数招いての実践\\n的な授業が特徴で、寮は無い\\nものの日本中から入学希望者\\nの集まるお嬢様学院。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A private academy about thirty minutes by train from Koyo Town. Known for practical classes with many invited professionals. It has no dormitory, yet this school for refined young ladies draws applicants from all over Japan.",
+   "status": "done"
   },
   {
    "id": "sc022_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえねえ、稟くん、\\n　カエちゃん。お客様だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, hey, Rin-kun, Kae-chan. You've got a visitor!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日はお父様も無しで、\\n　本当に一人で来た\\n　みたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Father is not with her today. It seems she really did come all by herself.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ネリネは困ったように言い\\nながら、一人の少女の両肩に\\n手を置いて前に出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looking a little troubled as she spoke, Nerine put her hands on a girl's shoulders and brought her forward.",
+   "status": "done"
   },
   {
    "id": "sc022_0059",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん？\\n　どうかしたんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan? Is something the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0062",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に、何かあった\\n　わけじゃあなさそう\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It doesn't look as if anything in particular has happened...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、なにか\\n　いつものプリムラとは\\n　違う箇所があるはずだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...No, there must be something about Primula that's different from usual.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ミニゲーム\\n『間違い探し』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Minigame: \"Spot the Difference\"",
+   "status": "done"
   },
   {
    "id": "sc022_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正しい画像を記憶し、\\nその後表示される\\n間違った画像との\\n相違点をタッチペンで\\nタッチしよう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Memorize the correct picture, then use the stylus to touch the differences in the incorrect picture that appears after it!",
+   "status": "done"
   },
   {
    "id": "sc022_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "最初、上画面に正しい\\n画像が表示されます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "First, the correct picture is shown on the top screen.",
+   "status": "done"
   },
   {
    "id": "sc022_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "制限時間内に、\\n正しい画像を記憶\\nしましょう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Memorize the correct picture within the time limit.",
+   "status": "done"
   },
   {
    "id": "sc022_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その際、下画面には\\n制限時間が表示\\nされています。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "While you do, the time limit is shown on the bottom screen.",
+   "status": "done"
   },
   {
    "id": "sc022_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "右下の「ＳＫＩＰ」を\\nタッチすると、制限時間\\nが残っていても正しい\\n画像を消して間違い探し\\nを実行します。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If you touch \"SKIP\" at the bottom right, the correct picture disappears and Spot the Difference begins, even if there is time left.",
+   "status": "done"
   },
   {
    "id": "sc022_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "下画面に画像が出現\\nしたら、正しい画像との\\n相違点をタッチペンで\\nタッチしてね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When a picture appears on the bottom screen, use the stylus to touch whatever is different from the correct picture.",
+   "status": "done"
   },
   {
    "id": "sc022_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ミスタッチを少なく、\\nそしてなるべく早く\\n解答したほうが高得点\\nとなります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The fewer wrong touches you make and the faster you answer, the higher your score.",
+   "status": "done"
   },
   {
    "id": "sc022_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでは、\\nレッツ・スタート！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All right, let's start!",
+   "status": "done"
   },
   {
    "id": "sc022_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ。\\n　何かあったのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula. Did something happen?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何かいつもとは違うのに。\\nその間違いを俺は全て理解\\nできず、プリムラに\\n直接尋ねた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something was different from usual. But I couldn't work out everything that was wrong, so I asked Primula directly.",
+   "status": "done"
   },
   {
    "id": "sc022_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Never mind.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、リムちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "首を傾げる俺たちをよそに、\\nプリムラは何か寂しそうに\\n教室を出て行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "While we stood there tilting our heads, Primula walked out of the classroom, looking somehow lonely.",
+   "status": "done"
   },
   {
    "id": "sc022_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　何かあったのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder if something happened to Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少し、落胆している\\n　ようにも見えました\\n　けれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She looked a little disheartened to me...\"",
+   "status": "done"
   },
   {
    "id": "sc022_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、全員席につけ！\\n　勉強というものは身に\\n　ついてなければ\\n　意味がないからな。\\n　試験期間が過ぎて\\n　どれくらいだらけているか\\n　判定してやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, everyone in your seats! Studying is pointless unless it sticks. I'm going to judge just how far you've let yourselves go now that exams are over.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「うわ、もうそんな時間！？\\n　それじゃあボクは\\n　これでっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, is it that time already!? Okay, I'm outta here!\"",
+   "status": "done"
   },
   {
    "id": "sc022_0083",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで何かを期待している\\nみたいな目で、プリムラは\\n俺達を見続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula kept looking at us, with eyes that almost seemed to be hoping for something.",
+   "status": "done"
   },
   {
    "id": "sc022_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、本当に\\n　どうかしたのか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula, seriously, what's wrong...?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0087",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんでもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺でも分かるくらいに\\n寂しそうな背中を向けて、\\nプリムラは教室を出て\\n行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula turned her back on us and left the classroom. Even I could tell how lonely that back looked.",
+   "status": "done"
   },
   {
    "id": "sc022_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何を、気付いて\\n　ほしかったんだろう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What was it she wanted us to notice...?\"",
+   "status": "done"
   },
   {
    "id": "sc022_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、プリムラにとっては\\n　充分何かだな。\\n　黒玉がいない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, to Primula that's a lot more than nothing. Kurotama is missing.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気付いてやれなきゃ、\\n　何もしてやれないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we don't notice, we can't do anything for her, either.\"",
+   "status": "done"
   },
   {
    "id": "sc022_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、修正」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, time to correct this.\"",
+   "status": "done"
   }
  ]
 }

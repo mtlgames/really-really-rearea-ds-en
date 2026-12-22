@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　桜は知ってたのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you knew about it, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　楓ちゃんに内緒にって\\n　頼まれてたんだけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hm. Kaede-chan asked me to keep it a secret from you, though.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓のクラブでの奮闘を\\n聞いた翌日。桜はそのことを\\n聞いていたと知って、\\n少しだけ寂しく思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the day after I'd heard about Kaede's struggles at her club. Learning that Sakura had known all along made me feel just a little lonely.",
+   "status": "done"
   },
   {
    "id": "sc077_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、俺に黙っていたかった\\n気持ちも分かるので何も\\n言えないんだけども。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then again, I could understand why she'd want to keep it from me, so I couldn't really complain.",
+   "status": "done"
   },
   {
    "id": "sc077_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか、亜沙先輩から\\n　そんな風に流れちゃう\\n　なんてビックリ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never thought it would get out through Asa-senpai, of all people. What a surprise.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの先輩、まったく\\n　もって侮りがたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That senpai is truly not to be underestimated.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「けど楓の奴、やっぱり無茶\\n　したりしてないだろうな。\\n　いきなり中華鍋いっぱいに\\n　砂入れて振ったり\\n　とか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, I hope Kaede's not overdoing it after all. Like suddenly filling a wok to the brim with sand and tossing it around...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、結構マンガとか\\n　好きなんだね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're quite the manga fan, aren't you, Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の奴、一度その気に\\n　なるとかなり無理する\\n　からなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Once Kaede sets her mind to something, she really pushes herself...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん、見学許可\\n　もらってるんだよね。\\n　そんなに心配なら素直に\\n　見学行けばいいのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun, you have permission to observe, don't you? If you're that worried, you could just go in and observe like a normal person.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今まで黙ってたって\\n　ことは、努力してる姿を\\n　あまり見られたくないって\\n　ことだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If she kept quiet about it until now, that means she doesn't really want to be seen working at it, right?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺が見てるって知ったら、\\n　楓もやりにくいだろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If Kaede knew I was watching, it'd be harder for her, too.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……でも稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...But Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それって、ただの\\n　覗きじゃないのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't this just plain peeping...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや。見守ってるだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. I'm merely watching over her.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……日本語って\\n　本当に便利だよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Words really are convenient things, aren't they...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「心配なら素直に\\n　そういえばいいのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you're worried, you could just come out and say so.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呆れたような、けれども\\nどこかおかしそうな桜の\\n声を、俺はあえて聞こえない\\nフリをした。\\nそのまま、家庭科室内の\\n様子を静かに見続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura sounded exasperated, and yet somehow amused. I deliberately pretended not to hear, and went on quietly watching what was happening inside the home ec room.",
+   "status": "done"
   },
   {
    "id": "sc077_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、\\n　何か違うんですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Something about it still isn't right.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うーん。正直それだけ\\n　出来てれば問題ないと\\n　思うんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm. Honestly, if you can do it that well, I don't see any problem.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、やっぱり\\n　試食してみると亜沙先輩の\\n　とは違うんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But when I taste it, it really is different from yours, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「出来るなら、最高の\\n　ものを作りたいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I can, I want to make the very best there is.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、より美味しく\\n　作りたいっていう思いを\\n　叶えるのが、このクラブの\\n　趣旨だし、\\n　いいことだけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, helping people who wanna make things taste better is what this club's all about, so that's a good thing.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、それだけ\\n　真剣なのは、やっぱり\\n　稟ちゃんのためなの\\n　かな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But the reason you're so serious about it... would that be for Rin-chan's sake, hmm?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeek!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩のニヤリ笑いによる\\n口撃に、楓が大きく転び\\nかける。\\n手にしていたフライパン\\nから、製作途中のオムレツが\\n綺麗に空を舞った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai's verbal attack, delivered with a grin, very nearly knocked Kaede off her feet. From the frying pan in her hand, a half-made omelette soared gracefully into the air.",
+   "status": "done"
   },
   {
    "id": "sc077_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、や、\\n　だ、だめですっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, n-no, d-don't fall!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "悲鳴のような声をあげ、\\n楓は大慌てでフライパンを\\n差し出した。\\nそれはどこかの大道芸でも\\n見ているみたいに、\\nフライパンの中へと綺麗に\\n戻る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With something close to a scream, Kaede frantically thrust out the frying pan. Like something out of a street performance, the omelette dropped neatly back into it.",
+   "status": "done"
   },
   {
    "id": "sc077_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう……今大事なところ\\n　なんですから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly... I'm at a very important part right now...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あはは。ごめんごめん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahaha. Sorry, sorry.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもさあ、そうやって顔\\n　赤らめながら語ってれば、\\n　誰でもそう思うわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But c'mon, when you talk about it with your face all red like that, anybody would think so.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's not...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が言ってた『とある人』\\n　って、稟ちゃんのこと\\n　なんでしょ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That 'certain someone' you told me about, Kaede. That's Rin-chan, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が練習用に買ってきた\\n　材料、お味噌入ってた\\n　わよね。\\n　やっぱり、オムレツの後で\\n　作ってみるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There was miso in the ingredients you bought to practice with, right, Kaede? So you are gonna try making it after the omelette?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私、今まで作ったこと\\n　ないんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I've never made it before.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ないって……あれを？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never...? You mean, that?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……思い返してみると、\\n　私、子供の頃に聞いて\\n　知ってたんですよね。\\n　それが心のどこかに\\n　残ってて、ずっと避けて\\n　いたんだと思います」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Thinking back on it, I'd heard about it when I was a child, so I did know. I think that stayed somewhere in my heart, and I'd been avoiding it all this time.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから……作り方、\\n　分からなくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why... I don't know how to make it...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟ちゃんと楓って、\\n　二人の間に何があったの？\\n　ボクが思ってるような\\n　幼馴染の関係じゃない\\n　わよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What happened between you and Rin-chan, Kaede? You two aren't the kind of childhood friends I've been picturing, are you?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0040",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "返答は無かった。\\n僅かに翳る楓の表情に、\\n亜沙先輩は仕方ないかな、\\nと肩をすくめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was no answer. A faint shadow crossed Kaede's face, and Asa-senpai shrugged, as if to say it couldn't be helped.",
+   "status": "done"
   },
   {
    "id": "sc077_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、最初の\\n　段階でもう少し激しく\\n　フライパン振った方が\\n　いいかもね。\\n　家と違ってフッ素加工の\\n　フライパンなんて、\\n　ここないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For now, maybe you should shake the frying pan a bit harder in the first stage. It's not like home, y'know. We don't have any fancy nonstick pans here.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「かなり激しくしていた\\n　つもりだったん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought I was shaking it quite hard already...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「鉄だとかなり高温に\\n　しないといけないから、\\n　これでもか、っていう\\n　くらい手早くないと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With iron, you've gotta get it really hot, so you need to be quick, and I mean crazy quick.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、稟ちゃん。\\n　今日も見学？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-chan. Here to observe again today?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeek!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「冗談よ、冗談。\\n　火を使ってる時に気を\\n　そらすと危ないわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kidding, just kidding. It's dangerous to get distracted when you're using fire, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そらさせたのは\\n　亜沙先輩ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You're the one who distracted me, Asa-senpai!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だってぇ、そこまで激しい\\n　反応二回も繰り返すなんて\\n　思わないもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I never thought you'd react that hard twice in a row.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓って、本当に稟ちゃんに\\n　関してだと敏感よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really are sensitive when it comes to Rin-chan, aren't you, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、驚いた……\\n　本気で気付かれてるの\\n　かと思った……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That scared me... I thought she'd really spotted us...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ、本当に覗いてる\\n　事の方が驚きだと\\n　思うけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think the scarier part is that you really are peeping...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ見てるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you going to keep watching?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、頑張ってるところも\\n　充分見れたしな。\\n　もう戻るよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, I've seen plenty of how hard she's working. I'm heading back.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は立ち上がると、\\nそのまま家庭科室の扉から\\n距離を取った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stood up and moved away from the door of the home ec room.",
+   "status": "done"
   },
   {
    "id": "sc077_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、\\n　昇降口は反対だよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, the school entrance is in the other direction, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅くまで頑張ってる\\n　女の子を一人で帰らせるの\\n　ってどう思う？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you think of letting a girl walk home alone when she's been working hard until this late?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いいな、楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Lucky Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　何か言ったか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? Did you say something?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえいえ、何も。\\n　それじゃあ私はこれで\\n　帰るね。\\n　楓ちゃんにもよろしく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no, not a thing. Well, I'll be going home now. Say hi to Kaede-chan for me.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、また明日」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, see you tomorrow.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二つのおさげを揺らしながら\\n去っていく桜を見送ると、\\n俺も教室へと身体を翻した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched Sakura walk away, her two braids swinging, then turned around and headed for the classroom myself.",
+   "status": "done"
   },
   {
    "id": "sc077_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "陽も傾き、教室は痛い\\nくらいの赤に染まっていた。\\n壁にかけられた時計を\\nみれば、下校時間まで\\nあと五分ほど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sun was low, and the classroom was dyed a red so deep it almost hurt. The clock on the wall said there were about five minutes left until everyone had to be out of the school.",
+   "status": "done"
   },
   {
    "id": "sc077_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そろそろ、かな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Any minute now, I guess.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう呟き、俺は大きく\\n伸びをする。そして、\\nその感覚を支持するように、\\n入り口の扉が開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that murmur, I had a good long stretch. And, as if to prove my hunch right, the classroom door opened.",
+   "status": "done"
   },
   {
    "id": "sc077_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work today.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……り、稟くん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? R-Rin-kun!?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前のように声を\\nかける俺の姿を見て、\\n楓は驚きに目を\\n見開いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the sight of me greeting her as if it were the most natural thing in the world, Kaede's eyes went wide with surprise.",
+   "status": "done"
   },
   {
    "id": "sc077_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　もしかして、待っていて\\n　くれたんですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... were you waiting for me, by any chance...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「早く帰っても、\\n　特にやることあるわけじゃ\\n　ないしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not like I'd have anything to do if I went home early.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらカバン」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, give me your bag.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃ、帰ろうぜ。\\n　今日はやたらと腹が\\n　減ってるんでさ、\\n　悪いけど、夕飯早めに\\n　頼めるか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, let's go home. I'm absolutely starving today. Sorry to ask, but could you make dinner a bit early?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はいっ。\\n　帰ったらすぐに\\n　準備しますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes! I'll start on it as soon as we get home.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しそうに、小走りで\\n俺の後を追ってくる楓。\\n茜色に染まる互いの身体を\\nどこか照れくさそうに\\n見つめ合いながら、\\n俺たちは真っ直ぐ家へと\\n歩いていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede happily trotted along after me. Stealing slightly bashful looks at each other, both of us dyed crimson by the sunset, we walked straight home.",
+   "status": "done"
   },
   {
    "id": "sc077_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそのまま台所に行き\\n料理を始める楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there, Kaede went straight to the kitchen and started cooking.",
+   "status": "done"
   },
   {
    "id": "sc077_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『稟くんは\\n　座っててください』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Please sit down, Rin-kun.'",
+   "status": "done"
   },
   {
    "id": "sc077_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手伝おうとした俺を\\n台所から追い出し、\\nたどたどしい手つきで\\n楓は料理を始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd tried to help, only to be chased out of the kitchen. With unsteady hands, Kaede began to cook.",
+   "status": "done"
   },
   {
    "id": "sc077_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ミニゲーム\\n『クッキング』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Minigame: \"Cooking\"",
+   "status": "done"
   },
   {
    "id": "sc077_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このミニゲームはまず\\n材料を選択し、任意の\\n料理を作るのが目的です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In this minigame, you first choose your ingredients, then cook a dish of your choice.",
+   "status": "done"
   },
   {
    "id": "sc077_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なお、今回のプレイでは\\n材料はすでに楓が選んで\\nしまったようです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For this round, however, it looks like Kaede has already chosen the ingredients.",
+   "status": "done"
   },
   {
    "id": "sc077_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "タイトルから選択した時は\\n材料選択も楽しんでね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When you play from the title screen, have fun choosing the ingredients, too.",
+   "status": "done"
   },
   {
    "id": "sc077_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なお、材料は最初から全て\\n持っておらず、ゲームを\\n進めると増えていきます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You don't have all of the ingredients at the start. You'll get more as you progress through the game.",
+   "status": "done"
   },
   {
    "id": "sc077_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "材料が増えるほど、作れる\\n料理のレパートリーも増加\\nしていきます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The more ingredients you have, the more dishes you'll be able to make.",
+   "status": "done"
   },
   {
    "id": "sc077_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "材料を選んだ後は\\nいよいよ調理です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once you've chosen your ingredients, it's finally time to cook.",
+   "status": "done"
   },
   {
    "id": "sc077_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "調理は鍋をかき回すことで\\n進んでいきます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You cook by stirring the pot.",
+   "status": "done"
   },
   {
    "id": "sc077_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "矢印の回る向きと、\\nその矢印の回る速さと\\n同じように下画面を\\nタッチペンで回します。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Draw circles on the bottom screen with the stylus, matching the direction and the speed of the spinning arrow.",
+   "status": "done"
   },
   {
    "id": "sc077_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "矢印より早すぎたり\\n遅すぎると減点です。\\n上手くいってる間は\\nＣＨＡＩＮが続いて\\nいきます。続けば\\n続くほどスコアはＵＰ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You lose points if you go much faster or slower than the arrow. As long as you're doing well, your CHAIN keeps going. The longer it lasts, the more your score goes UP!",
+   "status": "done"
   },
   {
    "id": "sc077_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "矢印の速さや向きは\\n変化することがあるので\\n注意しながら回そう！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The arrow's speed and direction can change, so watch it carefully as you stir!",
+   "status": "done"
   },
   {
    "id": "sc077_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでは、\\nレッツ・スタート！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All right, let's start!",
+   "status": "done"
   },
   {
    "id": "sc077_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ガシャーン！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Craaash!",
+   "status": "done"
   },
   {
    "id": "sc077_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、大丈夫か楓！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Are you all right, Kaede!?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "台所から鍋などが落ちる\\n音がして、あわてて台所を\\n覗き込む。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hearing pots and pans falling in the kitchen, I rushed over and looked in.",
+   "status": "done"
   },
   {
    "id": "sc077_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "床には失敗した料理が\\n無残に散らばっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The failed dish was scattered pitifully all over the floor.",
+   "status": "done"
   },
   {
    "id": "sc077_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kae...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "声をかけようとして\\n途中でやめた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I started to call out to her, but stopped halfway.",
+   "status": "done"
   },
   {
    "id": "sc077_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なぜなら、楓の目はまだ\\nやる気に満ちていたからだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because Kaede's eyes were still full of determination.",
+   "status": "done"
   },
   {
    "id": "sc077_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ここは料理が出来るまで\\n見守るってのが男の\\n仕事だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At a time like this, a man's job is to watch over her until the meal is ready.",
+   "status": "done"
   },
   {
    "id": "sc077_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓、がんばれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Hang in there, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓に聞こえないよう、\\nそっと囁くのだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I whispered it softly, so that Kaede wouldn't hear.",
+   "status": "done"
   },
   {
    "id": "sc077_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほう、\\n　今日はなめこ汁かい。\\n　めずらしいなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oho, nameko soup today? Now there's a rare sight.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、俺の好物ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's a favorite of mine, sir.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "食卓の上に並んだ夕食の中、\\n真っ先に目についたのは、\\n昨日俺が言ったばかりの\\n好物だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Of everything laid out for dinner on the table, the first thing to catch my eye was the favorite dish I'd mentioned only yesterday.",
+   "status": "done"
   },
   {
    "id": "sc077_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、\\n　まだ練習中で……\\n　本当は、もっと上達して\\n　からって思ってたんです\\n　けど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, I'm still practicing... I really meant to wait until I'd gotten better at it, but...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「飲んでみてもらえ\\n　ますか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you try some, please...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　では早速いただこうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hm. Then allow me to dig right in!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さんはまだです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not you yet, Dad...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, dear...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　よく味わって\\n　いただかないとな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, I'd better savor every drop.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不安そうな、緊張しきった\\n瞳に見つめられながら、\\n俺はそのお椀をそっと\\n口へと運ぶ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With her anxious, terribly tense eyes fixed on me, I slowly raised the bowl to my lips.",
+   "status": "done"
   },
   {
    "id": "sc077_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして一口。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And took one sip.",
+   "status": "done"
   },
   {
    "id": "sc077_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、ど、\\n　どうでしょう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-H-How is it...?\"",
+   "status": "done"
   },
   {
    "id": "sc077_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、いや普通に\\n　美味しいよ、これ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow. No, this is honestly good.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc077_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「数年ぶりに飲んだからさ、\\n　なんか懐かしいよ。\\n　うん、本当に美味い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I haven't had it in years, so it kind of takes me back. Yeah, it's really delicious.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、おかわりも\\n　ありますから。\\n　たくさん飲んで下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, there's more if you'd like seconds. Please have as much as you want.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙ぐんだ目で、本当に\\n嬉しそうに笑う楓。\\nその笑顔を見て、\\n俺も嬉しくなってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With tears in her eyes, Kaede smiled, looking truly happy. Seeing that smile made me happy, too.",
+   "status": "done"
   },
   {
    "id": "sc077_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「元々、母さんの味でしか\\n　覚えてなかったなめこ汁\\n　だけどさ、これからは\\n　この味で、もっともっと\\n　好物になりそうだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The only nameko soup I ever really knew was the way my mom made it. But from now on, with this flavor, I think it's going to be even more of a favorite.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私、もっともっと\\n　頑張りますからっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'll work even harder, and harder still!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これからも、\\n　もっともっと、\\n　今よりずっと美味しく\\n　作れるようになります\\n　からっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll keep getting better and better, so that I can make it much, much more delicious than it is now!\"",
+   "status": "done"
   },
   {
    "id": "sc077_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　父親として複雑なくらいに\\n　いい顔をするねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief... That's such a lovely look on your face that, as your father, I have mixed feelings.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に、いい顔だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Truly, a lovely look.\"",
+   "status": "done"
   },
   {
    "id": "sc077_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういうおじさんも、\\nやっぱりいい顔してますよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You've got a pretty lovely look on your own face, you know, Mikio-san.",
+   "status": "done"
   }
  ]
 }

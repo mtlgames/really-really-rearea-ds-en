@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さて、放課後になったのは\\nいいとして、約束を守るなら\\n家庭科室へと足を伸ばす\\nべきなんだけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So, school was over for the day, which was all well and good, and if I meant to keep my promise, I ought to be heading for the home ec room...",
+   "status": "done"
   },
   {
    "id": "sc074_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、いた。楓ー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, there she is. Hey, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc074_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、り、稟くん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh!? R-Rin-kun!?\"",
+   "status": "done"
   },
   {
    "id": "sc074_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すみません！\\n　私、これから行かなくちゃ\\n　いけない所が\\n　あるんですっ。\\n　今日も先に帰っていて\\n　もらえますかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm sorry! There's somewhere I have to be right now! Would you please go home ahead of me again today!?\"",
+   "status": "done"
   },
   {
    "id": "sc074_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言い終わるが早いか、\\n楓は振り返ると迷うことなく\\n走って逃げ出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words were barely out of her mouth when Kaede turned around and, without a moment's hesitation, ran for it.",
+   "status": "done"
   },
   {
    "id": "sc074_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの楓が、周囲の目を\\n気にすることもなく全力で\\n廊下を走って逃げる。\\nこれはやっぱり何かを隠して\\nるといっていいだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede, of all people, was fleeing down the hallway at full speed without a thought for who might be watching. I think it's safe to say she's hiding something.",
+   "status": "done"
   },
   {
    "id": "sc074_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当なら追いかけて捕まえた\\n後に話を聞きたいところ\\nだけれど、楓のやつ運動神経\\nも抜群だからなあ……\\n足には俺も自信あるけれど、\\nさすがに追いつけそうに\\nない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ideally I'd have chased her down, caught her, and heard her out, but Kaede happens to be a superb athlete too... I'm pretty confident in my own legs, but even I didn't think I could catch her.",
+   "status": "done"
   },
   {
    "id": "sc074_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "仕方ない、他行くか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh well. I'll try somewhere else.",
+   "status": "done"
   },
   {
    "id": "sc074_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と、その前に……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But before that...",
+   "status": "done"
   },
   {
    "id": "sc074_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、もう少し抑えろ！\\n　スカートめくれてるぞ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, slow down a little! Your bag's wide open, everything's falling out!\"",
+   "status": "done"
   },
   {
    "id": "sc074_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃああぁっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeeeek!!\"",
+   "status": "done"
   },
   {
    "id": "sc074_0011",
@@ -185,8 +185,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "これでよし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There, that'll do.",
+   "status": "done"
   },
   {
    "id": "sc074_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん！？\\n　あの、まだ残って……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun!? Um, you're still here...?\"",
+   "status": "done"
   },
   {
    "id": "sc074_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、確かに残る理由が\\n　あるにはあるんだけどな。\\n　まさかまた見つける\\n　とは思わなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I do have a reason to still be here, as it happens. I just didn't think I'd run into you again.\"",
+   "status": "done"
   },
   {
    "id": "sc074_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまできたらほら、\\n　さすがに運命と諦めて、\\n　素直に教えてくれないか？\\n　隠し事」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, now that it's come to this, how about calling it fate, giving up, and just telling me? Your secret, I mean.\"",
+   "status": "done"
   },
   {
    "id": "sc074_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、そんな、\\n　私隠し事なんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, really, I'm not keeping any secrets...\"",
+   "status": "done"
   },
   {
    "id": "sc074_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せめて目を逸らさずに\\n　言ってほしいなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wish you'd at least say that without looking away.\"",
+   "status": "done"
   },
   {
    "id": "sc074_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あうう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc074_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の指摘に楓はあからさまに\\n困った顔を浮かべると……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Caught out, Kaede looked as plainly troubled as a person can look, and then...",
+   "status": "done"
   },
   {
    "id": "sc074_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、ごめんなさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc074_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "再びダッシュで逃げ出した。\\n今度はちゃんと気にしている\\nのかスカートもめくれて\\nいない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She broke into a run and fled again. She must have been minding it this time, because her bag was shut tight.",
+   "status": "done"
   },
   {
    "id": "sc074_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あー……またか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ahh... There she goes again.\"",
+   "status": "done"
   },
   {
    "id": "sc074_0022",
@@ -350,8 +350,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "まあ楓のことだしな。\\n何かまずいことをして\\nいるってことはないだろう。\\nとりあえずは他に行くと\\nしようか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, this is Kaede. She can't be up to anything bad. I suppose I'll try somewhere else for now.",
+   "status": "done"
   }
  ]
 }

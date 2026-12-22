@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、こんな\\n　ところにいたのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is where you were, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "波打ち際では、白玉黒玉と\\n一緒に、プリムラが砂で\\n遊んでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Down by the water's edge, Primula was playing in the sand with Shiratama and Kurotama.",
+   "status": "done"
   },
   {
    "id": "sc159_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お城」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Castle.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いじっているのは、\\n五十センチくらいは\\nありそうな大きな砂の城。\\n雪祭りの雪像にも負けな\\nいんじゃないかと思える\\nような、よく出来た城だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What she was working on was a big sand castle, a good twenty inches tall. It was so well made, I'd have put it up against any snow sculpture at a snow festival.",
+   "status": "done"
   },
   {
    "id": "sc159_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、よく出来てるなあ。\\n　プリムラ、結構器用\\n　なんじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, that's really well made. You're pretty good with your hands, aren't you, Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ものを作るの……好き」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Making things... I like it.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言いながらさらに\\n細部を作り上げていく\\nプリムラの顔は、少し\\n嬉しそうだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She went on working out the finer details as she spoke, and Primula's face looked a little happy.",
+   "status": "done"
   },
   {
    "id": "sc159_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、そういえば家でも\\n　結構色々と工作してたな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh yeah, come to think of it, you were always making all kinds of things at home, too.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "つまりは、一人で時間を\\n潰すのに最適、ということ\\nなんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In other words, it must be the perfect way to kill time by yourself.",
+   "status": "done"
   },
   {
    "id": "sc159_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かにそれは一人でやっても\\n楽しいことなのかもしれない\\nけれど、少し寂しい気が\\nする。だったら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sure, it might be fun to do alone, too, but it seemed a little lonely to me. In that case...",
+   "status": "done"
   },
   {
    "id": "sc159_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お城だったら、\\n　周囲に大きな外壁とか\\n　必要じゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If it's a castle, doesn't it need a big outer wall around it?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あると\\n　多分かっこいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That would probably look cool.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし。それじゃあ\\n　そいつは俺が任されたっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All riiight. Then leave that part to me!\"",
+   "status": "done"
   },
   {
    "id": "sc159_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は言うと同時に、\\nプリムラと同じように\\nその場へと座り込む。\\nそして城のすぐ手前で砂を\\n掘り起こし始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, I plopped down on the sand just like Primula and started digging right in front of the castle.",
+   "status": "done"
   },
   {
    "id": "sc159_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の行動に、\\n？マークを浮かべて首を\\n傾げるプリムラ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula tilted her head at this behavior, a question mark practically floating above it.",
+   "status": "done"
   },
   {
    "id": "sc159_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫！\\n　何を隠そうこの俺、子供の\\n　頃から図工と技術はずっと\\n　３（五段階評価にして）を\\n　継続してきた男！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry! I'll have you know that I am a man who has gotten a steady 3 in arts and crafts ever since he was a kid! (Out of 5!)\"",
+   "status": "done"
   },
   {
    "id": "sc159_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、それはあまり胸を\\n　張れないことじゃあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, I'm not sure that's something to puff out your chest about...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結構本気で胸を張っていた\\n俺の過去を、楓が真正面から\\n破壊しながら姿を見せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Enter Kaede, demolishing head-on the past I had been puffing out my chest about in all seriousness.",
+   "status": "done"
   },
   {
    "id": "sc159_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、楓、\\n　いいところに来た。\\n　お前も参加しないか？\\n　プリムラ城の建築」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Kaede, perfect timing. Want to join in? We're building Castle Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楽しそうですね♪\\n　私も混ぜてもらって\\n　いいですか、リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That sounds like fun♪ May I join you too, Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫です！\\n　何を隠そうこの私、子供の\\n　頃から家庭科はずっと\\n　５（五段階評価にして）を\\n　継続してきた女です！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry! I'll have you know that I am a woman who has gotten a steady 5 in home economics ever since she was a kid! (Out of 5!)\"",
+   "status": "done"
   },
   {
    "id": "sc159_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、確かに凄いが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, that actually is impressive, but...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "意外にノリノリですね、\\n楓さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You're surprisingly into this, aren't you, Kaede-san?",
+   "status": "done"
   },
   {
    "id": "sc159_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけでだ、\\n　混ぜてもらっていいか？\\n　だめだといった場合は\\n　勝手に作り始めてそこに\\n　プリムラを混ぜてやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, how about it, can we join in? If you say no, Primula, we'll just start building one on our own and make you join us.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　問答無用で引き入れちゃい\\n　ますよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right. We'll drag you in, no questions asked♪\"",
+   "status": "done"
   },
   {
    "id": "sc159_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一緒に、作る……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Make it... together...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺達の強制参加に\\n対し、プリムラはわずかに\\n顔を赤らめた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Faced with this forced participation of ours, Primula blushed ever so slightly.",
+   "status": "done"
   },
   {
    "id": "sc159_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、外壁は任せろっ。\\n　楓は城の装飾と巨大化を\\n　頼むっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, leave the outer wall to me! Kaede, you're in charge of decorating the castle and making it gigantic!\"",
+   "status": "done"
   },
   {
    "id": "sc159_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。どうせなら、\\n　徹底的に大きくしちゃい\\n　ましょう。\\n　もうずっと忘れられなく\\n　なるような♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right. As long as we're at it, let's make it as big as we possibly can. So big that we'll never, ever forget it♪\"",
+   "status": "done"
   },
   {
    "id": "sc159_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして始まる大作業。\\n耐震偽装の余地なんて爪の\\n先ほどもない、本当の建築を\\n見せてやるっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so the great work began. I'd show the world what real construction looks like, without so much as a fingernail's width of room for faked earthquake-safety data!",
+   "status": "done"
   },
   {
    "id": "sc159_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また楽しそうなことしてる\\n　じゃない、土見くんたち。\\n　混ぜてもらってこよう\\n　かしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, look at that. Tsuchimi-kun and the others are up to something fun again. Maybe I'll go ask if I can join in.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やめておくことを\\n　勧めるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I would advise against it.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、あの三人だけで楽し\\n　そうなことしてるのよ？\\n　緑葉くん的にそれで\\n　いいの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Awww, but it's just the three of them having all that fun, you know? Are you really okay with that, Midoriba-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいんだよ、あれで。\\n　今のあの場所は、あの家族\\n　だけの場所さ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's fine just as it is. Right now, that spot belongs to that family and nobody else.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なるほど。\\n　確かにそうかもね。\\n　土見家一同、\\n　家族サービス中の図、\\n　かしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see. You may be right about that. Call it 'The Tsuchimi Family Enjoying Some Quality Time,' maybe?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、まずはこんな\\n　感じでどうだっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All riiight, how's this for a start!?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん後ろ！\\n　波が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun, behind you! A wave!\"",
+   "status": "done"
   },
   {
    "id": "sc159_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、やり直し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, do it over...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "過去の苦労が一瞬にして\\n無になる瞬間。人はこの\\nやり場のない怒りを、\\nいったい誰にぶつければ\\nいいというのかーっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment when all your past labors are reduced to nothing in an instant. Who, I ask you, is a man supposed to take this helpless rage out on!?",
+   "status": "done"
   },
   {
    "id": "sc159_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽町へと戻ってきたとき、\\n陽は完全に沈みきっていた。\\n何人かとは駅前で別れ、\\n疲れた身体に最後のムチを\\n打ち、自らの家へと辿り\\n着く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By the time we got back to Koyo Town, the sun had set completely. We said goodbye to some of the others in front of the station, cracked the whip over our tired bodies one last time, and made it home.",
+   "status": "done"
   },
   {
    "id": "sc159_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それでは、稟さま、\\n　楓さん、今日はお疲れ様\\n　でした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, Rin-sama, Kaede-san, thank you both so much for today. You must be tired.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ様でしたー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks for today, you two♪\"",
+   "status": "done"
   },
   {
    "id": "sc159_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、お疲れ。\\n　ゆっくり休めよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, you too. Get a good rest.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ様でした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you both for today.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これが若さか。\\n俺とは比べ物にならない\\nはしゃぎっぷりを振り撒いて\\nおきながら、その疲れを\\n微塵も感じさせない笑顔を\\n残し、二人は自宅の門を\\nくぐっていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So this is what it means to be young. They'd frolicked around so much more than I had, and yet they left us with smiles that didn't show a speck of fatigue as they went in through their own front gates.",
+   "status": "done"
   },
   {
    "id": "sc159_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然ながら、役に立たない\\n先導役を引き連れて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Naturally, with their useless chaperones in tow.",
+   "status": "done"
   },
   {
    "id": "sc159_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどただ一人。\\nネリネ邸へと向かっていく\\n途中で、プリムラがその足を\\n止める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just one of them stopped. On her way to Nerine's house, Primula's feet came to a halt.",
+   "status": "done"
   },
   {
    "id": "sc159_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………稟……楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"......Rin... Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうした、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is it, Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかしましたか、\\n　リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is something the matter, Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc159_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは一瞬何かを\\n言いかけるが……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For a moment, Primula was about to say something. But...",
+   "status": "done"
   },
   {
    "id": "sc159_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでもない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's nothing...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し迷ったのち、\\n結局それを飲み込んだ。\\nそして、一度背中を向けると\\nあとはそのまま振り返る\\nこともなくネリネ邸へと\\n入っていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She hesitated a little, and in the end she swallowed the words. Then she turned her back to us and went into Nerine's house without looking back.",
+   "status": "done"
   },
   {
    "id": "sc159_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　寂しそう、でしたね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan seemed... so lonely...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが家にいた日々を\\n少し思い出す。\\n別にムードメーカーだった\\nというわけでもない。\\n率先して騒いでいたわけ\\nでもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I thought back a little to the days when Primula lived with us. It wasn't as if she'd been the life of the party. She was never the one to start the noise, either.",
+   "status": "done"
   },
   {
    "id": "sc159_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、そこにいるという\\nだけで、何かホッとする\\n安心感があった。\\nそこにいないと、妙に\\n物足りなさを感じる、\\nそんな存在だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But just having her there was somehow a comfort, something that put you at ease. And when she wasn't there, it felt strangely like something was missing. That's who she was.",
+   "status": "done"
   },
   {
    "id": "sc159_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その姿を見ているだけで、\\n口元が自然と緩む。\\nそんな存在だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just looking at her would bring a smile to your lips. That's who she was.",
+   "status": "done"
   },
   {
    "id": "sc159_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………俺達も、\\n　今日は早めに休むと\\n　しようか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"......Maybe we should turn in early tonight, too...\"",
+   "status": "done"
   },
   {
    "id": "sc159_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどももう、プリムラは\\nこの家にはいない。\\n俺達のためを思い、\\n自分の意志で出て行った。\\nそれを引き止めるような\\n言葉を、俺が今言うわけには\\nいかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Primula isn't in this house anymore. She left of her own free will, for our sake. I can't be the one to say something now that would hold her back.",
+   "status": "done"
   },
   {
    "id": "sc159_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc159_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の気持ちを\\n察してくれたのか、\\n楓はただ優しく笑って\\nくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she'd guessed how I felt, because Kaede just gave me a gentle smile.",
+   "status": "done"
   },
   {
    "id": "sc159_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それ以上の何を\\n言うこともなく、\\n微笑んだままで門を開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without saying anything more, and still smiling, she opened the gate.",
+   "status": "done"
   }
  ]
 }

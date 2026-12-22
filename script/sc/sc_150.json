@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　あれだけ言ったのになあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. And after I told her so many times, too.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仕方ないよ。\\n　楓ちゃん、根っからの\\n　尽くし系だもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It can't be helped. Kaede-chan's the devoted type, right down to the core.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「念のため言っておく\\n　けれど、俺様は休むように\\n　言っていた派だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just so we're clear, yours truly belongs to the faction that told her to rest.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを樹達と\\n話しながら嘆息する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sighed as I talked it over with Itsuki and the others.",
+   "status": "done"
   },
   {
    "id": "sc150_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本日、十一月十日、\\n芙蓉楓の誕生日。\\nそれを祝う為に友人達に\\n声をかけ、色々と準備を\\n進めていたわけだけれども。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today is November tenth, Kaede Fuyou's birthday. I'd called our friends together to celebrate it, and we'd been getting all sorts of things ready, but...",
+   "status": "done"
   },
   {
    "id": "sc150_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お待たせしました。\\n　お料理の追加です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry to keep you waiting. Here is some more food.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かいがいしく料理を\\n運んでくる楓の姿に、\\n一同ただ苦笑する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the sight of Kaede diligently bringing in the dishes, all any of us could do was smile helplessly.",
+   "status": "done"
   },
   {
    "id": "sc150_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、亜沙先輩と\\n　カレハ先輩がいてくれた\\n　のが助かったな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, at least it was a big help having Asa-senpai and Kareha-senpai here.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に、楓ちゃん\\n　らしいよね。\\n　常に、誰かのために、\\n　っていう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It really is just like Kaede-chan. She's always doing things for somebody else.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、海外じゃあ\\n　誕生日の捉え方もまた\\n　違うしね。\\n　本人が望むなら、\\n　こういうのもありじゃあ\\n　ないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, people overseas have a different notion of what birthdays are for. If it's what the lady herself desires, why shouldn't it be done this way?\"",
+   "status": "done"
   },
   {
    "id": "sc150_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かになあ。\\n　でもまあ、さすがに\\n　ちょっと働きすぎだろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess so. Still, she's definitely working too hard.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんと言っても楓だし、\\n納得は出来るものの、\\nどうしても苦笑がこぼれて\\nしまう。困った娘さんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Kaede we're talking about, so it makes sense to me, but I still can't keep a wry smile off my face. What are we going to do with this girl?",
+   "status": "done"
   },
   {
    "id": "sc150_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "にしても、もう楓の誕生日。\\n秋が来てるわけだ。\\nバーベナに入学してから\\nもう半年が過ぎたんだな……\\n早いもんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, it's Kaede's birthday already. So autumn's here. Half a year has gone by since we started at Verbena... Time sure flies.",
+   "status": "done"
   },
   {
    "id": "sc150_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は場に集まっている\\n友人達を見回すと、\\n改めて笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked around at the friends who had gathered here and smiled all over again.",
+   "status": "done"
   },
   {
    "id": "sc150_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほんと、個性的で\\n騒がしい友人達ができた\\nもんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really have ended up with a colorful, noisy bunch of friends.",
+   "status": "done"
   },
   {
    "id": "sc150_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それから、デザートです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And next, here is the dessert.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして視界の端で、\\nまだ次々と笑顔で皿を\\n並べている楓に、さすがに\\n溜息が漏れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then, at the edge of my vision, I saw Kaede still setting out plate after plate with a smile, and a sigh finally escaped me.",
+   "status": "done"
   },
   {
    "id": "sc150_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heeey...\"",
+   "status": "done"
   },
   {
    "id": "sc150_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普通は自分の誕生日の\\n　料理を、そこまで自分で\\n　作ったりしないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"People don't normally cook this much of the food for their own birthday, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、自分が作ったものを\\n　みんなに食べてもらえる\\n　って嬉しいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it makes me happy to have everyone eat what I've made.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に、この娘さんは人に\\n尽くすことが好きな方で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This young lady truly does love doing things for others.",
+   "status": "done"
   },
   {
    "id": "sc150_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このチーズケーキ、\\n　リムちゃんと食べようかと\\n　思って作ったんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I made this cheesecake because I thought I would eat it together with Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ先輩直伝です♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kareha-senpai taught me how to make it herself♪\"",
+   "status": "done"
   },
   {
    "id": "sc150_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓さん、さすがに\\n　亜沙ちゃんのお弟子さん\\n　ですわ♪\\n　とっても飲み込みが\\n　早くて、ほとんど教える\\n　ことなんてありません\\n　でしたのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-san is Asa-chan's apprentice indeed♪ She picks things up so very quickly that there was hardly anything left for me to teach her.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなあ、亜沙先輩や、\\n　カレハ先輩と比べると、\\n　本当にまだまだですよ、\\n　私……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no, compared to you and Asa-senpai, I still have such a long way to go, Kareha-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc150_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに、\\nけれど嬉しそうに笑う楓。\\n亜沙先輩とカレハ先輩は、\\n今の楓にとって本当に\\n目標だもんな。\\n誉められれば嬉しくて\\n当然だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede smiled, bashful but happy. Asa-senpai and Kareha-senpai really are who she's aiming to be right now. Of course she'd be happy to be praised by them.",
+   "status": "done"
   },
   {
    "id": "sc150_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、結構上手く出来た\\n　とは思うんです。\\n　よかったらぜひ食べて\\n　下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, I do think it came out quite well. Please have some, if you'd like.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「安心してくれ。むしろ\\n　樹の分を奪うつもりで\\n　いっぱいだ、俺は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't you worry. In fact, I fully intend to steal Itsuki's share too.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は肉食獣の目で\\n正面にいる男を見ると、\\n不敵に笑った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at the man across from me with the eyes of a carnivore and grinned fearlessly.",
+   "status": "done"
   },
   {
    "id": "sc150_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、あとどのくらい\\n　あるんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How much more is there, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc150_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、今ので最後です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that was the last of it.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし。じゃあ始めるか。\\n　早く始めないと、\\n　プリムラに全部\\n　チーズケーキを取られ\\n　そうだしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good. Then let's get started. If we don't hurry, it looks like Primula's going to take the whole cheesecake for herself.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同意とばかりに激しく頷く\\n列席者一同。俺は楓を隣の\\n席に座らせると、ケーキに\\n刺さったロウソクへと火を\\nつけていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone at the table nodded furiously in agreement. I sat Kaede down in the seat next to mine and began lighting the candles stuck in the cake.",
+   "status": "done"
   },
   {
    "id": "sc150_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこかワクワクとした目で、\\nそんな俺の行為を眺める楓。\\nやっぱり、何歳になろうとも\\n楽しいものだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede watched me do it, her eyes sparkling with a kind of excitement. I guess this is fun no matter how old you get.",
+   "status": "done"
   },
   {
    "id": "sc150_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right then, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes!\"",
+   "status": "done"
   },
   {
    "id": "sc150_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして誕生会が始まる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so the birthday party begins.",
+   "status": "done"
   },
   {
    "id": "sc150_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉楓という少女が\\nこの世界に生まれてきて\\nくれたことに、心から\\n感謝する日。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A day to be thankful, from the bottom of our hearts, that a girl named Kaede Fuyou was born into this world.",
+   "status": "done"
   },
   {
    "id": "sc150_0038",
@@ -590,8 +590,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "ハッピーバースディ、楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Happy birthday, Kaede.",
+   "status": "done"
   },
   {
    "id": "sc150_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません、テーブル、\\n　そこもう少し空けて\\n　もらえますか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse me, could you clear a little more space on the table there?\"",
+   "status": "done"
   },
   {
    "id": "sc150_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、ここここ。\\n　なんとかなりそう……\\n　っとオッケー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, here, here. I think I can manage... there, all set.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうございます。\\n　それじゃあ、\\n　これお願いしますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you very much. Then could you take this, please?\"",
+   "status": "done"
   },
   {
    "id": "sc150_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはーい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'aaam.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なあ、楓。さすがに\\n　働きすぎじゃないか？\\n　自分の誕生日に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Hey, Kaede. Aren't you working too hard? It's your own birthday.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ。\\n　後デザートだけでおしまい\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm fine. There's only the dessert left, and then I'm finished.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリ笑ってキッチンへと\\n引っ込む楓。まあ、楓らしい\\nといえばらしいんだけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede gave me a bright smile and vanished back into the kitchen. Well, I suppose that's just like her.",
+   "status": "done"
   },
   {
    "id": "sc150_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、これで料理も\\n　揃ったな。早速始めると\\n　しようか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, that's all the food on the table. Let's get right to it.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の席の前に置かれた\\nバースデーケーキ。\\nもちろんロウソク付き。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The birthday cake stood in front of Kaede's seat. With candles in it, of course.",
+   "status": "done"
   },
   {
    "id": "sc150_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "次々と火の灯されていく\\nそれを、楓がどこか\\n楽しそうに見ていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede watched with a kind of delight as they were lit, one after another.",
+   "status": "done"
   },
   {
    "id": "sc150_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「では、全部灯った\\n　ところで、楓ちゃん\\n　どうぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And now that they're all lit, go ahead, Kaede-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc150_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes!\"",
+   "status": "done"
   },
   {
    "id": "sc150_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして始まる誕生会。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so the birthday party begins.",
+   "status": "done"
   },
   {
    "id": "sc150_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉楓という少女が\\nこの世界に生まれてきて\\nくれたことに、今は心から\\n感謝を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For now, let us be thankful, from the bottom of our hearts, that a girl named Kaede Fuyou was born into this world.",
+   "status": "done"
   },
   {
    "id": "sc150_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ハッピーバースデイ、楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Happy birthday, Kaede.",
+   "status": "done"
   },
   {
    "id": "sc150_0054",
@@ -830,8 +830,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "……それにしても、\\n賑やかだな。楓の誕生日を\\n祝うとき、こんなに人が\\n集まったのは初めてだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It sure is lively, though. This is the first time so many people have gathered to celebrate Kaede's birthday.",
+   "status": "done"
   },
   {
    "id": "sc150_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これって、\\n　まだ俺達が一学年の時の\\n　誕生会だしな。\\n　今年はまだ来てないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is the birthday party from back when we were still first years, after all. This year's hasn't come yet, either.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この頃の俺たちは、\\n　おじさんがいなくなって\\n　しまえば、まだ二人きり\\n　だった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Back then, once Mikio-san was away, it was still just the two of us.\"",
+   "status": "done"
   },
   {
    "id": "sc150_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それだけ家族として\\n　大切な位置にいるってこと\\n　だよな、プリムラが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It just goes to show how important a place Primula holds in our family.\"",
+   "status": "done"
   }
  ]
 }

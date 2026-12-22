@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、危ないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, that's dangerous.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だめだよりんくん。\\n　お願いだからやめて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, Rin-kun, don't. Please, please stop it.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必死に二人が止めるけど、\\nボクは止める気なんて\\nまったくなかった。\\nやるのは今日が初めて\\nじゃない。\\nもう何度もやっている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The two of them were trying their hardest to stop me, but I wasn't going to stop at all. Today wasn't my first time doing this. I'd done it lots of times already.",
+   "status": "done"
   },
   {
    "id": "sc122_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "立ったままブランコを\\n揺らし、高く、高く、\\nもっと高いところまで\\n上がっていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Standing up on the swing, I made it go high, and higher, and even higher.",
+   "status": "done"
   },
   {
    "id": "sc122_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体が、地面と平行に\\nなるくらいまで揺らして\\n下を見る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I swung until my body was almost flat with the ground, and looked down.",
+   "status": "done"
   },
   {
    "id": "sc122_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今にも泣きそうな楓と、\\n一生懸命に僕を止めようと\\nしている桜。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was Kaede, who looked like she'd cry any second, and Sakura, who was trying as hard as she could to stop me.",
+   "status": "done"
   },
   {
    "id": "sc122_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大丈夫。\\nこれが初めてじゃない。\\n確かに、最初のうちは何回か\\n失敗してケガもした。\\nもっと低い所からだった\\nけど、それでもすっごく\\n痛かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's okay. This isn't my first time. Sure, I messed up a few times at the start and got hurt. That was from lower down, but it still hurt a whole lot.",
+   "status": "done"
   },
   {
    "id": "sc122_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、楓にも桜にもかっこ\\n悪いところを見せたくない\\nから、我慢して練習した。\\n何度も何度も練習してた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I didn't want Kaede or Sakura to see me look uncool, so I put up with it and practiced. I practiced over and over and over.",
+   "status": "done"
   },
   {
    "id": "sc122_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからもう大丈夫。\\n最近は、一度だって\\n失敗してない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So now it's okay. Lately I haven't messed up even once.",
+   "status": "done"
   },
   {
    "id": "sc122_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろに引っ張られるみたいに\\n揺れていくブランコ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The swing went back, like something was pulling me from behind.",
+   "status": "done"
   },
   {
    "id": "sc122_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今度はさっきの反対側。\\n下を向きながら地面と\\n平行になって、ほんの少し\\nだけ空中で止まったかなって\\n思うと一気に落ちていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now I was on the other side from before. I was looking down, flat with the ground, and just when I thought I'd stopped in the air for a teeny moment, I went down in a rush.",
+   "status": "done"
   },
   {
    "id": "sc122_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのまま反対側に上がって\\nいく勢いを利用して、\\n一番高い位置へと昇った\\n瞬間、ボクは勢いよく前に\\n跳んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I used that speed to go up the other side, and the second I got to the very highest spot, I jumped forward as hard as I could.",
+   "status": "done"
   },
   {
    "id": "sc122_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "地面が下に見える。\\n身体が空中に浮いている。\\nボクは空を飛びながら、\\n下にいる桜と楓の姿を見た。\\nどちらも驚きながらボクを\\n見ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could see the ground below me. My body was floating in the air. While I was flying through the sky, I looked at Sakura and Kaede down there. They were both watching me, all surprised.",
+   "status": "done"
   },
   {
    "id": "sc122_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは本当にわずかな\\n空中飛行。なんとか転ばない\\nように地面に着地して、\\nボクは二人にＶサインを\\n向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I only flew for a tiny little while. I managed to land on the ground without falling over, and I gave the two of them a V sign.",
+   "status": "done"
   },
   {
    "id": "sc122_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわあ、\\n　りんくんすごいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, Rin-kun, that was amazing!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、\\n　ケガとか、ない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, you're not hurt or anything?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫。\\n　全然ピンピンしてるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm okay. I'm totally fine, see?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、怖くないの？\\n　あんなに高いところ\\n　飛んで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Weren't you scared, Rin-kun? Flying way up high like that?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へへん。\\n　全然平気だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heheh. It was nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、\\n　本当にすごいよね、\\n　楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wooow. He really is amazing, isn't he, Kaede-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……でも、\\n　もうあんなことしたら\\n　やだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... But I don't want you to do that ever again.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全然大丈夫なところ、\\n　見てもらえたと思うん\\n　だけどなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I thought I just showed you how totally okay it is.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だってだって、\\n　危ないし……\\n　もし落っこちたりすれば、\\n　死んじゃうかもしれ\\n　ないんだよ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, but, it's dangerous... If you fell off, you might even die!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「死んじゃったら、\\n　もう会えないんだよ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you die, we can't ever see each other again!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、わたし、りんくんと\\n　会えなくなるの……\\n　いやだもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I don't want that... I don't want to not see you anymore, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc122_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクからすれば、たくさん\\n練習をして、もう大丈夫\\nだからってやったこと。\\nだけど楓たちからすれば、\\nやっぱり危険に見えた\\nらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For me, it was something I'd practiced a lot and only did because I knew it was okay. But I guess to Kaede and Sakura it still looked dangerous.",
+   "status": "done"
   },
   {
    "id": "sc122_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓は大げさだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're making too big a deal of it, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "えっへんと胸を張って\\n言うボクに、けれど楓は\\n今にも泣きそうな顔で\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it all proud, with my chest puffed out. But Kaede looked like she was about to cry.",
+   "status": "done"
   },
   {
    "id": "sc122_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことない。\\n　何が原因で悲しいことが\\n　起こるか分からないって、\\n　お母さんだって\\n　言ってた……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I'm not. You never know what's going to make something sad happen. Even my mom said so...\"",
+   "status": "done"
   },
   {
    "id": "sc122_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　わたしも、りんくんが\\n　ケガしたりするの\\n　見たくないな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I don't want to see you get hurt either, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、今のりんくん\\n　かっこよかったよ。\\n　もう、さっすが、\\n　っていう感じだった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you were really cool just now, Rin-kun. It was like, wow, that's our Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんも、\\n　そうは思ったよね。\\n　だから、あんまり強く\\n　文句言えないんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You thought so too, right, Kaede-chan? That's why you can't get all that mad at him.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは……うん。\\n　思っちゃった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well... yeah. I did think so...\"",
+   "status": "done"
   },
   {
    "id": "sc122_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さっきまでとは違って、\\nちょっと恥ずかしそうに\\n言う楓。ほらね、っと\\n笑ってる桜。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede wasn't like before. She said it a little shyly. And Sakura was smiling, like, \"See?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うん。\\nこれだけでも頑張って\\nよかったなあって思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah. Just for this, I was glad I'd tried so hard.",
+   "status": "done"
   },
   {
    "id": "sc122_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな風に二人に\\n誉めてもらえるなら、\\nちょっとくらい痛い思いを\\nしてもガマンできる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If the two of them would praise me like this, I could put up with it even if it hurt a little.",
+   "status": "done"
   },
   {
    "id": "sc122_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "次は、何を練習しよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What should I practice next?",
+   "status": "done"
   },
   {
    "id": "sc122_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　今、何か降って\\n　こなかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Did something just fall on us?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に空から落ちてきた\\n何かに、ボクたちは\\n手のひらを前にかざす。\\nポタ、ポタ、っと冷たい\\n何かが感じられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something had suddenly dropped from the sky, so we held out our hands. Drip, drip. We could feel something cold.",
+   "status": "done"
   },
   {
    "id": "sc122_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ、降ってきた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek, it's raining!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ビショビショに\\n　なっちゃう！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're gonna get soaked!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはすごい勢いで数を\\n増して、さっきまでの天気が\\n嘘だったみたいに大雨に\\nなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The drops got more and more in no time at all, and then it was pouring, like the nice weather from before had been a lie.",
+   "status": "done"
   },
   {
    "id": "sc122_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの木の下にっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Get under that tree!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "公園の中で一番大きな\\n木の下に、ボクたちは\\n慌てて飛び込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We hurried and dove under the biggest tree in the whole park.",
+   "status": "done"
   },
   {
    "id": "sc122_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと、寒い……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm a little cold...\"",
+   "status": "done"
   },
   {
    "id": "sc122_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「早く帰らないと、\\n　風邪引いちゃうな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll catch a cold if we don't get home soon.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨、どれくらいでやんで\\n　くれるかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder how long the rain's going to take to stop...\"",
+   "status": "done"
   },
   {
    "id": "sc122_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すぐにはやみそうにない\\n強い雨。\\n風も少し出てきて寒い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The rain was so strong, it didn't look like it'd stop anytime soon. The wind was starting to blow a little, too, and it was cold.",
+   "status": "done"
   },
   {
    "id": "sc122_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc122_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「平気？　楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You okay, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。大丈夫。\\n　ちょっと寒くなった\\n　だけだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. I'm fine. I just got a little bit cold.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「走って帰っちゃった\\n　ほうがいいかも。\\n　すぐお風呂入れば\\n　あったまるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe it'd be better to run home. You'll warm up if you get right in the bath.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……\\n　それがいいかも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... Maybe that's better.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、今帰るとかなり\\n　濡れるよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But we'll get really wet if we go home now, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc122_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すぐにお風呂入れば\\n　大丈夫だよ。\\n　りんくん、一緒に入ろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll be okay if we get warm right away. We can take turns in the bath, Rin-kun, and then let's have hot cocoa together.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何度か入れてもらったことは\\nあるけど、楓の家のお風呂は\\n結構大きかった。\\nボクたち二人が一緒に\\n入っても全然余裕なくらい。\\nそれなら大丈夫そうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They'd let me use the bath at Kaede's house a few times, and it was pretty big. There was always lots and lots of hot water, enough for the both of us. So I figured we'd be okay.",
+   "status": "done"
   },
   {
    "id": "sc122_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　急いで帰ろうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let's hurry up and go home.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　それじゃあ、バイバイ。\\n　りんくん、楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Bye-bye, then. Rin-kun, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　桜もまた来週。\\n　学校で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. See you next week, Sakura. At school.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バイバイ、桜ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Bye-bye, Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc122_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクたちは木の下で\\nお別れを言うと、\\n雨の中を駆け出した。\\n幸い、楓の家はそんなに\\n遠くない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We said goodbye under the tree and ran out into the rain. Luckily, Kaede's house wasn't all that far.",
+   "status": "done"
   },
   {
    "id": "sc122_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "別にこれくらいは\\nいつものことで、だから\\nそれがその後で、あんな\\n悲しいことになるなんて……\\nボクたちは夢にも思って\\nいなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This kind of thing happened all the time. So that it would turn into something so sad later on... we never even dreamed it.",
+   "status": "done"
   }
  ]
 }

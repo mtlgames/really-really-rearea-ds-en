@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーっはっはっはっ\\n　はっはっはっは！！\\n　どーしたまー坊っ！\\n　俺はこっちだぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah-hah-hah-hah-hah-hah-hah-hah!! What's the matter, Maa-bou!? I'm over heeere!\"",
+   "status": "done"
   },
   {
    "id": "sc233_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんのなんのーっ！\\n　まだまだだよ\\n　神ちゃーんっ！\\n　ほーら、\\n　捕まえちゃうよっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all, not at aaall! I'm only getting started, Shin-chaaan! Look out, I'm going to caaatch you!\"",
+   "status": "done"
   },
   {
    "id": "sc233_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあああああああああああ\\n　ああああーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc233_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……神王様と魔王様は、\\n今日も元気いっぱいの\\nようです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...The King of Gods and the King of Devils seem to be full of energy again today...",
+   "status": "done"
   },
   {
    "id": "sc233_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも他のみんなはどこに\\n行っちゃったんでしょうか。\\n特にリムちゃんは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But where could everyone else have gone? Especially Rim-chan...",
+   "status": "done"
   },
   {
    "id": "sc233_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん？\\n　あんなところにいたん\\n　ですね。稟くんも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan? So that's where she was. And Rin-kun, too.\"",
+   "status": "done"
   },
   {
    "id": "sc233_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "作っているのは\\nお城みたいですね……\\nちょっと、張り切りすぎてる\\nような気もしますけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It looks like they're making a castle... though I do feel they may be getting a little too carried away.",
+   "status": "done"
   },
   {
    "id": "sc233_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、とっても\\n楽しそうです♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But they look like they're having so much fun♪",
+   "status": "done"
   },
   {
    "id": "sc233_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お城だったら、\\n　周囲に大きな外壁とか\\n　必要じゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If it's a castle, doesn't it need a big outer wall around it?\"",
+   "status": "done"
   },
   {
    "id": "sc233_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あると\\n　多分かっこいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That would probably look cool.\"",
+   "status": "done"
   },
   {
    "id": "sc233_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんも、こういう、物作り\\nになると、思い切りハマっ\\nちゃうタイプの人ですから、\\nそれはもうやる気満々です。\\n子供みたいに目が輝いて\\nます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun is also the type who gets completely absorbed when it comes to making things like this, so he's as motivated as can be. His eyes are sparkling like a child's.",
+   "status": "done"
   },
   {
    "id": "sc233_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "帆船模型みたいな細かいもの\\nとかも、時間があれば\\n作ったりしてるみたい\\nですから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When he has the time, he even seems to build intricate things, like model sailing ships.",
+   "status": "done"
   },
   {
    "id": "sc233_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、稟くんも、\\nリムちゃんもずるいですよ。\\n二人だけでそんな\\n楽しそうなこと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But that isn't fair, Rin-kun, Rim-chan. Doing something so fun with just the two of you.",
+   "status": "done"
   },
   {
    "id": "sc233_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、楓、\\n　いいところに来た。\\n　お前も参加しないか？\\n　プリムラ城の建築」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Kaede, perfect timing. Want to join in? We're building Castle Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc233_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楽しそうですね♪\\n　私も混ぜてもらって\\n　いいですか、リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That sounds like fun♪ May I join you too, Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc233_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一緒に、作る……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Make it... together...\"",
+   "status": "done"
   },
   {
    "id": "sc233_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "土見家・芙蓉家合同の\\nお城建築です。\\nどうせやるなら徹底的に、\\nですよね、稟くん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's a castle built jointly by the Tsuchimi and Fuyou families. If we're going to do it, we should go all out, right, Rin-kun?",
+   "status": "done"
   },
   {
    "id": "sc233_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、私たちの、\\n自然に対する抵抗が\\n始まりました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so began our resistance against nature.",
+   "status": "done"
   },
   {
    "id": "sc233_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん後ろ！\\n　波が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun, behind you! A wave!\"",
+   "status": "done"
   },
   {
    "id": "sc233_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、やり直し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, do it over...\"",
+   "status": "done"
   },
   {
    "id": "sc233_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "り、稟くんは\\n頑張ったんですよ？\\nほ、本当に頑張ったん\\nですよっ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "R-Rin-kun did his best, you know? H-He really did do his very best, you know?",
+   "status": "done"
   }
  ]
 }

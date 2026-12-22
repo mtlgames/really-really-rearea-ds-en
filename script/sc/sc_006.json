@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううー、みんな酷いの\\n　ですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu, you're all so mean to me, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "公園の隅でしゃがみ\\nこみながら泣き続ける\\n麻弓の姿に、さすがに\\n罪悪感を感じる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi was crouching in a corner of the park and wouldn't stop crying. Seeing her like that, even I felt guilty.",
+   "status": "done"
   },
   {
    "id": "sc006_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは……\\n　記憶世界のルールを\\n　破ってまで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, ahaha... You even broke the rules of the memory world just to...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それだけ麻弓さんの\\n　個性になっているって\\n　いうことですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That only shows how much it has become part of who Mayumi-san is...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓、まったいら。\\n　私より」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi. Zero elegance. Less than me.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやー、悪い。\\n　見た途端これは\\n　ツッコミいれなきゃ\\n　ダメだと心の中で\\n　何かが囁いた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, sorry. The moment I saw you, something in my heart whispered that I just had to object to this.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何か、人間として\\n　許せない気がして」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I felt that, as a human being, I couldn't allow it.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の胸が大きいと\\n　人類失格なのです\\n　かーっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So if I'm elegant, I'm unfit to be human!?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「人類レベルであれば\\n　まだ幸せかもしれないね。\\n　もし後一歩でも\\n　踏み込めば、生物レベルで\\n　失格だったかも\\n　しれない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it stops at human, you may still count yourself lucky. One step further, and you might have been unfit to be a living thing...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うふふふふ……\\n　あーらおかしい、\\n　うふふふふふふ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ufufufufu... Oh, how very funny. Ufufufufufufu!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや待て麻弓。\\n　その目本気で殺意が\\n　宿ってる……というか\\n　殺意しかないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, Mayumi. There's real murder in those eyes... I mean, there's nothing BUT murder in them.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉くん相手に、\\n　何か問題あるのかしらー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's Midoriba-kun we're talking about. Is there some kind of problem with that?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ないな。\\n　いや本当にまったく\\n　これっぽっちもないわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...No. No, really, there isn't. Not even the tiniest little bit.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えびっふりゃあーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Boston Craaaab!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、待つんだ麻弓っ……\\n　う、あ、そ、そこは\\n　だめーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, wait, Mayumi... Ugh, ah, m-my back doesn't bend that waaay!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……麻弓と樹……\\n　凄い……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mayumi and Itsuki... amazing...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リ、リムちゃん、\\n　そんな興味津々に見ちゃ\\n　ダメですよ。\\n　向こうに行きましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rim-chan, you mustn't watch wrestling holds with such fascination. Let's go over there.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓も、稟に\\n　してもらってるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Does Rin do wrestling with Kaede too?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そそそそそそそそ\\n　そんなことまだ\\n　ありませんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-N-N-N-N-N-No, we haven't done anything like that yet!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yet?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまり、いずれは、\\n　と……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, someday you will...?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………え、えーと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"............W-Well...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………そ、\\nそうなんですか楓さん！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "............I-Is that so, Kaede-san!?",
+   "status": "done"
   },
   {
    "id": "sc006_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リ、リムちゃん。\\n　私は楓さんじゃなくて、\\n　ラ、ラジカル紅葉\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rim-chan. I'm not Kaede-san, I'm R-Radical Momiji, remember?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご、ごまかした！\\n　これって明らかな\\n　ごまかしだよね、\\n　リンちゃん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sh-She dodged the question! That was totally dodging the question, right, Lin-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまが、\\n　あんな行為を……\\n　だ、大丈夫です！\\n　わ、私だって稟さまが\\n　望んで下さるなら！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama, putting someone in such a hold... I-It is quite all right! If Rin-sama is in need of a tag team partner, th-then even I shall step into the ring!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、楓の次でいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can go after Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……君達……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You people...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "僕に彼らのような\\nアブノーマルな関係を\\n期待しないで下さい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Please do not expect such an abnormal relationship as theirs from me.",
+   "status": "done"
   },
   {
    "id": "sc006_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩は、\\n　参加しないんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aren't you going to join in, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクはほら、二人の\\n　お姉さん役だから。\\n　二人が仲いいなら\\n　特に問題ないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, y'know, I'm like a big sister to those two. As long as they get along, it's no problem for me.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その割には、耳が\\n　ゾウさんみたいですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For someone who says that, your ears have grown as big as an elephant's.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、桜！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sakura!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「興味津々、ですね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're absolutely fascinated, aren't you♪\"",
+   "status": "done"
   },
   {
    "id": "sc006_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぶんぶんぶんぶんぶん！\\n　そ、そんなことない！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nonononononono! I-I am not!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんはほら、あくまで\\n　ボクの弟みたいなものな\\n　わけで。実はあんな本立ち\\n　読みしてたーとか、\\n　そんなビデオ手にしてたー\\n　とかはもう全然まったく\\n　少しも知らな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C'mon, Rin-chan's just like a little brother to me. So I totally, absolutely, don't know one single thing about him reading wrestling magazines at the bookstore, or practicing victory poses in front of the mirr...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……亜沙先輩……より酷い\\n　方向へ持っていくのは\\n　勘弁して下さい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Asa-senpai... please, I beg you, don't steer this in an even worse direction...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣きたい気持ちでいっぱいの\\n俺の声に、亜沙先輩は慌てて\\n周囲を見回した。爛々と目を\\n輝かせた女性陣が、続きは\\nまだかと耳をそばだてて\\nいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sounded like I was on the verge of tears, and Asa-senpai hurriedly looked around. The girls, with blazing eyes, were straining their ears to hear what came next.",
+   "status": "done"
   },
   {
    "id": "sc006_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全く……君たちは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly... you people...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして楓……いや、\\n　紅葉、お前もか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And Kaede... no, et tu, Momiji...?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんに喜んで\\n　いただくことは、\\n　わた……楓さんの\\n　生きがいですし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Making you happy is m—is Kaede-san's reason for living, after all, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、みんなに\\n　モテモテさんだね。\\n　でもほら、大丈夫だよ。\\n　男の子がそういうのに\\n　興味持っちゃうのは\\n　当然……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Everybody sure is crazy about you, Rin-kun. But it's all right, you know. It's only natural for a boy to be interested in wrestling and victory poses...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜、しっかり聞いてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura heard everything.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、当然なんだし、\\n　ね……あ、あははは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Only natural, so... Ah, ahahaha...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく桜ったら……\\n　自分こそ隣が気になって\\n　仕方ないくせにねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief, Sakura... You're the one who can't stop listening in on what's going on next to you.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、桜ちゃんって結構、\\n　胸おっきいよね。\\n　細身なせいもあるんだろう\\n　けど……ねえねえ稟くん。\\n　稟くんって、おっきい方と\\n　小さい方、どっちが\\n　好みなの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But Sakura-chan's actually super elegant, isn't she? Maybe it's 'cause she's so slender... Hey, hey, Rin-kun. Which do you like better, elegant girls or down-to-earth girls?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっ！\\n　い、いや、俺は特に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh!? N-No, I don't really...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "別に胸の好みなんて\\n考えたことも……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd never even thought about having a preference like that...",
+   "status": "done"
   },
   {
    "id": "sc006_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どっちですか\\n　稟くんっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which is it, Rin-kun!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なかったはず\\nなんですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...at least, I shouldn't have until now, but...",
+   "status": "done"
   },
   {
    "id": "sc006_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か……紅葉さん……\\n　お、お声が怖いです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ka... Momiji-san... Y-Your voice is scaring me...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、ですから\\n　どっちっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-As I said, which is it!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひ、必死ですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You are quite desperate, aren't you...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は、\\nグルリと周囲を見回すと\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai took a good look around at everyone and...",
+   "status": "done"
   },
   {
    "id": "sc006_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この中だと、それほど\\n　大きくない方に\\n　入っちゃうもんね、\\n　楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In this crowd, I guess Kaede does end up on the less elegant side...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "遠い目をしながら\\n呟いた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...murmured it with a faraway look in her eyes.",
+   "status": "done"
   },
   {
    "id": "sc006_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、おっぱい\\n　ちっちゃいと勝ち組み？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin. Not elegant, then I win?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "感動の涙を共に、\\nプリムラを抱き締める楓。\\nおーい、そういう方向で\\n仲間を求めるなー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With tears of deep emotion, Kaede threw her arms around Primula. Heeey, don't go recruiting allies that way.",
+   "status": "done"
   },
   {
    "id": "sc006_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやほら、俺は\\n　その人に合ってる\\n　サイズならそれで……\\n　さっきの麻弓みたいので\\n　なければ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, look, as long as someone's own style suits them, anything's fine with me... Just as long as it's not like Mayumi back there...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうあああぁぁぁぁ\\n　ーーーーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、滅んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, there she goes.",
+   "status": "done"
   },
   {
    "id": "sc006_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……かつては\\n　夢見たこともある自分を\\n　こうも否定されるだ\\n　なんて、私のガラスの\\n　ハートは粉々なの\\n　ですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu... To have a self I once even dreamed of being rejected like this... My heart of glass is shattered to pieces, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ガラスみたいに\\n　薄いからねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you do have about as much depth as a pane of glass, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ確かに、この胸\\n　あってこその\\n　麻弓＝タイムなわけ\\n　ですけれど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's true that this total lack of elegance is what makes me Mayumi Thyme.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……これは……\\nさすがに死んだかなあ、\\n樹の奴……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I think... this time Itsuki really might be dead...",
+   "status": "done"
   },
   {
    "id": "sc006_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この、小さくも美しく、\\n　微かに膨らんだ微妙な\\n　バランスのなせる造形美。\\n　まさしく天に愛されし\\n　神の彫刻！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rough and yet beautiful, with only the faintest hint of refinement. A work of art born of the most delicate balance! Truly a divine sculpture, beloved by the heavens!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん、\\n　結構余裕だよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi-chan, you're actually taking this pretty well, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私以下……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Less than me...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、大きければ\\n　いいってものでも\\n　ないんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, being elegant isn't everything, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん……すっかり\\nやさぐれてしまって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san... you've become so terribly bitter...",
+   "status": "done"
   },
   {
    "id": "sc006_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそもだ、\\n　なんでお前が俺達の\\n　幼馴染なんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"First of all, why were YOU our childhood friend?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひどいわ稟くんっ！\\n　あんなに熱く愛し合った\\n　二人の時間を忘れる\\n　なんてっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's cruel, Rin-kun! How could you forget the time the two of us spent so passionately in love!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、いいや。\\n　永久に忘れてることに\\n　するから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, never mind. I've decided to forget it for all eternity.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわ、冷た。\\n　むしろ聞きたいのは\\n　私の方よ。ねえ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, that's cold. I'm the one who'd like to know. Right, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっとぉ……\\n　ですから私は\\n　楓さんじゃあなくて\\n　ですねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Ummm... Like I said, I'm not Kaede-san, you see...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思い出したかのように、\\n慌ててごまかしへと走る\\n紅葉。なんといいますか、\\nここまで迂闊でも気付かない\\n楓の本体って、意外に\\n鈍いのかもしれない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji rushed to cover it up, as if she'd only just remembered. If the real Kaede doesn't notice even when she's this careless, she may be surprisingly dense...",
+   "status": "done"
   },
   {
    "id": "sc006_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、麻弓ちゃんたち\\n　いいなあ。私も昔の\\n　稟くん見たいっス」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you guys are so lucky, Mayumi-chan. I wanna see what Rin-kun was like back then too!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。私たちの\\n　知らない稟さま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. The Rin-sama whom we do not know...\"",
+   "status": "done"
   },
   {
    "id": "sc006_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も、バーベナからは\\n　離れちゃったから\\n　最近の稟くんたち\\n　知らないんだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I ended up away from Verbena, so I don't know what you've all been like lately either, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「三人とも、記憶世界に\\n　入らなかったのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Didn't you three go into the memory world?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。入ろうとしたん\\n　だけどね、\\n　弾かれちゃったの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nope. We tried to, but we got bounced right back out.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この思い出の中には、\\n　私たちの出番は\\n　ないみたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It would seem that there is no part for us to play in this memory.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、ここで\\n　応援してるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So we'll be cheering you on from here, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さま、みなさん、\\n　頑張って来て下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama, everyone, please do your best.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの記憶、\\n　ちゃんと治してきてよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Make sure you heal Kaede-chan's memories properly, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉にこめられている\\nのは、心からの心配。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What filled those words was worry from the bottom of their hearts.",
+   "status": "done"
   },
   {
    "id": "sc006_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "友人としての純粋な\\nその気持ちを、俺達が\\n裏切れるはずもない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was no way we could betray such pure feelings of friendship.",
+   "status": "done"
   },
   {
    "id": "sc006_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……確かに。\\n　こんなところで麻弓の\\n　胸について話していた\\n　ところで、それが\\n　大きくなるわけでも、\\n　膨らむわけでも、\\n　豊かになるわけでもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Quite true. Standing around here discussing Mayumi's elegance won't make it grow, or blossom, or become any richer.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……緑葉くん……\\n　復活と同時に、実は\\n　酷いこと言ってるわよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Midoriba-kun... You're barely back on your feet, and you're already saying something really awful, aren't you?\"",
+   "status": "done"
   },
   {
    "id": "sc006_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　ましてや盛り上がる\\n　わけでもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good point. And you can't build up a conversation on something that isn't there.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本っ当に、酷すぎる\\n　こと言ってるの\\n　ですよーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's waaay too awful a thing to say, you know!!\"",
+   "status": "done"
   },
   {
    "id": "sc006_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　もう一度行くとするか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right then, let's go in one more time.\"",
+   "status": "done"
   },
   {
    "id": "sc006_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣き叫ぶ約一名をあえて\\n無視し、俺は友人達へと\\n振り返る。\\nいつでもどーぞとばかりの\\nその笑顔に改めて頼もしさを\\n感じると、俺はもう一度\\n眼前のドアに手をつけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I deliberately ignored the one person who was wailing and turned to my friends. Their smiles told me they were ready whenever I was. Feeling once again how much I could count on them, I put my hand to the door before my eyes.",
+   "status": "done"
   },
   {
    "id": "sc006_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "バーベナ学園入学式。\\n一年半前の世界に繋がる、\\nそのドアに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The door that led to the world of a year and a half ago, to the Verbena Academy entrance ceremony.",
+   "status": "done"
   }
  ]
 }

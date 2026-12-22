@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "動悸が収まらない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My heart won't stop pounding...",
+   "status": "done"
   },
   {
    "id": "sc229_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に、本当に偶然だった\\nのに……お父さんが帰って\\nきたみたいだから、\\nご飯の準備をしに来ただけで\\n……こんなの、聞きたいわけ\\nじゃなかったのに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was by chance, it really, truly was only by chance... It sounded as if Dad had come home, so I only came to get dinner ready... I never wanted to hear something like this...",
+   "status": "done"
   },
   {
    "id": "sc229_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど。\\n　昨日話していたことを、\\n　どうやら聞かれていた\\n　らしいと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. So it seems she overheard what we were talking about yesterday.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "隣のリビングでの、\\n彼とお父さんとの会話。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He and Dad were talking in the living room, one room over.",
+   "status": "done"
   },
   {
    "id": "sc229_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "よりにもよって私……\\nなんでこんなの聞いちゃった\\nんだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why me, of all people...? Why did I have to hear this...?",
+   "status": "done"
   },
   {
    "id": "sc229_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私の知ってる真実は、\\n今私の中にある真実で\\n充分なのに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The truth that I know, the truth I have inside me now, is all I need...",
+   "status": "done"
   },
   {
    "id": "sc229_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「元々頭もいいですから、\\n　いずれは気付く時もくる\\n　とは思ってました。\\n　だけど、それは今じゃ\\n　まずいんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's always been smart, so I figured the day would come when she'd work it out. But it can't be now.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思わず悲鳴を\\n上げそうになった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I almost let out a scream.",
+   "status": "done"
   },
   {
    "id": "sc229_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気付くってなんですか？\\n今じゃまずいって、今後は\\nいいってことですか？\\nやめて……お願いだから、\\nやめて下さい……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What do you mean, \"work it out\"? It can't be now, so later would be fine? Stop it... I'm begging you, please stop...",
+   "status": "done"
   },
   {
    "id": "sc229_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体がブルブル震えてる。\\n自分で自分を抱き締めて、\\n一生懸命支えようとする。\\nでも、だめ。止まって\\nくれない。\\n震えが止まってくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My body is shaking all over. I wrap my arms around myself and try with all my might to hold myself up. But it's no use. It won't stop. The shaking won't stop.",
+   "status": "done"
   },
   {
    "id": "sc229_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでだね。\\n　どうせバレるというなら、\\n　少しでも早く真実を\\n　教えてやるべきだとは\\n　思わないかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why not? If she's going to find out regardless, don't you think we ought to tell her the truth as soon as we can?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何を……何を……\\n分からない、お父さんの\\n言っていることが全然\\n分からない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What... What is he...? I don't understand. I don't understand a thing that Dad is saying.",
+   "status": "done"
   },
   {
    "id": "sc229_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バレるってことは……\\nふたりは嘘をついてる\\nということ。\\nそれは、何に対しての……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If there is something to find out... then the two of them are lying. Lying about what...?",
+   "status": "done"
   },
   {
    "id": "sc229_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……いや……いや……っ！\\nそんなこと思いたくない、\\n信じたくない……二人が\\nついた嘘が「そのこと」だ\\nなんて思いたくない……！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...No... No...! I don't want to think it, I don't want to believe it... I don't want to think that the lie they told was about \"that\"...!",
+   "status": "done"
   },
   {
    "id": "sc229_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういうことです？\\n　何か企んでるなとは\\n　思ってました。だけど、\\n　真実ってなんですか？\\n　何を私に隠してるん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is the meaning of this? I thought that you two were plotting something. But what is this 'truth'? What are you hiding from me?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "早く否定してっ。\\nそんな気持ちで胸が\\n張り裂けそうになってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry up and deny it. My chest feels as if it will burst with that one wish.",
+   "status": "done"
   },
   {
    "id": "sc229_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんたちの言う\\n真実と私の知ってる真実。\\nどちらが正しいのかを\\n早く教えて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The truth that Dad and he are talking about, and the truth that I know. Hurry up and tell me which one is right.",
+   "status": "done"
   },
   {
    "id": "sc229_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ううん。\\nどちらも何もない。\\n真実は一つしかなくて、\\nそれは私の知ってる\\nもののはずで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No. There is no \"which one.\" There is only one truth, and it has to be the one I know.",
+   "status": "done"
   },
   {
    "id": "sc229_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だって……\\nだってもし違ったら、\\n私はこの数年間……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because... because if it isn't, then all these years, I have been...",
+   "status": "done"
   },
   {
    "id": "sc229_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな私の姿を見て、\\nお父さんが大きく呼吸を\\nする。\\nそして私の顔を見ると、\\n決心したみたいに言葉を\\n探して……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seeing me like this, Dad takes a deep breath. Then he looks me in the face and searches for the words, as if he has made up his mind...",
+   "status": "done"
   },
   {
    "id": "sc229_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、\\nその言葉が流れる前に、\\n彼がソファーから\\n立ち上がった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But before those words could come, he got up from the sofa.",
+   "status": "done"
   },
   {
    "id": "sc229_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どんなに逃げようと\\n　思っても起こった事実は\\n　変わらないよ……だから\\n　俺が楓に許してもらえる\\n　ような方法もない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However much I want to run from it, what happened won't change... So there's no way for me to get you to forgive me, either, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、真実だ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's the truth...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、私の知っている\\n真実が正しいって認める\\n言葉。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Those words admitted that the truth I knew was the right one.",
+   "status": "done"
   },
   {
    "id": "sc229_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……\\nだけど、だけど、だけど、\\nこんな説明、今更……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But... but, but, but, an explanation like that, after all this time...",
+   "status": "done"
   },
   {
    "id": "sc229_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪いけど、\\n　俺は部屋に戻るよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, but I'm going back to my room...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待って下さい。\\n　未だに、そんなその場\\n　しのぎでどうにかなると\\n　思ってるんですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait. Do you still think that you can get by with an excuse like that!?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少なくとも、\\n今の言葉に真実はない。\\nそれだけは分かる。\\n一方的に自分を悪人に\\nしようとしただけ。\\n自分が悪だって示しただけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the very least, there was no truth in what he just said. That much I can tell. He was only trying to make himself the villain, all on his own. Only showing me that he was the one in the wrong.",
+   "status": "done"
   },
   {
    "id": "sc229_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バカにしないで\\n　下さい！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do not take me for a fool!!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は……知りたいの……\\n知りたいんです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I... want to know... I need to know...",
+   "status": "done"
   },
   {
    "id": "sc229_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だって、あんなの、\\nありえない……\\nありえないじゃないですか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because something like that is impossible... It just isn't possible, is it?",
+   "status": "done"
   },
   {
    "id": "sc229_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも、私と話すことから\\n逃げるみたいに部屋を出て\\n行こうとする彼を、\\nお父さんの言葉が\\n引き止める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, he tried to leave the room, as if to run away from talking to me. It was Dad's words that stopped him.",
+   "status": "done"
   },
   {
    "id": "sc229_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、お前が今思っている\\n　ことは、きっと正しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, what you're thinking right now is most likely right.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんの言葉が、\\n真実を語る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dad's words begin to tell the truth.",
+   "status": "done"
   },
   {
    "id": "sc229_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういうこと……\\n　ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you... mean...?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ドクン、と\\n大きく心臓が鳴った。\\nまるで覚悟を決めるみたい\\nに、私は手のひらを\\n握り締める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My heart gave one great thump. I clenched my hands, as if to brace myself for it.",
+   "status": "done"
   },
   {
    "id": "sc229_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私の顔から、\\n血の気が引いていくのが\\n分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can feel the blood draining from my face.",
+   "status": "done"
   },
   {
    "id": "sc229_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん達三人を\\n　私達が一気に失った\\n　あの事故だがな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That accident, the one that took your mother and the others, all three of them, from us at once...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必死にその先を止めようと\\nする彼を、お父さんは\\n強く遮って、そして続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He was desperate to keep the rest from being said, but Dad firmly cut him off and went on.",
+   "status": "done"
   },
   {
    "id": "sc229_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの事故の原因に\\n　なったのは、\\n　稟くんじゃない。\\n　私達なんだよ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who caused that accident wasn't Rin-kun. It was us, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり。\\nそれが、最初に\\n私が思った感想だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew it. That was the very first thing I thought.",
+   "status": "done"
   },
   {
    "id": "sc229_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの日お前は風邪を悪化\\n　させ、母さん達が出かけて\\n　から倒れてしまった。\\n　稟くんはそのことを、\\n　私に伝えてくれただけだ。\\n　むしろ一生懸命に、お前の\\n　看病をしてくれたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your cold got worse that day, and you collapsed after your mother and the others had left. All Rin-kun did was come and tell me. If anything, he did everything he could to look after you.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして、そんな\\n　お前の病気のことを、\\n　私が伝えた。\\n　母さんにな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And I was the one who passed on the news that you were sick. To your mother...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん、が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad, you...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "横に立ち尽くしている彼に、\\n私はそっと視線を送る。\\n彼は昔はっきり言った\\nはずだ。\\n自分が伝えたって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stole a glance at him, standing there frozen beside me. Long ago, he told me clearly. That he was the one who passed on the news...",
+   "status": "done"
   },
   {
    "id": "sc229_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、その顔を見れば\\nはっきり分かってしまう。\\n悲しげに、私から視線を\\nそらしたその顔を見れば\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But one look at that face, and I know for certain. That face, turned sadly away from my eyes...",
+   "status": "done"
   },
   {
    "id": "sc229_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、無理して\\n　帰って来る必要はないと\\n　伝えた。だが母さんは\\n　お前が心配だった。\\n　だからこそ、鉢康達と共に\\n　大急ぎで引き返し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told her there was no need to force herself to come home, of course. But your mother was worried about you. And so she turned back with Hachiyasu and his wife, in a great hurry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「母さんがハンドルを\\n　握って、あの事故を\\n　起こした…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your mother was at the wheel when she caused that accident...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、じゃあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... then...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、その真実には、\\n予想以上の残酷な事実が\\n含まれていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And within that truth lay a fact even crueler than I had imagined.",
+   "status": "done"
   },
   {
    "id": "sc229_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああそうだ。お前が\\n　今思っている通りだ。\\n　私達なんだよ。\\n　私達三人が……\\n　稟君から……両親を\\n　奪ってしまったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. It's just as you're thinking now. It was us. The three of us... took Rin-kun's parents... away from him.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「極度のお母さん子だった\\n　お前はお母さんの死を\\n　受け入れようとせず、\\n　すべてを拒絶した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You were so very attached to your mother that you wouldn't accept her death. You shut out everything.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「担当の先生は\\n　言っていたよ。\\n　お母さんのいない\\n　この世界でも、娘さんが\\n　生きたいと思う理由が\\n　必要だって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The doctor in charge of you told us. He said you needed a reason to want to live, even in this world without your mother...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんはな、その理由を\\n　作ってくれたんだ。\\n　稟くんを恨むことが、\\n　その理由になるようにと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you see, made that reason for you. So that hating him could be your reason to live.\"",
+   "status": "done"
   },
   {
    "id": "sc229_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり……やっぱり、\\nそうだったんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew it... I knew it. So that's how it was.",
+   "status": "done"
   },
   {
    "id": "sc229_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私が、殺しちゃったんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm the one who killed them.",
+   "status": "done"
   },
   {
    "id": "sc229_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんも、おじさんも\\nおばさんも……私が……\\n殺しちゃったんだ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mom, and his father, and his mother... I'm the one... who killed them all...",
+   "status": "done"
   },
   {
    "id": "sc229_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……これが、\\n　真実なんですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So this is the truth...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……わた……し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I... I...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんて、おかしい。\\nなんて、愉快な話だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How absurd. What a hilarious story it is.",
+   "status": "done"
   },
   {
    "id": "sc229_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙が止まらない。\\nううん、止めたくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The tears won't stop. No, I don't want them to stop.",
+   "status": "done"
   },
   {
    "id": "sc229_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私……どうしたら\\nいいんでしょう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What... am I supposed to do...?",
+   "status": "done"
   },
   {
    "id": "sc229_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気付いたら、\\n逃げていました。\\nどこか行く当てが\\nあるわけでなく、\\nただただ走っていました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, I was running away. I had nowhere in mind to go. I just ran, and ran.",
+   "status": "done"
   },
   {
    "id": "sc229_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "彼に……稟くんに、\\n見せる顔が……\\nなくって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I couldn't... face him... I couldn't face Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc229_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "辿り着いた。\\n心が、私にそう言った\\n気がした。\\nだからそこで足を止めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You're here. I felt as if my heart had told me so. And so I stopped there.",
+   "status": "done"
   },
   {
    "id": "sc229_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここ、は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どれだけ走ったんだろう……\\nどれだけ逃げてきたんだ\\nろう。\\nただガムシャラに、\\nただ好き勝手に走って……\\nその結果が……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How far had I run...? How far had I fled? I just ran recklessly, wherever I pleased... and this is where it brought me...",
+   "status": "done"
   },
   {
    "id": "sc229_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここに走ってくるなんて\\n　……本当に、私に相応しい\\n　ですよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of all the places to come running to... This really is the perfect place for me, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『りんなんか、\\n　死んじゃえば\\n　いいんだっ！！』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Rin, you should just die!!'",
+   "status": "done"
   },
   {
    "id": "sc229_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日、私はここで、\\n彼を視界から消した。\\n見るのをやめた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day, in this very place, I erased him from my sight. I stopped looking at him.",
+   "status": "done"
   },
   {
    "id": "sc229_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それから、私の中で\\n彼は生きていなかった。\\n実際は、私が生かされて\\nきたのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From then on, he was no longer alive inside me. When in reality, I was the one being kept alive by him.",
+   "status": "done"
   },
   {
    "id": "sc229_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……\\n　何、してたんだろう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What... have I been doing...?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大好きだった人の\\n　両親を殺して……\\n　大好きだった人を\\n　恨んで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I killed the parents of the person I loved... and I hated the person I loved...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで私……あんな嘘……\\n　信じちゃったんだろ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why did I... believe... a lie like that...?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙が、伝う。\\n頬を伝って落ちていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The tears run down. They run down my cheeks and fall.",
+   "status": "done"
   },
   {
    "id": "sc229_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ズルイなって思った。\\n泣けばいい、\\n泣けば許される、\\n泣けば自分が悪人になれる。\\nそんな楽な道を選んでる\\n自分が、たまらなく\\n嫌だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's not fair of me, I thought. Just cry. If I cry, I'll be forgiven. If I cry, I can be the villain. I couldn't stand myself for taking such an easy way out.",
+   "status": "done"
   },
   {
    "id": "sc229_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……どうすれば……\\n　いいのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What... am I supposed... to do...?\"",
+   "status": "done"
   },
   {
    "id": "sc229_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、\\nそれしか分からなかった。\\nただ立ち尽くして泣いてる\\nことしか、今の私には\\n出来なかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But that was all I knew how to do. Standing there and crying was the only thing I was capable of now.",
+   "status": "done"
   },
   {
    "id": "sc229_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分の名前を呼んだ\\nその声に、思わず振り返る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the voice that called my name, I turned around before I could think.",
+   "status": "done"
   },
   {
    "id": "sc229_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこにはやっぱり、\\n彼がいた。\\n全力で私を追ってきた\\nみたいに、その肩が大きく\\n呼吸している。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And of course, there he was. His shoulders were heaving, as if he had chased after me as fast as he could.",
+   "status": "done"
   },
   {
    "id": "sc229_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "分からない。\\n何を話したらいいのかが\\n分からない。今更、謝罪？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know. I don't know what I should say. An apology, after all this time?",
+   "status": "done"
   },
   {
    "id": "sc229_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなの、\\n許されるわけがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's no way that would be forgiven.",
+   "status": "done"
   },
   {
    "id": "sc229_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こないで！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay away!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから私は、彼を拒絶した。\\nこちらへと踏み出しかけた\\n彼を、はっきりと拒絶した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I rejected him. When he started to take a step toward me, I rejected him outright.",
+   "status": "done"
   },
   {
    "id": "sc229_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なのに彼は、やってくる。\\n私をしっかりと見据えた\\nままで、歩いてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And yet he comes. With his eyes fixed firmly on me, he comes walking toward me.",
+   "status": "done"
   },
   {
    "id": "sc229_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……こないで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... Stay away...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私が嘘を見破れなかった\\nから……ただ、盲目に\\n信じきって彼を悪人に\\nすることで……\\n逃げてきたから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I never saw through the lie... Because I just believed it blindly and ran away, by making him the villain.",
+   "status": "done"
   },
   {
    "id": "sc229_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、今その罰を\\n背負うことになる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so now I will bear the punishment for it.",
+   "status": "done"
   },
   {
    "id": "sc229_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こないで……\\n　こないで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay away... Stay away...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "謝らないといけない。\\nそんなの分かってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I have to apologize. I know that.",
+   "status": "done"
   },
   {
    "id": "sc229_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "謝ったところで\\n許してもらえるわけがない。\\nそんなことだって\\n分かってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even if I do apologize, there's no way I could be forgiven. I know that, too.",
+   "status": "done"
   },
   {
    "id": "sc229_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけどそれでも、\\n私は謝らないと\\nいけないのに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But even so, I have to apologize, and yet...",
+   "status": "done"
   },
   {
    "id": "sc229_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こない……で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay... away...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんて謝ったらいいのかが\\n……分からない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know... how I could ever apologize...",
+   "status": "done"
   },
   {
    "id": "sc229_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は地面にくずおれて、\\nただ力なく泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I crumpled to the ground and simply cried, with no strength left in me.",
+   "status": "done"
   },
   {
    "id": "sc229_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もういい。\\nもういいんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Enough. It's enough now.",
+   "status": "done"
   },
   {
    "id": "sc229_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "信じていればよかったのに。\\nこの大好きだった人を、\\n大好きな人を、ただずっと\\n信じていればよかった\\nだけなのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If only I had believed in him. All I ever had to do was go on believing in him, this person I loved so much, this person I love so much.",
+   "status": "done"
   },
   {
    "id": "sc229_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな私の前に、\\n不意に影が覆い被さった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then, all of a sudden, a shadow fell over me.",
+   "status": "done"
   },
   {
    "id": "sc229_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "え……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Huh...?",
+   "status": "done"
   },
   {
    "id": "sc229_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思ってもいなかった言葉に、\\n私は顔を上げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At words I had never expected, I look up.",
+   "status": "done"
   },
   {
    "id": "sc229_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに、彼の顔があった。\\n私を守ってくれていた、\\n彼の顔があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was his face. The face of the one who had been protecting me.",
+   "status": "done"
   },
   {
    "id": "sc229_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これでもまだ、\\n私を守ろうとしてくれている\\n彼の顔があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The face of the one who, even now, was still trying to protect me.",
+   "status": "done"
   },
   {
    "id": "sc229_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう、逃げられない。\\n逃げたくない。\\n私は、彼の……稟くんの\\n胸に飛び込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't run away anymore. I don't want to run away. I threw myself into his... into Rin-kun's arms.",
+   "status": "done"
   },
   {
    "id": "sc229_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ち、ちがっ……\\n　謝る、のは……\\n　私、で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No... The one who should be... sorry... is me...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……自己満足だったんだ。\\n　俺がただ、楓に生きていて\\n　ほしかっただけで……\\n　だから、あの時は、これが\\n　原因で楓がどれだけ苦しむ\\n　ことになるかなんて\\n　考えてなかった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I was only satisfying myself. I just wanted you to live, Kaede... So back then, I never thought about how much you'd end up suffering because of it...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが、真実。\\n稟くんの真実。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That is the truth. Rin-kun's truth.",
+   "status": "done"
   },
   {
    "id": "sc229_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、結局また、\\n　こうして楓を\\n　苦しめてる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And in the end, here it is, making you suffer like this all over again, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちがう……私が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... I'm the one who...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも謝る稟くんを、\\n私は頭を振って否定する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun still goes on apologizing, and I shake my head to tell him no.",
+   "status": "done"
   },
   {
    "id": "sc229_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ごめん……\\n　なさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm... sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして気が付いたら、\\n言葉が出てた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And before I knew it, the words had come out.",
+   "status": "done"
   },
   {
    "id": "sc229_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん……なさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm... sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今私の中にあるたった\\n一つの想いが、ポロポロと\\nこぼれていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The one and only feeling inside me now comes spilling out, drop by drop.",
+   "status": "done"
   },
   {
    "id": "sc229_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　ごめんなさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... I'm sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！\\n　ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry! I'm sorry! I'm sorry! I'm sorry! I'm sorry! I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry! I'm sorry! I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc229_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0122",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "し、深呼吸をもう一回……\\nこれで十四回目です……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "O-One more deep breath... That makes fourteen...",
+   "status": "done"
   },
   {
    "id": "sc229_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こ、これで大丈夫です。\\nもういけます。\\n私は、その扉の前に立つと\\nノックを……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "N-Now I'm all right. I can do this. I stand in front of that door and go to knock...",
+   "status": "done"
   },
   {
    "id": "sc229_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だめです……\\n　は、入れない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-It's no use... I c-can't go in...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「き、昨日決めたじゃ\\n　ないですか……\\n　が、頑張ろうって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You decided this yesterday, didn't you...? Th-That you were going to do your best...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くんだって……\\n　昔みたいな関係に\\n　戻れれば、それが一番\\n　嬉しいって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun said so, too... that if we could go back to the way we used to be, that would make him happiest of all...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、行きます……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Here I go...\"",
+   "status": "done"
   },
   {
    "id": "sc229_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は深呼吸をもう一回。\\n今度こそ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I take one more deep breath. This time for sure.",
+   "status": "done"
   },
   {
    "id": "sc229_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "震える手を軽く\\n握り締めると、\\n私は小さく息を\\n飲みこんで……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I lightly clench my trembling hand, swallow a tiny breath...",
+   "status": "done"
   },
   {
    "id": "sc229_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、ノックを……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, I knock...",
+   "status": "done"
   },
   {
    "id": "sc229_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これがきっと、\\n新しい日々の始まりです。\\n稟くんに謝って、\\n稟くんと……\\n一緒にいられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sure this is the beginning of new days. I'll apologize to Rin-kun, and then... I can be together with Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc229_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……本当の日々の、\\n始まりです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It's the beginning of my real days.",
+   "status": "done"
   }
  ]
 }

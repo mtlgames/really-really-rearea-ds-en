@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くそ、結構いい調子\\n　だったんだがなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Damn, and just when we were on a roll.\"",
+   "status": "done"
   },
   {
    "id": "sc191_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。実際かなり\\n　いい調子で進んでると\\n　思います。\\n　これなら、わた……\\n　楓さんを解放出来る日も\\n　そう遠くはないですね。\\n　ありがとうございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. I really do think we're making very good progress. At this rate, the day we can free m—Kaede-san isn't so far off. Thank you so much.\"",
+   "status": "done"
   },
   {
    "id": "sc191_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それから、今持ってる\\n　キーワードの中で、今後\\n　間違いなく不必要と思わ\\n　れるものを、少しですが\\n　整理しておきますので、\\n　明日になったらまた\\n　確認してみて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Also, among the keywords you're holding now, I'll be clearing out just a few that I'm certain won't be needed anymore, so please check them again tomorrow.\"",
+   "status": "done"
   },
   {
    "id": "sc191_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、みなさん、\\n　お疲れ様でした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work today, Rin-kun, everyone.\"",
+   "status": "done"
   }
  ]
 }

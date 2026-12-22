@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆさゆさと何かが\\n身体を揺さぶっている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something was gently rocking my body back and forth.",
+   "status": "done"
   },
   {
    "id": "sc052_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ごく小さなその揺れは、\\nまるで揺りかごの中に\\nいるようで心地よい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The swaying was ever so slight, and as comfortable as lying in a cradle.",
+   "status": "done"
   },
   {
    "id": "sc052_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わずかに強まる揺れは、\\nまるで海面に浮かびながら\\n眠っているような感覚を\\n思い起こさせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It grew a tiny bit stronger, and now it felt as if I were asleep while floating on the sea.",
+   "status": "done"
   },
   {
    "id": "sc052_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うっすらと目覚めかけていた\\n意識が、また少しずつ暗い\\n海の底へと沈んでいく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My mind had been just about to wake up, but little by little it sank back down toward the bottom of the dark ocean.",
+   "status": "done"
   },
   {
    "id": "sc052_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "揺れがまた少し強まる。\\nけれどそれも微々たるもの。\\n俺は心地よい眠りの中へと\\nもう一度沈み込み……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The rocking got a little stronger again. But even that was next to nothing. I sank once more into a pleasant slumber...",
+   "status": "done"
   },
   {
    "id": "sc052_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうああぁっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hwaaaargh!!\"",
+   "status": "done"
   },
   {
    "id": "sc052_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、やっと起きた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin. Finally awake.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プ、プリムラ、さん……\\n　膝……みぞおちに入って\\n　るんですけ、ど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Primula... san... Your knee... is in... the pit of my stomach...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体の芯から湧き出す痛みと\\n苦しみに呼吸が止まる。\\n酸素を求め口を開く姿は、\\n傍から見れば餌を求める\\n金魚によく似ていたこと\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Pain and anguish welled up from the very core of my body and stopped my breath. Gasping for oxygen with my mouth open, I must have looked a lot like a goldfish begging for food.",
+   "status": "done"
   },
   {
    "id": "sc052_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「知ってる。\\n　神王に教えてもらった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Know that. King of Gods taught me.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やるならここだって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Said, if you do it... do it here.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ……\\n　『殺るなら』だから……\\n　意味合い的に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think... what he meant was... 'do him in'... here...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのおじさん、\\nいつか戦わなければ\\nいけない日が来るな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One of these days, that man and I are going to have to fight...",
+   "status": "done"
   },
   {
    "id": "sc052_0016",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それでプリムラ。\\n　このような朝早くに、\\n　一体どうしたんだ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So, Primula. What brings you here at this early hour...?\"",
+   "status": "done"
   },
   {
    "id": "sc052_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ようやく落ち着いた呼吸に\\n酸素のありがたみを\\n思い知りつつ、俺は枕もとの\\n目覚ましを手に取った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My breathing had finally settled down. With a new appreciation for the blessing that is oxygen, I picked up the alarm clock by my pillow.",
+   "status": "done"
   },
   {
    "id": "sc052_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "午前７：４５。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "7:45 a.m.",
+   "status": "done"
   },
   {
    "id": "sc052_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さっきのドタバタを\\n差し引けば、いつも通りの\\n時間とさして変わらない。\\nとある一つの重大な要素を\\n忘れなければ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Subtract all the commotion just now, and that's not much different from the time I always get up. As long as you forget one critical factor.",
+   "status": "done"
   },
   {
    "id": "sc052_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日から夏休みだから……\\n　ちょーっと、起きるには\\n　早いんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Today's the first day of summer vacation... so it's juuust a little early to be getting up.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "学生における夏の\\n最大イベントにして楽園、\\n天国、理想郷、桃源郷。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The greatest event of a student's summer: paradise, heaven, utopia, Shangri-la.",
+   "status": "done"
   },
   {
    "id": "sc052_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この長大な休み時間に\\nおいては、数時間程度の\\n朝寝坊は問題にならない……\\nそれに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "During this vast stretch of time off, sleeping in for a few hours is no problem at all... And besides.",
+   "status": "done"
   },
   {
    "id": "sc052_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "補習がない以上、俺が\\n学園に出向く理由もない。\\nああ、勇敢に戦いながらも\\n散っていった胸の薄い\\nクラスメイトに敬礼っ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't have any make-up classes, so I've got no reason to go to school. Ah, a salute to my classmate, whose grades were as thin as her excuses, and who fought bravely to the bitter end!",
+   "status": "done"
   },
   {
    "id": "sc052_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、今日用事あるって\\n　言ってた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin said... have something to do today.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たった一言で夢から覚めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That one sentence woke me from my dream.",
+   "status": "done"
   },
   {
    "id": "sc052_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺としたことが、\\nどうも初日から夏休みボケに\\n突入していたらしい。\\nよかった……昨日のうちに\\n手を打っておいて本当に\\nよかった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How unlike me. It seems I'd plunged into summer vacation brain on the very first day. Good thing... Good thing I'd taken precautions yesterday...",
+   "status": "done"
   },
   {
    "id": "sc052_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「助かったよ。\\n　ありがとな、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You saved me. Thanks, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "礼を言いながら頭を撫でて\\nやると、その頬に少しだけ\\n赤が差した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I patted her on the head to thank her, a faint touch of red came to her cheeks.",
+   "status": "done"
   },
   {
    "id": "sc052_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しいのか、その口元も\\n普段よりちょっと緩んで\\nいるように見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she was happy, because even her mouth looked a little more relaxed than usual.",
+   "status": "done"
   },
   {
    "id": "sc052_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、撫でるのをやめた瞬間、\\nすぐにまたいつもの顔に。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But the moment I stopped patting, her face went right back to normal.",
+   "status": "done"
   },
   {
    "id": "sc052_0035",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫でてみる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I try patting.",
+   "status": "done"
   },
   {
    "id": "sc052_0037",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やめてみる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I try stopping.",
+   "status": "done"
   },
   {
    "id": "sc052_0039",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫でてみる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I try patting.",
+   "status": "done"
   },
   {
    "id": "sc052_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……いかん、本当に\\n子猫いじってるみたいで\\n可愛いぞ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Uh-oh, it's just like playing with a kitten. This is seriously cute.",
+   "status": "done"
   },
   {
    "id": "sc052_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、思い切り\\nギュッと抱き締めたく\\nなってしまうような\\n可愛さだ。\\nこれはいかん……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How do I put this? It's the kind of cute that makes you want to squeeze her like a plush toy. This is bad...",
+   "status": "done"
   },
   {
    "id": "sc052_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、とりあえずだ、\\n　起きるから下りて\\n　くれないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, I'm getting up, so could you hop off me?\"",
+   "status": "done"
   },
   {
    "id": "sc052_0044",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうやらご不満らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently she's not happy about that.",
+   "status": "done"
   },
   {
    "id": "sc052_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お土産にケーキ\\n　買ってくる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll buy you some cake on the way home.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……チーズケーキ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Cheesecake...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは期待に顔を\\n赤らめると、俺の上から\\n飛び降りた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula's face flushed with anticipation, and she hopped down off me.",
+   "status": "done"
   },
   {
    "id": "sc052_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、ご飯作って待ってる。\\n　早く来て……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede made breakfast. Waiting. Come soon...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあなた、その状態で\\n　人の上乗り続けてたわけ\\n　ですかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold on, breakfast was ready, and you just went on sitting on me this whole time!?\"",
+   "status": "done"
   },
   {
    "id": "sc052_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の訴えを軽くスルーして、\\nプリムラは部屋を出て\\n行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula breezed right past my complaint and out of the room.",
+   "status": "done"
   },
   {
    "id": "sc052_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……立派に成長してる\\n　なあ、プリムラ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You really are growing up, Primula...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます、\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かなり待たせただろうにも\\nかかわらず、楓は嫌な顔一つ\\nせず笑顔で迎えてくれた。\\nプリムラも既に席について\\nいて、行儀よく待ってくれ\\nてる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I must have kept her waiting quite a while, but Kaede welcomed me with a smile and not the slightest look of displeasure. Primula was already in her seat, too, waiting like a good girl.",
+   "status": "done"
   },
   {
    "id": "sc052_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い、遅くなった。\\n　俺の都合で合わせて\\n　もらってるのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry I'm late. And after you went and changed your schedule just for me...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、お休みの日も\\n　稟くんのお世話が\\n　出来るんです。\\n　こんなに楽しいこと\\n　ありませんから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all. I get to look after you even on a day off, Rin-kun. Nothing could be more fun.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心から嬉しそうに\\n言ってくれる楓。\\nいや、本当にすいません\\nでした……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede said that as if she was happy from the bottom of her heart. No, really, I'm terribly sorry...",
+   "status": "done"
   },
   {
    "id": "sc052_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は先生との\\n　特別授業、でしたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You have your special lesson with Sensei today, don't you?\"",
+   "status": "done"
   },
   {
    "id": "sc052_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "席についた俺の前に\\nご飯の盛られた茶碗を\\n置きながら楓が尋ねてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede asked me this as she set a bowl heaped with rice in front of my seat.",
+   "status": "done"
   },
   {
    "id": "sc052_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、『特別授業』だ。\\n　あくまで『特別授業』だ。\\n　断じて補習なんかじゃ\\n　ないからな。\\n　『特別授業』だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, a 'special lesson.' It is strictly a 'special lesson.' It is absolutely, positively not a make-up class. It's a 'special lesson.'\"",
+   "status": "done"
   },
   {
    "id": "sc052_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、麻弓ちゃんと\\n　かなり言い合って\\n　ましたもんね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You and Mayumi-chan did have quite an argument about that...\"",
+   "status": "done"
   },
   {
    "id": "sc052_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当然だ。俺は決して\\n　敗北者じゃない。\\n　たまたま出し損ねて\\n　しまった課題の\\n　ペナルティとして、\\n　今日一日の『特別授業』に\\n　出るだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Naturally. I am by no means one of the defeated. I'm merely attending a one-day 'special lesson' as the penalty for an assignment I just happened to forget to hand in.\"",
+   "status": "done"
   },
   {
    "id": "sc052_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『補習』と『特別授業』。\\nその意味合いには高くて\\n厚い、決して越えられない\\n壁がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Make-up class\" and \"special lesson.\" Between the meanings of those two stands a wall, tall and thick, that can never be crossed.",
+   "status": "done"
   },
   {
    "id": "sc052_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もっとも、その原因が、\\n事あるごとに俺に抱き\\nついてくるネリネに、\\n紅女史が嫉妬したから、\\nというのは誰にも言えない\\n秘密だが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mind you, the real cause is that Ms. Beni got jealous of Nerine, who hugs me every chance she gets and hogs her prize pupil. But that's a secret I can't tell anyone...",
+   "status": "done"
   },
   {
    "id": "sc052_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、夏休みでも紅女史と\\n一緒に、それも二人っきりの\\n時間を過ごせるのなら\\n悪くは無い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, even if it's summer vacation, a whole day of Ms. Beni's teaching all to myself isn't a bad deal.",
+   "status": "done"
   },
   {
    "id": "sc052_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "焼きもちを焼いてふくれる\\n紅女史も、やたらと\\n可愛かったしな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, Ms. Beni puffing out her cheeks in a jealous sulk was a pretty adorable sight for a drill sergeant.",
+   "status": "done"
   }
  ]
 }

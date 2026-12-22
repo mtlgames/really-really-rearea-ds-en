@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、桜って料理で\\n　きるんだ。凄いね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, you can cook, Sakura? That's amazing.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "素直に感心するボクに、\\n桜は顔を赤らめながら\\n慌てて否定する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really meant it, but Sakura turned red and hurried to say it wasn't true.",
+   "status": "done"
   },
   {
    "id": "sc066_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、できるなんて\\n　いうものじゃないよ。\\n　ただ、ちょっぴり\\n　習い始めただけで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I wouldn't say I can cook. I've only just started learning, a teeny bit.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ、やっと包丁を\\n　使うのに慣れてきたって\\n　いうだけだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm only just getting used to using a knife.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それでも、全然何も\\n　できないボクなんかより\\n　ずっと凄いと思うよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I still think that's way more amazing than me. I can't do anything at all.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でもね。\\n　わたしのママも、\\n　そんなにお料理上手じゃ\\n　なくて、おばあちゃんも\\n　やっぱり上手じゃないの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, you know, my mama isn't very good at cooking. And my grandma isn't any good at it either.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ママなんて、八重家の\\n　女だから仕方ないって\\n　笑ってるし。だからね、\\n　私もどこまで上達できるか\\n　分からないんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mama just laughs and says that's how it goes for the women of the Yae family. So I don't know how good I can really get.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、お料理できる\\n　女の子って、あの……\\n　す、好き？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, do you, um... l-like girls who can cook?\"",
+   "status": "done"
   },
   {
    "id": "sc066_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、好きだよ。\\n　やっぱり凄いもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I do. 'Cause it's really amazing.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう、なんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh... you do...\"",
+   "status": "done"
   },
   {
    "id": "sc066_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり……\\n　桜ちゃんって凄いよね。\\n　なんでも自分でできるんだ\\n　もん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really are amazing, Sakura-chan. You can do everything all by yourself...\"",
+   "status": "done"
   },
   {
    "id": "sc066_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうかなあ、わたしは\\n　むしろ楓ちゃんのが\\n　凄いって思うんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You think so? I think you're the amazing one, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって楓ちゃん、\\n　やり始めたことはなんでも\\n　できちゃうんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, once you start something, Kaede-chan, you always end up able to do it.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し落ち込み気味の楓に、\\n桜はニッコリ笑いかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked a little down, and Sakura gave her a big smile.",
+   "status": "done"
   },
   {
    "id": "sc066_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わたしなんて、\\n　お勉強くらいしかできる\\n　ことないのに、\\n　楓ちゃんは運動だって\\n　得意だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Studying's about the only thing I can do, but you're good at sports too, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お料理だって、\\n　きっとすぐに上手に\\n　なっちゃうんじゃない\\n　かなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet you'll get good at cooking in no time.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なれるかなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder if I can...\"",
+   "status": "done"
   },
   {
    "id": "sc066_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、絶対♪\\n　一緒にがんばって、\\n　どっちが上手になれるか\\n　競争しよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, for sure♪ Let's both do our best, and have a contest to see who gets better at it.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん♪\\n　だったら、わたしも\\n　がんばって覚えるっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay♪ Then I'll work hard and learn too!\"",
+   "status": "done"
   },
   {
    "id": "sc066_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓も？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You too, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc066_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、お母さんに教えて\\n　もらって、がんばって\\n　作れるようになるっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah! I'll get Mom to teach me, and I'll work really hard till I can cook!\"",
+   "status": "done"
   },
   {
    "id": "sc066_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手を握って、力いっぱいの\\n主張をする楓。\\nそんな姿を、ボクは素直に\\n可愛いなって思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede made fists and said it with all her might. Seeing her like that, I just thought she was cute.",
+   "status": "done"
   },
   {
    "id": "sc066_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓も、桜も、だから\\n一生懸命に応援したいって\\n思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I wanted to cheer on both Kaede and Sakura as hard as I could.",
+   "status": "done"
   },
   {
    "id": "sc066_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　一緒にがんばろうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let's both do our best.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　がんばって作るから、\\n　もし上手に作れるように\\n　なったら、食べてね、\\n　りんくん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'll work really hard at it, so if I ever get good at cooking, please eat what I make, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん。\\n　絶対にさ、残さないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course. I'll never leave any, not one bite.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんが毎日作ってくれて\\nいるご飯。あれと同じものを\\n目の前の二人が作ってくれた\\nら、それはきっときっと、\\nボクが知っている何倍も\\n美味しいに違いない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The meals my mom makes for me every day. If these two made me the same thing, I was sure, really sure, it would taste many times better than the ones I knew.",
+   "status": "done"
   },
   {
    "id": "sc066_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからそんな日がくるのが、\\nボクは待ち遠しくて\\nしかたなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I could hardly wait for that day to come.",
+   "status": "done"
   },
   {
    "id": "sc066_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん、\\n　お料理教えてー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom, teach me how to cook!\"",
+   "status": "done"
   },
   {
    "id": "sc066_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋に入ると同時に、\\n楓はそう言っておばさんに\\n抱きついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The second we got into the room, Kaede said that and hugged her mom.",
+   "status": "done"
   },
   {
    "id": "sc066_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お料理？\\n　どうしたの急に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Cook? What's brought this on all of a sudden...?\"",
+   "status": "done"
   },
   {
    "id": "sc066_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おばさんは不思議そうに\\n首を傾げながらボクを見て、\\nそして納得したように\\n笑顔を浮かべる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji-san tilted her head, puzzled, and looked at me. Then she smiled, like she'd figured it all out.",
+   "status": "done"
   },
   {
    "id": "sc066_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかあ。\\n　楓も女の子だもんねー。\\n　そっかそっかあ。\\n　そういうことを気に\\n　しちゃうお年頃かあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I seeee. You're a girl too, after all, Kaede. I see, I see. So you've reached the age where you start to care about those things.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし、お母さんに\\n　任せなさい。\\n　楓を、どんな男の子でも\\n　その料理で悩殺出来ちゃう\\n　ような家庭的少女にして\\n　あげちゃうから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, leave it to Mom! I'll turn you into such a wonderful homemaker, Kaede, that your cooking will knock any boy off his feet.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんだって、\\n　楓の料理無しじゃあ\\n　生きていけない身体に\\n　なっちゃうんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even Rin-kun won't be able to live without your cooking, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくんも？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun too?\"",
+   "status": "done"
   },
   {
    "id": "sc066_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun too.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「覚悟しておいてねー、\\n　稟くん。\\n　うちの楓は強いわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'd better be ready, Rin-kun. Our Kaede is a force to be reckoned with.\"",
+   "status": "done"
   },
   {
    "id": "sc066_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おばさんは楽しそうに\\n言いながら、ボクに向かって\\nウインクをした。\\n言葉の意味はよく\\n分からなかったけど、\\n二人とも喜んでるみたい\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji-san sounded like she was having fun, and she winked at me. I didn't really get what she meant, but they both looked happy.",
+   "status": "done"
   }
  ]
 }

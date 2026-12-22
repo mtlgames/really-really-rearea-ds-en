@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、みんな元気で\\n　変わりませんでしたね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, I'm glad everyone was well and hadn't changed a bit.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　まあ、若干二名ばかし、\\n　病気で寝込んでるくらいが\\n　丁度よさそうなのも\\n　いたけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Although there were a couple of them who'd have been just about right if they'd been sick in bed.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "登校日、およそ三週間ぶりに\\n集まったクラスメイト達の\\n顔を思い出す。病欠もなく、\\nみんな元気そうだったのは\\n本当になによりだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I thought back to the faces of our classmates, gathered for attendance day for the first time in about three weeks. Nobody was out sick and everyone looked well, which really was the best news of all.",
+   "status": "done"
   },
   {
    "id": "sc060_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえず、\\n樹と麻弓は除いてだが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving Itsuki and Mayumi aside for the moment, that is.",
+   "status": "done"
   },
   {
    "id": "sc060_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、醤油……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, soy sauce...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、はいどうぞ、\\n　リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, yes, here you are, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "醤油のビンを受け取り\\nながら、お礼の言葉を口に\\nするプリムラ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula said her thanks as she took the bottle of soy sauce.",
+   "status": "done"
   },
   {
    "id": "sc060_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだどこか棒読みっぽい\\n口調ながらも、こういった\\nお礼まで言えるように\\nなったのは立派な成長と\\n言えるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She still sounded a bit like she was reading it off a page, but the fact that she could now say thank you at all was splendid progress, if you ask me.",
+   "status": "done"
   },
   {
    "id": "sc060_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラも、今やすっかり\\n芙蓉家の一員として定着した\\n感がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By now, Primula felt like a permanent member of the Fuyou family.",
+   "status": "done"
   },
   {
    "id": "sc060_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、すっかり\\n　馴染んだよな、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula's really settled in here, hasn't she?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラのいない\\n　この家が想像出来ない\\n　くらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't even imagine this house without Primula in it anymore.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんとです。\\n　リムちゃんはもう、\\n　私たちの家族の一人\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's true. Rim-chan is already one of our family.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……家族？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Family?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺達とじゃあ、\\n　やっぱりダメか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Or are we not good enough for you?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟と楓となら、いい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With Rin and Kaede... good.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういうプリムラの頬は、\\n少し赤みを増していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As she said it, Primula's cheeks turned just a little redder.",
+   "status": "done"
   },
   {
    "id": "sc060_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうございます、\\n　リムちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you very much, Rim-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc060_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、夏休みも\\n　もう半分経過か……\\n　課題のことを本気で\\n　考えなくちゃいけない\\n　日が来るんだなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, summer vacation's half over already, huh... So the day does come when I have to think seriously about my homework.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、後半に集中して\\n　やるタイプですから。\\n　その時には言って\\n　下さいね。\\n　夜食、準備しますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're the type who does it all in one big push at the end, Rin-kun. Please tell me when the time comes. I'll make you a late-night snack.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「相手はあの紅女史だしな。\\n　さすがに去年の麻弓の\\n　ようにはなりたく\\n　ない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're up against Ms. Beni, after all. I'd really rather not end up like Mayumi did last year...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏休みの最後の一日。\\n全力で戦ったものの、\\nよりにもよって紅女史の\\n世界史との戦いに敗れた\\n麻弓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The very last day of summer vacation. Mayumi had fought with all her might, only to go down in battle against, of all things, Ms. Beni's world history.",
+   "status": "done"
   },
   {
    "id": "sc060_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "引きつり笑顔で報告した\\n麻弓は紅女史から実に眩しい\\n笑顔を向けられ……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Mayumi reported this with a twitching smile, Ms. Beni had turned a truly dazzling smile on her...",
+   "status": "done"
   },
   {
    "id": "sc060_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏休み中の五倍にも及ぶ量の\\n課題を新たに命じられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...and sentenced her to a new pile of homework, a good five times what we'd had for the whole vacation.",
+   "status": "done"
   },
   {
    "id": "sc060_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時は、樹くんが\\n　騒いで、クラス中で祝福の\\n　拍手が鳴ったんでし\\n　たっけ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was when Itsuki-kun got everyone going, and the whole class broke into applause to congratulate her, wasn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんと言っても、\\n　死地へと赴く戦士への\\n　レクイエムだからな。\\n　特攻隊へと捧げる感謝にも\\n　等しい。\\n　クラスの心が一つに\\n　なっていた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it was a requiem for a warrior marching off to her death. The kind of gratitude you'd offer a suicide squad. The hearts of the class were as one.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな、過去の話で盛り\\n上がっていると、不意に\\nプリムラが俺を呼んだ。\\n興味深げな目で俺を\\n見つめている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We were having fun with old stories like that when Primula suddenly called my name. She was gazing at me with curious eyes.",
+   "status": "done"
   },
   {
    "id": "sc060_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ？\\n　どうかしたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula? What's the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「学園って……\\n　楽しい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is school... fun...?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、純粋な興味からの\\n質問だったのだろう。\\nけれど俺も楓も、\\nその言葉にハッとなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was probably asking out of pure curiosity. But the words brought both Kaede and me up short.",
+   "status": "done"
   },
   {
    "id": "sc060_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう、ですよね……\\n　リムちゃんは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right, isn't it... Rim-chan is always...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちが学園に通っている\\n間、いつも一人、この家で\\n留守を守ってくれている\\nわけで……その世界も、\\n空気も、雰囲気すらも\\n知らない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "While we were off at school, she was always alone, looking after this house for us... She didn't know that world, or its air, or even what it felt like...",
+   "status": "done"
   },
   {
    "id": "sc060_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね、リムちゃん。\\n　いつも寂しい思いさせて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rim-chan. We're always leaving you lonely.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんも一緒に\\n　行けたらいいん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It would be so nice if you could come with us too, Rim-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん達が言うには、\\n　俺達とほとんど年齢も\\n　変わらないって話だしな。\\n　不可能じゃないんじゃ\\n　ないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The kings say she's hardly any different from us in age. It might not be impossible, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そもそも自分達家族の\\nためなら、これでもかと\\nばかりに超法規的措置を\\nためらわず使う人達だ。\\nその気になれば簡単なんじゃ\\nなかろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, for the sake of their own families, those two will use every extralegal measure in the book without a second thought. If they put their minds to it, it'd probably be a cinch.",
+   "status": "done"
   },
   {
    "id": "sc060_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　夏休み終わったら\\n　頼んでみましょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. Shall we ask them when summer vacation is over?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんは、\\n　私達と一緒の学園、\\n　行きたいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, would you like to go to the same school as us?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟や楓と……\\n　一緒……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...With Rin and Kaede... together...?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一緒に同じ家から通って、\\n　同じ学園で学んで、\\n　同じ家に帰るんです。\\n　一緒ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We would leave from the same house together, study at the same school, and come back to the same house. We'd be together.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、一緒だ。\\n　まあ学園内では少し離れる\\n　けど、すぐ近くにいるし、\\n　その分新しい友達が一緒に\\n　いてくれる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, together. Well, we'd be a little way apart inside the school, but we'd be close by, and you'd have new friends to be with you instead.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹や麻弓が毎日のように\\n　バカやるし、亜沙先輩や\\n　カレハ先輩までいる\\n　からな。\\n　退屈どころか平穏無事に\\n　終わることを祈るように\\n　なる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki and Mayumi act like idiots just about every day, and then there's Asa-senpai and Kareha-senpai on top of that. Never mind being bored, you'll start praying for a day that ends in peace.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楽しそう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sounds fun...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、リムちゃんにとって\\n　もきっと楽しいですよ。\\n　お休みが終われば\\n　リムちゃんもきっと行ける\\n　ようになりますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I'm sure it will be fun for you too, Rim-chan. Once the vacation is over, I'm certain you'll be able to go.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですよね、稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that right, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc060_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何気に凄いプレッシャーを\\n　かけられてるように\\n　聞こえますが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why does it sound as though a tremendous amount of pressure has just been casually placed on me...?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私も行ける？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I can go too?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなにも期待に満ちた\\n　瞳で見つめられれば、\\n　さすがに拒否も\\n　できませんな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When someone gazes at me with eyes so full of hope, I can hardly refuse, now can I?\"",
+   "status": "done"
   },
   {
    "id": "sc060_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そもそも、拒否する\\n理由もない。\\nこれは俺自身の願いでも\\nあるんだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not that I had any reason to refuse in the first place. It was what I wished for myself.",
+   "status": "done"
   },
   {
    "id": "sc060_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、それじゃあ\\n　今度おじさん達にでも\\n　頼んでみるか。\\n　いざとなれば、\\n　シアとネリネに言って\\n　もらえばいいし、\\n　全然問題無しだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, then let's try asking the kings sometime soon. If it comes to that, we can have Sia and Nerine put in a word. No problem at all.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですね。\\n　リムちゃん、\\n　一緒に通いましょうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right. Let's go to school together, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mm.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って頷いたプリムラの\\n顔は、確かに微笑んでいたと\\n思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula nodded, and I'm sure that she was smiling.",
+   "status": "done"
   },
   {
    "id": "sc060_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟と楓の通ってる\\n　学園……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The school Rin and Kaede go to...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな、今のままで\\n　いいわけないよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. Things can't just stay the way they are.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, they can't...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「絶対に説得するから\\n　安心しててくれ、\\n　プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll talk them into it no matter what, so don't you worry, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楽しみ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Looking forward to it.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラの口から\\nそんな言葉が聞けたこと。\\nそれだけでも、おじさん達と\\n戦ってみるだけの価値が\\nあると思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To hear words like that from Primula's own lips. That alone made it worth taking on the kings, I thought.",
+   "status": "done"
   },
   {
    "id": "sc060_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　頑張って下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please do your best, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓も、きっと同じ気持ち\\nなんだろう。\\nバーベナの制服を来た\\nプリムラを想像し、\\n俺は自然と笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was sure that Kaede felt the same way. I pictured Primula in a Verbena uniform, and found myself smiling.",
+   "status": "done"
   },
   {
    "id": "sc060_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうか。\\n　ある意味、今回の事件の\\n　始まりなんだな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see. In a way, this is where the whole incident began...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この時にはもう、\\n　プリムラは俺達の家には\\n　いなかった……\\n　俺と楓のことを考えて、\\n　自分から出て行っていたん\\n　だっけな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By this time, Primula wasn't living in our house anymore... She was thinking of Kaede and me, and she'd left of her own accord...\"",
+   "status": "done"
   },
   {
    "id": "sc060_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やり直し、だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll start over.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この記憶は嘘だった\\n　けれど、今回の件が\\n　終わったら、もう一度\\n　プリムラともやり直そう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This memory was a lie, but once this whole thing is settled, I'm going to start over with Primula too.\"",
+   "status": "done"
   },
   {
    "id": "sc060_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちゃんと家族として、\\n　俺と、楓と、\\n　幹夫おじさんと……\\n　プリムラとの四人で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As a proper family this time. Me, and Kaede, and Mikio-san... and Primula. The four of us.\"",
+   "status": "done"
   }
  ]
 }

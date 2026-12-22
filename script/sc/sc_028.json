@@ -66,8 +66,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm...\"",
+   "status": "done"
   },
   {
    "id": "sc028_0004",
@@ -81,8 +81,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "鳴り続ける電子音に\\n向かって、布団の中から\\n手を伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stretched a hand out from under the covers toward the beeping that wouldn't stop.",
+   "status": "done"
   },
   {
    "id": "sc028_0005",
@@ -96,8 +96,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手探りでそれを見つけ\\n手繰り寄せると、\\nまだ重いまぶたを開き\\n時間を確認。\\n二本の針は、いつも\\n通りの時間を指していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I groped around until I found it, pulled it in, and pried my heavy eyelids open to check the time. The two hands pointed to the same hour as always.",
+   "status": "done"
   },
   {
    "id": "sc028_0006",
@@ -111,8 +111,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……起きるか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Time to get up...\"",
+   "status": "done"
   },
   {
    "id": "sc028_0007",
@@ -126,8 +126,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目覚ましのスイッチを\\nオフにすると、\\n俺はモゾモゾと起き上がる。\\n窓から注ぎ込んでいる\\n陽光は、少しばかり\\n夏に近づいていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I switched off the alarm and crawled out of bed. The sunlight pouring through the window had come a little closer to summer.",
+   "status": "done"
   },
   {
    "id": "sc028_0008",
@@ -141,8 +141,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓はもう\\n　行ってるよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede's already gone, I guess...\"",
+   "status": "done"
   },
   {
    "id": "sc028_0009",
@@ -156,8 +156,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "廊下に出てみたものの、\\n家の中から音は聞こえない。\\nまあ、楓もおじさんも、\\nとっくに家を出ている\\n時間だし、当然か。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stepped out into the hall, but there wasn't a sound in the house. Of course not. Kaede and Mikio-san would both have left long ago.",
+   "status": "done"
   },
   {
    "id": "sc028_0010",
@@ -171,8 +171,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は一度だけ楓の部屋へと\\n振り返ると、それを\\n振り払うように階段を\\n下りていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked back at Kaede's room, just once, then went down the stairs as if to shake it off.",
+   "status": "done"
   },
   {
    "id": "sc028_0011",
@@ -186,8 +186,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはり静まり返った\\nキッチン。\\n綺麗に片付けられた\\nそこには誰の姿も\\n見えなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The kitchen was just as silent. It had been tidied spotless, and nobody was there.",
+   "status": "done"
   },
   {
    "id": "sc028_0012",
@@ -201,8 +201,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー、冷蔵庫の中にも\\n　棚の中にも何もないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm, nothing in the fridge, nothing in the cupboards.\"",
+   "status": "done"
   },
   {
    "id": "sc028_0013",
@@ -216,8 +216,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓のやつ、完全自炊\\n　だから材料しか買って\\n　おかないんだよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede makes everything from scratch, so all she ever buys is ingredients.\"",
+   "status": "done"
   },
   {
    "id": "sc028_0014",
@@ -231,8 +231,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "念のために時計を確認。\\nいつもとさほど違いはない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I checked the clock to be safe. Not much different from usual.",
+   "status": "done"
   },
   {
    "id": "sc028_0015",
@@ -246,8 +246,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「コンビニ寄ってくか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Guess I'll stop by the convenience store.\"",
+   "status": "done"
   },
   {
    "id": "sc028_0016",
@@ -261,8 +261,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに朝食抜きの\\n授業は厳しい。\\nいつも通りにいくか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sitting through class without breakfast would be rough. Same routine as always, then.",
+   "status": "done"
   },
   {
    "id": "sc028_0017",
@@ -276,8 +276,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺はもう一度時計を見ると、\\n少し早足で家を飛び出して\\nいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at the clock once more, then hurried out of the house at a brisk walk.",
+   "status": "done"
   }
  ]
 }

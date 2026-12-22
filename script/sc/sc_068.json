@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんな、おはよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Morning, everybody.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな、いつもと変わらない\\n挨拶と一緒に桜が教室に\\n入ってくる。\\nそのまま荷物を置くと、\\nすぐにボクたちの所に\\nやってきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura came into the classroom with the same hello as always. She put down her things and came straight over to us.",
+   "status": "done"
   },
   {
    "id": "sc068_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもより慌てた感じの\\n桜は、ボクの前に立つと\\n同時に聞いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura seemed in more of a hurry than usual, and as soon as she was in front of me, she asked.",
+   "status": "done"
   },
   {
    "id": "sc068_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん。\\n　今日の帰りなんだけど、\\n　わたしの家に寄って\\n　もらっていいかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun. On the way home today, could you stop by my house?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜の家？\\n　どうかしたの？\\n　一人で留守番だとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your house, Sakura? Is something wrong? Are you home all alone or...?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん。お母さんも\\n　今日はちゃんといるよ。\\n　あのね、昨日お母さんに\\n　ほめられたメニューが\\n　一つあってね。\\n　よかったら、食べにきて\\n　ほしいなあって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuh-uh. My mom's home today too. You see, there's one thing I made that she praised yesterday. And I was hoping you'd come and eat some, if you like.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ちゃん、もうそんなに\\n　上手になったの！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura-chan, you're that good already!?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "驚いてその身体を乗り出す\\n楓に、桜は困ったように\\n笑いながら両手を振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede leaned forward in surprise. Sakura gave an awkward laugh and waved both hands.",
+   "status": "done"
   },
   {
    "id": "sc068_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「上手っていうわけでも\\n　ないんだ。だって、\\n　元のセットが売ってる\\n　お菓子だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not really good or anything. It's just sweets you make from a kit they sell at the store.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもでも、\\n　やっぱり凄いなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, but, that's still amazing.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「良かったら、\\n　楓ちゃんも食べてみて。\\n　一応、食べられるものには\\n　なってると思うん\\n　だけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You try some too, Kaede-chan, if you like. I think it at least came out so you can eat it...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の様子を気にしながらに\\n言う桜。その目が、一緒に\\n誘ってって言ってるように\\nボクを見た。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura watched Kaede's face while she said it. Then her eyes turned to me, as if to say, ask her to come with us.",
+   "status": "done"
   },
   {
    "id": "sc068_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それがどんな意味を\\n持っているのかなんて\\n分からないけど、でも楓を\\n一緒に誘うことに反対なんて\\nするはずない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't know what that meant, but there was no way I'd be against asking Kaede along.",
+   "status": "done"
   },
   {
    "id": "sc068_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、みんな一緒の方が\\n楽しいし、お菓子だって\\nきっとおいしいと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's more fun with everybody together, after all, and I bet the sweets taste better that way too.",
+   "status": "done"
   },
   {
    "id": "sc068_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、そうだね。\\n　楓も行こうよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, good idea. Come with us, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど楓は、ちょっと\\n悲しそうな顔で首を振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Kaede looked a little sad and shook her head.",
+   "status": "done"
   },
   {
    "id": "sc068_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん……\\n　ごめんね、わたしは\\n　今日ちょっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah... I'm sorry, today I'm kind of...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもとはどこか違って、\\nボクたちを見ないで謝る楓。\\nなんだろう。まるで何かから\\n逃げてるみたいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede wasn't quite like always. She said sorry without looking at us. I wondered why. It was like she was running away from something.",
+   "status": "done"
   },
   {
    "id": "sc068_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかあ、用事が\\n　あるなら仕方ないよね。\\n　それじゃあ、稟くん、\\n　お願いね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh... If you have something to do, it can't be helped. Then it's just you, Rin-kun. Please come.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は本当に残念そうに\\n言うと、ボクへと振り返る。\\n楓が来ないのはちょっと\\n寂しいけど、それでも桜が\\n作ってくれるお菓子は本当に\\n楽しみだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura sounded really disappointed, and she turned back to me. I was a little sad Kaede wasn't coming, but I was still really looking forward to the sweets Sakura made.",
+   "status": "done"
   },
   {
    "id": "sc068_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、楽しみにしてるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, I'm looking forward to it.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普通に笑うボクを、楓は、\\n少し泣きそうな顔で見る。\\nどうかしたのかなって\\n思って見返すボクに、\\n楓は慌てて頭を下げて、\\n急いで机に戻っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I just smiled like normal, but Kaede looked at me like she was about to cry. I looked back, wondering what was wrong, and she quickly bowed her head and hurried back to her desk.",
+   "status": "done"
   },
   {
    "id": "sc068_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……楓、\\nどうしたんだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...What's wrong with Kaede...?",
+   "status": "done"
   },
   {
    "id": "sc068_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Haah...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不思議そうに楓を\\n見つづけるボクの横で、\\n桜が溜息をつく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I kept on looking at Kaede, puzzled, and next to me, Sakura sighed.",
+   "status": "done"
   },
   {
    "id": "sc068_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "せっかくの機会なのに。\\nそんな本当に小さな\\nつぶやきが、一緒に聞こえた\\nような気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And it was such a good chance. I thought I heard her whisper that too, really, really quietly.",
+   "status": "done"
   },
   {
    "id": "sc068_0026",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の家からの帰り、\\nボクが楓の家に寄った\\nときには、もう夕方に\\nなってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was already evening when I stopped by Kaede's house on the way home from Sakura's.",
+   "status": "done"
   },
   {
    "id": "sc068_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いらっしゃい。\\n　今ね、楓頑張ってるのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello there. Kaede's working very hard right now, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "インターホンを鳴らして\\n玄関を開けたボクを出迎えて\\nくれる紅葉おばさん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I rang the bell and opened the front door, and Momiji-san came to meet me.",
+   "status": "done"
   },
   {
    "id": "sc068_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「頑張ってる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Working hard?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは、そんなおばさんの\\n言った意味が分からなくて\\n聞き返してみた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't get what Momiji-san meant, so I asked her back.",
+   "status": "done"
   },
   {
    "id": "sc068_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。声かけてあげて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Go and say something to her.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどもおばさんは、\\nわざと隠すみたいに笑って、\\nそのままボクを家の中へと\\n招き入れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Momiji-san just smiled, like she was hiding something on purpose, and led me into the house.",
+   "status": "done"
   },
   {
    "id": "sc068_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、直接会って\\n聞けばいいかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh well, I can just go and ask Kaede.",
+   "status": "done"
   },
   {
    "id": "sc068_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　お邪魔しまーす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, thanks for having me!\"",
+   "status": "done"
   },
   {
    "id": "sc068_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……うえ……うう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uu... uwaah... uuu...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、元気だしてよ。\\n　ほら、もう泣き止んで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Cheer up, Kaede. Come on, don't cry anymore.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって……だって……\\n　私、あんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... but... I made such an awful...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はずっと泣き続けてる\\nままだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede just kept on crying and crying.",
+   "status": "done"
   },
   {
    "id": "sc068_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉おばさんに教わり\\nながら、一生懸命に練習して\\n作ってたクッキー。それを、\\nいつもやっちゃダメだって\\nいわれてる失敗をして\\nしまって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She'd been practicing so hard, with Momiji-san teaching her, to make cookies. And then she'd made the very mistake she was always told she must never make.",
+   "status": "done"
   },
   {
    "id": "sc068_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんにも\\n　言われてたのに……\\n　ちゃんと書いてある通り、\\n　作ればって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And Mom even told me... to just make it the way it's written...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　あんなもの食べさせ\\n　ちゃって……うえ……\\n　うええー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... I'm sorry I made you eat something like that... Uwaah... uwaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうも、桜に影響されて、\\nボクにって作ってくれてた\\nみたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It looked like Sakura had gotten her going, and she'd made them just for me.",
+   "status": "done"
   },
   {
    "id": "sc068_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、焦りすぎて\\n砂糖と塩を間違えちゃった\\nらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she'd rushed too much, and mixed up the sugar and the salt.",
+   "status": "done"
   },
   {
    "id": "sc068_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かに、そういう間違い\\nなんて本当にあるのかなあ、\\nなんてマンガとか読んでた\\n時は思ってたけど、どっちも\\n見た目は同じ白い粉だし、\\n慌ててればボクも同じこと\\nしそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Back when I read about it in comics, I did wonder if anybody really makes that mistake. But they're both the same white powder, and if I was in a hurry, I'd probably do it too.",
+   "status": "done"
   },
   {
    "id": "sc068_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、楓だし。\\n友だちは、なんでも普通に\\n出来ちゃう凄い子だって\\n楓のことを言うけど、\\nボクはちょっと違うと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And besides, this is Kaede. My friends say she's an amazing girl who can do anything like it's nothing, but I think that's not quite right.",
+   "status": "done"
   },
   {
    "id": "sc068_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "可愛くて、優しくて、\\n勉強も体育も出来るけど、\\nだけど、失敗をしないわけ\\nじゃない。ドジをしちゃう\\nこともあるんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's cute, and she's nice, and she's good at schoolwork and gym. But that doesn't mean she never messes up. Sometimes she's clumsy too.",
+   "status": "done"
   },
   {
    "id": "sc068_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、今日みたいな\\n失敗したっておかしくない。\\nこんなに泣いて謝る\\n必要だってない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So it's not strange at all that she messed up like today. She doesn't have to cry so much and say sorry.",
+   "status": "done"
   },
   {
    "id": "sc068_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……桜が作ってくれたの、\\n　ドーナツだったんだ。\\n　食べてみたら、\\n　すごく美味しかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...The thing Sakura made for me was doughnuts. I tried them, and they were super good.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、コゲて黒く\\n　なっちゃった部分が\\n　あったんだ。\\n　次はそこを直したいって\\n　言ってた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But some parts were burnt and black. She said she wants to fix that next time.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうだよ。\\n桜だって、それくらいの\\n失敗はしちゃってた。\\n楓と変わらない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's right. Even Sakura messed up that much. She's no different from Kaede.",
+   "status": "done"
   },
   {
    "id": "sc068_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今楓が食べさせてくれた\\n　クッキー、確かに砂糖と\\n　塩が間違ってて食べられ\\n　なかったけど、コゲて\\n　なかったよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The cookies you just gave me, Kaede, sure, the sugar and salt were mixed up and I couldn't eat them. But they weren't burnt, right?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓も桜も、二人とも\\n　ちょっと失敗しちゃってた\\n　部分はあったけど、\\n　どっちも凄いよ。\\n　次は絶対にできるって\\n　思ったもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You and Sakura both messed up a little bit, Kaede, but you're both amazing. It made me think you'll both do it next time for sure.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "料理のできないボクは、\\nものすごいことにチャレンジ\\nしてる二人を精いっぱい\\n応援したい。\\nだから楓には泣きやんで\\nほしかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't cook, so I wanted to cheer on the two of them as hard as I could for trying something so huge. That's why I wanted Kaede to stop crying.",
+   "status": "done"
   },
   {
    "id": "sc068_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc068_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだちょっと震える声で、\\n不安そうにボクを見る。\\nこんなに泣いちゃって……\\n可愛い顔がだいなしだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her voice still shook a little, and she looked at me like she was worried. She'd cried so much... Her cute face was all messed up.",
+   "status": "done"
   },
   {
    "id": "sc068_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓に、今思ってる\\nことをそのまま伝える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I told Kaede just what I was thinking right then.",
+   "status": "done"
   },
   {
    "id": "sc068_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜も頑張るって言ってた。\\n　楓も一緒にがんばって、\\n　もう一回ボクにクッキーを\\n　食べさせてほしいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura said she's going to keep trying hard. I want you to try hard together with her, Kaede, and let me eat your cookies one more time.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど楓は、そんなボクの\\n言葉に小さく驚いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when I said that, Kaede gave a little start.",
+   "status": "done"
   },
   {
    "id": "sc068_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前のことを\\n言ったはずなのに、\\nそんなに驚かれるなんて\\nボクの方が驚きだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd only said what anybody would say. I was the one who was surprised that she was so surprised.",
+   "status": "done"
   },
   {
    "id": "sc068_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まだ食べて\\n　くれるの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You'll still eat them...?\"",
+   "status": "done"
   },
   {
    "id": "sc068_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束したから。\\n　ずっと楽しみにしてるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I promised. I'll be looking forward to it the whole time.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓も桜も頑張り屋だ。\\n次はきっと、今日より\\nもっともっとおいしい物を\\n食べさせてくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede and Sakura both work really hard. I bet next time they'll let me eat something way, way yummier than today.",
+   "status": "done"
   },
   {
    "id": "sc068_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ドーナツもクッキーも、\\nどちらもボクの大好物だ。\\n楓と桜が作ってくれるなら、\\nいつかきっと世界でいちばん\\nおいしくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Doughnuts and cookies are both my favorites. If Kaede and Sakura make them, someday they'll be the yummiest in the whole world.",
+   "status": "done"
   },
   {
    "id": "sc068_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、食べさせて\\nくれない方がズルイ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So it'd be no fair if they didn't let me have any.",
+   "status": "done"
   },
   {
    "id": "sc068_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑いながらのボクの言葉に、\\n楓の顔が少しだけ変わる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was laughing when I said it, and Kaede's face changed, just a little.",
+   "status": "done"
   },
   {
    "id": "sc068_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん、次は絶対\\n　美味しいの作るから。\\n　だから食べてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Okay. Next time I'll make really good ones, I promise. So please eat them.\"",
+   "status": "done"
   },
   {
    "id": "sc068_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ少し泣いちゃってた\\nけれど、でもそれは\\n間違いなく笑顔だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was still crying a little, but that was a smile, no mistake about it.",
+   "status": "done"
   },
   {
    "id": "sc068_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、楓は笑って\\nくれていないといやだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really don't like it when Kaede isn't smiling.",
+   "status": "done"
   },
   {
    "id": "sc068_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからボクは嬉しくて、\\n楓のお願いにめいっぱいの\\n笑顔で返事をした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I was happy, and I answered Kaede with the biggest smile I had.",
+   "status": "done"
   },
   {
    "id": "sc068_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah!\"",
+   "status": "done"
   }
  ]
 }

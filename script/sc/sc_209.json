@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ行ってくる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we're off.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お願いしますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Take care of the house for us, please.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……\\n　行ってらっしゃい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay... Have a good day.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラらしい静かな\\n笑みを受けながら、\\n俺達は学園へと通じる道を\\n歩き出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With one of Primula's quiet smiles to see us off, we started down the road that leads to school.",
+   "status": "done"
   },
   {
    "id": "sc209_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "毎日通っているはずの\\n道だけれど、ここ数日\\n休んでいたせいか、\\n少し懐かしい気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's a road we walk every day, but maybe because we'd been absent for the last few days, it felt a little nostalgic.",
+   "status": "done"
   },
   {
    "id": "sc209_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "記憶世界の中でも\\n歩いてはいたけれど、\\nやっぱり現実とは何かが\\n違う。今と過去の違い。\\nそれが空気のようなものに\\nなって流れているのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd walked it in the memory world, too, but the real thing was different somehow. The difference between now and the past. Maybe that sort of thing is in the air, flowing all around us.",
+   "status": "done"
   },
   {
    "id": "sc209_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今夜は、リムちゃん\\n　お帰りなさい記念で、\\n　リムちゃんの好きなものを\\n　並べようかと思っているん\\n　ですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tonight, I thought I'd celebrate Rim-chan's homecoming by filling the table with all her favorite things.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、いいんじゃないか？\\n　そうなると、チーズケーキ\\n　もいるな。\\n　帰りは木漏れ日通り\\n　寄ってくか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, sounds good to me. In that case, we'll need cheesecake, too. Let's stop by Komorebi Street on the way home.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日のは、\\n楓お帰りなさい記念。\\nそして今日はプリムラで。\\nこんな楽しい騒ぎなら、\\n毎日あってもいいかも\\nしれない。疲れるけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yesterday's party was to celebrate Kaede's homecoming, and today's is for Primula. If the commotion's this much fun, I wouldn't mind having one every day. Tiring, though.",
+   "status": "done"
   },
   {
    "id": "sc209_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんなら、またみんなに\\n声をかけてみてもいいな。\\nプリムラの奴をビックリ\\nさせてやろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe I could invite everybody over again, while we're at it. That'd give Primula a surprise.",
+   "status": "done"
   },
   {
    "id": "sc209_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい♪\\n　でも、稟くんは荷物\\n　持っちゃダメですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes♪ But you're not allowed to carry anything, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、まだ言ってるん\\n　ですね、それ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, so you're still saying that, are you...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろんです。\\n　稟くんのために、\\n　って言う気持ちは、\\n　むしろ以前の何倍にも\\n　なってるんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course I am. If anything, my wish to do things for you is many times stronger than it was before, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいのか、それで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you sure you should be okay with that...?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正式な恋人という関係に\\nなって、その絆をより\\n深めて。だけど芙蓉楓は\\nやっぱり芙蓉楓で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We were officially a couple now, and our bond had grown even deeper. But Kaede Fuyou was still Kaede Fuyou.",
+   "status": "done"
   },
   {
    "id": "sc209_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "溜息をつきそうになる\\nけれども、それが楓なんだと\\n思ったら、逆に笑みが\\n浮かんでしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I nearly let out a sigh, but then I thought, well, that's Kaede, and I ended up smiling instead.",
+   "status": "done"
   },
   {
    "id": "sc209_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは、\\n　髪の長い亜沙先輩と、\\n　髪の短い亜沙先輩、\\n　どちらの方が好み\\n　でしたか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which did you like better, Rin-kun, Asa-senpai with long hair, or Asa-senpai with short hair...?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に浴びせられた、\\n予想もしていなかった質問。\\n思わずその足を止めて\\n聞き返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The question came out of nowhere, and I'd never have seen it coming. I stopped in my tracks and asked right back.",
+   "status": "done"
   },
   {
    "id": "sc209_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は？\\n　なんでまた突然」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse me? Where did that come from?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ。\\n　大した意味があるわけじゃ\\n　ないんですけれど……\\n　どっちです？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, it doesn't mean anything much, but... which one?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は少し恥ずかしそうに\\n俯くと、もう一度\\n聞き返してきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked down, a little embarrassed, and asked me once more.",
+   "status": "done"
   },
   {
    "id": "sc209_0023",
@@ -365,8 +365,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "まあ、その質問にどんな\\n意味があるのかは分から\\nないけれど、聞きたいと\\nいうなら構わないか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I had no idea what the point of the question was, but if she wanted to know, I didn't mind telling her.",
+   "status": "done"
   },
   {
    "id": "sc209_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、やっぱりいつも通り\\n　の亜沙先輩が一番だろ。\\n　亜沙先輩は変に女らしさを\\n　出すよりも、元気さを\\n　出した方が可愛いしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, the usual Asa-senpai has got to be the best. She's cuter when she's being energetic than when she's trying to act all feminine.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "記憶世界の中の\\n亜沙先輩を思い出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I thought back to the Asa-senpai in the memory world.",
+   "status": "done"
   },
   {
    "id": "sc209_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かに普段より女性らしさは\\n強かったし、綺麗だったとも\\n思うけれど、亜沙先輩の魅力\\nは、そこじゃあないような\\n気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She'd certainly been more feminine than usual, and she was beautiful, too, but it felt to me like that wasn't what makes Asa-senpai so appealing.",
+   "status": "done"
   },
   {
    "id": "sc209_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "綺麗だとか、可愛いだとか、\\nそういったものとは違う\\n魅力の持ち主だからこそ、\\n今のままの亜沙先輩で\\nいてほしいと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her charm is something other than being beautiful or being cute. That's exactly why I want her to go on being the Asa-senpai she is now.",
+   "status": "done"
   },
   {
    "id": "sc209_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですか……\\n　じゃあ、私の思い違い\\n　だったんですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... Then I was mistaken, wasn't I?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「思い違い？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mistaken?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……長い方かなあ。\\n　先輩、内面は女らしい部分\\n　も多いのに、外見から\\n　それが欠けてるし。\\n　その点、ロングの方は\\n　完璧だったかもな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well... the long hair, I guess. Senpai has a lot of feminine sides to her on the inside, but you'd never know it from the outside. The long-haired version might have been perfect in that respect.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "記憶世界の中で出会った\\n亜沙先輩。普段から外見\\n以上に可愛い人だとは\\n分かっているけれど、\\nあの姿は正直危険だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Asa-senpai I'd met in the memory world. I already knew she's even cuter than she looks, but honestly, seeing her like that was dangerous.",
+   "status": "done"
   },
   {
    "id": "sc209_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "可愛らしい内面に、\\n女性らしい外見。\\nこれが揃った時雨亜沙という\\n存在が、どれだけ危険な\\nものかよく分かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her adorable inside, with a feminine outside to match. I'd learned all too well just how dangerous a being Asa Shigure is when she has both.",
+   "status": "done"
   },
   {
    "id": "sc209_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし現実でもあの状態だった\\nなら、親衛隊の一つくらい、\\n簡単に出来ていたんじゃ\\nないだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If she were like that in real life, too, I bet she'd have had a fan club or two in no time.",
+   "status": "done"
   },
   {
    "id": "sc209_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱりそうですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew it...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱりって、\\n　どうかしたのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Knew it? Is something the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの精神世界の中枢には、\\n　私の不安があったんです。\\n　稟くんは、私でなくて\\n　もっと他の誰かを選んだ\\n　方がよかったんじゃない\\n　かっていう不安が」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At the core of that mental world was my own fear. The fear that you might have been better off choosing someone else, Rin-kun, someone other than me.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に亜沙先輩は、元々\\n　女の子らしい人ですし、\\n　あれで髪を伸ばしたら、\\n　それこそ稟くんの好みに\\n　なるんじゃないかなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai most of all. She's a very girlish person to begin with, and I thought that if she grew her hair long on top of that, she would be exactly your type, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が昔から抱いていた\\n　不安。そのいくつかが、\\n　そのまま形になって\\n　しまった世界でした……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The fears I've carried for such a long time. It was a world where some of them had taken shape, just as they were...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほどね……\\n　そう言われると、\\n　なんとなく分かるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So that's it... Now that you put it that way, I think I sort of understand.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩や桜を始めとする、\\n俺と他の女性達との\\n恋人関係。\\nそれもきっと、\\nそんな楓の不安の一部。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Me being in love with other girls, starting with Asa-senpai and Sakura. That must have been a part of Kaede's fears, too.",
+   "status": "done"
   },
   {
    "id": "sc209_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかも俺の周囲には、\\n自分でも驚くくらいに\\nまだまだ多くの美女が\\n揃っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And what's more, there are still plenty of other beauties around me. So many that it surprises even me.",
+   "status": "done"
   },
   {
    "id": "sc209_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの中には、まだ最後の\\n理性とも思える精神が、\\n紅葉という存在となって\\n残ってくれていた。\\nもしあの理性がなかったら、\\nいったいどれだけの関係を\\n俺は持っていたんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that world, one last piece of her mind, her last scrap of reason, you might say, had stayed behind for us in the form of Momiji. If it hadn't, just how many relationships would I have ended up in?",
+   "status": "done"
   },
   {
    "id": "sc209_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそれは、やっぱり\\n俺がはっきりしていなかった\\nから。揺れていた期間が、\\nあまりに長かったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the reason for that was me, after all. I hadn't been clear with her. I'd wavered for far too long.",
+   "status": "done"
   },
   {
    "id": "sc209_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん。\\n　それだけ俺が不安がらせて\\n　たってことだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry. That just shows how insecure I made you.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、\\n　そんなことないです。\\n　それだけ稟くんが、\\n　色々な人に好かれてるって\\n　いうことですし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, that's not true. It just shows how many different people are fond of you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は慌てて両手を振って\\n俺の言葉を否定すると、\\n幸せそうな笑顔を浮かべた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede hastily waved both hands to deny what I'd said, and then she smiled happily.",
+   "status": "done"
   },
   {
    "id": "sc209_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それでも稟くんは、\\n　こうして私を選んで\\n　くれてる……これが\\n　私にとってのすべて\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And even so, you chose me, Rin-kun, and here you are... To me, that is everything.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただ……みんなには、\\n　その……悪いことをして\\n　しまいましたけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's just that... I feel, um... that I did something terrible to everyone...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その状況を思い浮かべた\\nのか、恥ずかしそうに\\n俯く楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe she was picturing it all, because Kaede looked down in embarrassment.",
+   "status": "done"
   },
   {
    "id": "sc209_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、みなさん、\\n　ああいうのは初めてだった\\n　みたいだからなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, it did seem to be a first for all of them, that kind of thing...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちゃんと謝らないと\\n　いけませんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll have to apologize to them properly.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな……でもまあ、\\n　結局は夢だし。\\n　早いとこ忘れさせてやる\\n　のが一番だけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... But hey, it was only a dream in the end. The best thing we can do is let them forget about it as soon as possible.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんといっても、\\n内容が内容だし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Considering what was in it, and all.",
+   "status": "done"
   },
   {
    "id": "sc209_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の言葉に楓は\\nクスと笑うと、一歩前に\\n出て振り向いた。\\n俺と向き合うように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede giggled at my words, then took a step ahead of me and turned around so that we were face to face.",
+   "status": "done"
   },
   {
    "id": "sc209_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも稟くん。\\n　みんな、そう簡単には\\n　忘れてくれないかも\\n　しれませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, Rin-kun, they may not be willing to forget it quite so easily, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc209_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が不安に思ったって\\n　いうことは、みんな\\n　それなりの理由があるって\\n　いうことですから。\\n　少なくとも、精神世界に\\n　入ってきてくれた\\n　みんなは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I was afraid of something, that means there was a good reason for it, with every one of them. At least with everyone who came into my mental world for me.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい待て\\n　それって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, hold on. You don't mean...\"",
+   "status": "done"
   },
   {
    "id": "sc209_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさか、と尋ねる俺を、\\n楓はその笑顔ではぐらかす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You can't be serious, I tried to ask, but Kaede dodged the question with that smile of hers.",
+   "status": "done"
   },
   {
    "id": "sc209_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん。\\n　今度は私から\\n　約束させて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun. This time, please let me be the one to make a promise.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな笑顔の中で、\\n楓は俺をはっきりと見つめ\\nながら言う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, still smiling, Kaede looked me straight in the eye and said it.",
+   "status": "done"
   },
   {
    "id": "sc209_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「他の誰が一緒でも\\n　構いません。\\n　その場所に誰がいても\\n　構いません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It doesn't matter who else is with us. It doesn't matter who else is in that place.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけどそれでも、\\n　私は稟くんと一緒です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, I'll be with you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが望んでくれる\\n　限り、永遠に一緒に\\n　います♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For as long as you wish it, Rin-kun, I'll be with you for eternity♪\"",
+   "status": "done"
   },
   {
    "id": "sc209_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、\\n楓からの約束だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a promise from Kaede.",
+   "status": "done"
   },
   {
    "id": "sc209_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日、俺から持ちかけた\\n約束で繋がった俺達の関係。\\nそれを今度はもう一つ。\\n楓の方からも繋ごうと\\nしている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day long ago, I was the one who asked for a promise, and that promise bound us together. Now Kaede wanted to add another one, this time from her side.",
+   "status": "done"
   },
   {
    "id": "sc209_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "抜けるような青空の下、\\n楓は確かな想いと共に、\\n満面の笑顔を咲かす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Under a sky so blue it seemed to go on forever, with a feeling that was sure and true, Kaede's smile burst into full bloom.",
+   "status": "done"
   },
   {
    "id": "sc209_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まったく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Honestly.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この少女はどれだけ\\n俺の先手を打つのか。\\nどれだけ俺を想って\\nくれているのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How many steps ahead of me does this girl mean to get? How deep do her feelings for me go?",
+   "status": "done"
   },
   {
    "id": "sc209_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なら構わない。\\n楓の想いがたとえどれだけ\\nでも受け止める。\\nどれだけでも信じ続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Fine by me, then. However deep Kaede's feelings are, I'll take them all. However deep they go, I'll keep on believing in them.",
+   "status": "done"
   },
   {
    "id": "sc209_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、約束だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. It's a promise.\"",
+   "status": "done"
   },
   {
    "id": "sc209_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "吹き抜ける風の中、\\n確かに結ばれた\\nもう一つの約束。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One more promise, firmly made in the blowing wind.",
+   "status": "done"
   },
   {
    "id": "sc209_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、楓の誓いだった。\\n何よりも強い誓約だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was Kaede's vow. A pledge stronger than anything else.",
+   "status": "done"
   },
   {
    "id": "sc209_ch00_0",
@@ -1131,8 +1131,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ショートヘアー",
-   "en": "",
-   "status": "todo"
+   "en": "Short hair",
+   "status": "done"
   },
   {
    "id": "sc209_ch00_1",
@@ -1147,8 +1147,8 @@
    "speaker": "",
    "box": "choice",
    "jp": "ロングヘアー",
-   "en": "",
-   "status": "todo"
+   "en": "Long hair",
+   "status": "done"
   }
  ]
 }

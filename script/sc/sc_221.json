@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん、はい。\\n　花火たくさんもらって\\n　きたよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, Rin-kun. I got us lots of fireworks♪\"",
+   "status": "done"
   },
   {
    "id": "sc221_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとう。\\n　それじゃあ、\\n　半分は楓のだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks. Then half of them are yours, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういって花火を渡された\\nときは、どうしようって\\n思いました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When he said that and handed me the fireworks, I didn't know what to do.",
+   "status": "done"
   },
   {
    "id": "sc221_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "火のついた花火を持つ\\nなんて、大人の人か、\\nすっごく勇気のある男の子\\nくらいしか無理だって\\n思ってたから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Cause I thought only grown-ups, or really, really brave boys, could hold fireworks when they're lit.",
+   "status": "done"
   },
   {
    "id": "sc221_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから今日も、\\nりんくんのやっている花火を\\n見せてもらおうって\\n思ってたんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I was thinking that today, too, I'd just get to watch Rin-kun do his.",
+   "status": "done"
   },
   {
    "id": "sc221_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But...",
+   "status": "done"
   },
   {
    "id": "sc221_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……わたし、\\n　持つの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? You want me to hold it?\"",
+   "status": "done"
   },
   {
    "id": "sc221_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　ボクが今まで持ってたやつ\\n　だから、安心だって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. It's the one I've been holding till now, so it's safe.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな風に言われたら、\\nなんか大丈夫な気がして\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When he said it like that, I felt like maybe it would be okay...",
+   "status": "done"
   },
   {
    "id": "sc221_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そう、だよね……\\n　りんくんが持ってたやつ\\n　だもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, that's right... It's the one you were holding, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc221_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのときわたしは、\\n初めて花火を持ったんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was when I held fireworks for the very first time.",
+   "status": "done"
   },
   {
    "id": "sc221_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ見ているだけじゃない\\n花火は、ただ見ているだけの\\n花火よりもずっと、ずっと\\n綺麗で、楽しくて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Fireworks you don't only watch are much, much prettier than fireworks you only watch, and much more fun.",
+   "status": "done"
   },
   {
    "id": "sc221_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、\\n　最後なんだよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is the last one...\"",
+   "status": "done"
   },
   {
    "id": "sc221_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　楓のそれで、最後の一本」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. That one you've got is the very last, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、終わっちゃうのが、\\nいつもよりもずっとずっと\\n寂しかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So when they were about to end, it made me much, much sadder than it always did.",
+   "status": "done"
   },
   {
    "id": "sc221_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたらりんくんは、\\nそんなわたしの気持ちが\\n分かってたのかも。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe Rin-kun knew that was how I felt.",
+   "status": "done"
   },
   {
    "id": "sc221_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。だけどさ、\\n　またやればいいよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. But, you know, we can just do it again.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また、こうやって一緒に。\\n　ずっとやっていけばさ、\\n　終わっちゃっても\\n　寂しくないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Together like this, again. If we keep on doing it always, then it won't be sad even when it's over.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うん。それなら寂しくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah. Then it's not sad.",
+   "status": "done"
   },
   {
    "id": "sc221_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからもこれからも、\\nずっとずっと一緒にやって\\nいけるんだって思ったら、\\nもう全然寂しくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I thought about how we could keep on doing this together, on and on, always and always, I wasn't sad at all anymore.",
+   "status": "done"
   },
   {
    "id": "sc221_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからわたしたちは\\n約束をしました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So we made a promise.",
+   "status": "done"
   },
   {
    "id": "sc221_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この約束は、\\nもうずっとずーっと、\\nこれから何があったって\\n絶対になくならないんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This promise is never ever, ever going to go away, no matter what happens from now on.",
+   "status": "done"
   },
   {
    "id": "sc221_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だって、わたし、\\nりんくんのこと大好き\\nだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'Cause I love Rin-kun lots and lots.",
+   "status": "done"
   },
   {
    "id": "sc221_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと一緒にいてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please stay together with me forever.\"",
+   "status": "done"
   },
   {
    "id": "sc221_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　ずっと一緒にいるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'll stay together with you forever.\"",
+   "status": "done"
   }
  ]
 }

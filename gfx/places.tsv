@@ -1,0 +1,124 @@
+# Place labels and map banners (group places)
+%pin	place;size=10;minx=0.6;erase=clear
+%pop	place;size=10;minx=0.9;erase=clear;wide=80;plate=keep
+%esc	place;font=bold;size=8;fill=F6F6E6;line=736239;w1=1.0;minx=0.8;erase=clear
+%esc_on	esc;line=DEA441
+%block	esc;font=extra;size=10
+%block_on	block;line=DEA441
+%banner	place;font=extra;size=11;fill=FFDEDE;line=B43941;w1=1.3;minx=0.7;erase=none
+%select	banner;size=12;fill=FFDEE6;line=733131
+%leaf	place;font=extra;size=10;lead=9;fill=FFB4B4;line=732929;w1=1.2;minx=0.65;tol=24;erase=ink=732929+FFB4B4+944A4A+7B3131+DE9494+A45A5A+B46A6A+833939+F6ACAC+C57B7B+8B4141+9C5252+EEA4A4+E69C9C+AC6262+CD8383+D58B8B
+%leaf_on	leaf;fill=FFFFFF;line=FFC5C5;tol=14;erase=ink=FFFFFF+FFC5C5+FFDED5+FFF6E6+FFDECD+FFDEDE
+# town map: pink labels, unselected + selected
+307.5+26	*	pin;objs=0+1;wide=56	Side Street
+307.6+27	*	pin;objs=0+1;wide=104;shift=16	King of Devils' House
+307.7+28	*	pin;objs=0+1;wide=64	Fuyou House
+307.8+29	*	pin;objs=0+1;wide=104;shift=-16	King of Gods' House
+307.9+30	*	pin;objs=0+1;wide=56;shift=-16	Yukari Park
+307.10+31	*	pin;objs=0+1+2;wide=88	Verbena Academy
+307.11+32	*	pin;objs=0+1+2;wide=56	Koyo Park
+307.12+33	*	pin;objs=0+1+2;wide=72	Koyo Academy
+307.13+34	*	pin;objs=0+1+2;wide=120;shift=8	Koyo Academy Elementary
+307.14+35	*	pin;objs=0+1;wide=72	Shigure House
+307.15+36	*	pin;objs=0+1;wide=80;shift=-4;dx=-4	Koyo Station
+307.16+37	*	pin;objs=0+1+2;wide=56	Arcade
+307.17+38	*	pin;objs=0+1+2;wide=88	Komorebi Street
+307.18+39	*	pin;objs=0+1+2;wide=56	Cafe Flora
+307.19+40	*	pop;objs=0+1	To the Beach
+307.20+41	4,0,72,16	pop;objs=0+1	To the Hospital
+# gold buttons: leave 152..256 on screen, block 88..152; each gets its own tiles
+307.0	4,0,82,16	esc;objs=0+1;wide=96;shift=-16	Leave the Memory World
+307.21	4,0,82,16	esc_on;objs=0+1;wide=96;shift=-16	Leave the Memory World
+309.0	4,0,82,16	esc;objs=0+1;wide=96;shift=-16	Leave the Memory World
+309.10	4,0,82,16	esc_on;objs=0+1;wide=96;shift=-16	Leave the Memory World
+310.0	4,0,82,16	esc;objs=0+1;wide=96;shift=-16	Leave the Memory World
+310.5	4,0,82,16	esc_on;objs=0+1;wide=96;shift=-16	Leave the Memory World
+307.1	*	block;objs=0+1;wide=40;shift=-24	\N
+307.1	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.1	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
+307.1	31,0,9,16	block;objs=0+1;align=left;erase=none	A
+307.22	*	block_on;objs=0+1;wide=40;shift=-24	\N
+307.22	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.22	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
+307.22	31,0,9,16	block_on;objs=0+1;align=left;erase=none	A
+307.2	*	block;objs=0+1;wide=40;shift=-24	\N
+307.2	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.2	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
+307.2	31,0,9,16	block;objs=0+1;align=left;erase=none	B
+307.23	*	block_on;objs=0+1;wide=40;shift=-24	\N
+307.23	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.23	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
+307.23	31,0,9,16	block_on;objs=0+1;align=left;erase=none	B
+307.3	*	block;objs=0+1;wide=40;shift=-24	\N
+307.3	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.3	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
+307.3	31,0,9,16	block;objs=0+1;align=left;erase=none	C
+307.24	*	block_on;objs=0+1;wide=40;shift=-24	\N
+307.24	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.24	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
+307.24	31,0,9,16	block_on;objs=0+1;align=left;erase=none	C
+307.4	*	block;objs=0+1;wide=40;shift=-24	\N
+307.4	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.4	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
+307.4	31,0,9,16	block;objs=0+1;align=left;erase=none	D
+307.25	*	block_on;objs=0+1;wide=40;shift=-24	\N
+307.25	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
+307.25	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
+307.25	31,0,9,16	block_on;objs=0+1;align=left;erase=none	D
+# school maps: popups; only the text OBJs grow (80 px), over the plate and picture
+309.1+11	*	pop;objs=4	Grounds
+309.2+12	*	pop;objs=3	Roof
+309.3+13	*	pop;objs=3+4	1st-Year Class
+309.4+14	*	pop;objs=3+4	2nd-Year Class
+309.5+15	*	pop;objs=3+4	3rd-Year Class
+309.6+16	*	pop;objs=3	Hallway
+309.7+17	4,0,72,16	pop;objs=3+4	Guidance Room
+309.8+18	*	pop;objs=3+4	Infirmary
+309.9+19	*	pop;objs=3	Main Gate
+310.1+6	*	pop;objs=3+4	2nd-Year Class
+310.2+7	*	pop;objs=3	Hallway
+310.3+8	*	pop;objs=3+4	Home Ec Room
+310.4+9	*	pop;objs=3	Main Gate
+# map banners: take the right end from the slot screen (111), tile its clean checks over the lettering
+103	96,3,40,18	banner;erase=from111	\N
+103	0,3,96,18	banner;erase=tile18x18@96,3	\N
+103	1,3,127,18	banner	Koyo Town ~Block A~
+104	96,3,40,18	banner;erase=from111	\N
+104	0,3,96,18	banner;erase=tile18x18@96,3	\N
+104	1,3,127,18	banner	Koyo Town ~Block A~
+105	96,3,40,18	banner;erase=from111	\N
+105	0,3,96,18	banner;erase=tile18x18@96,3	\N
+105	1,3,127,18	banner	Koyo Town ~Block B~
+106	96,3,40,18	banner;erase=from111	\N
+106	0,3,96,18	banner;erase=tile18x18@96,3	\N
+106	1,3,127,18	banner	Koyo Town ~Block C~
+107	96,3,40,18	banner;erase=from111	\N
+107	0,3,96,18	banner;erase=tile18x18@96,3	\N
+107	1,3,127,18	banner	Koyo Town ~Block D~
+108	96,3,40,18	banner;erase=from111	\N
+108	0,3,96,18	banner;erase=tile18x18@96,3	\N
+108	1,3,127,18	banner	Koyo Town ~Verbena Academy~
+109	96,3,40,18	banner;erase=from111	\N
+109	0,3,96,18	banner;erase=tile18x18@96,3	\N
+109	1,3,127,18	banner	Koyo Town ~Koyo Academy~
+36	96,3,40,18	banner;erase=from111	\N
+36	0,3,96,18	banner;erase=tile18x18@96,3	\N
+36	1,3,127,18	banner	ReaRea Mad Dash
+# select plates: screen 21 is the same plate without lettering
+37	86,5,84,17	select;erase=from21	\N
+37	67,5,19,17	select;erase=tile18x17@86,5	\N
+37	170,5,19,17	select;erase=tile18x17@86,5	\N
+37	67,5,122,17	select	Character Select
+44	86,5,84,17	select;erase=from21	\N
+44	76,5,10,17	select;erase=tile18x17@86,5	\N
+44	170,5,10,17	select;erase=tile18x17@86,5	\N
+44	76,5,104,17	select	Stage Select
+110	86,5,84,17	select;erase=from21	\N
+110	76,5,10,17	select;erase=tile18x17@86,5	\N
+110	170,5,10,17	select;erase=tile18x17@86,5	\N
+110	76,5,104,17	select	Stage Select
+# leaves of the minigame screen, and their flash cells
+28	176,159,43,22	leaf	Really|Attack!
+28	216,153,30,20	leaf	Leave|Zone
+175.7	7,15,42,20	leaf_on	Really|Attack!
+175.6	13,14,33,20	leaf_on	Leave|Zone

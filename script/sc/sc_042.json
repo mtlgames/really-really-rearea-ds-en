@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……あの、\\n　楓ちゃん、でいいの\\n　かな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... So, is it okay if I call you Kaede-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc042_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんの脇に座りながら、\\nちょこちょことボクを\\n見ているその子に、\\nボクはもう一度笑いかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was sitting beside her mom, sneaking little looks at me. I smiled at her one more time.",
+   "status": "done"
   },
   {
    "id": "sc042_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一瞬だけビクって身体を\\n震えさせたけど、\\n楓ちゃんはなんとか\\nボクを見て頷いてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just for a moment, she flinched. But then Kaede-chan managed to look at me and nod.",
+   "status": "done"
   },
   {
    "id": "sc042_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「芙蓉……楓、です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm Kaede... Fuyou...\"",
+   "status": "done"
   },
   {
    "id": "sc042_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね、稟くん。\\n　楓、知らない人相手だと、\\n　すぐこうやって怯えちゃう\\n　から。\\n　これでも稟くんと話すの\\n　楽しみにしてたのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun. Kaede always gets frightened like this right away when she's with people she doesn't know. But she was really looking forward to talking to you, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc042_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしよかったら、\\n　仲良くしてあげて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you don't mind, please be friends with her.\"",
+   "status": "done"
   },
   {
    "id": "sc042_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言われて見てみると、\\n楓ちゃんは一生懸命に\\n何かを言おうとしていた。\\nでも、きっかけがなくて、\\n最初の一言が出せないみたい\\nだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When she said that, I took another look. Kaede-chan was trying as hard as she could to say something. But she didn't know how to start, so the first word just wouldn't come out.",
+   "status": "done"
   },
   {
    "id": "sc042_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それなら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that case...",
+   "status": "done"
   },
   {
    "id": "sc042_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この家、広いよね。\\n　ボクの家、そんな広く\\n　ないから驚いちゃったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your house is really big, huh? Mine's not that big, so I was surprised.\"",
+   "status": "done"
   },
   {
    "id": "sc042_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんが言うには、\\n　お父さんの稼ぎが少ない\\n　かららしいんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom says it's because Dad doesn't make enough money.\"",
+   "status": "done"
   },
   {
    "id": "sc042_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と言われているようだけど\\n　いいのか、鉢康。\\n　男の子には広い背中を\\n　見せておかないと、\\n　将来寂しいことになるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You hear what they're saying about you, Hachiyasu? Are you going to stand for that? If you don't show a boy how broad his father's back is, you'll be a lonely man one day!\"",
+   "status": "done"
   },
   {
    "id": "sc042_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いいんだよ、俺は稼ぎの\\n代りに存在自体がでかいん\\nだから、という\\nお父さんのいつもの口癖に、\\nお母さんがクスクス\\n笑ってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's okay, I'm so big just by being me that it makes up for my pay, said Dad. He always says that. Mom was giggling.",
+   "status": "done"
   },
   {
    "id": "sc042_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓ちゃんのお父さんも\\nお母さんも笑ってる。\\n楓ちゃん以外、\\nみんなが笑ってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-chan's dad and mom were laughing, too. Everyone was laughing, except Kaede-chan.",
+   "status": "done"
   },
   {
    "id": "sc042_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからボクは手を伸ばした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I held out my hand.",
+   "status": "done"
   },
   {
    "id": "sc042_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしよかったら、\\n　家の中とか、庭とか、\\n　案内してくれないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you don't mind, could you show me around the house, and the garden and stuff?\"",
+   "status": "done"
   },
   {
    "id": "sc042_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今度はしっかり笑えたと\\n思う。うん。自信がある。\\nしっかりと笑ったままで、\\n楓ちゃんに、握手を求める\\nみたいに手を伸ばした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I think I smiled right this time. Yeah. I'm sure I did. And still smiling just right, I held out my hand to Kaede-chan, like I was asking to shake hers.",
+   "status": "done"
   },
   {
    "id": "sc042_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc042_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今度はピクリと楓ちゃんの\\n手が動く。どうしよう、\\nそんな風に悩んでるみたいに\\n手を数回動かして……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This time, Kaede-chan's hand gave a little twitch. She moved it back and forth a few times, like she was wondering what to do...",
+   "status": "done"
   },
   {
    "id": "sc042_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、りんくんって\\n　呼んで……いいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C-Can I... call you Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc042_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうにボクの手を\\n握リ返してくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, all shy, she took my hand and squeezed it back.",
+   "status": "done"
   },
   {
    "id": "sc042_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "きっかけさえ作って\\nしまえば、あとはもう\\n大丈夫だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once we'd gotten started, everything was fine after that.",
+   "status": "done"
   },
   {
    "id": "sc042_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見ていて、ボクのほうが\\n赤くなってしまいそうな\\n笑顔と一緒に、楓ちゃんの\\n家を案内してもらう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-chan showed me around her house, with a smile that nearly made me turn red just from looking at it.",
+   "status": "done"
   },
   {
    "id": "sc042_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "中でも二階にあった\\n楓ちゃんの部屋。\\n女の子の部屋に入るなんて\\n初めてだったから凄く\\nドキドキしてた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The best part was Kaede-chan's room, up on the second floor. I'd never been in a girl's room before, so my heart was pounding like crazy.",
+   "status": "done"
   },
   {
    "id": "sc042_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入ってみたそこは、\\nとっても綺麗に整頓されて\\nいて、とっても明るい部屋\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I went in, it was super neat and tidy, and a really bright room.",
+   "status": "done"
   },
   {
    "id": "sc042_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この部屋はお父さんにも\\nお母さんにも見て欲しく\\nないなあ。帰ってから、\\nきっとお前も楓ちゃんを\\n見習えとか言って、\\n片付けをさせられるに\\n決まってる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't want Dad or Mom to see this room. I just knew that when we got home, they'd say I should be more like Kaede-chan, and make me clean mine up.",
+   "status": "done"
   },
   {
    "id": "sc042_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それから楓ちゃんの\\n部屋でいっぱい\\nおしゃべりをして、\\nいっぱい楓ちゃんのことを\\n聞いて、いっぱいボクの\\nことを話した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After that, we talked and talked in Kaede-chan's room. I asked her lots and lots about herself, and I told her lots and lots about me.",
+   "status": "done"
   },
   {
    "id": "sc042_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクの友達のことを話して、\\n楓ちゃんの友達のことを\\n聞いて。\\n今度お互いの友達を紹介し\\n合おうって約束して、\\n気がついたら外は真っ暗。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I told her about my friends, and I asked about Kaede-chan's friends. We promised to introduce our friends to each other soon, and before we knew it, it was all dark outside.",
+   "status": "done"
   },
   {
    "id": "sc042_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しい時間はあっという間に\\n終わっちゃった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The fun was over in no time at all.",
+   "status": "done"
   },
   {
    "id": "sc042_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "帰るとき、ボクを見送って\\nくれた楓ちゃんが、\\n凄く寂しそうな顔を\\nしてたのを覚えてる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I remember that when Kaede-chan came to see me off, she looked super lonely.",
+   "status": "done"
   },
   {
    "id": "sc042_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓ちゃんのそんな顔を\\n見るのはちょっと\\n辛かったけど、\\nでも嬉しかった。\\nボクが帰ることを寂しいって\\n思ってくれたんだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It hurt a little to see Kaede-chan look like that, but it made me happy, too. Because it meant she was sad that I was leaving.",
+   "status": "done"
   },
   {
    "id": "sc042_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "また明日。\\n帰るときに言った\\nその言葉が、\\nとっても嬉しかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "See you tomorrow. That's what we said when I left, and those words made me really happy.",
+   "status": "done"
   },
   {
    "id": "sc042_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だって本当にまた明日、\\n学校で楓ちゃんに\\n会えるんだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I really would see Kaede-chan again tomorrow, at school.",
+   "status": "done"
   },
   {
    "id": "sc042_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "家で、お父さんにも\\nお母さんにもからかわれた\\nけれど、全然平気。\\nその夜、夢を見た。どんな\\n夢だったか覚えてなかった\\nんだけど、なんだかとっても\\n楽しい夢だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At home, Dad and Mom both teased me about it, but I didn't mind one bit. That night, I had a dream. I didn't remember what it was about, but I know it was a really fun one.",
+   "status": "done"
   },
   {
    "id": "sc042_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "きっと、楓ちゃんが\\n出ていたんじゃないかって\\n思う。\\nだって、次の日聞いたら、\\n楓ちゃんの夢の中にもボクが\\n出ていたみたいだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I bet Kaede-chan was in it. Because when I asked her the next day, it turned out that I'd been in Kaede-chan's dream, too.",
+   "status": "done"
   }
  ]
 }

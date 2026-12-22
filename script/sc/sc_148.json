@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、今日は風があるから\\n　少し気持ちいいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, there's a breeze today. Feels kind of nice.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、ここからだと\\n　かなり周囲が見渡せるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought so. You really can see a long way from up here.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は真っ先に手すりへ\\n向かうと、そこからの風景を\\nグルリと見回した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura made straight for the railing and took in the view, turning all the way around.",
+   "status": "done"
   },
   {
    "id": "sc148_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。特にこの周辺、\\n　高いビルが少ないから\\n　邪魔にもならないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. There aren't many tall buildings around here, so nothing gets in the way.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ストレリチアは……\\n　さすがに見えないね。\\n　もし見えたら、稟くんと\\n　楓ちゃんに、毎日見てもら\\n　えたかも知れないのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't see Strelitzia, though... I suppose that was too much to ask. And here I was hoping that you and Kaede-chan could look my way every day, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ストレリチアに行くには、\\n電車で数十分先まで行かない\\nとならない。このバーベナの\\n高さからじゃあ、到底見る\\nなんて不可能だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Strelitzia is several dozen minutes away by train. No matter how high up Verbena's roof is, there's no way you could ever see it from here.",
+   "status": "done"
   },
   {
    "id": "sc148_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、そんな誰でも\\n分かりそうなことを知り、\\n本気で落ち込む桜の姿を\\n見て、俺はようやく\\n気付いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Anyone could have guessed that much. But when I saw how truly disappointed Sakura was to find it out, I finally understood.",
+   "status": "done"
   },
   {
    "id": "sc148_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ストレリチア、確か\\n　あっちの方角だったよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Strelitzia's over in that direction, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。あそこに大きなビル\\n　がたくさんあるでしょ。\\n　あれの奥」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. See that cluster of big buildings? It's behind those.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達さ、雨でも\\n　降らないかぎり昼は大体\\n　ここで食べてるんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You know, unless it's raining, we pretty much always eat lunch up here.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然の物言いに、\\n桜は俺を訝しげに見上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura looked up at me, puzzled by the sudden change of subject.",
+   "status": "done"
   },
   {
    "id": "sc148_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、毎日\\n　こっちの方角見るよ。\\n　楓と一緒に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So we'll look this way every day. Kaede and me both.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見えなくっても、\\n　この先にあるんだろ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even if we can't see it, it's out there past all that, right?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc148_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜を見ることは出来ない。\\nだけど視線を送ることは\\n出来る。\\n俺達が桜を見るんじゃなく、\\n桜が俺達を感じる。\\nそれでも、桜の求めている\\nものは得られるはずだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We can't see Sakura. But we can send our gaze her way. It's not that we'd see Sakura, it's that Sakura would feel us. Even so, she should be able to get what she's looking for.",
+   "status": "done"
   },
   {
    "id": "sc148_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それなんだろ、\\n　桜が見ておきたかった\\n　もの。そのために、\\n　今日ここに来た」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's it, isn't it, Sakura? The thing you wanted to see. That's why you came here today.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺をただ唖然と見ていた\\n桜の顔が、急に綻ぶ。\\n桜はクスクスと、本当に\\n愉快そうに笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura had been staring at me in blank amazement, but all at once her face softened. She started to giggle, as if she was enjoying herself from the bottom of her heart.",
+   "status": "done"
   },
   {
    "id": "sc148_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、稟くんずるいな。\\n　いつもこう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really don't play fair, Rin-kun. You're always like this.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普段は全然鈍いくせに、\\n　私たちが声をかけて\\n　欲しいって思ってるとき、\\n　必ず声をかけてくれる。\\n　私たちが一番欲しいものを\\n　持って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're so dense the rest of the time, but whenever we're wishing you'd say something to us, you always do. And you always bring the very thing we want most.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「子供の頃からそんな人を\\n　ずっと見せられて、\\n　好きにならないはず\\n　ないよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When a girl's been shown someone like that ever since she was little, how could she not fall in love with him?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それはさすがに買い\\n　かぶりすぎてないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aren't you giving me a bit too much credit there?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の言い分を、\\nけれど桜は首を左右に振って\\n否定した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Sakura shook her head, rejecting my objection.",
+   "status": "done"
   },
   {
    "id": "sc148_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、俺を真っ直ぐに\\n見る。そう、あの夕焼けに\\n染まる教室のときみたいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then she looked straight at me. Yes, just as she had that day, in the classroom dyed with sunset.",
+   "status": "done"
   },
   {
    "id": "sc148_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど今回その口から\\nこぼれたのは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But what spilled from her lips this time was...",
+   "status": "done"
   },
   {
    "id": "sc148_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん。もし私が\\n　告白をしたあの時……\\n　あきらめないって言ったら\\n　少しは違ってたのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, Rin-kun. That time I told you how I felt... if I'd said I wouldn't give up, do you think things would have been a little different?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな分かりきった、\\nけれど悲しい質問だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a question with an obvious answer, and a sad one.",
+   "status": "done"
   },
   {
    "id": "sc148_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はその問いに何かを言おう\\nとするものの、それよりも\\n早く桜が声に出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tried to say something in reply, but Sakura spoke up before I could.",
+   "status": "done"
   },
   {
    "id": "sc148_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分自身でその答えを示す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She gave the answer herself.",
+   "status": "done"
   },
   {
    "id": "sc148_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、何も変わらな\\n　かった……だって……\\n　だって、楓ちゃんが\\n　いるのに、私がそんなこと\\n　出来るはずない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, nothing would have changed... Because... because Kaede-chan is there. I could never do something like that.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう、出来るはずがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's right. She never could.",
+   "status": "done"
   },
   {
    "id": "sc148_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜はいつもそうだった。\\n周囲の空気を読んで、\\nその人の気持ちを察して、\\n常に自分よりも周囲を大事に\\nしてきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura had always been that way. She read the mood, sensed how others felt, and always put the people around her before herself.",
+   "status": "done"
   },
   {
    "id": "sc148_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分と他の誰か。\\nそれが希望者全員に行き\\n渡らないと知ると、すぐに\\n自分が遠慮してしまう。\\nすぐに譲ってしまう。\\nそれが、八重桜という\\n優しすぎる少女。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Herself and somebody else. The moment she learns there isn't enough to go around, she holds back. She gives up her share right away. That is Sakura Yae, a girl who is far too kind.",
+   "status": "done"
   },
   {
    "id": "sc148_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな少女が俺と楓のことを\\n知って、楓の気持ちを\\n知って、積極的になんて\\n動けるはずがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once a girl like that knew about me and Kaede, once she knew how Kaede felt, there was no way she could go after what she wanted.",
+   "status": "done"
   },
   {
    "id": "sc148_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺達は、\\nあの告白の時、もう一歩を\\n踏み込まなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so, on the day of that confession, neither of us took the next step.",
+   "status": "done"
   },
   {
    "id": "sc148_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時は涙の味のする\\nキスだけを、その想いの\\n終わりとして受け取った。\\nその行動を間違ってたとは\\n思っていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All we accepted that day was a single kiss that tasted of tears, as the end of those feelings. I don't think what we did was wrong.",
+   "status": "done"
   },
   {
    "id": "sc148_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、一人は\\n　寂しいね、稟くん。\\n　向こうでの友達はもちろん\\n　いるよ。だけどそこに\\n　稟くんも楓ちゃんも\\n　いないのは、思ってた\\n　以上に寂しかったな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It really is lonely by myself, Rin-kun. I have friends over there, of course. But not having you or Kaede-chan there was even lonelier than I'd imagined.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、それでもすがれる\\n　ものないかなあ、\\n　なんて甘えに来たんだ、\\n　本当は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I wondered if there might still be something I could cling to. The truth is, I came here to be a little spoiled.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもね、そしたら\\n　本当にもらえちゃった。\\n　稟くんに。おかげさまで\\n　もう大丈夫。\\n　ストレリチアでも\\n　ビシビシやっていけます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then I really did get something. From you, Rin-kun. Thanks to you, I'm all right now. I shall be giving Strelitzia everything I've got.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリ笑う桜。\\nそこにいるのは俺の\\n知っている八重桜そのもの\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura beamed. The girl standing there was every bit the Sakura Yae I knew.",
+   "status": "done"
   },
   {
    "id": "sc148_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当は、楓もこの場に\\n　いてくれればよかったん\\n　だけどな。\\n　きっと、俺とは違う何かを\\n　くれたと思うぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I just wish Kaede could've been here too. I bet she would've given you something different from what I did.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、稟くん。その\\n　楓ちゃんなんだけど……\\n　お節介かもしれないけど、\\n　一つだけ聞いて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen, Rin-kun. About Kaede-chan... Maybe I'm meddling, but let me tell you just one thing.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"About Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、罪の意識を、\\n　まだ引きずってる。\\n　きっとね、稟くんを\\n　受け入れようとしない。\\n　それが、自分の稟くんへの\\n　想いだって考えてるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan is still carrying her guilt with her. I'm sure she won't try to accept you, Rin-kun. Because she believes that's what her feelings for you mean.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それって、\\n　何か矛盾してないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Isn't that kind of a contradiction?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「矛盾はしてない。\\n　だけどやっぱりおかしい。\\n　だから稟くん、\\n　覚えておいてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It isn't a contradiction. But it's still not right. So please remember this, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんは、\\n　稟くんを本気で愛してるん\\n　だっていうこと。\\n　愛してるから、今以上を\\n　求めないっていうこと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan truly loves you, Rin-kun. And because she loves you, she won't ask for anything more than she has now.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『贖罪』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Atonement.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本気で愛してるから出来ない\\nことがある。受け入れないと\\n決めたものがある。\\nそれが贖罪なんだと\\n言い聞かせて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because she truly loves me, there are things she can't do. Things she has decided not to accept. And she keeps telling herself that this is her atonement...",
+   "status": "done"
   },
   {
    "id": "sc148_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、今一つ意味は\\n　分からないけれど、\\n　確かに聞いたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I can't say I really get what it means, but I heard you loud and clear.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪\\n　それじゃあ、\\n　そろそろ帰りましょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good♪ Well then, shall we be heading home?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "沈み始めた夕日の中で、\\n俺達は校舎へと足を向けた。\\nそのまま校舎へと続く扉を\\n開けて、その奥へと\\n踏み入れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As the sun began to set, we turned back toward the school building. We opened the door that led inside and stepped through.",
+   "status": "done"
   },
   {
    "id": "sc148_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだ、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's right. Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に桜が立ち止まった。\\nそして俺へと振り返る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura stopped all of a sudden and turned around to face me.",
+   "status": "done"
   },
   {
    "id": "sc148_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、稟くんとその……\\n　恋人にはなれなかったけど\\n　……それでも、キスは\\n　持ってていいよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never got to be your... um, your girlfriend, Rin-kun... but even so, I can keep the kiss, can't I?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時の稟くんの感触……\\n　稟くんの体温……\\n　稟くんの息づかい……\\n　あれだけは、ずっと\\n　持ってていいよね……私」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The way you felt that day, Rin-kun... how warm you were... the sound of your breath... Just those. I can hold on to them forever... can't I?\"",
+   "status": "done"
   },
   {
    "id": "sc148_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、桜にとって何かの\\n　力になるなら……ただし\\n　交換条件付きだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If they'll give you some kind of strength, Sakura, then sure... But there's a condition. It has to be a trade.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺も忘れないぞ。\\n　桜の感触とか、\\n　桜の泣き顔とか、\\n　ずーっと覚えててやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I won't forget either. The way you felt, that crying face of yours, I'm going to remember it all forever and ever, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、なんかそれ\\n　恥かしいよ稟くん。\\n　うー、あの時の私どんな\\n　顔してたんだろう。\\n　泣いてたことしか\\n　覚えてないです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh no, that's kind of embarrassing, Rin-kun. Ohhh, what kind of face was I making back then? All I can recall is that I was crying, I'm afraid.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええい。やっぱり女は\\n　度胸だよね。\\n　うん、決めたっ。\\n　交換条件成立っ。\\n　私覚えてます。\\n　だから、稟くんも\\n　覚えててね、私を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, here goes! A girl's got to have courage, after all. All right, I've decided! It's a deal! I will remember. So you remember me too, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、覚えてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'll remember.\"",
+   "status": "done"
   },
   {
    "id": "sc148_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺を好きだっていってれた\\n八重桜という少女のことを。\\nその少女の想いを。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl named Sakura Yae, who told me she loved me. And the feelings that girl had.",
+   "status": "done"
   }
  ]
 }

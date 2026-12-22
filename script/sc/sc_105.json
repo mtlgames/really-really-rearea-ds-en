@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くんも、\\n　楓もお疲れ様ー。\\n　ニ人とも休憩どころか\\n　お昼もまだよね。\\n　行って来ちゃって\\n　いいわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Great work, Tsuchimi-kun, and you too, Kaede! You two haven't even had lunch yet, never mind a break, right? Go on, off you go.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってました。\\n　とりあえず、腹が減って\\n　死にそうだったんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought you'd never ask. I was about to starve to death here.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、一度に\\n　抜けてしまって大丈夫\\n　なんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But will it be all right if we both leave at once?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その辺は抜かりなくー。\\n　今まで二人とも休憩がなか\\n　ったのはなぜなのかっ！\\n　その真髄！\\n　麻弓ちゃんマジックが、\\n　ここにあるのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've got that aaall covered. Why have you two had no break until now!? The secret behind it! Here it is, the magic of Mayumi-chan, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc105_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「といっても、\\n　さっちゃんが残って\\n　くれるからなんだけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, really it's because Sacchan's staying behind for us.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜が？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura is?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「丁度団体さんのお相手に\\n　なっちゃったから、気に\\n　せず先に行かせてあげて、\\n　だそうなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She just got stuck with a big group of customers, so she says not to worry about her and to let you two go first.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな。桜ちゃん、\\n　せっかく手伝って\\n　くれてるのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no. When Sakura-chan was kind enough to come and help us...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その辺は、さっちゃんも\\n　言ってたわよ。やっぱり\\n　乙女の夢じゃない？\\n　文化祭デート。\\n　制服カップルだからこそ\\n　行える喜びっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sacchan had something to say about that, too. It's every maiden's dream, isn't it? A culture festival date. A joy only a couple in school uniform can know!\"",
+   "status": "done"
   },
   {
    "id": "sc105_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分も充分楽しん\\n　でるから、気にしないで\\n　だって。さっちゃんから\\n　早熟カップルさんへの\\n　贈り物よ。安心して\\n　エスコートされてき\\n　なさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's having plenty of fun herself, so don't worry about it, she says. It's a present from Sacchan to our precocious couple. So relax and go let him escort you.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぶ、文化祭デートって……\\n　ま、麻弓ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A c-culture festival date... M-Mayumi-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、そんなのも悪くない\\n　かもな。特に今の楓と\\n　だったら、胸張り放題だ、\\n　俺は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that doesn't sound half bad. Especially with Kaede the way she is now. I could hold my head as high as I like.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に今日は、楓の\\n　ボディガード役を仰せ\\n　つかってるしな。\\n　一人にさせるわけに\\n　いかないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And today of all days, I've been appointed Kaede's bodyguard. I can't let her go off alone, can I?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい。\\n　あのそれじゃあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes. Um, well then...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その腕が、恐る恐る\\n俺の腕へと絡んでくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Timidly, ever so timidly, her arm wound itself around mine.",
+   "status": "done"
   },
   {
    "id": "sc105_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あ、あのっ、\\n　今日の稟くんは私を守って\\n　くれる人ですから……\\n　私から離れたらダメなん\\n　です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...U-Um, today you are the one who protects me, Rin-kun, so... you mustn't leave my side...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわあ、楓の爆弾発言\\n　きたのですよー。\\n　これはもう、学園内公開\\n　処刑されてくるしかない\\n　わよねー土見くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, Kaede just dropped a bombshell, yes she did! There's nothing for it now but a public execution in front of the whole academy, huh, Tsuchimi-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、情報流す気\\n　満々だろ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're dying to leak this to everyone, aren't you...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……だめ、\\n　ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... may I not...?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ま、姫を守るナイトと\\n　しては何よりの誉れです\\n　かね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, for a knight guarding his princess, I suppose there's no greater honor.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓がそれを望んで\\nくれているのだ……\\n一緒に楽しむ文化祭を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This was what Kaede wanted... a culture festival we could enjoy together.",
+   "status": "done"
   },
   {
    "id": "sc105_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なら、もう迷う必要もない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In that case, I had no reason left to hesitate.",
+   "status": "done"
   },
   {
    "id": "sc105_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「決して俺から離れないで\\n　下さいよ、お姫様」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Pray do not stray from my side, Princess.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I won't♪\"",
+   "status": "done"
   },
   {
    "id": "sc105_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "返ってくるのは満面の笑み。\\nクラスの羨望の眼差しに\\n見送られながら、俺達は\\n教室を後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What I got back was a smile from ear to ear. With the envious stares of the whole class to see us off, we left the room.",
+   "status": "done"
   },
   {
    "id": "sc105_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に桜のしてやったりな\\n笑顔。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One face stood out: Sakura's, with a grin that said \"gotcha.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……あいつ、手伝いのこと\\n言い出した時から狙ってた\\nな、さては……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...She must have been planning this ever since she first offered to help...",
+   "status": "done"
   },
   {
    "id": "sc105_0028",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "視線が痛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The stares hurt.",
+   "status": "done"
   },
   {
    "id": "sc105_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想通りとはいえ、\\n実に激しく視線が痛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd seen it coming, but wow, did those stares hurt.",
+   "status": "done"
   },
   {
    "id": "sc105_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "成分分析結果は妬み三割、\\n恨み五割、殺意が二割と\\nいったところか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Component analysis put them at roughly 30% envy, 50% grudge and 20% murder.",
+   "status": "done"
   },
   {
    "id": "sc105_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、どこに\\n　行きましょうか♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, where shall we go♪\"",
+   "status": "done"
   },
   {
    "id": "sc105_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の腕をガッチリと抱え\\nつつ、上機嫌で引っ張って\\n行く楓。まあ、楓と一緒に\\n文化祭デートというなら、\\nこんな視線にも正面から\\n挑む価値はある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had my arm in a firm grip and was pulling me along in the best of moods. Well, for a culture festival date with Kaede, stares like these were worth facing head-on.",
+   "status": "done"
   },
   {
    "id": "sc105_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昼飯まだだしな、\\n　まずは食い物関係に\\n　しよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We still haven't had lunch, so let's start with food.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、承りました。\\n　今日はお店を回るから\\n　って、お弁当無しに\\n　しましたもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, understood. We did decide to go without boxed lunches because we'd be visiting the stalls today, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり醍醐味としては\\n　屋台かな。こういう\\n　雰囲気での屋台モノって、\\n　なんでか知らないが美味く\\n　感じる。高いけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you want the real experience, it's got to be the food stalls, I guess. I don't know why, but stall food tastes great in this kind of atmosphere. Pricey, though.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も、屋台の食べ物\\n　大好きです。お好み焼き\\n　とかあったらいいなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I love stall food, too. It would be nice if they had okonomiyaki.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「チープの代表選手としては\\n　ブッチギリ、ヤキソバ先生\\n　も忘れちゃいかんぞ。\\n　まず肉は入っていない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And let's not forget the undisputed champion of cheap eats, Professor Yakisoba. For starters, there won't be any meat in it.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんず飴とかは……\\n　さすがにないですよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I suppose candied apricots... would be too much to hope for.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、でも綿飴はどこかで\\n　やってるみたいだぞ。\\n　一生懸命機械を運んでるの\\n　見た」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, but I think someone's doing cotton candy. I saw them lugging the machine around for all they were worth.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、デザートは\\n　それで決まりにしちゃい\\n　ましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let's settle on that for dessert.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　食った後はどうする？\\n　他のクラスの出し物、\\n　俺詳しく知らないん\\n　だけどさ、どんなの\\n　あるんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sounds good. What about after we eat? I don't really know what the other classes are doing. What have they got?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですねえ……光陽町の\\n　歴史展示会とか……神界と\\n　魔界の戦争についての\\n　考察研究……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me see... There's an exhibition on the history of Koyo Town... and a study of the war between the Realm of Gods and the Realm of Devils...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は指を折りつついくつかの\\nお堅い出し物の名前を上げ\\nていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Counting on her fingers, Kaede listed several rather stuffy exhibits.",
+   "status": "done"
   },
   {
    "id": "sc105_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それから……\\n　占いコーナー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then... a fortune-telling corner...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてその名前を出すと\\n同時に、楓は固まった。\\n真剣な表情で何かを考え、\\nやがて答えが出たのか\\n俺を見上げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant she said it, Kaede froze. She thought something over with a serious look, then seemed to reach an answer and gazed up at me.",
+   "status": "done"
   },
   {
    "id": "sc105_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん。私。\\n　占いとか行ってみたい\\n　です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin-kun. I'd, um, like to go and have our fortunes told.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「占い？まあ定番といえば\\n　定番だけれど、何か面白い\\n　占いでもやってるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fortunes? Well, it's a classic, sure, but are they doing some interesting kind?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、あの……\\n　相性占いが、凄く当たる\\n　って評判で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, um... People say their compatibility readings are amazingly accurate...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だけど実はちょっと\\n　怖いんですよ。これで\\n　相性最悪なんて出たら\\n　どうしようって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, to tell the truth, I'm a little scared. What would I do if it said we were the worst possible match...?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひょっとして、\\n　それでか？\\n　さっき少し考えてたの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that what you were thinking about just now?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……一度考えて\\n　しまったら、もう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes... Once the thought came to me, I just couldn't...\"",
+   "status": "done"
   },
   {
    "id": "sc105_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たかが相性占いだろ、\\n　そこまで本気にしない\\n　でも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's only a compatibility reading. You don't have to take it that seriously.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメです。\\n　他のことならまだしも、\\n　稟くんとに関係すること\\n　なんです。私にとっては\\n　生きがいの一つ\\n　なんですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do. If it were anything else, perhaps, but this is about me and you, Rin-kun. It's one of the things I live for!\"",
+   "status": "done"
   },
   {
    "id": "sc105_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今にも泣きだしそうな顔で、\\nそう言い放つ楓。\\nそんな楓に、思わず俺は\\n笑ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede declared this looking as if she might burst into tears any second. And I couldn't help laughing.",
+   "status": "done"
   },
   {
    "id": "sc105_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だってさ、\\n　そんなの考える\\n　必要ないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I mean, you don't even need to think about it.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と楓の相性が悪いって\\n　ことは、その結果を出した\\n　占いのがおかしいって\\n　ことだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it says you and I are a bad match, Kaede, then there's something wrong with the fortune-telling that came up with it.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と楓の相性が悪い\\n　なんて、それがどんな\\n　高名な占い師の言うこと\\n　だって絶対信用しないぞ。\\n　楓は違うのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You and me, a bad match? I'd never believe that, no matter how famous the fortune-teller was. Wouldn't you say the same, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc105_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなことっ！\\n　私だって信じませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Of course I would! I wouldn't believe it either!\"",
+   "status": "done"
   },
   {
    "id": "sc105_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃまあ、飯の後に\\n　行く場所は決定だな。\\n　その占いが本当に\\n　よく当たるのか、\\n　確認しにいってやるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then that settles where we're going after lunch. Let's go find out whether this fortune-telling is really as accurate as they say.\"",
+   "status": "done"
   },
   {
    "id": "sc105_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes♪\"",
+   "status": "done"
   },
   {
    "id": "sc105_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな表情を浮かばせる\\nことが出来たことに胸を\\n張れる。そんな笑顔に\\n引っ張られて、俺達は\\n再び屋台を巡る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could be proud of having put a look like that on her face. Drawn along by that smile, I set off around the stalls with her again.",
+   "status": "done"
   },
   {
    "id": "sc105_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓と一緒に歩く、\\nバーベナでの初めての\\n文化祭は、楽しかったという\\n思い出しか作れなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My first culture festival at Verbena, walked side by side with Kaede, left me with nothing but happy memories.",
+   "status": "done"
   },
   {
    "id": "sc105_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "中でも一番に思い出深い\\nのは、やっぱり占い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the one I remember best of all is, of course, the fortune-telling.",
+   "status": "done"
   },
   {
    "id": "sc105_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結果は言うまでもないこと\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The result goes without saying.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だからさあ\\n　絶対楽しいから。\\n　行こうよ、ね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, c'mon, I'm telling you, it'll totally be fun. Let's go, yeah?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、今も十分というか、\\n　一番楽しいので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, um, we're already having plenty of fun right now. The most fun ever, actually...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまもいらっしゃい\\n　ませんし。残念ですが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And Rin-sama would not be there. I am afraid we must decline.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身も心も解放されると\\n言われる夏の海。\\nその砂浜では、まさに\\n予想通りの光景が\\n繰り広げられていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The summer sea, said to set both body and soul free. On its sandy beach, exactly the scene I'd expected was unfolding.",
+   "status": "done"
   },
   {
    "id": "sc155_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "周囲から見れば奇跡にしか\\n見えないような容姿が\\n集まった我らが集団。\\nこうなって当然だろうとは\\n思っていたけれど、\\n見事にそうなっている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To anyone looking on, the good looks gathered in our little group must seem like nothing short of a miracle. I'd figured this was bound to happen, and it's happening splendidly.",
+   "status": "done"
   },
   {
    "id": "sc155_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シア、ネリネ、\\n　どうした？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sia, Nerine, what's up?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "聞き返さなくとも\\n一目瞭然なその光景に、\\n強引に割り込みをかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One look was enough to tell me without asking, but I barged my way in anyway.",
+   "status": "done"
   },
   {
    "id": "sc155_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わーい。稟くんだ〜♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yaaay! It's Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さま♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんなシアと\\nネリネの態度に、ナンパ男の\\n表情が変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And at the way Sia and Nerine acted, the pickup artist's expression changed.",
+   "status": "done"
   },
   {
    "id": "sc155_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、普通は変わるよなあ。\\nここまで親しげだと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, anybody's would. When they're this friendly with me.",
+   "status": "done"
   },
   {
    "id": "sc155_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いかにも険悪な顔つきで\\n俺を睨むナンパ男。\\nこれはまあ、めんどくさい\\nことになるかもなあ、\\nと思った瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The pickup artist glared at me with a thoroughly nasty look on his face. This could turn into a real pain, I thought, and in that very instant...",
+   "status": "done"
   },
   {
    "id": "sc155_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "悲劇は起こった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tragedy struck.",
+   "status": "done"
   },
   {
    "id": "sc155_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーっはっはっはっはっ\\n　はっはっは！！\\n　どーしたまー坊っ！\\n　俺はこっちだぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah-hah-hah-hah-hah-hah-hah-hah!! What's the matter, Maa-bou!? I'm over heeere!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんのなんのーっ！\\n　まだまだだよ\\n　神ちゃーんっ！\\n　ほーら、\\n　捕まえちゃうよっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all, not at aaall! I'm only getting started, Shin-chaaan! Look out, I'm going to caaatch you!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあああああああああああ\\n　ああああーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "爽やかな笑顔で周囲に\\nお構いなく駆け抜けていく\\n暑苦しい男が二人。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Two stiflingly intense men go dashing past with refreshing smiles, without a care for anyone around them.",
+   "status": "done"
   },
   {
    "id": "sc155_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「パパも神王様も\\n　待ちなさいっ！！\\n　まずは準備体操から\\n　でしょうっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Papa, King of Gods, you stop right there!! You have to do your warm-up exercises first!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こらー、聞く耳\\n　持ってませんねっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heeey! You two have no intention of listening, do you!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこの人、上手く\\n　よけてくださいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You there, please do your best to dodge!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、ええっーー！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-Whaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやああああああああああ\\n　ああーーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Noooooooooooooooooooooooooo!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして周囲をお構いなく\\n吹き飛ばすメイドの一撃。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then a single blow from a maid, which blasts away everything around her, also without a care.",
+   "status": "done"
   },
   {
    "id": "sc155_0023",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……生きてます？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uhh... are you alive?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ま、無理だろうなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, probably not.",
+   "status": "done"
   },
   {
    "id": "sc155_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゴミクズのように横たわる\\n哀れな子羊に、合掌……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I pressed my palms together for the poor little lamb lying there like a piece of trash...",
+   "status": "done"
   },
   {
    "id": "sc155_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夏と言って思い浮かべる\\n場所といったらまず\\nどこだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When you hear the word \"summer,\" what's the first place that comes to mind?",
+   "status": "done"
   },
   {
    "id": "sc155_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "色々な場所があるとは\\n思うけれど、やっぱり一番\\n思い浮かべる場所といえば\\n海じゃあないだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are all sorts of places, I'm sure, but the one that comes to mind the most has got to be the sea, hasn't it?",
+   "status": "done"
   },
   {
    "id": "sc155_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな一般論に漏れること\\nなく、俺達も、この広がる\\n大海原へと遊びに来ていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We were no exception to that general rule. We too had come to have fun at the great wide ocean.",
+   "status": "done"
   },
   {
    "id": "sc155_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーっはっはっはっはっ\\n　はっはっは！！\\n　だらしないぞ稟殿っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah-hah-hah-hah-hah-hah-hah-hah!! Don't go soft on me now, Rin-dono!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そうだとも\\n　稟ちゃん！\\n　その程度でくたばって\\n　しまったら、魔界の\\n　暗黒龍は倒せんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, quite right, Rin-chan! If a little thing like that is enough to finish you off, you'll never slay the Dark Dragon of the Realm of Devils.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あまりに危険な連中を、\\nその先導役として……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With an extremely dangerous pair as our guides...",
+   "status": "done"
   },
   {
    "id": "sc155_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「倒してどうするんですか、\\n　そんなもん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What would I even do with a thing like that once I'd slain it...?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ホントに元気な人達だよな、\\nまったく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "These people really are full of energy. Good grief.",
+   "status": "done"
   },
   {
    "id": "sc155_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ……\\n　海はいいなあ、まー坊っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah... The sea sure is great, ain't it, Maa-bou!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「海はいいねえ、\\n　神ちゃんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The sea is wonderful, isn't it, Shin-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ばんざーいっ！\\n　ばんざーいっ！\\n　ばんざーいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hip hip, hooray! Hip hip, hooray! Hip hip, hooraaay!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや。\\nだから誰だ、この二人を\\n先導役に指名したの……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, seriously. Who was it that appointed these two as our guides...?",
+   "status": "done"
   },
   {
    "id": "sc155_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあまあ、稟くん。\\n　お疲れなのは分かりますが\\n　二人の面倒はあたしが\\n　引き受けますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, now, Rin-kun. I know you must be tired, but I'll take charge of looking after those two.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って笑うセージさんは\\nなぜか完全武装のメイド服。\\n二人の世話をする気満々だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So said Sage-san with a smile. For some reason, she was in a maid uniform, fully armed for battle. She was raring to look after the pair of them.",
+   "status": "done"
   },
   {
    "id": "sc155_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……確かに二人の手綱役と\\nしてはこれ以上ない逸材\\nなんだけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It's true that nobody alive is better suited to holding those two's reins, but...",
+   "status": "done"
   },
   {
    "id": "sc155_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は先ほど吹き飛んだ、\\n半ばクレーターと化している\\n砂浜に視線を送る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turned my eyes to the stretch of beach where the blast had hit. It was halfway to being a crater.",
+   "status": "done"
   },
   {
    "id": "sc155_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "被害も甚大\\nなんだよなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The collateral damage is enormous too...",
+   "status": "done"
   },
   {
    "id": "sc155_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「海に来たこと自体は\\n　決して悪くないん\\n　だけどな、本当に。\\n　むしろいいことだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, coming to the beach wasn't a bad idea in itself, not at all. It's a good thing, if anything.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「随分と贅沢な考えを\\n　持っているようだね、稟。\\n　これだけの美少女軍団勢\\n　ぞろい。水着姿は一夏の\\n　危険な誘惑っ、状態で\\n　何に文句があるんだい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You seem to have rather extravagant standards, Rin. An entire army of beautiful girls has assembled here, on one glittering, unforgettable summer's day! What could you possibly have to complain about?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで、美女を得た樹、\\nとばかりに……そのまま\\nなのは充分承知。\\nけれどこれ以上の表現は\\n見つからない、という程に\\n活き活きとした樹がカメラ\\n片手に現れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Like a fish in water, or rather, like an Itsuki among beauties... I'm well aware that's simply the literal truth. But I can't think of a better way to describe how lively Itsuki looked when he appeared, camera in hand.",
+   "status": "done"
   },
   {
    "id": "sc155_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このビーチどころか、\\n　世界中を探したところで、\\n　これだけの幸せな集団は\\n　見つからないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You could search not just this beach but the entire world, and you would never find another group as blessed as this one.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういいながら、\\n　当然の如くカメラを\\n　向けるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't point your camera at them like it's the most natural thing in the world while you're saying that.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアちゃん、リンちゃん。\\n　はいポーズ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sia-chan, Lin-chan. Say cheese♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0052",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リンちゃんのあの谷間、\\n　まさしく芸術品だよっ！\\n　シアちゃんの健康的な\\n　腰のラインもっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The elegance of Lin-chan's peace sign is a veritable work of art! And Sia-chan's smile, simply bursting with health!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その写真、\\n　あとで没収な……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm confiscating those photos later...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ダメだ。こいつにだけは\\nみんなの水着姿を見せては\\nいけない気がする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's no use. I get the feeling that he's the one person who must never be let near everybody with a camera.",
+   "status": "done"
   },
   {
    "id": "sc155_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　泳がないんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aren't you going to swim, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と言うが早いかなんという\\nタイミングでーっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And no sooner had I thought so than, oh, what timiiing!!",
+   "status": "done"
   },
   {
    "id": "sc155_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろんっ！\\n　楓ちゃんも忘れちゃあ\\n　いけないっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But of course! We mustn't forget Kaede-chan either!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメだ！\\n　逃げろ楓、今こっちには\\n　来ちゃいけない！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No! Run, Kaede, you can't come over here right now!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？\\n　ええっ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? What...?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらほらー、神ちゃん、\\n　私はこっちだよー。\\n　さあ、早く捕まえて\\n　おくれーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come, come, Shin-chan, I'm over heeere! Now hurry up and caaatch me!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおいおいおい、\\n　もっと必死で逃げねーと、\\n　捕まえちまうぜーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, hey, hey, hey, if ya don't run for your life, I'm gonna catch yaaa!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあああああああああああ\\n　ああああーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、潰れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh. He got squashed.",
+   "status": "done"
   },
   {
    "id": "sc155_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一人の悪が滅び、\\n平和になった砂浜。\\n俺と楓はビーチマットの上に\\n座りながら、遊んでいる\\nみんなの姿を眺めている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One evil was vanquished, and peace returned to the beach. Kaede and I sat on a beach mat, watching everybody play.",
+   "status": "done"
   },
   {
    "id": "sc155_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしまあ、\\n　みんな元気だな。\\n　海にくるとはしゃいで\\n　しまうという生物\\n　としての本能は、\\n　三世界一緒らしい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, they've all got so much energy. Going wild when you come to the beach must be a biological instinct that's the same in all three realms.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、人間界と他の世界\\n　では少し海が違うらしい\\n　ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I hear that the sea is a little different in the Human Realm than it is in the other realms.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉にクスと笑い\\nながら、楓は海の方へと\\n視線を移した。\\n俺達の常識とは違うという\\n他世界の海。それがどんな\\nものなのか、想像している\\nのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede giggled at what I'd said and turned her eyes to the sea. The seas of the other realms, so unlike what we take for granted. Maybe she was imagining what they were like.",
+   "status": "done"
   },
   {
    "id": "sc155_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「らしいなあ。\\n　なんか、波が無いなんて\\n　ことも言ってたし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I hear. They were even saying something about there not being any waves.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神王様も魔王様も、\\n　あれだけはしゃいでしまう\\n　のは無理ないかもしれ\\n　ませんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Perhaps the King of Gods and the King of Devils can't help being that excited, then.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はその目を細めながら、\\n今度は波打ち際ではしゃぐ\\n二人へと視線を送った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Smiling softly, Kaede turned her gaze to the two men frolicking at the water's edge.",
+   "status": "done"
   },
   {
    "id": "sc155_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほーらまー坊っ、\\n　飛び込んできてみろーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C'mooon, Maa-bou! Try jumpin' into my aaarms!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「言ったなあ、神ちゃんー。\\n　待ってておくれよーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now you've said it, Shin-chan! Wait for meee!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、そこっ！\\n　水着一枚での男同士の\\n　抱きつきは公序良俗的に\\n　禁止ですよーっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah, you there! Hugs between men in nothing but swim trunks are forbidden on the grounds of public decency!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0076",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……無理ないのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...They can't help it?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……無理……\\n　でしょうかねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Perhaps they... could, couldn't they...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "無理だろ、絶対。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They could. Absolutely.",
+   "status": "done"
   },
   {
    "id": "sc155_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、あれだけ家族を\\n　大事にしてる人達が、\\n　こんな場所で団らんと\\n　なれば、はしゃぎたくも\\n　なるんだろうけども……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, for people who care about their families that much, I guess getting to spend time together in a place like this would make you want to go wild...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな場所でなかろうと、\\nやってることは結局同じ\\nなんだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then again, even when they're not in a place like this, they end up doing exactly the same things.",
+   "status": "done"
   },
   {
    "id": "sc155_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、神王様は残念で\\n　したね。奥さん達、\\n　三人とも来れなかった\\n　みたいで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was too bad for the King of Gods, though. It seems that none of his three wives could come...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「近所の主婦同士のお茶会の\\n　約束いれちゃってたとか\\n　いう話だな。\\n　なんというか……王は\\n　もちろん王妃様まで\\n　庶民感覚に優れて\\n　いらっしゃる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard they'd already promised to go to a tea party with the neighborhood housewives. How do I put this... It's not just the kings, even the queens have an outstanding feel for the life of the common people...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、本来は喜ばしいこと\\nなんだろうけれどねえ……\\nやっぱりなんというか、\\n心の中にある理想という\\nものが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, I'm sure it's really something to be glad about... But still, how can I say it, there's this ideal image I had in my heart...",
+   "status": "done"
   },
   {
    "id": "sc155_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、だからといって\\n　あれもどうなんだろうと\\n　思ってしまうわけです\\n　けどねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Though even so, I can't help wondering about that sort of thing, too.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう。多少はじけてしまう\\n　のは分かりますけれど、\\n　周囲の皆さんのご迷惑に\\n　だけはならないようにして\\n　下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly. I understand that you'll get a little carried away, but please don't cause any trouble for the people around you.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ケガでもさせたら、\\n　その数十倍のケガさせ\\n　ちゃいますから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you injure somebody, I'll injure you several dozen times worse, okay♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで海に来てまで\\n　メイド服？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why is she in a maid uniform even at the beach?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、綺麗な方ですよねえ\\n　……小柄で可愛らしくて\\n　……リンちゃんのお母さん\\n　だっていうのが納得です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But she's such a pretty lady, isn't she... so petite and adorable... I can well believe that she's Lin-chan's mother.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その視線が、あえて胸から\\n外されていたことに関しては\\n気付かなかったことに\\nしておこう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I decided to pretend I hadn't noticed how her eyes were deliberately steering clear of Sage-san's battle gear.",
+   "status": "done"
   },
   {
    "id": "sc155_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、それは俺も\\n　同感なんだけどさあ……\\n　やっぱり一児の母じゃ\\n　ないだろあれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'm with you there, but... there's no way that's a mother of one.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜麻さんほどじゃないかも\\nしれんが、若いにも限度って\\nもんがございません？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She may not be as bad as Ama-san, but isn't there supposed to be some kind of limit on looking young?",
+   "status": "done"
   },
   {
    "id": "sc155_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……セージさんの水着姿と\\nいうのもちょっと見て\\nみたかった気はするけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Though I'll admit I was a bit curious whether Sage-san even owned a swimsuit.",
+   "status": "done"
   },
   {
    "id": "sc155_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仲睦まじいですね。\\n　結婚してからもあんなに\\n　楽しそうで……\\n　ちょっと理想です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're so close, aren't they? Still having so much fun together, even after getting married... It's a bit of an ideal of mine.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「幸せな結婚生活がか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A happy married life, you mean?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。やっぱり私は、\\n　この人だって決めた人を、\\n　最後の最後までずっと\\n　愛していきたいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Once I've decided that someone is the one for me, I want to go on loving him until the very, very end.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そっと、\\n上目遣いで俺を見る楓。\\nわずかに赤らんだその顔に、\\n俺も思わず赤面してしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede quietly looked up at me from under her lashes. Her face was slightly flushed, and I felt myself blushing in spite of myself.",
+   "status": "done"
   },
   {
    "id": "sc155_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、さてと……\\n　いつまでもこうしてても\\n　仕方ないな。\\n　俺達ももう一泳ぎするか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well then... We can't just sit here like this forever. Shall we go for another swim too?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はごまかすように\\n立ち上がると、海に向かって\\n歩き始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stood up to hide my embarrassment and began walking toward the sea.",
+   "status": "done"
   },
   {
    "id": "sc155_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな、笑顔を予感させて\\nくれる明るい返事が、\\n背中の方から聞こえてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A cheerful answer came from behind my back, one that let me picture the smile that went with it.",
+   "status": "done"
   },
   {
    "id": "sc155_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあせっかくだ。\\n楓の水着姿を堪能させて\\nいただきつつも、しっかりと\\n楽しもう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we've come all this way. I'll treasure the sight of Kaede enjoying herself, and make sure to have some proper fun of my own.",
+   "status": "done"
   },
   {
    "id": "sc155_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぱーぱぁ……？\\n　今の女性はどこの\\n　どなた様ですかぁ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Paaapa...? And who miiight that woman have been just now...?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああいや、\\n　なんだ……そのね？\\n　誤解……そうそう、\\n　誤解なんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ah, no, that was, how shall I put it... You see? A misunderstanding... Yes, yes, a misunderstanding.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふーん……\\n　手を握り締めてその手を\\n　見つめながら『もしよろし\\n　ければご一緒に泳ぎません\\n　か』の流れがどう\\n　誤解だったのかの説明、\\n　求めていいですか♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmmm... Taking her hand, gazing at that hand, and saying 'If you would be so kind, won't you join me for a swim?' May I ask you to explain what part of that was a misunderstanding♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、ほら、その後ろ姿が\\n　あまりに寂しそうだった\\n　からねえ。\\n　一人ぼっちではこういった\\n　場所に来る楽しみも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, well, you see, she looked so terribly lonely from behind. All by oneself, the pleasure of coming to a place like this is rather...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやあ……\\n　ママの顔は怒っても\\n　綺麗だねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-My, my... Mama's face is beautiful even when she's angry...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうございまーす♪\\n　でもぉ……たった一人の\\n　妻とぉ、可愛い一人娘の\\n　目の前だっていうこと、\\n　忘れちゃ嫌ですよぉ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why, thank you very much♪ But I don't want you to forget that you're right in front of your one and only wife aaand your adorable only daughter♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ネリネちゃんが、\\n　悲しんじゃいます\\n　からねぇ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It would make Nerine-chan saaad, you know♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、さんだあきっく\\n　かなあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Would this be a Thunder Kick, by any chance?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さんだあきっく、です♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thunder Kick, if you please♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふう……まー坊。\\n　今日の太陽は\\n　一際眩しいぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Phew... Maa-bou. The sun's extra dazzlin' today.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、愛だねっ！\\n　これが愛の怒りという\\n　やつなんだねええっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-This is love! So this is what they call the wrath of looooove!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと仲睦まじいなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They sure are close.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「仲睦まじいですよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They really are close, aren't they?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、しかしこの\\n　ラジオ体操ってやつは\\n　中々いいなあ。\\n　まさに健康ハツラツって\\n　感じがしねえか？\\n　ただの準備体操じゃ\\n　ねえな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y'know, though, this radio calisthenics thing ain't half bad. Don't it make ya feel all hale and hearty? This is no ordinary warm-up.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふん、甘いよ神ちゃん。\\n　私なんて、ラジオ体操\\n　第二まで覚えてしまった\\n　からねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heh heh, you're naive, Shin-chan. I, for one, have gone so far as to learn Radio Calisthenics No. 2.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なにいっ！？\\n　お、おおおおいまー坊っ、\\n　そいつはちょいと\\n　高度すぎるってもんじゃ\\n　ねーか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What!? H-H-H-Hey, Maa-bou, ain't that one a little too advanced...?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ちょっと\\n　スピーディーで\\n　ダイナミックでは\\n　あるけれど、やはり私達が\\n　覚えるからにこれくらいは\\n　必要じゃないかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it is a touch speedy and dynamic, but if we of all people are going to learn it, don't you think we need at least that much?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど、違ぇねえな。\\n　んじゃちいと\\n　いってみるかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I get ya, you ain't wrong there. All right, let's give it a whirl!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、いくよ、\\n　いくともさ神ちゃん！\\n　ラジオ体操第二〜！！\\n　全身を揺する運動〜！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, let's go, let's do it, Shin-chan! Radio Calisthenics No. 2!! Shake that whole body!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぬおおおおお！！全力で\\n　行くぜースピーディーに！\\n　ダイナミックに！スピー\\n　ディーに！ダイナミックに\\n　スピーディーに！\\n　ダイナミックにーーー！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nooooooh!! I'm goin' all out! Speedy! Dynamic! Speedy! Dynamic, speedy! Dynamiiic!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やるね神ちゃん！\\n　けれどこれならどうだい！\\n　スピーディー！スピー\\n　ディー！ダイナミック！\\n　ダイナミック！！\\n　ついてこれるかいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not bad, Shin-chan! But how about this!? Speedy! Speedy! Dynamic! Dynamic!! Can you keep up with me!?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーい、新しい朝です。\\n　希望の朝です。\\n　喜びに胸を開いて、\\n　大空ご覧くださーい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, a brand-new morning is here. It's a morning full of hope. Open your hearts to joy and please look up at the great big sky♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「周囲のみなさんが怖がって\\n　逃げておられます。\\n　近所迷惑だけはご注意\\n　下さいね、パパも神王さま\\n　も♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Everyone around us is running away in terror. Do please take care not to be a nuisance to the neighbors, Papa, King of Gods♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……\\n　至極ごもっとも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... You are entirely right...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……\\n　実にその通り……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... Can't argue with that...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……本当に、いつもと\\n　やってること変わらない\\n　なあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What they're doing really is no different from usual...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それだけ、あの姿が\\n　あの方たちにとって普通\\n　だということですよ……\\n　多分……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That just means that this is what's normal for them... I think...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれもまあ、\\n　仲睦まじい夫婦愛、\\n　になるのかねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess that counts as the love of a close, happy couple too, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしラジオ体操第二は\\n　だめか。他にこう、俺の\\n　心を熱くたぎらせてくれる\\n　ような準備体操がありゃあ\\n　いいんだがなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So Radio Calisthenics No. 2 is no good, huh? If only there was some other warm-up that'd get my heart burnin' hot...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに、その辺ぬかりは\\n　ないよ、神ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never fear, Shin-chan. I have that well in hand.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's that?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「飢えきった私達の心を\\n　満たせる準備体操といえば\\n　もはやあれしかない。\\n　そう……伝説の、\\n　ラジオ体操第三さ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There is only one warm-up left that can satisfy our starving hearts. Yes... the legendary Radio Calisthenics No. 3!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あるのか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-There's a No. 3!?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違いないね！！\\n　かつてこの国で作られ、\\n　全国に流されながらも、\\n　その難易度ゆえに広まる\\n　ことなく消えていった\\n　悲劇の体操……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There most certainly is!! Created in this very country long ago and broadcast all across the land, and yet so difficult that it vanished without ever catching on... a tragic set of calisthenics...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほほーう……実に俺ら好み\\n　じゃねーか。なっかなかに\\n　いかしてるぜ、そいつは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ohooo... Now ain't that just the way we like it. Sounds pretty damn cool to me.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この国の民が伝えることの\\n　出来なかったという\\n　伝説の体操……\\n　まさにテクニカル！！\\n　ミステリアス！！\\n　完全初心者お断り、選ばれ\\n　たものの領域だよ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The legendary calisthenics that the people of this land could not pass down... Truly technical!! Mysterious!! No beginners whatsoever, a realm for the chosen few!!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「出来れば、\\n　家族みんなでやれる\\n　ものがいいですね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If possible, something the whole family can do together would be nice♪\"",
+   "status": "done"
   },
   {
    "id": "sc155_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「覚えてもらえない体操に価\\n　値などないよ、神ちゃん。\\n　やはり王としての私達が\\n　目指すものは愛！\\n　親しみやすさ！！\\n　ラジオ体操なら第一以外に\\n　何があるかい！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Calisthenics that nobody can learn are worthless, Shin-chan. What we must aim for as kings is love! Approachability!! When it comes to radio calisthenics, what else could there be but No. 1!?\"",
+   "status": "done"
   },
   {
    "id": "sc155_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねーな……いや、まったく\\n　ねーな。第三？そもそも\\n　そんな難しそーなもん、\\n　うちのシアやサイネリアが\\n　覚えられるわけがねー。\\n　ライラックも怪しいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nothin'... Nope, not a damn thing. No. 3? For starters, there's no way our Sia or Cineraria could ever learn somethin' that hard. I ain't too sure about Lilac, either.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、リアには無理だね、\\n　間違いない。\\n　なんといっても不肖我が\\n　妹だ、よく知ってるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, Ria could never do it, no doubt about it. She is my own hopeless little sister, after all. I know her well.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけだからママ♪\\n　ラジオ体操第一みんなで\\n　やらないかい。\\n　ネッリネちゃーん♪\\n　こっちおいでー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So with that settled, Mama♪ Shall we all do Radio Calisthenics No. 1 together? Nerine-chaaan♪ Come over heeere!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーう、シア！！\\n　ちとこっちこいやー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yooo, Sia!! C'mere a sec!\"",
+   "status": "done"
   },
   {
    "id": "sc155_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなことなら、\\n　あたしも水着持ってくれば\\n　よかったかも、ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I'd known it would be like this, maybe I should have brought a swimsuit too.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……見なかったことに\\n　しよう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Let's pretend we didn't see that...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「賛成です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I agree...\"",
+   "status": "done"
   },
   {
    "id": "sc155_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "ま、まあ、家族愛って\\nやつかなー、なんて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "W-Well, I suppose you could call it family love... or something...",
+   "status": "done"
   },
   {
    "id": "sc155_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、一分の狂いも無い\\n　確かな夫婦像なんですが\\n　……この時点で俺たちは\\n　セージさんのこと知らない\\n　はずなんだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, as a picture of a married couple, it's accurate down to the last detail... but at this point, we shouldn't even have known Sage-san yet.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、俺達の親って、\\n　問題ある人ばっかしだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly, our parents are nothing but a bunch of problem cases.\"",
+   "status": "done"
   },
   {
    "id": "sc155_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……本当に一児の母\\n　なのか、あれ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is that really a mother of one...?\"",
+   "status": "done"
   }
  ]
 }

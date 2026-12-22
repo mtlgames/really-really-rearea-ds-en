@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その日の朝も\\nいいお天気でした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The weather was lovely that morning, too.",
+   "status": "done"
   },
   {
    "id": "sc226_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気持ち良さそうに\\n眠ってる稟くんの寝顔……\\n今日もちょっぴり眺めちゃい\\nました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun's face as he slept so comfortably... I spent just a little while gazing at it again today.",
+   "status": "done"
   },
   {
    "id": "sc226_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが気持ち\\nよく眠ってくれている日は、\\nとってもいいことが\\nありそうで、ウキウキ\\nしちゃいます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On days when Rin-kun is sleeping comfortably, it feels as if something very nice is going to happen, and it puts me in such a cheerful mood.",
+   "status": "done"
   },
   {
    "id": "sc226_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ眠そうに目を擦っている\\n稟くんに着替えを渡して、\\n私は部屋を出ます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I handed a change of clothes to Rin-kun, who was still sleepily rubbing his eyes, and left the room.",
+   "status": "done"
   },
   {
    "id": "sc226_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日はバーベナ学園\\n一学年生としての最後の日。\\nそれはいつも通りで、\\nだけど何かいいことが\\n起こりそうなそんな\\n朝から始まりました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today was our last day as first-year students at Verbena Academy. It began with a morning that was the same as always, and yet felt as though something good was about to happen.",
+   "status": "done"
   },
   {
    "id": "sc226_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「早いですよね……\\n　この前、あの門をくぐった\\n　ばかりだったのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It went by so quickly, didn't it...? It feels like only the other day that we first walked through that gate...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "窓の外、この方向にある\\nはずの、バーベナ学園の門。\\nあの門をくぐって、\\nもう一年が経ちます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Outside the window, somewhere in this direction, stands the gate of Verbena Academy. A whole year has gone by since we first walked through it.",
+   "status": "done"
   },
   {
    "id": "sc226_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様としては、楓ちゃんと\\n　これでお別れになるのかも\\n　と思うと、悲しみに\\n　溺れてしまいそうだよ。\\n　やはりどんな手を使って\\n　でも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As for yours truly, the thought that this may be farewell to Kaede-chan has me all but drowning in sorrow. Perhaps I really should use any means necessary to...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前のそれは全国紙の\\n　一面飾れる事件に発展\\n　しそうだからやめろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't. Your 'any means' sounds like it'd end up on the front page of every paper in the country.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、また一緒になる\\n　可能性もゼロじゃあないの\\n　ですよ。ここはまあ、\\n　問題児四人をなっちゃんに\\n　預けるべしという温情ある\\n　判断を学園に期待しま\\n　しょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the chances of us being together again aren't zero, you know! Let's just hope the academy is merciful and decides that all four problem children should be left to Nacchan.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「問題児、ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Problem children...?\"",
+   "status": "done"
   },
   {
    "id": "sc226_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さ、さすがにそこまで\\n言われてしまうような事件は\\n起こさないできたつもり\\nなんですけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I did think I had managed not to cause any incidents bad enough to be called something like that...",
+   "status": "done"
   },
   {
    "id": "sc226_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と楓をお前達と\\n　同列の問題児にされるのは\\n　さすがに凹むぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's pretty depressing to have Kaede and me lumped in with you two as problem children...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……そう見られても\\n　いいですから、また一緒に\\n　なれたらいいですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... I wouldn't mind being seen that way, if it meant we could all be together again.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とっても楽しい一年間\\nでした。それはきっと\\n稟くんを始めとして、\\nこの四人が一緒だったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was such a fun year. And I'm sure that was because the four of us were together, Rin-kun first and foremost.",
+   "status": "done"
   },
   {
    "id": "sc226_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、もし問題児だって\\n見られることで、また\\nこの四人が揃うことが\\n出来るなら、それでも\\n構いません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So if being seen as problem children means that the four of us can be together again, then I don't mind at all.",
+   "status": "done"
   },
   {
    "id": "sc226_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "来年も……二学年生としての\\n一年も、この四人で一緒に\\nいたいです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Next year, too... For our year as second-year students, too, I want to be together with these three.",
+   "status": "done"
   },
   {
    "id": "sc226_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じように笑って\\nくれている、稟くん、\\n麻弓ちゃん、樹くん。\\nみんなも、きっと同じ考え\\nなんだって、そう思って\\nいいですよね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun, Mayumi-chan and Itsuki-kun were all smiling the same way I was. I can believe that they were all thinking the same thing, can't I?",
+   "status": "done"
   },
   {
    "id": "sc226_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃまあ、\\n　記念写真いくのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All righty then, time for our commemorative photo, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc226_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その日の夜、\\n私の家で開いた、\\nみんなの進級記念\\nパーティー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That night, we all held a party at my house to celebrate moving up a year.",
+   "status": "done"
   },
   {
    "id": "sc226_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その最後に撮ることになった\\n記念写真。これもきっと、\\n大切な思い出の一つに\\nなりますね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And at the very end of it, we decided to take a commemorative photo. I'm sure this will become another of my precious memories.",
+   "status": "done"
   },
   {
    "id": "sc226_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "特に……あの、\\nその……稟くんと、\\nピッタリくっついて……\\nですから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Especially since... well, um... I'm right up against Rin-kun in it...",
+   "status": "done"
   },
   {
    "id": "sc226_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……\\n　お、お邪魔します……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... P-Pardon the intrusion...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうぞ\\n　いらっしゃいませ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please, make yourself at home...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのー……二人とも\\n　仲良しすぎだよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Aren't you two getting along a little too well?\"",
+   "status": "done"
   },
   {
    "id": "sc226_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん……\\n　熱く、ないですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun... It isn't too... warm for you, is it...?\"",
+   "status": "done"
   },
   {
    "id": "sc226_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、全然」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, not at all.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I see...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、幸せそうな\\n　顔しちゃってるわよねー、\\n　楓ったら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wooow, would you look at that happy face! Oh, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's not...\"",
+   "status": "done"
   },
   {
    "id": "sc226_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあこれ以上いじめると、\\n　楓、湯気出して倒れちゃい\\n　そうだから、\\n　もう撮っちゃいましょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if we tease her any more, Kaede's gonna blow steam and keel over, so let's just take it already.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　いくのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, here we go, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc226_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、それから数週間後。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, a few weeks later.",
+   "status": "done"
   },
   {
    "id": "sc226_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、やっぱり\\n　まとめられちゃったの\\n　かしらねえ、私たち」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wellll, I guess they went and lumped us all together after all, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc226_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様と楓ちゃんとの\\n　未来を、運命が祝福して\\n　いるのかもしれないな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Perhaps fate is giving its blessing to the future that Kaede-chan and the great Itsuki will share.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「安心しろ、それだけは\\n　決してありえない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry. That's the one thing that will never, ever happen.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園二学年生\\nとしての日々の始まり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So began our days as second-year students at Verbena Academy.",
+   "status": "done"
   },
   {
    "id": "sc226_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、またこうして\\n　みんな一緒です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But this way, we're all together again.\"",
+   "status": "done"
   },
   {
    "id": "sc226_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楽しい一年間が、\\nまた始まります♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Another fun year is about to begin♪",
+   "status": "done"
   }
  ]
 }

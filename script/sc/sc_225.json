@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　どこに行きましょうか♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, where shall we go♪\"",
+   "status": "done"
   },
   {
    "id": "sc225_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつもだとちょっと\\n恥かしいですけれど、\\nこ、こういう時はいいです\\nよね？\\n服だって変わった\\nコスチュームですし……\\nこんなお祭り騒ぎ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Usually I'd be a little embarrassed, but i-it's all right at a time like this, isn't it? Even our clothes are unusual costumes... and it's such a lively festival.",
+   "status": "done"
   },
   {
    "id": "sc225_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに……今日の稟くんは、\\n私のナイトさんなんです。\\n私、ピッタリくっついて、\\nちゃんと守られてないと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides... today, Rin-kun is my knight. I have to stay right up close to him so that he can protect me properly.",
+   "status": "done"
   },
   {
    "id": "sc225_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに……きっと、\\n桜ちゃんがくれた時間\\nですから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And besides... I'm sure this is time that Sakura-chan gave us.",
+   "status": "done"
   },
   {
    "id": "sc225_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昼飯まだだしな、\\n　まずは食い物関係に\\n　しよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We still haven't had lunch, so let's start with food.\"",
+   "status": "done"
   },
   {
    "id": "sc225_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんは、そんな\\n私を少し恥ずかしそうな\\n視線で見て、だけどはっきり\\n頷いてくれました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun looked at me a little bashfully, but he gave me a clear nod.",
+   "status": "done"
   },
   {
    "id": "sc225_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからあとは遠慮なく。\\n稟くんが喜んでくれる\\n場所を、二人でたくさん\\n回ります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So from then on, I didn't hold back. The two of us went around to lots and lots of places that Rin-kun would enjoy.",
+   "status": "done"
   },
   {
    "id": "sc225_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ヤキソバとか、\\nお好み焼きとか、\\n綿飴とか……\\n結構たくさんの屋台が\\n出ているのに驚きました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yakisoba, okonomiyaki, cotton candy... I was surprised at just how many food stalls there were.",
+   "status": "done"
   },
   {
    "id": "sc225_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あとで聞いたところに\\nよると、神界の神王様が\\n特に日本文化が好きで、\\nお祭り関係の出し物を、\\n色々と誘致してくれてた\\nそうです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From what I heard later, the King of Gods of the Realm of Gods is especially fond of Japanese culture, and he had arranged for all sorts of festival attractions to come.",
+   "status": "done"
   },
   {
    "id": "sc225_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神王様って、\\nどんな方なんでしょうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder what sort of person the King of Gods is.",
+   "status": "done"
   },
   {
    "id": "sc225_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえずはどこで\\n食べるか、めぼしいお店を\\nチェックして、それから\\n見に行く出し物の選別に\\n入りました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "First, we looked over the most promising stalls to decide where to eat, and after that we started picking out which attractions to go and see.",
+   "status": "done"
   },
   {
    "id": "sc225_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "生徒の数も、クラスの数も、\\n結構多いのでちょっと全部は\\n回れそうにありませんし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are quite a lot of students, and quite a lot of classes, so it didn't look like we could get around to everything.",
+   "status": "done"
   },
   {
    "id": "sc225_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "歴史の展示会のような\\n真面目なものから、\\n他世界の愛玩動物を持ち込ん\\nでの動物喫茶店まで、\\nどのクラスも色々と考えて\\nいるみたいで、ちょっと\\n悩んじゃいますね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From serious things, like a history exhibition, to an animal cafe with pets brought in from the other realms, every class seemed to have put a lot of thought into it. It made it a little hard to choose.",
+   "status": "done"
   },
   {
    "id": "sc225_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも……一箇所、\\nどうしても行きたい場所が\\nありました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But... there was one place I wanted to go no matter what.",
+   "status": "done"
   },
   {
    "id": "sc225_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん。\\n　私。占いとか行って\\n　みたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin-kun. I'd, um, like to go and have our fortunes told.\"",
+   "status": "done"
   },
   {
    "id": "sc225_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「占い？\\n　まあ定番といえば\\n　定番だけれど、何か面白い\\n　占いでもやってるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fortunes? Well, it's a classic, sure, but are they doing some interesting kind?\"",
+   "status": "done"
   },
   {
    "id": "sc225_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、あの……\\n　相性占いが、\\n　凄く当たるって\\n　評判で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, um... People say their compatibility readings are amazingly accurate...\"",
+   "status": "done"
   },
   {
    "id": "sc225_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "や、やっぱり、\\n稟くんと私の関係……\\n気になります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I really do... want to know about Rin-kun and me.",
+   "status": "done"
   },
   {
    "id": "sc225_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神界でも高名な占い師さんの\\n一族がいるクラスらしく、\\nその人の占いは、普段から\\n学園内でも有名でした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a class with a member of a family of fortune-tellers who are renowned even in the Realm of Gods, and that student's readings had always been famous around the academy.",
+   "status": "done"
   },
   {
    "id": "sc225_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが今回は、\\nその占い師さん本人が\\n普段使っている水晶を\\n貸してくれているらしく、\\n朝から女生徒の間ではもう\\n大騒ぎだったところです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And this time, it seems the fortune-teller had actually lent out the very crystal ball used for those readings, so the girls had been in an uproar about it since morning.",
+   "status": "done"
   },
   {
    "id": "sc225_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしそれで、いい結果が\\n出てくれたら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it were to give us a good result...",
+   "status": "done"
   },
   {
    "id": "sc225_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "で、でもそうなんですよね。\\nいい結果が出てくれれば\\nいいんですけど、\\nもしも……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But that's just it, isn't it? It would be lovely if we got a good result, but what if...",
+   "status": "done"
   },
   {
    "id": "sc225_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だけど、実は\\n　ちょっと怖いんですよ。\\n　これで相性最悪なんて\\n　出たらどうしようって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, to tell the truth, I'm a little scared. What would I do if it said we were the worst possible match...?\"",
+   "status": "done"
   },
   {
    "id": "sc225_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひょっとして、\\n　それでか？\\n　さっき少し考えてたの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that what you were thinking about just now?\"",
+   "status": "done"
   },
   {
    "id": "sc225_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……\\n　一度考えてしまったら、\\n　もう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes... Once the thought came to me, I just couldn't...\"",
+   "status": "done"
   },
   {
    "id": "sc225_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし本当にダメだったり\\nしたら、私泣いちゃうかも\\nしれません……。\\nそれくらい私にとっては\\n大事なことで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it really did turn out to be bad, I might just cry... That's how important it is to me...",
+   "status": "done"
   },
   {
    "id": "sc225_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど稟くんは、\\nそんな私を見て、\\nおかしそうに笑って。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when Rin-kun saw me like that, he laughed as if it were the funniest thing.",
+   "status": "done"
   },
   {
    "id": "sc225_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だってさ、\\n　そんなの考える\\n　必要ないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I mean, you don't even need to think about it.\"",
+   "status": "done"
   },
   {
    "id": "sc225_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と楓の相性が\\n　悪いってことは、\\n　その結果を出した占いのが\\n　おかしいってことだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it says you and I are a bad match, Kaede, then there's something wrong with the fortune-telling that came up with it.\"",
+   "status": "done"
   },
   {
    "id": "sc225_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少しも疑いもせずに、\\n言い切っちゃいました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He came right out and said it, without the slightest doubt.",
+   "status": "done"
   },
   {
    "id": "sc225_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃまあ、\\n　飯の後に行く場所は\\n　決定だな。\\n　その占いが本当に\\n　よく当たるのか、\\n　確認しにいってやるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then that settles where we're going after lunch. Let's go find out whether this fortune-telling is really as accurate as they say.\"",
+   "status": "done"
   },
   {
    "id": "sc225_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes♪\"",
+   "status": "done"
   },
   {
    "id": "sc225_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんて、凄いです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun is amazing.",
+   "status": "done"
   },
   {
    "id": "sc225_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんで、って聞きたく\\nなってしまうくらい、\\nいつも簡単に、稟くんは\\n私を笑わせてくれます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun always makes me smile, so easily that I almost want to ask him how he does it.",
+   "status": "done"
   },
   {
    "id": "sc225_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日だってもう、私、\\n笑うことしか出来ません。\\n稟くんにこんな素敵なことを\\n言ってもらえて、こんなに\\n嬉しいことを言って\\nもらえて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today, too, all I can do now is smile. Because Rin-kun said something so wonderful to me, something that made me so very happy.",
+   "status": "done"
   },
   {
    "id": "sc225_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に、稟くんて凄いです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun really is amazing.",
+   "status": "done"
   },
   {
    "id": "sc225_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちなみに、その結果は……\\n言う必要もないですよね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By the way, as for the result... I don't think I need to say it, do I?",
+   "status": "done"
   }
  ]
 }

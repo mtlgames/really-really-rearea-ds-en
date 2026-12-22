@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけなんだけどね、\\n　稟。ぜひとも頑張って\\n　くれたまえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that's how it is, Rin. Do give it your very best.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昼休み。授業終了と同時に\\n俺の席へと歩いてきた男は、\\nまだ始まってもいない\\n会話をいきなりに\\n終結させた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lunch break. The man had walked up to my desk the moment class ended, and just like that, he'd wrapped up a conversation that hadn't even started.",
+   "status": "done"
   },
   {
    "id": "sc010_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……出来ればその言葉の\\n　中で一番重要な部分を\\n　教えてくれないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If at all possible, could you fill me in on the most important part of that sentence?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「知ってるかい？資本主義と\\n　いうものは、みな等価交換\\n　の元に成り立っていると\\n　いうことを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Did you know? Under capitalism, everything is founded on equivalent exchange.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一応聞くだけは\\n　聞いておこう。\\n　何が望みだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'll hear you out, at least. What do you want?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの手作り弁当」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan's homemade lunch.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「交渉決裂市場は閉まった。\\n　残念ながら、どう考えても\\n　等価にならん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Negotiations have broken down and the market is closed. Sadly, there's no way that could ever be equivalent.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいのかい？\\n　事は稟の命に関わるかも\\n　しれないんだけれどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you sure? This may well be a matter of life or death for you, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の命は弁当一つと\\n等価ですか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So my life is worth exactly one boxed lunch, is it?",
+   "status": "done"
   },
   {
    "id": "sc010_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹くん！\\n　私のでよければ差し上げ\\n　ますから教えて\\n　下さいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki-kun! If mine will do, it's all yours, so please tell us!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……等価でしたね、\\nすみません……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...It is worth exactly one, apparently. My mistake...",
+   "status": "done"
   },
   {
    "id": "sc010_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えーと……楓、\\n　たった今まで自分の席で\\n　教科書片付けて\\n　なかったか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Uh... Kaede, weren't you putting away your textbooks at your own desk until just this second...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの名前が\\n　聞こえましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard your name, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、いつも通りと\\n言えばいつも通りか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, I suppose you could call that business as usual...",
+   "status": "done"
   },
   {
    "id": "sc010_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、やめとけ楓。\\n　どう考えても見合わ\\n　ないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, don't do it, Kaede. However you look at it, it's not worth the price.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの命と引き換えに\\n　出来るものなんて\\n　ありませんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There is nothing in this world I wouldn't trade for your life, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この現代日本で昼飯の\\n　時間に、同級生が命に\\n　かかわる情報を持って\\n　くるとは思いたくない\\n　がな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd rather not believe that here in modern-day Japan, a classmate would show up at lunchtime with information my life depends on...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普段は落ち着いていて\\n思慮深いというのに、\\nなぜに俺のことになると\\nこう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's normally so calm and thoughtful. Why does she always get like this when it comes to me...?",
+   "status": "done"
   },
   {
    "id": "sc010_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉くんも、えげつない\\n　わよねえ。土見くんを\\n　ネタにした時点で交渉に\\n　すらならないのに。\\n　逆の意味で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You play dirty too, Midoriba-kun. The moment you use Tsuchimi-kun as bait, it can't even be called a negotiation. In the opposite sense, I mean.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どーせＫ３の\\n　ことでしょ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's about K3 anyway, right?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "弁当の包みを片手に、\\n苦笑しながらやってくる\\nオッドアイの少女の言葉に、\\n俺は呆れたように顔を\\nしかめた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Those words came from the girl with the odd-colored eyes, who strolled over with a wry smile and a wrapped lunch in one hand. I frowned in disbelief.",
+   "status": "done"
   },
   {
    "id": "sc010_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこの秘密結社だ\\n　それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What kind of secret society is that supposed to be...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「教えてもいいんだけ\\n　どぉ……実は五時間目の\\n　英語、私の番だったり\\n　するのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wouldn't mind telling you, buuut... it just so happens that it's my turn to get called on in fifth-period English, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私のノートで\\n　よければっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If my notes will do, please take them!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん、人変わって\\nますから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san, you're turning into a different person...",
+   "status": "done"
   },
   {
    "id": "sc010_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓、人の交渉に\\n　割り込むのはフェアじゃ\\n　ないんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi, don't you think it's a touch unfair to barge in on someone else's negotiations?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「より求めやすい価格を\\n　提供したものが勝つ。\\n　それが資本主義社会の\\n　ルールなのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoever offers the more affordable price wins. That's the rule of capitalist society, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc010_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、友人の命の\\n　情報に値段をつけるな。\\n　友情はプライスレスだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't go putting a price on information about your friend's life in the first place. Friendship is priceless.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "人として、人命を\\n尊重するべきだと\\n思うぞ……俺は。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As a human being, I believe that human life ought to be respected... Personally.",
+   "status": "done"
   },
   {
    "id": "sc010_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「『Ｋ３』。\\n　正式名称は『きっときっと\\n　楓ちゃん』。楓ファンの\\n　楓ファンによる楓ファンの\\n　ための集まり。\\n　まあ、一言で言って\\n　しまえば親衛隊よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'K3.' Official name, 'Kitto Kitto Kaede-chan.' A gathering of Kaede fans, by Kaede fans, for Kaede fans. In a nutshell, it's her fan club.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あいつら、また随分と\\n　けったいな名前を\\n　つけたもんだな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's one heck of a weird name those guys came up with...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実際のところ、\\n楓の親衛隊は今に始まった\\nことじゃあない。\\n以前の学校の頃から\\n楓の人気は凄かったし、\\n親衛隊は存在した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To tell the truth, Kaede having a fan club is nothing new. She was already amazingly popular back at our last school, and there was a fan club there, too.",
+   "status": "done"
   },
   {
    "id": "sc010_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "毎日のように逃げまわって\\nいた時もあったし、\\n殴り合いのケンカだって\\nそれほど珍しくもなかった。\\nまあ、向こうは大抵大人数\\nなんで、まずこっちが\\nボロボロだったけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There were times when I spent practically every day running from them, and fistfights weren't all that rare, either. Of course, they usually came in large numbers, so I was the one who ended up in tatters.",
+   "status": "done"
   },
   {
    "id": "sc010_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……また、稟くんに\\n　迷惑かけちゃい\\n　ますね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm going to cause you trouble again, aren't I, Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "暗くうな垂れながら呟く楓。\\n俺はそんな楓の頭に軽く手を\\n置くと、普通に笑いかけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede hung her head gloomily as she murmured it. I put my hand lightly on her head and smiled at her the way I always do.",
+   "status": "done"
   },
   {
    "id": "sc010_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にするなって。\\n　幸いにして、そういう\\n　連中の相手をするのは\\n　充分慣れてるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry about it. Luckily, I've had plenty of practice at dealing with that kind of crowd.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがにあれだけケンカと\\n追いかけっこを続ければ、\\nそれなりの対処法というのも\\n自然と身についてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After that much fighting and running, you naturally pick up a few ways of handling it.",
+   "status": "done"
   },
   {
    "id": "sc010_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……もし少しでも\\n　迷惑になったら、\\n　本当に言って下さいね。\\n　その時は私……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... If it ever troubles you even a little, please, please tell me. If that happens, then I'll...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫。今更少し追いかけ\\n　られるくらいで音を上げる\\n　ほど弱くないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll be fine. I'm not so weak that I'd give up over being chased around a little at this point.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "悲しげに言う楓を安心させる\\nように、俺は笑顔で\\n言い切ってやる。\\nまあ、だからといって、\\nそれほど強いわけでも\\nないですけどね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede sounded so sad that I declared it with a smile, to put her at ease. Not that I'm all that strong either, mind you.",
+   "status": "done"
   },
   {
    "id": "sc010_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから心配なんです。\\n　稟くん、他の誰かのために\\n　すぐ我慢しちゃう人\\n　ですから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's exactly why I worry. You're the kind of person who's quick to put up with things for someone else's sake, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで自分を責めるように\\n呟く楓。その視界には、\\nやっぱりあの時の映像が\\n流れているんだろうか。\\nあの、雨の日の映像が……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede murmured it as if she were blaming herself. Maybe that scene was playing before her eyes again. That scene from a rainy day...",
+   "status": "done"
   },
   {
    "id": "sc010_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに、\\n　大丈夫さ楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come now, there's nothing to fear, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この俺様が、我慢する暇が\\n　あるような抹殺方法を\\n　伝授するわけないじゃ\\n　ないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Surely you don't think the great Itsuki would teach them a method of elimination that leaves him any time to put up with things?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待てやこら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold it right there.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前今、随分と楽しい\\n　意味に取れる言葉を\\n　発しなかったか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Didn't you just say something that could be taken in a really entertaining way?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、友人としての忠告だ。\\n　人間なんて脆いもの\\n　だからね、気をつけた方が\\n　いいと思うよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, a word of advice, as a friend. Human beings are such fragile things. I think you'd do well to be careful.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "否定する気もなしですか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not even going to try to deny it, huh?",
+   "status": "done"
   },
   {
    "id": "sc010_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分で加担しておいて、\\n　その情報で楓のお弁当\\n　せしめようとしてた\\n　わけね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you helped them out yourself, and then you tried to wangle Kaede's lunch with that very same information...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに。世界に優しい情報の\\n　リサイクルという奴だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, come. It's what they call recycling information. Kind to the planet.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リサイクルって\\n　いうんでしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder if you can really call that recycling...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「求める者がいるからこそ、\\n　その知識は役に立つのさ。\\n　誰にも読まれない本ほど\\n　意味のないものはないと\\n　思わないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Knowledge is useful precisely because someone is seeking it. Don't you agree that nothing is as pointless as a book nobody reads?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もっともらしいことを\\n　遠回しで言って逃げようと\\n　してるみたいだが、\\n　つまりはただの裏切り\\n　行為だよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're trying to weasel out of this with some roundabout, clever-sounding line, but what it comes down to is plain old betrayal, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに。どっちの味方にも\\n　なってないしね。\\n　裏切った覚えはないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all. I haven't taken either side, you see. I don't recall betraying anyone.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、釘バットとか\\n　落ちてないかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, there wouldn't happen to be a nail bat lying around here somewhere?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうぞ、稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here you are, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc010_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこから取り出したのか\\nとか、釘バットって自分で\\n作っちゃったのかとか、\\nいろんな疑問が頭をよぎる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Where did she pull that out from? Did she actually make a nail bat by herself? All sorts of questions flashed through my mind.",
+   "status": "done"
   },
   {
    "id": "sc010_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……深いことは気に\\nしないことにしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Let's not think about it too deeply.",
+   "status": "done"
   },
   {
    "id": "sc010_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもな、麻弓。\\n　さっきも言ったけど、楓の\\n　親衛隊なんて前の学校でも\\n　あったし、その対処は\\n　比較的慣れてるんだ。\\n　別に命の危険なんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But listen, Mayumi. Like I said, Kaede had a fan club at our last school too, and I'm fairly used to dealing with it. It's not like my life's in danger or any...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は、俺の言葉を無視して\\nポケットからメモ帳を\\n取り出すと、パラパラと\\nめくりだす。\\nそしてお目当てのページに\\n行き着くと、その内容を\\n読み上げ始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi ignored me, took a notepad out of her pocket and started flipping through it. When she got to the page she wanted, she began to read it aloud.",
+   "status": "done"
   },
   {
    "id": "sc010_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「光陽学園芙蓉楓親衛隊。\\n　その構成人数は\\n　学園男子生徒のおよそ\\n　三分の一を占める」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Koyo Academy Kaede Fuyou Fan Club. Its membership accounts for roughly one third of all the boys in the school.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……どこからそんな\\n　情報もってくるんだ\\n　お前は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Where do you even get information like that...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ただし、この数字は\\n　あくまで正式な\\n　構成員のみ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However, this figure covers official members only.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「草と呼ばれる隠密的\\n　構成員や、恥ずかしくて\\n　言い出せない陰の\\n　ファンなどを含めれば、\\n　その数は男子生徒の半数を\\n　超えることは間違いない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we include the undercover members known as 'moles,' and the secret fans who are too embarrassed to come forward, there is no doubt that the number exceeds half of all male students.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「また、光陽学園外。\\n　近隣の学園にも\\n　そのファンは多く……\\n　こうして読み上げて\\n　みると、やっぱり罪作り\\n　よね、楓って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Furthermore, outside Koyo Academy, she has many fans at the neighboring schools as well... Hearing it read out like this, you really are a heartbreaker, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなつもりは\\n　全然ないんですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I honestly don't mean to be anything of the kind...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、そんなつもりだったと\\n　したら、逆に親衛隊なんて\\n　出来ないわよねえ。\\n　そういうのって意外に\\n　バレやすいし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if you did mean to, you'd never have gotten a fan club at all. People see through that sort of thing pretty easily.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あくまで天然に完璧な\\n　ところが、楓ちゃんの\\n　楓ちゃんたるところだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She is perfect, and entirely by nature. That is what makes Kaede-chan Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前もまあ、\\n　大概丈夫だよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, you're pretty indestructible yourself...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、問題なのは、\\n　そういった近隣の連中を\\n　始めとする隠れファンが、\\n　このバーベナには\\n　予想以上に集まって\\n　しまったってこと\\n　なのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So here's the problem. Way more of those hidden fans, from the schools around here and elsewhere, have ended up at Verbena than anyone expected, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナ自体、その設備の\\n　良さもあって結構な\\n　生徒数がいるわけで、\\n　その規模は、なんと\\n　光陽学園時代の約二倍に\\n　まで膨れ上がって\\n　しまっているという！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Verbena has a whole lot of students to begin with, what with its great facilities. And so the club has swollen to, brace yourselves, about twice the size it was in the Koyo Academy days!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「倍って……\\n　いくらなんでも\\n　狂ってないか、その数？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Twice...? Come on, isn't that number just plain insane?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかも、さすがは\\n　バーベナ。それは人に\\n　限らず神族から魔族まで\\n　揃っておりまして、\\n　嫉妬の炎はそのまま\\n　破壊の魔力に変換中、と」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And this being Verbena, it's not only humans. They've got everything from gods to devils, and the flames of their jealousy are being converted straight into destructive magic as we speak.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、いつどこで\\n　襲われるかも分からない\\n　から、気は抜かないことを\\n　お勧めするわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, there's no telling when or where they'll attack you, so I recommend not letting your guard down.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『親衛隊』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fan Club\"",
+   "status": "done"
   },
   {
    "id": "sc010_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽学園時代から続く芙蓉楓\\n親衛隊。それは存在をバーベ\\nナ学園へと移してから更なる\\n凶悪な進化を遂げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou's fan club, going strong since the Koyo Academy days. Since moving its base to Verbena Academy, it has evolved into something even more vicious.",
+   "status": "done"
   },
   {
    "id": "sc010_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あううう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Au, auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "親衛隊なんてものが\\n実在していること自体\\n驚きだったんだけども……\\nなんといいますかまあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd been surprised enough that such a thing as a fan club actually existed, but this is... How should I put it...?",
+   "status": "done"
   },
   {
    "id": "sc010_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「溜息しかでないよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All I can do is let out a sigh...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魂がこぼれないだけ\\n　マシじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Be glad it's not your soul you're letting out.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "妙に楽しそうに言って\\n下さるこいつは間違いなく、\\n現状を楽しんでいる。\\nむしろ隙さえ見せれば\\nいつでも噛み付いて傷口に\\n塩を塗る気だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounded oddly cheerful about it. No question, she's enjoying this. In fact, give her an opening and she'll bite you any time, then rub salt in the wound.",
+   "status": "done"
   },
   {
    "id": "sc010_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、連中の気持ちも\\n　分からなくはないけどね。\\n　楓ちゃんの稟に対する\\n　尽くしっぷりは尋常\\n　じゃない。言い換えれば、\\n　それだけ楓ちゃんの時間を\\n　奪っているわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, it's not as if I can't understand how they feel. The way Kaede-chan devotes herself to you is extraordinary, Rin. Put another way, that's how much of Kaede-chan's time you are taking away.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんを大事に\\n　していない、と思われても\\n　仕方ないだろ。\\n　少しくらいは楓ちゃんの\\n　ことを解放してあげても\\n　いいんじゃないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You can't blame people for thinking that you don't treat Kaede-chan well. Would it hurt you to set her free just a little?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、私がお願いして\\n　やらせてもらってるん\\n　ですよ。稟くんのお世話を\\n　することは、私の生きがい\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh no, I'm the one who asked him to let me do it. Looking after Rin-kun is my reason for living.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、殴っていいかい。\\n　世の男の涙の数だけ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, may I hit you? Once for every tear shed by the men of this world.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで親の敵でも\\n見るような笑顔の下で\\nこぼれた樹の言葉。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki let those words slip from under a smile that looked like he was facing his father's killer.",
+   "status": "done"
   },
   {
    "id": "sc010_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「断固……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Absolutely n—\"",
+   "status": "done"
   },
   {
    "id": "sc010_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに返そうとした刹那。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was as far as I got with my answer.",
+   "status": "done"
   },
   {
    "id": "sc010_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その通ーーーーり！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"THAT'S RIIIIIGHT!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そいつらは、出番を\\n待っていたかのように\\n現れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there they were, as if they'd been waiting for their cue.",
+   "status": "done"
   },
   {
    "id": "sc010_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「我ら、『きっときっと\\n　楓ちゃん』！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We are 'Kitto Kitto Kaede-chan'!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この身も心も、\\n　ただ一人の女神の\\n　ために！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We offer our hearts and souls to our one and only goddess!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見稟！！\\n　貴様に全世界の共通の\\n　意思を！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin Tsuchimi!! In the name of the common will of all the world, we bring you!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「天誅っっ！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"DIVINE PUNISHMENT!!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ビシィッと、まるで\\n戦隊ヒーローの登場シーンの\\n如くポーズを決めるＫ３。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "K3 snapped into a pose, like a team of superheroes making their entrance.",
+   "status": "done"
   },
   {
    "id": "sc010_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……規模が二倍なら、\\n　非常識っぷりは\\n　三倍ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So if they're twice the size, they're three times as crazy...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまで貫き通す信念、\\n　ある意味美しいと\\n　思わないかい。\\n　俺様としては感動の涙を\\n　禁じえないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Convictions held this firmly are a thing of beauty in their own way, don't you think? I, for one, cannot hold back my tears.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくよね。\\n　芸術品と呼んでも\\n　差し支えのない輝きが\\n　あるのですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Couldn't agree more. They have a radiance you could rightly call a work of art, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「踏み潰してしまえ、\\n　んな信念！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stomp on convictions like that and crush them!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同じ家に住んでいるという\\n　だけで、酸素を吸って\\n　殺意を吐けそうだと\\n　いうのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The mere fact that you live in the same house as her is enough to make us breathe in oxygen and breathe out murder...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「毎日毎日毎日毎日、\\n　バカップルも真っ青の\\n　尽くされっぷりを見せ\\n　びらかしやがって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And day after day after day after day, you flaunt how she waits on you, in a way that would make the sappiest couple turn pale...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「我ら『きっときっと\\n　楓ちゃん』！\\n　バーベナ学園全男子と\\n　一部の女子の心を\\n　ここに代弁！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We of 'Kitto Kitto Kaede-chan' hereby speak for the hearts of every boy, and some of the girls, at Verbena Academy!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一言で言うなら\\n　単なる嫉妬だあっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"IN A NUTSHELL, WE'RE JUST PLAIN JEALOUS!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、分かりやすー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, that's easy to understand.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。その潔さ、\\n　素直に賞賛出来るね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Indeed. I can honestly applaud such forthrightness.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一部の女子って\\n　なんだよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you mean, some of the girls...?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪！　滅！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"EVIL! PERISH!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、宣言通りに嫉妬\\n一色の顔で殴りかかって\\nくる男達。\\nヤバイ、と慌てて避けようと\\nする俺を庇うように、\\n楓が前に出た。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And true to their word, the men came swinging at me, their faces the very color of jealousy. Uh-oh. I scrambled to dodge, but Kaede stepped out in front of me as if to shield me.",
+   "status": "done"
   },
   {
    "id": "sc010_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私はもう、\\n　身も心も稟くんに\\n　捧げましたからっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I've already given Rin-kun my heart and soul!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0109",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっとぉ……\\n　あの……楓さん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Excuse me... Kaede-san?\"",
+   "status": "done"
   },
   {
    "id": "sc010_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、す、すみません。\\n　気持ちはそれくらいに\\n　あるということで……\\n　そ、その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, I-I'm sorry. I only meant that that's how strongly I feel... S-So, um...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、残念。ちょこっと\\n　遅かったかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aww, too bad. You were just a teensy bit late with that.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「世界一の幸せ者ここに\\n　眠る、でいいかい？\\n　墓標に刻むのは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'Here lies the happiest man in the world.' Will that do? For the inscription on your tombstone.\"",
+   "status": "done"
   },
   {
    "id": "sc010_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "男達の目が、\\n今野獣の輝きを放つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The men's eyes now shone with the gleam of wild beasts.",
+   "status": "done"
   },
   {
    "id": "sc010_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは獲物を狙う獣の目。\\nただ一つの獲物を定め、\\n冷たく光る肉食獣の\\n瞳だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They were the eyes of beasts on the hunt. The coldly glinting eyes of carnivores that had singled out their one and only prey.",
+   "status": "done"
   },
   {
    "id": "sc010_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまん楓！\\n　午後の授業の代返\\n　頼むっ！！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, Kaede! Answer the roll call for me this afternoon!!!!\"",
+   "status": "done"
   },
   {
    "id": "sc010_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして始まる、\\n命をかけた鬼ごっこ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so began a game of tag with my life on the line.",
+   "status": "done"
   },
   {
    "id": "sc010_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "逃げ切った俺の賞品は、\\nしばしの安息。\\n捕まれば……野獣の皆さんと\\n拳で語ることくらいには\\nなるかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I got away, my prize would be a brief spell of peace. If they caught me... I'd probably end up having a heart-to-heart with the beasts, fist to fist.",
+   "status": "done"
   },
   {
    "id": "sc010_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓の返事を聞くことも\\nせず、とりあえず全力で\\n校舎に走って行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't even wait to hear Kaede's answer. I just ran off through the school building as fast as my legs would carry me.",
+   "status": "done"
   }
  ]
 }

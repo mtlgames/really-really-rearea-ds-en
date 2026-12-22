@@ -21,8 +21,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "テスト２だよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is Test 2.",
+   "status": "done"
   },
   {
    "id": "sc239_0001",
@@ -36,8 +36,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "成功終了\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Success end",
+   "status": "done"
   },
   {
    "id": "sc239_0002",
@@ -51,8 +51,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "失敗終了\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Failure end",
+   "status": "done"
   }
  ]
 }

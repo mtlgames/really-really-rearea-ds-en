@@ -1,0 +1,98 @@
+# Every picture with Japanese lettering. target	Japanese	group (gfx/<group>.tsv redraws it) or keep: reason
+# target: ENTRY or ENTRY.CELLS of data/pt.bin (321+ = cuts), bkN = data/bk.bin, .mods = movie. Ranges a-b, lists with commas.
+153.8-52	シナリオで遊ぶ / オプションを設定 / おまけを見る / ミニゲームで遊ぶ (bouncing)	menus
+156.3-20	はじめから, つづきから, プロローグから, 本編から, 2/3/4日目から	menus
+166.32-43	セーブ, ロード, オプション, キーワード, タイトル, 閉じる	menus
+166.45-57	声に出して読もう！ (bouncing)	menus
+178.1-12	間違い探し, クッキング, リアリア猛レース, パズル, スロット, 景品交換	menus
+314.1-8	ＣＧ鑑賞モード, 思い出鑑賞モード, プロフィール, 景品チェック	menus
+168.1-24	option names and values	names
+168.33-48	character names (voice options)	names
+170.0-29	keyword titles	names
+319.5-22	character names	names
+5-12	character names and labels on the keyword record screens	names
+320.0-69	slot game: 獲得枚数, ボーナス確定, quiz questions and answers, 好きな方を選んでね	names
+312.16	番台 (machine number)	names
+176.7-32	names of the 26 memories	memories
+299.0-9	memory domes with names	memories
+300.0-11	memory domes with names	memories
+301.0-13	memory domes with names	memories
+302.0-15	memory domes with names	memories
+303.0-4	memory name banners with a subtitle (〜バーベナ学生時代〜)	memories
+304.0-5	memory name banners	memories
+305.0-6	memory name banners	memories
+306.0-7	memory name banners	memories
+173.1-5	プロローグ, 1-4日目	memories
+174.1-5	the same, blue	memories
+24-27	save and load screens: タイム, 思い出の数, キーワード収集率	memories
+29	思い出	memories
+98	達成率	memories
+100	記憶世界選択中	memories
+307.0-41	place labels of the town map	places
+309.0-19	place labels of Verbena Academy	places
+310.0-9	place labels of Koyo Academy	places
+103-109	map banners (マップ 〜光陽町〜 ..)	places
+110	ステージセレクト	places
+28	Reallyアタック!, ゾーン離脱 (leaves)	places
+175.6-7	ゾーン離脱, Reallyアタック! (leaves)	places
+44	ステージセレクト	places
+37	キャラクターセレクト	places
+36	リアリア猛レース	places
+296.0-59	dish names	dishes
+297.0-60	dish names	dishes
+38	食材選択	dishes
+39	クッキング	dishes
+bk436	食材選択 (cooking help)	dishes
+45	間違い探し	minigames
+92-94	結果発表, ハイスコア .. (result screens)	minigames
+111	スロット	minigames
+112	slot machine parts, 終了しますか？ はい いいえ	minigames
+149-151	slot guide pages (超攻略王 必勝ガイド)	minigames
+152	セーブしています しばらくお待ち下さい	minigames
+223.1-8	応援しよう！ (bouncing)	minigames
+224.1-8	応援しよう！	minigames
+225.1-8	応援しよう！	minigames
+226.1-8	応援しよう！	minigames
+227.1-8	応援しよう！	minigames
+228.1-8	応援しよう！	minigames
+235.3,5,26	もっと早く！, もっとゆっくり！, その調子♪	minigames
+235.28-40	声に出して読もう！ (bouncing)	minigames
+237.14-38	この画像を覚えてね！, 間違いをタッチしてね！ (bouncing)	minigames
+238.29-30	大成功 and 失敗 under Success / failure	minigames
+338	失敗 under failure	minigames
+382	大成功 under Success	minigames
+350	slot cabinet: 持ち枚数, 前回ボーナスから, 総プレイ数, 枚, 回	extras
+351	きょうのいつき under KYO-NO ITSUKI	extras
+762-788	芙蓉楓 (slot demo movie)	extras
+826-852	八重桜	extras
+864-869	時雨亜沙	extras
+881-885	プリムラ	extras
+896-901	麻弓＝タイム	extras
+912-917	紅薔薇撫子	extras
+14	プロフィール	extras
+bk435	この画像を覚えてね！	extras
+bk437	その調子♪	extras
+bk438	がんばれ楓！	extras
+bk439	プレイヤー, 障害物, 稟人形	extras
+bk441	ＣＧ鑑賞モード	extras
+bk442	ＣＧ鑑賞モード	extras
+bk443	プロフィール, 見たいキャラを選んでね！	extras
+bk444	表情, 衣装, 仕種, 年齢	extras
+bk307-309	レンタル コスプレ衣装 (blackboard)	extras
+ed_0.mods	ending credits	credits
+1-2	title logo リアリアDS	keep: D5, the logo has no official English version (it already says "Really? Really!")
+42-43	dim logo behind a menu	keep: D5, logo
+65-66	sepia and dim logo	keep: D5, logo
+99	dim logo	keep: D5, logo
+137-147	リアリアSLOT logo	keep: D5, logo
+404-407	リアリアSLOT logo, striped for a wipe	keep: D5, logo
+639-661	logo in the slot demo movie	keep: D5, logo
+18	角川書店	keep: company logo
+403	memory map, 128x96, names a few pixels high	keep: unreadable at this size in Japanese too
+408-411	the same, striped for a wipe	keep: unreadable
+op.mods	logo; small kanji names under the English names	keep: the English names are in the picture
+st0.mods	name tags of the characters	keep: each name is shown in English letters just before
+bk265	祭 on the festival arch	keep: scenery
+bk289-290	posters on the festival corridor	keep: scenery, a few pixels high
+bk162-163	class duty names on the blackboard	keep: scenery
+62-63	the same blackboard	keep: scenery

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くっ……お母さんが\\n　泣くぞお前らっ、目の色\\n　変えすぎだっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ngh... Your mothers would cry if they could see you! You guys have murder in your eyes!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "説得の言葉を叫びつつ、\\n全速力で校内を走り抜けて\\nいく。しかし野獣と化した\\n方々の答えは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tore through the school at full speed, shouting words of persuasion. But the answer of those gentlemen turned beasts was...",
+   "status": "done"
   },
   {
    "id": "sc011_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「変えとるんじゃああ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"WE PUT IT THERE!!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だった。\\n俺はですよねー、と\\n気楽に返事を返しつつ、\\n全速力で走り続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...that. \"Yeah, figures,\" I answered lightly, and went on running for all I was worth.",
+   "status": "done"
   },
   {
    "id": "sc011_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全員を倒してしまう、\\nという案がなくもない。\\nしかし俺は格闘家でも\\nなんでもないので、\\n数人と戦ったところで\\n力尽きるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now, taking them all down wasn't out of the question as a plan. But I'm no martial artist or anything, so I'd run out of steam after fighting a few of them.",
+   "status": "done"
   },
   {
    "id": "sc011_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに大きな問題を\\n起こせば、楓が責任を\\n感じてしまうことになる。\\n実際、さっき俺が屋上を\\n飛び出した時も、\\n泣きそうな顔をしていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, if I caused any serious trouble, Kaede would end up feeling responsible. As it was, she'd looked ready to cry when I bolted from the rooftop just now.",
+   "status": "done"
   },
   {
    "id": "sc011_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に俺と楓の関係に\\n　とやかく言われる筋合いは\\n　ないがっ、言いたいことが\\n　あれば聞いてやる！\\n　話し合おうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's none of your business what goes on between me and Kaede, but if you've got something to say, I'll listen! Let's talk this over!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ならば、質問１！\\n　貴様と楓ちゃんは\\n　付き合っているのか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then question number one! Are you going out with Kaede-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、別にそういう\\n　わけじゃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's not really like that...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、質問２だ！\\n　貴様は楓ちゃんと\\n　付き合う気が\\n　あるのか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then question number two! Do you intend to go out with Kaede-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、今のところは……\\n　そのつもりは、ないっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, for now... I have no plans to!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったら、質問３！\\n　にも関わらず、貴様は\\n　楓ちゃんに尽くされて\\n　いるというのか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, question number three! Are you telling us that in spite of all that, you let Kaede-chan wait on you hand and foot!?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺のっ……生活は、\\n　楓なしでは成り立たない！\\n　感謝感激雨あられだっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My life... would fall to pieces without Kaede! I'm so grateful to her that I could rain down thanks!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「滅！　殺！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"DIE! PERISH!!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うおわぁぁぁぁっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaah!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目の色どころか鬼のような\\n形相にまで変わった親衛隊\\n連中を背後に引き連れて\\n学園中を全速力で駆け\\n抜ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't just their eyes anymore. The fan club's whole faces had turned into those of raging ogres, and with that lot behind me I sprinted all over the school.",
+   "status": "done"
   },
   {
    "id": "sc011_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、冷静に考えてる場合\\nじゃない……説得も失敗に\\n終わり、捕まることが死を\\n意味しつつある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, this is no time for calm analysis... My attempt at persuasion had ended in failure, and getting caught was starting to mean certain death.",
+   "status": "done"
   },
   {
    "id": "sc011_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろを振り返らずとも\\n嫌というほどによく分かる。\\n全身が総毛立つような\\n薄ら寒い悪寒が、\\nすぐ後ろから一直線に\\n俺へと放たれている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't need to look back to know it all too well. An icy chill that made every hair on my body stand up was coming straight at me from right behind.",
+   "status": "done"
   },
   {
    "id": "sc011_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、さすがにこれは\\n　ちょっとばかりまずい\\n　かもしれないな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay, this might really be a little bit bad...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全速力で走っているにも\\n関わらず、背筋を流れる汗は\\n何より冷たい。\\nそれは、決して運動した\\nことによる汗じゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was running flat out, and yet the sweat trickling down my spine was colder than anything. It definitely wasn't the kind of sweat you get from exercise.",
+   "status": "done"
   },
   {
    "id": "sc011_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがにこれほどの危険を\\n感じたことは、今までに\\n片手で数えられるほどしか\\nなかったぞ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could count on one hand the times I'd ever sensed this much danger...",
+   "status": "done"
   },
   {
    "id": "sc011_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "靴底が磨り減るくらいの\\n勢いで直角ターン。\\nそのまま体勢を立て直し\\nつつ、ストレートの廊下を\\n一気に最奥まで\\n走り抜けるっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took a right-angle turn hard enough to wear down the soles of my shoes. Now to get my balance back and blast down the whole straight hallway to the far end!",
+   "status": "done"
   },
   {
    "id": "sc011_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と、意気込み\\nトップスピードに\\n自分を乗せた瞬間──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the very instant I'd psyched myself up and hit top speed—",
+   "status": "done"
   },
   {
    "id": "sc011_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh!?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目の前に、\\n不意に黒い影が差す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Out of nowhere, a dark shadow fell right in front of me.",
+   "status": "done"
   },
   {
    "id": "sc011_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと待ったあっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait, wait, waaait!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こ、これってもしかして、\\nお約束！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "C-Could this possibly be... the oldest cliché in the book!?",
+   "status": "done"
   },
   {
    "id": "sc011_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……っ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Urgh... nn...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なんだろう、顔が妙に\\nあったかいんですけど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...What's going on? My face feels weirdly warm...",
+   "status": "done"
   },
   {
    "id": "sc011_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔に触れている、何かの\\n布越しらしき、どこか\\n艶かしい感触と温もり。\\nそしてわずかな汗の香り。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something was touching my face, some kind of cloth, strangely soft and warm. And there was a faint scent of fabric softener.",
+   "status": "done"
   },
   {
    "id": "sc011_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は嫌な予感を胸いっぱいに\\n抱きつつ、ゆっくりと\\nその顔を上げた。\\n真っ暗だった視界に広がる\\n真紅の世界。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a chest full of foreboding, I slowly raised my head. Across my pitch-dark field of vision spread a world of crimson.",
+   "status": "done"
   },
   {
    "id": "sc011_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "真紅の……世界？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A world... of crimson?",
+   "status": "done"
   },
   {
    "id": "sc011_0032",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お、お約束のコンボとは\\nこれいかにいいっ！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A-A cliché followed by another cliché!? What kind of combo is thiiis!?",
+   "status": "done"
   },
   {
    "id": "sc011_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その光景に、もはや何の\\n説明もいらないだろう。\\n目の前に突きつけられた、\\nスカートの向こうの\\nニューワールド。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sight needed no explanation. My head was stuck in a cloth bag, and there before me lay a new world: a bright red apron, smothered in frills, with a giant smiling kitten on the front.",
+   "status": "done"
   },
   {
    "id": "sc011_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大きく開かれた足の間で\\nこれでもかとばかりに\\n強調されているその存在に、\\nまるで金縛りにでもあった\\nみたいに身体が動かない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The smiling kitten took up the whole front of the apron, staring right back at me. My body wouldn't move, as if I were frozen in place.",
+   "status": "done"
   },
   {
    "id": "sc011_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その短く身体にピッタリと\\nしたスカートは生徒のもの\\nじゃない。\\nそれはやっぱり……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A sensible, no-nonsense bag like this one didn't belong to any student. That could only mean...",
+   "status": "done"
   },
   {
    "id": "sc011_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このお方のものであろうと\\n思われるわけでして……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One was led to believe that it was the property of this very lady...",
+   "status": "done"
   },
   {
    "id": "sc011_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「痛うっ……まったく、\\n　廊下は走るなと言ってる\\n　だろう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oww... Honestly, how many times have I told you people not to run in the hallways...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅薔薇先生──俺たちは\\n敬意を込めていつも\\n「紅女史」と呼ぶ──は、\\nその端整な顔立ちを痛みに\\n歪めながらも教師としての\\n本分を忘れなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Benibara-sensei—or \"Ms. Beni,\" as we always call her out of respect—had her handsome features twisted in pain, but even so she didn't forget her duty as a teacher.",
+   "status": "done"
   },
   {
    "id": "sc011_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「決して義務感なんかで言っ\\n　てるわけじゃないんだぞ。\\n　こういうことが実際に\\n　起こりうるんだ……\\n　まったく、私だったから\\n　まだよかったものの、\\n　これが他の女生徒……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't just say it out of a sense of duty, you know. This sort of thing can really happen... Good grief, you're lucky it was only me. If it had been one of the girls...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、自らの体勢と、その、\\n人には見せたくない\\nところへと潜り込んでいる\\n誰かの頭部を見て硬直する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then she saw how we'd landed, and somebody's head buried deep inside the, er, one bag she didn't want anyone looking in. She went rigid.",
+   "status": "done"
   },
   {
    "id": "sc011_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あー……\\n　その、なんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ahh... That is... how do I put this...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……\\n　な、なんでしょう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes... Wh-What might it be...?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、だからだな……\\n　つまり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I mean, that's to say... in other words...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Au...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その体勢を改めて\\n認識したのか、頬が見る見る\\n赤く染まっていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it had finally sunk in what I was looking at, because her cheeks turned redder and redder before my eyes.",
+   "status": "done"
   },
   {
    "id": "sc011_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「き、気はすんだ……か？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Are you... quite satisfied?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと……\\n　は、はい……\\n　充分に堪能を……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Y-Yes... I've seen more than enough, thank you...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうか……\\n　だ、だったらすまんが、\\n　その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I see... Th-Then, I'm sorry to ask, but, er...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そろそろ\\n　やめてもらえると\\n　ありがたいんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'd be grateful if you could stop about now...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私にもな、その、\\n　恥かしいという感情は\\n　あるんだぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Even I, you know, um, am capable of feeling embarrassed...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その赤らんだ頬のせい\\nだろうか。\\nあの紅女史が、なんだか\\nやたらと可愛らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Was it because of those flushed cheeks? The formidable Ms. Beni seemed awfully cute somehow.",
+   "status": "done"
   },
   {
    "id": "sc011_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "綺麗、じゃなくて、\\nやたらと可愛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not beautiful. Just awfully cute.",
+   "status": "done"
   },
   {
    "id": "sc011_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい、今すぐにっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, ma'am, right away!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "口からはそんな言葉が\\nはっきりと放たれる。\\nが、目の前に広がる赤い\\n光景が脳からの命令を\\n遮断でもしているのか、\\n身体はまったく動いて\\nくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The words came out of my mouth loud and clear. But maybe the red scene before my eyes was cutting off the orders from my brain, because my body wouldn't move at all.",
+   "status": "done"
   },
   {
    "id": "sc011_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうした？\\n　どこかケガでもしたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's wrong? Are you hurt somewhere?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな、本気で\\n心配されている口調の声に、\\nオーバーヒートしていた\\n脳みそがようやく理性を\\n取り戻す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounded genuinely worried, and at that, my overheated brain finally came back to its senses.",
+   "status": "done"
   },
   {
    "id": "sc011_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、失礼しました\\n　あっっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please excuse meee!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ようやく全身に通った命令を\\n実行し、俺は大慌てで\\n立ち上がった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The order finally got through to my whole body, and I carried it out, jumping to my feet in a panic.",
+   "status": "done"
   },
   {
    "id": "sc011_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、それに続くように\\n紅女史もまた立ち上がる。\\nその頬が少し赤らんでいる\\nのは見なかったことにして\\nおこう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Right after me, Ms. Beni stood up as well, hugging the bag shut. I decided I hadn't seen that her cheeks were still a little red.",
+   "status": "done"
   },
   {
    "id": "sc011_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それで、\\n　一体どうした。\\n　つっちーがあれだけ焦る\\n　というのも珍しい。\\n　何があった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So, what on earth is the matter? It's rare to see you in such a hurry, Tsucchi. What happened?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません！\\n　ちょっと必死の逃避行\\n　だったものでっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry! I was kind of on a desperate flight for my life!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逃避行？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A flight for your life?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉を聞いて、\\n紅女史はチラリと\\n周囲を見回した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When she heard that, Ms. Beni took a quick look around.",
+   "status": "done"
   },
   {
    "id": "sc011_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "状況が状況だけにまったく\\n気付かなかったが、どうやら\\n結構な野次馬に取り囲まれて\\nいたらしい。当然ながら、\\nその中にはＫ３の連中も\\n混じっている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Given the situation I hadn't noticed it at all, but it seemed we were surrounded by quite a crowd of onlookers. Naturally, the K3 bunch were mixed in with them.",
+   "status": "done"
   },
   {
    "id": "sc011_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見のやろう！\\n　楓ちゃんを汚しただけでは\\n　飽き足らず紅女史まで！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Damn that Tsuchimi! Stealing Kaede-chan wasn't enough for him, now he's making Ms. Beni blush, too!\"",
+   "status": "done"
   },
   {
    "id": "sc011_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などといった憤怒に満ちた\\n声が、殺意と共に背中に\\n突き刺さってくるのが\\nよく分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could clearly feel furious voices like that one stabbing me in the back, along with their urge to kill.",
+   "status": "done"
   },
   {
    "id": "sc011_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど、\\n　例の親衛隊連中か。\\n　まあ、話は聞いている」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see, it's that fan club lot. Well, I've heard about them.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがは紅女史。\\nその空気を感じ取ったのか、\\n呆れたように溜息をついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's Ms. Beni for you. She must have picked up on the mood, because she gave a sigh as if she couldn't believe it.",
+   "status": "done"
   },
   {
    "id": "sc011_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　授業がもう始まる。\\n　続きは放課後にしろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In any case, class is about to start. Save the rest for after school.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、続きありですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait, there's going to be a rest?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「若者の悩みはスポーツで\\n　発散するに限るからな。\\n　最後まで付き合ってやって\\n　くれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's nothing like sports for letting off the troubles of youth. Be a good fellow and see it through with them to the end.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「命をかけた鬼ごっこを、\\n　スポーツなんて爽やかな\\n　ジャンルにくくらないで\\n　ください……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please don't file a game of tag with my life on the line under something as wholesome as 'sports'...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「紅女史のお言葉じゃあ\\n　仕方ないな。\\n　ここは引き下がるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If Ms. Beni says so, we've got no choice. Let's pull back for now.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「続きは、放課後の\\n　お楽しみだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll look forward to the rest after school, then.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おい、他のメンバーにも\\n　連絡しとこうぜ。\\n　次は絶対に逃がさねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, let's tell the other members too. Next time he's not getting away, no matter what.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな会話と共に立ち去って\\nいくＫ３の皆さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And with that, the good people of K3 walked off.",
+   "status": "done"
   },
   {
    "id": "sc011_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのー、先生……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Sensei...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ？つっちーも\\n　早く教室に戻れ。\\n　昼休みはもう終わりだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is it? You get back to your classroom too, Tsucchi. Lunch break's over.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……これってある意味、\\n　状況悪化なのでは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...In a sense, hasn't this just made things worse...?\"",
+   "status": "done"
   },
   {
    "id": "sc011_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これが青春だ。\\n　全力で正面から立ち\\n　向かい、壁を打ち崩して\\n　みせろ。\\n　こんな冒険が出来るのは\\n　若いうちだけだからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is what youth is all about. Face it head-on with all your might, and smash through that wall. You can only have adventures like this while you're young.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「流した血と汗と砕いた\\n　拳が、時に涙となって\\n　友情を深めるものだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The blood and sweat you shed and the fists you break will turn to tears one day, and make your friendship all the deeper.\"",
+   "status": "done"
   },
   {
    "id": "sc011_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを言いながら\\n立ち去っていく紅女史の\\n背中は、妙に楽しそう\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ms. Beni walked away as she said it, and from behind she looked strangely happy.",
+   "status": "done"
   },
   {
    "id": "sc011_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺の青春、今日で\\n　終わりそうな気が\\n　するんですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I get the feeling my youth is going to end today...\"",
+   "status": "done"
   }
  ]
 }

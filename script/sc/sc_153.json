@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ソファーの上。隣り合って\\n座る俺達の距離は、\\nさっきよりも狭まっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On the sofa. The distance between us, sitting side by side, was narrower than before.",
+   "status": "done"
   },
   {
    "id": "sc153_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、何かが違う。\\n楓の中には迷いがあって……\\n俺はそれを確かめること\\nなく、キスをしてしまった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But something is different. There was hesitation in Kaede... and I kissed her without checking how she felt first.",
+   "status": "done"
   },
   {
    "id": "sc153_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを示すように、\\n楓は少し迷っている……\\nいや。迷いながら、\\n俺に何かを伝えようと\\nしている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if to prove it, Kaede is hesitating a little... No. Even as she hesitates, she's trying to tell me something.",
+   "status": "done"
   },
   {
    "id": "sc153_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なにか、夢、\\n　みたいです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's like... a kind of dream...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夢？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A dream?\"",
+   "status": "done"
   },
   {
    "id": "sc153_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、稟くんと\\n　こんな関係に\\n　なっちゃいました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun and I... have ended up like this...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "キスをして……お互いの\\n想いを伝え、晴れて恋人\\nという関係になったのに、\\n楓の声にはわずかながらも\\n震えが混じっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd kissed... we'd told each other how we felt, and at long last we were a couple. And yet there was a tremble in Kaede's voice, however slight.",
+   "status": "done"
   },
   {
    "id": "sc153_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「絶対に……\\n　許されないはずなのに\\n　……こんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even though this should... never, ever be forgiven... And yet...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……\\n　泣いてるのか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede... are you crying...?\"",
+   "status": "done"
   },
   {
    "id": "sc153_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうして、なんでしょう\\n　……こんなに嬉しいのに\\n　……嬉しいはずなのに、\\n　悲しくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder... why it is... I'm so happy... I ought to be happy, and yet I'm so sad...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、稟くんにって思った\\n　瞬間、嬉しくて……\\n　嬉しすぎて……受け入れて\\n　しまいました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The moment I thought, 'It's Rin-kun,' I was happy... I was too happy... and I accepted it...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全部、自分で\\n　壊しちゃいました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've broken everything... with my own hands...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？\\n　お前、何を言って……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede? What are you talking abou...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　稟くん……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... Rin-kun... I'm so sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……私っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I... I...!!\"",
+   "status": "done"
   },
   {
    "id": "sc153_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の双眸から涙が落ちる。\\n楓はそれを拭おうともせず、\\nただ泣き続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tears fall from Kaede's eyes. She doesn't even try to wipe them away. She just goes on crying.",
+   "status": "done"
   },
   {
    "id": "sc153_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはやがて嗚咽に変わり、\\n楓は自らを責め続けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Soon it turned to sobbing, and Kaede went on blaming herself.",
+   "status": "done"
   },
   {
    "id": "sc153_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれほどまでに胸の中に\\n感じていた満足感は、\\nいつの間にか霧散している。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The contentment that had filled my heart so completely had scattered like mist before I knew it.",
+   "status": "done"
   },
   {
    "id": "sc153_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ようやく、だったはずの楓と\\nの恋人としての触れ合い。\\n初めてのキスは、ただ悲しみ\\nが残るだけだった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We were supposed to be together at last, Kaede and I. But all that our first kiss left behind was sadness...",
+   "status": "done"
   },
   {
    "id": "sc153_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の涙の意味が分からない。\\nただただ俺は、その嗚咽を\\n黙って聞き続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't understand what Kaede's tears mean. I can only go on listening to her sobs in silence.",
+   "status": "done"
   },
   {
    "id": "sc153_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで、それが俺の贖罪\\nだとでもいうように……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Almost as if that were my atonement...",
+   "status": "done"
   },
   {
    "id": "sc153_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　稟くん……私……\\n　こんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... Rin-kun... For me to... do this...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は泣き続けていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede went on crying.",
+   "status": "done"
   },
   {
    "id": "sc153_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋にいる友人達のことも\\n忘れ、俺にしがみつくように\\nしながら泣き続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Forgetting even our friends there in the room, she clung to me and cried and cried.",
+   "status": "done"
   },
   {
    "id": "sc153_0024",
@@ -380,8 +380,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "今の楓の想いがどこに\\nあるのか、何を思って泣いて\\nいるのか。\\n俺には何も分からない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Where are Kaede's feelings now? What is she thinking of as she cries? I don't understand any of it...",
+   "status": "done"
   },
   {
    "id": "sc153_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "静まり返った部屋の中、\\nみんなの寝息の音だけが\\nやたらと耳に届く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the hushed room, the only sound that reached my ears, almost too clearly, was everyone's sleeping breath.",
+   "status": "done"
   },
   {
    "id": "sc153_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はソファーの上で\\n寄り添い合いながら、互いの\\n温もりを楽しんでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We nestled close together on the sofa, enjoying each other's warmth.",
+   "status": "done"
   },
   {
    "id": "sc153_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめです……だめでした、\\n　私……やっぱり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't... I couldn't do it... After all, I...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嗚咽に震える声をこぼして、\\n楓はただ泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her voice spilling out in trembling sobs, Kaede just cried.",
+   "status": "done"
   },
   {
    "id": "sc153_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなの、違……\\n　私、稟くんを……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This isn't right... I just... Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで寒さに震える\\n子供みたいに俺の身体に\\nしがみ付き、ただただ\\n泣き続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She clings to me like a child shivering in the cold and just goes on and on crying.",
+   "status": "done"
   },
   {
    "id": "sc153_0031",
@@ -485,8 +485,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "その涙の意味も重さも\\n分からない俺は、黙って\\nその肩を抱いていてやる\\n以外に何も出来ない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I understand neither the meaning nor the weight of those tears. There's nothing I can do but keep my arm around her shoulders in silence...",
+   "status": "done"
   },
   {
    "id": "sc153_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今にして思えば、\\n　本当にバカだったな俺は。\\n　もう少し楓の気持ちを\\n　考えてやってれば……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Looking back on it now, I really was an idiot. If only I'd thought a little more about how Kaede felt...\"",
+   "status": "done"
   },
   {
    "id": "sc153_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この時の楓は、まだ\\n　俺に愛されたらいけないと\\n　思っていたから、決して\\n　俺を受け入れることは\\n　なかったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Back then, Kaede still believed that she mustn't be loved by me, so she never once accepted me.\"",
+   "status": "done"
   },
   {
    "id": "sc153_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「キスなんて……\\n　しなかったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There wasn't... any kiss.\"",
+   "status": "done"
   },
   {
    "id": "sc153_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私を好きにならないで\\n　下さい、か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'Please don't fall in love with me,' huh...\"",
+   "status": "done"
   }
  ]
 }

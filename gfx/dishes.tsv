@@ -1,0 +1,132 @@
+# Cooking minigame: screen headings (pt 38, 39, bk 436) and dish names (pt 296/297), right-aligned on the results screen.
+%head	button;font=extra;size=11;fill=FFF6F6;line=8B4139;w1=1.1;erase=tile8x8@88,8;minx=0.7
+%title	head;size=12;fill=FFEEE6;line=B43941;erase=tile8x8@16,8
+38	87,5,82,16	head	Choose Ingredients
+bk436	87,5,82,16	head	Choose Ingredients
+39	24,4,80,16	title	Cooking
+# Dish colours are those of pt 1298 bank 0. No dish name is squeezed: longer ones are widened (wide=) with shift=
+# keeping the right edge; keep them at 160 px at most, or they run into the 料理名 label of the result screen.
+# NEEDS A CODE PATCH: ov4 loads bank 297 right after the ORIGINAL size of bank 296, so a widened 296 gets
+# overwritten. At 0x0207D094 change mov r3,#0xD500 (d5 3c a0 e3) to mov r3,#0xED00 (ed 3c a0 e3).
+%dish	button;font=extra;size=11;fill=FFF6F6;line=834141;w1=1.0;erase=clear;align=right;minx=0.95
+296.0	*	dish;wide=104;shift=-16	Topped Rice Bowl
+296.1	*	dish	Curry
+296.2	*	dish;wide=56;shift=-8	Oyakodon
+296.3	*	dish;wide=88;shift=-16	Mushroom Bowl
+296.4	*	dish;wide=72;shift=-8	Miso Cutlet
+296.5	*	dish	Steak Bowl
+296.6	*	dish	Primu Rice
+296.7	*	dish	Ii-chan Rice
+296.8	*	dish;wide=80;shift=-12	Elixir of Life
+296.9	*	dish	Sushi
+296.10	*	dish	Protein
+296.11	*	dish	Miso Stew
+296.12	*	dish;wide=88;shift=-8	Chanko Hot Pot
+296.13	*	dish;wide=72;shift=-8	Mystery Pot
+296.14	*	dish	Mock Risotto
+296.15	*	dish;wide=88;shift=-8	Hamburg Steak
+296.16	*	dish	Mushroom Steak
+296.17	*	dish;wide=64;shift=-12	Meat Miso
+296.18	*	dish	Onion Steak
+296.19	*	dish	Nikujaga
+296.20	*	dish	Steaktastic
+296.21	*	dish	Kids' Lunch
+296.22	*	dish;wide=112;shift=-8	Mock Miso Dengaku
+296.23	*	dish;wide=112;shift=-8	Egg Hamburg Steak
+296.24	*	dish;wide=112;shift=-16	This Meat's Sweet!
+296.25	*	dish;wide=88;shift=-4	Mystery Sauté
+296.26	*	dish	Nerinerian
+296.27	*	dish;wide=152;shift=-8	Hamburg with Mushrooms
+296.28	*	dish	Gratin
+296.29	*	dish	High-Calorie
+296.30	*	dish	Too Flavorful!
+296.31	*	dish;wide=96;shift=-12	Sweet Meat Miso
+296.32	*	dish	Misopotamia
+296.33	*	dish;wide=96;shift=-8	No Sugar Needed
+296.34	*	dish	Steak
+296.35	*	dish;wide=112;shift=-8	Ruined Ingredients
+296.36	*	dish;wide=64;shift=-12	Kaisendon
+296.37	*	dish	Doria
+296.38	*	dish	Koyo Select Bowl
+296.39	*	dish;wide=96;shift=-12	Manly Sea Feast
+296.40	*	dish	Se~a~
+296.41	*	dish	Sweet Se~a~
+296.42	*	dish	Poseidon
+296.43	*	dish;wide=64;shift=-16	Fried Rice
+296.44	*	dish	Healthy Rice
+296.45	*	dish;wide=72;shift=-8	Shaved Ice?
+296.46	*	dish	Onion Rice
+296.47	*	dish	Powder Snow
+296.48	*	dish;wide=112;shift=-20	Meatless Fried Rice
+296.49	*	dish;wide=104;shift=-32	Wild Greens Bowl
+296.50	*	dish	Yuck~
+296.51	*	dish	Lisian Rice
+296.52	*	dish;wide=88;shift=-4	Sweet Egg Rice
+296.53	*	dish	Egg Rice
+296.54	*	dish;wide=88;shift=-4	Matsutake Rice
+296.55	*	dish;wide=88;shift=-4	My, My, My Rice
+296.56	*	dish	Kya Kya Kya Rice
+296.57	*	dish;wide=88;shift=-4	Mii Mii Mii Rice
+296.58	*	dish	Miso Rice
+296.59	*	dish	I'll Miso You Up!
+297.0	*	dish	Sakura Rice
+297.1	*	dish;wide=88;shift=-8	Poor Man's Rice
+297.2	*	dish	Whi~te Rice
+297.3	*	dish;wide=120;shift=-12	Butter Rom-Com Rice
+297.4	*	dish	Shisa Salad
+297.5	*	dish	Shrimp Gratin
+297.6	*	dish;wide=64;shift=-4	Miso Pickle
+297.7	*	dish;wide=72;shift=-8	Chili Shrimp
+297.8	*	dish	Monpei-yaki
+297.9	*	dish	Hanpei-yaki
+297.10	*	dish;wide=80;shift=-4	Seafood Salad
+297.11	*	dish;wide=48;shift=-8	Kotetsu
+297.12	*	dish;wide=72;shift=-16	Tenshindon
+297.13	*	dish	Ethnic Cuisine
+297.14	*	dish	Chi~nese
+297.15	*	dish;wide=112;shift=-28	Philosopher's Stone
+297.16	*	dish;wide=128;shift=-28	Taste of Fleeting Love
+297.17	*	dish	Diet Menu
+297.18	*	dish;wide=96;shift=-12	Ganjiang & Moye
+297.19	*	dish	Romantic
+297.20	*	dish	Plastic
+297.21	*	dish;wide=136;shift=-28	Steam-Roasted Seafood
+297.22	*	dish;wide=72;shift=-16	Grilled Fish
+297.23	*	dish	Cod Meunière
+297.24	*	dish;wide=72;shift=-8	Maid Outfit
+297.25	*	dish	Cyclone
+297.26	*	dish;wide=64;shift=-12	Kneesocks
+297.27	*	dish;wide=56;shift=-8	Hi-Socks
+297.28	*	dish	Arrest
+297.29	*	dish;wide=72;shift=-8	Short Socks
+297.30	*	dish;wide=80;shift=-12	Nameko Soup
+297.31	*	dish;wide=72;shift=-8	Itsukitchen
+297.32	*	dish;wide=152;shift=-28	Mushroom Veggie Stir-Fry
+297.33	*	dish	Gae Bulg
+297.34	*	dish;wide=112;shift=-28	Vegetable Stir-Fry
+297.35	*	dish	Mayu Mixer
+297.36	*	dish	Orichalcum
+297.37	*	dish	Onion Rings
+297.38	*	dish;wide=88;shift=-8	Onion Stir-Fry
+297.39	*	dish	Something
+297.40	*	dish;wide=80;shift=-12	Chawanmushi
+297.41	*	dish;wide=72;shift=-8	Dobinmushi
+297.42	*	dish;wide=128;shift=-24	Marshmallow Pudding
+297.43	*	dish;wide=72;shift=-28	Little Sister
+297.44	*	dish	E~gg!
+297.45	*	dish;wide=88;shift=-16	Kiku-Ichimonji
+297.46	*	dish	Mithril
+297.47	*	dish	Giant Omelet
+297.48	*	dish	Scrambled Eggs
+297.49	*	dish	Special Cake
+297.50	*	dish	Kare Hare Fuyukai
+297.51	*	dish;wide=112;shift=-8	Artificial Life No. 2
+297.52	*	dish	Nadestew
+297.53	*	dish;wide=112;shift=-28	Taste of First Love
+297.54	*	dish	Magic Mushroom
+297.55	*	dish;wide=56;shift=-12	Holy Grail
+297.56	*	dish	Titanium Alloy
+297.57	*	dish	Sage Cook
+297.58	*	dish;wide=96;shift=-20	Sweet-Hot Miso
+297.59	*	dish	Essence
+297.60	*	dish;wide=64;shift=-12	Empty Pot

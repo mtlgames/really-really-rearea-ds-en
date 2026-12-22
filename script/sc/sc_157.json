@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今のプリムラに必要なのは\\n……言葉や理屈じゃなくて。\\n自分の気持ちが間違いじゃ\\nないって、安心させてあげる\\nことだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What Primula needed now... wasn't words or logic. It was somebody to reassure her that there was nothing wrong with what she felt.",
+   "status": "done"
   },
   {
    "id": "sc157_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいで、プリムラ。\\n　一緒に海を見よう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come here, Primula. Let's watch the sea together.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Okay.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は岩場の座りやすい部分を\\n探し、手招きする。\\nするとプリムラは、トテトテ\\nと俺の方に歩いてきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I found a spot on the rocks that was good for sitting and beckoned her over. Primula came pattering across to me.",
+   "status": "done"
   },
   {
    "id": "sc157_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……鳥が飛んでる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Birds. Flying.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは無感情に海を\\n見つめつつも、何か思う\\nところはあるようだった。\\n水際を舞う鳥を目で追い\\nつつ、ぽつりとつぶやく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula gazed at the sea without expression, but something seemed to be going through her mind. Her eyes followed the birds gliding along the water's edge as she murmured it.",
+   "status": "done"
   },
   {
    "id": "sc157_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのな、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, Primula...\"",
+   "status": "done"
   },
   {
    "id": "sc157_0007",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だいたいの人は、\\n　大切な人が出来ると一緒に\\n　海を見たがるもんなんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Most people, once they have someone dear to them, start wanting to watch the sea together.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……大切な人」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Someone dear.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはつぶやき、\\n自分の身体を抱きとめる\\n俺の手に、そっと小さな\\n手のひらを重ねた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula murmured the words, then softly laid her small palm over the hand I had around her shoulder.",
+   "status": "done"
   },
   {
    "id": "sc157_0011",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何も言わないけれど、\\nその仕草が十分に気持ちを\\n伝えてくれる。\\n俺は胸がいっぱいになる\\nように感じて、プリムラの\\n頭を撫でた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She didn't say a thing, but that one gesture told me all I needed to know. It made my chest feel full, and I patted Primula on the head.",
+   "status": "done"
   },
   {
    "id": "sc157_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……プリムラが感じてる\\n　不安も、そういうこと\\n　なんだと俺は思う」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I think the unease you're feeling is the same sort of thing, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0014",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「海が見たくなるのにも\\n　理由なんてない。\\n　今、プリムラが不安に\\n　なって感じてるのも……\\n　誰もが理由の分からない\\n　痛みなんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's no reason for wanting to see the sea, either. What's making you uneasy right now, Primula... is an ache that nobody knows the reason for.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、ひとりで悩まな\\n　くてもいいんだ。俺たちと\\n　一緒に考えていけばいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you don't have to worry about it all alone. We can work it out together, all of us.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "要領を得なくて、うまく\\n伝わらないかもしれない……\\nけれど俺は必死に言葉を\\n尽くした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was rambling, and maybe none of it was getting through... but I tried as hard as I could to put it into words.",
+   "status": "done"
   },
   {
    "id": "sc157_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "腕の中のプリムラは、\\n俺をそっと振り返って……\\nその紫色の水晶のような\\n澄んだ瞳に、不安げな顔を\\n映し出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula, tucked against my side, quietly turned to look up at me... and in those violet eyes, clear as crystal, I saw my own worried face.",
+   "status": "done"
   },
   {
    "id": "sc157_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一緒に\\n　考えてくれる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You'll think about it with me?\"",
+   "status": "done"
   },
   {
    "id": "sc157_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。だから今は、\\n　海を見ていよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. So for now, let's just watch the sea.\"",
+   "status": "done"
   },
   {
    "id": "sc157_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ざあん、と白い波が遠くで\\n砕け散る音が聞こえる。\\n鳥は鳴きながら弧を描き、\\n空に白い軌跡を残す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Far off, I could hear the white waves break with a long, low crash. The birds cried as they circled, leaving white trails across the sky.",
+   "status": "done"
   },
   {
    "id": "sc157_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつしか俺の腕の中で、\\nプリムラはすうすうと寝息を\\n立て始めていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, Primula was leaning against me, breathing softly, fast asleep.",
+   "status": "done"
   },
   {
    "id": "sc157_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芽生えはじめた感情に\\nひとつひとつ名前をつけて\\nゆく作業。\\nそれに少しでも俺が協力\\nできるなら……傍にいたい、\\nそう思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Taking feelings that have only just begun to sprout, and giving them names, one by one. If I could help her with that even a little... then I wanted to be there beside her.",
+   "status": "done"
   }
  ]
 }

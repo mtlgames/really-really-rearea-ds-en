@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "眠れない。\\n俺はベッドの上でもう\\n何回目になるかも分からない\\n寝返りを打つと諦めた。\\nゆっくり起き上がると、\\nベッドを降りる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't sleep. After tossing and turning in bed for what must have been the umpteenth time, I gave up. I slowly sit up and climb out of bed.",
+   "status": "done"
   },
   {
    "id": "sc179_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目覚ましを確認すれば、\\nようやく日付が変わった\\nばかり。\\n朝までは少し時間が\\nあり過ぎる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A look at the alarm clock tells me that the date has only just changed. There's a bit too much time left until morning.",
+   "status": "done"
   },
   {
    "id": "sc179_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が目を覚まし、\\nそれに伴うおじさん達による\\n大宴会。\\nさすがにその宴会に関して\\nだけは誰も文句を言わずに、\\nみんなが参加して大騒ぎ\\nした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede woke up, and the two kings threw a colossal party to go with it. For once, nobody had a word of complaint about one of their parties. Everyone joined in and made a huge racket.",
+   "status": "done"
   },
   {
    "id": "sc179_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もちろん俺も反対なんて\\nしたりせず、楓が起きた\\nことを、みんなが素直に\\n喜んでくれたことに感謝\\nした。\\nそのときばかりは無礼講だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Naturally, I had no objections either. I was grateful that everybody was so honestly happy to see Kaede awake. On that occasion, at least, anything went.",
+   "status": "done"
   },
   {
    "id": "sc179_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結局みんなが解散したのは\\n一時間ほど前のこと。\\nはしゃぎにはしゃぎ、\\n騒ぎに騒いだため、\\n静まり返った今は別世界に\\nいるような感覚だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, it was only about an hour ago that everyone went home. After all that romping and all that racket, it's so quiet now that I feel like I'm in another world.",
+   "status": "done"
   },
   {
    "id": "sc179_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「下で何か\\n　飲んでくるか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe I'll go down and get something to drink...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体はかなり疲れている\\nはずなのに、眠気がまったく\\nやってこない。\\n普段寝つきはいい方な\\nだけに、こうも眠れなく\\nなると少し辛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My body ought to be pretty worn out, but I'm not the least bit sleepy. I normally have no trouble dropping off, so it's a little rough when I can't sleep like this.",
+   "status": "done"
   },
   {
    "id": "sc179_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……もう寝ているとは\\n思うけれど、楓が訪ねて\\nきてくれたりしない\\nだろうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I'm sure she's asleep already, but I wonder if Kaede might drop by...",
+   "status": "done"
   },
   {
    "id": "sc179_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "扉に向かおうとした瞬間、\\nノックの音が響いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I started toward the door, there was a knock.",
+   "status": "done"
   },
   {
    "id": "sc179_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今この家にいるのは\\n俺を除いて二人。\\nそのどちらかなのは\\n確実だけれど……\\n俺は扉に向かうと、\\nそっと開く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not counting me, there are two people in this house right now. It has to be one or the other... I walk over to the door and quietly open it.",
+   "status": "done"
   },
   {
    "id": "sc179_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこには、\\nお盆にコーヒーカップを\\n載せた楓の姿があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There stood Kaede, carrying a tray with coffee cups on it.",
+   "status": "done"
   },
   {
    "id": "sc179_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？\\n　なんだ、まだ寝て\\n　なかったんだ。\\n　一番疲れてそうなのにな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede? What, you're still up? I'd have thought you'd be the most tired of us all.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "扉の前から一歩ずれると、\\n楓を部屋の中へと促した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stepped aside from the doorway and invited Kaede into the room.",
+   "status": "done"
   },
   {
    "id": "sc179_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、むしろ今まで休み\\n　すぎてたくらいですから。\\n　多分、稟くん起きてる\\n　だろうなって思ったので、\\n　コーヒー淹れて来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, if anything, I've been resting far too much until now. I thought you'd probably still be awake, Rin-kun, so I made some coffee.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「相変わらずだなあ、\\n　その気の利き具合」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're as thoughtful as ever, I see.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんのことですから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's you, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc179_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつも通りの笑顔を\\n浮かべて、いつも通りの\\n言葉をくれる。\\nいつも通りの楓が目の\\n前にいてくれることが、\\n今はとにかく嬉しかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She gives me the same smile as always, and the same kind of words as always. Right now, I was just happy to have the same Kaede as always here in front of me.",
+   "status": "done"
   },
   {
    "id": "sc179_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、電気もつけないで\\n　どうしたんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But what are you doing with the lights off?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、なんか楓が\\n　来てくれるんじゃない\\n　かなあと思って……\\n　その後の期待をこめて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I sort of had a feeling you might come by, Kaede... and I was hoping we'd get to stay up and talk.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もぉ、稟くんずるいです。\\n　そういう言い方されたら、\\n　私も期待しちゃいますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly, Rin-kun, that's not fair. When you put it like that, you'll get my hopes up, too.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ベッドの上へと座る俺。\\nその隣に、少しだけ\\n恥ずかしそうに楓が座る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sit down on the edge of the bed. Kaede sits down next to me, just a little bashfully.",
+   "status": "done"
   },
   {
    "id": "sc179_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……プリムラは？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...How's Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「部屋でぐっすりです。\\n　今回は、本当に心配\\n　かけちゃいましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's in her room, fast asleep. I truly made her worry this time, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すぐ目の前に楓の顔がある。\\n幼い頃からずっと見続けて\\nいたその顔が今、その吐息\\nすら触れ合いそうな距離で\\n俺を見ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's face is right in front of me. The face I've been looking at ever since I was little is looking back at me now, from very close by.",
+   "status": "done"
   },
   {
    "id": "sc179_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれから短時間で、\\nシャワーだけでも浴びたの\\nかもしれない。\\nその髪から、淡い柑橘系の\\n香りがする。楓が最近\\n使っているシャンプーと\\nソープの香りだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She may have found the time to wash her hair since the party. It gives off a faint scent of citrus. That's the shampoo Kaede's been using lately.",
+   "status": "done"
   },
   {
    "id": "sc179_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、今回は驚きました。\\n　稟くんとの思い出……\\n　いつの間にか、本当に\\n　たくさん作っていたん\\n　ですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I was surprised by all of this. My memories with you, Rin-kun... Before I knew it, we had made so very many of them...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今回覗いたのは、\\n　本当にごく一部だしな。\\n　さてさて、いったいどんな\\n　思い出をお姫様に\\n　握られているのやら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And what we got a peek at this time was really only a tiny part. Now then, I wonder just what kind of memories the princess has on me.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "初めての出会いから、\\nもう何年になるんだろう。\\n特に意識していなかった\\n小さな記憶が積み重なって、\\n気が付けば何より大きな絆に\\nなっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How many years has it been now since we first met? Little memories I never paid any special attention to piled up, one on another, and before I noticed, they had become a bond bigger than anything else.",
+   "status": "done"
   },
   {
    "id": "sc179_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が、芙蓉楓という少女の\\nすべてを思い浮かべられる\\nくらいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Big enough that I can picture everything there is to the girl called Kaede Fuyou.",
+   "status": "done"
   },
   {
    "id": "sc179_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「知りたいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you like to know?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと上目遣いで\\n尋ねてくる楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede asks, peeking up at me a little.",
+   "status": "done"
   },
   {
    "id": "sc179_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そりゃあなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, sure I would.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一つだけでよければ、\\n　教えてあげます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll tell you, if just one is enough.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、\\nいたずらっぽく言うと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede says it playfully, and then...",
+   "status": "done"
   },
   {
    "id": "sc179_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　今一番楓の心に\\n　残ってるやつ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, then, the one that's strongest in your heart right now, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "静かに、目を閉じた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She quietly closed her eyes.",
+   "status": "done"
   },
   {
    "id": "sc179_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か、楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"K-Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0040",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "黙って、\\nそのままの態勢で待つ楓。\\nこれはやっぱり俺を待って\\nいるということなんだろう\\nけれど……いいんだろうか\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede waits without a word, staying just as she is. I suppose this means that she's waiting for me... but is it really okay...?",
+   "status": "done"
   },
   {
    "id": "sc179_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほんの少しだけ迷って\\nしまうが、けれどすぐに\\n答えを出す。\\n今の俺が、今の楓の望みを\\n叶えることに問題あるはずが\\nない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hesitate, only for a little while, but I soon have my answer. There can't be anything wrong with the me of today granting a wish of the Kaede of today.",
+   "status": "done"
   },
   {
    "id": "sc179_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その肩に手を置くと、\\n小さく赤い唇を、\\nそっと奪う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I put my hands on her shoulders, and gently kissed her.",
+   "status": "done"
   },
   {
    "id": "sc179_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……む……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ重ね合うだけの\\n穏やかなキス。\\nそれでも、熱い吐息が唇を\\n通じて感じられた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a calm, quiet kiss, no more than our lips touching. Even so, I could feel how warm it was.",
+   "status": "done"
   },
   {
    "id": "sc179_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかな唇の感触が\\n心地よく、俺は楓の肩に\\n置いていた手をそっと\\n背中に回す。\\nそして少しだけ力をこめて、\\nその細い身体を抱き締めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a wonderful feeling, and I moved my hands from Kaede's shoulders and put my arms around her. Then, with just a little more strength, I hugged her tight.",
+   "status": "done"
   },
   {
    "id": "sc179_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は少しの拒否もなく、\\nただ黙って俺の行動を\\n受け入れている。\\n互いの想いを小さな接点から\\n交換し合い、心を深く\\n満たしていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede didn't pull away in the least. She simply stayed there in my arms, without a word. Through that one small point of contact, our feelings for each other pass back and forth, and fill our hearts to the brim.",
+   "status": "done"
   },
   {
    "id": "sc179_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一度目とはまるで違う。\\n互いの想いが心を行き\\n来し合うことを許された……\\n幸福なキスだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's nothing like the first time. This was a happy kiss... one where our feelings were allowed to travel freely from heart to heart.",
+   "status": "done"
   },
   {
    "id": "sc179_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと赤みを増した\\nその顔に、はっきりと\\n嬉しさが浮かんでいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her cheeks have turned a little pink, and there's joy written clearly across her face.",
+   "status": "done"
   },
   {
    "id": "sc179_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これが、今一番心に\\n　残ってる思い出です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is the memory that is strongest in my heart right now.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな言葉一つで、\\n俺を更に喜ばせてくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With just those few words, she makes me even happier.",
+   "status": "done"
   },
   {
    "id": "sc179_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　そう言われると、俺は\\n　その思い出を更新したく\\n　なるんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly... When you say something like that, it makes me want to update that memory with a new one.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せっかく期待に応えて\\n　くれたわけだし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, you did go and live up to my hopes...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『好き』だけでなく、\\n『愛しい』という気持ちが\\n自分の中で溢れ出すのが\\nよく分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can tell that it isn't only 'I like you.' The feeling of 'you're dear to me' is overflowing inside me, too.",
+   "status": "done"
   },
   {
    "id": "sc179_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その溢れた想いを\\n受け止めてくれたのか、\\n少し恥ずかしそうに\\n楓は口を開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe those overflowing feelings got through to her. A little shyly, Kaede opened her mouth.",
+   "status": "done"
   },
   {
    "id": "sc179_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん、\\n　今日は少しだけ\\n　夜更かしして\\n　みませんか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun, would you like to try staying up just a little late tonight?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昔より積極的にはなったけど\\nそれでも珍しい楓の言葉……\\n夜更かしなんて自分じゃ絶対\\n言い出さなかったのにな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's more assertive than she used to be, but that's still a rare thing to hear from Kaede... Staying up late is something she never, ever would have suggested herself.",
+   "status": "done"
   },
   {
    "id": "sc179_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし。楓の部屋に\\n　行けばいいのか。\\n　それともこっちに来る？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right. Should I go to your room, Kaede? Or do you want to stay here?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私のお部屋で……\\n　お話をしませんか。\\n　ふたりの……\\n　これからのことと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In my room... shall we have a talk? About the two of us... about what comes next, and...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これまでのことを。\\nそう唇が動いて……\\n俺は目を閉じる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "About everything up to now. Her lips formed the words... and I close my eyes.",
+   "status": "done"
   },
   {
    "id": "sc179_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日までのこと。\\n何があったとしても、\\n楓が傍に居てくれること\\n以上に大事なものなんて\\nない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everything up to today. No matter what may have happened, nothing is more important than having Kaede here by my side.",
+   "status": "done"
   },
   {
    "id": "sc179_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体に傷はついたかも\\nしれない。それでも……\\n傷がついてこそ、\\n見えたものもきっと\\nあるはずだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We may have been left with some scars. But even so... I'm sure there are things we were only able to see because we got them.",
+   "status": "done"
   },
   {
    "id": "sc179_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これからのことは、\\n　もう決まってる。\\n　これまでのことは……\\n　ありがとう、\\n　の一言でいいさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What comes next has already been decided. As for everything up to now... a simple 'thank you' will do.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、これからは\\n　沢山笑うんだ。\\n　泣いただけ笑わなきゃ、\\n　人生を損してる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So from now on, we're going to laugh a lot. If you don't laugh as much as you've cried, you're missing out on life.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はいっ。\\n　稟くんと一緒に、\\n　たくさん\\n　笑っていたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes! I want to laugh a lot, together with you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たくさん……\\n　稟くんが笑ってくれている\\n　思い出を、作りたいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lots and lots of memories... with you smiling in them, Rin-kun. That's what I'd like to make.\"",
+   "status": "done"
   },
   {
    "id": "sc179_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣き笑いみたいな\\n顔で頷く楓を、\\n俺は問答無用で抱きしめた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede nods, looking as if she's crying and laughing at once, and I hugged her, no questions asked.",
+   "status": "done"
   },
   {
    "id": "sc179_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃあ……これから\\n　俺と一緒に作ろうか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then... shall we start making them now, you and me?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そ、それなら……\\n　稟くんと一緒のベッドで、\\n　おやすみしても\\n　いいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I-In that case... may I stay by your side and talk with you until I fall asleep, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc179_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに\\n腕の中で言う楓を、\\nいっそう強く抱きしめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede says it bashfully from within my arms, and I hug her even tighter.",
+   "status": "done"
   },
   {
    "id": "sc179_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この愛しさをどうやって\\n伝えようか……\\nゆっくりと、\\nけれど少しずつ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How am I going to tell her just how dear she is to me...? Slowly, but little by little.",
+   "status": "done"
   },
   {
    "id": "sc179_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じ速さで歩きながら、\\n恋人としての時間を積み\\n重ねてゆきたいと思った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wanted us to walk at the same pace, and build up our time as a couple, one day after another.",
+   "status": "done"
   }
  ]
 }

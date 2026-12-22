@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、今日は風があるから\\n　少し気持ちいいな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, there's a breeze today. Feels kind of nice.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんとだね。\\n　それに、空が近くて\\n　綺麗……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right. And the sky's so close, and so beautiful...\"",
+   "status": "done"
   },
   {
    "id": "sc144_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は空を見上げながら\\n言うと、周囲の風景へと\\n視線を下ろした。\\nそのままグルリと見渡して、\\n何かを確認するように\\n声を出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura said it looking up at the sky, and then lowered her eyes to the scenery around us. She looked all the way around, and spoke up as if she were checking something.",
+   "status": "done"
   },
   {
    "id": "sc144_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ここだと、\\n　光陽町がかなり\\n　見渡せるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You can see quite a lot of Koyo Town from here, can't you?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　元々高いビルが少ない\\n　町だし……ストレリチアを\\n　探してるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. There aren't many tall buildings in this town to begin with... Are you looking for Strelitzia?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん。見えるわけ\\n　ないって分かってはいるん\\n　だけどね。だけど、\\n　もし見えたら、稟くんや\\n　楓ちゃんに、毎日見て\\n　もらえるかなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mm. I know there's no way I could see it. But I thought, if I could, then maybe you and Kaede-chan would look at it every day, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ストレリチアがあるのは\\nこの町じゃない。電車に\\n乗って少し先の町にある。\\nそれを、こんな学園の屋上\\nから見られるわけがない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Strelitzia isn't in this town. It's in another town, a short train ride away. There was no way you could see it from the roof of a school like this.",
+   "status": "done"
   },
   {
    "id": "sc144_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どっちの方角だっけ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which direction was it again?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多分ね、あっち。\\n　大きなビルが結構乱立\\n　してるところあるでしょ。\\n　そのもうちょっと先」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think it's that way. You see that place where there are lots of big buildings crowded together? It's a little way past that.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達、雨でも降らない\\n　かぎり昼は大体ここで\\n　食べてるんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You know, unless it's raining or something, we usually eat lunch up here.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然の物言いに、\\n桜は俺を訝しげに見上げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It came out of nowhere, and Sakura looked up at me, puzzled.",
+   "status": "done"
   },
   {
    "id": "sc144_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、毎日\\n　こっちの方角見るよ。\\n　楓と一緒に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So we'll look this way every day. Kaede and me both.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見えなくっても、\\n　この先にあるんだろ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even if we can't see it, it's out there past all that, right?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc144_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜を見ることは出来ない。\\nだけど視線を送ることは\\n出来る。\\n俺達が桜を見るんじゃなく、\\n桜が俺達を感じる。\\nそれでも、桜の求めている\\nものは得られるはずだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We can't see Sakura. But we can send our gaze her way. It's not that we'd see Sakura, it's that Sakura would feel us. Even so, she should be able to get what she's looking for.",
+   "status": "done"
   },
   {
    "id": "sc144_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、稟くんずるいな。\\n　いつもこう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really don't play fair, Rin-kun. You're always like this.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスクスと笑いながら\\n桜が言う。\\nあくまで楽しそうに\\n笑いながら、桜は言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura said it with a giggle. She was laughing, as if she were simply having fun, when she said it.",
+   "status": "done"
   },
   {
    "id": "sc144_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつもそうやってサラリと\\n　私たちが一番欲しいものを\\n　くれていっちゃうんだよね\\n　それも無意識に。そんなの\\n　好きになっちゃって\\n　当然じゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You always just casually go and give us the one thing we want the most, don't you? And without even realizing it. Of course a girl's going to fall in love with you.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、俺は別に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I didn't really...\"",
+   "status": "done"
   },
   {
    "id": "sc144_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの一日彼氏、\\n　まだ時間残ってるよね。\\n　一日なんだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're my boyfriend for a day, Rin-kun, and there's still time left, isn't there? A day is a whole day, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc144_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "否定しようとする\\n俺の言葉を、桜は自分の\\n言葉で打ち消した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was about to deny it, but Sakura drowned out my words with her own.",
+   "status": "done"
   },
   {
    "id": "sc144_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、その大きな瞳で、\\n俺をじっと見上げてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, with those big eyes of hers, she gazed steadily up at me.",
+   "status": "done"
   },
   {
    "id": "sc144_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、稟くん。\\n　バーベナの屋上で、\\n　バーベナ以外の生徒の子と\\n　……って、ちょっと気に\\n　ならない……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, Rin-kun. On Verbena's rooftop, with a girl who isn't from Verbena... a hug, I mean... Aren't you just a little curious...?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私はね……\\n　ちょっと、期待してる……\\n　んだよ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I am, you know... I'm sort of... hoping for one...?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の仕草が、震える唇が。\\nとても言いにくいことを、\\n俺に伝えようとしてくれて\\nいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was in the way she fidgeted, in the tremble in her voice. Sakura was trying to tell me something that was very hard for her to say.",
+   "status": "done"
   },
   {
    "id": "sc144_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに気付いたとき、\\n胸の中に生まれたのは……\\nその想いに応えようと。\\n触れようとする、\\n優しい気持ちだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I realized that, what welled up in my heart was... a gentle feeling that wanted to answer hers, to reach out to her.",
+   "status": "done"
   },
   {
    "id": "sc144_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……恋人だからな。\\n　それらしいこと、\\n　まだ全然できてないだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...We're a couple, after all. And we've hardly done anything couple-like yet, have we?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いいの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is it all right?\"",
+   "status": "done"
   },
   {
    "id": "sc144_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それ以上言葉を交わす前に。\\n俺は桜を手招きして、\\n腕を広げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before we could exchange any more words, I beckoned to Sakura and opened my arms.",
+   "status": "done"
   }
  ]
 }

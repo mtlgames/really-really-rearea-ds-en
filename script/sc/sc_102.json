@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふむ。今の焼き鳥屋さんは\\n　結構及第点かな。\\n　いいお肉使ってる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm. That yakitori stall gets a solid passing grade. They're using good meat.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、さっきのヤキソバに\\n　比べて評価高いですねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's a lot higher than you scored the yakisoba earlier.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、こういう屋台の\\n　ヤキソバは、そのチープさ\\n　が売りですから。\\n　むしろほっぺたが落ち\\n　ちゃうようじゃ失格だと\\n　思わない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, with stall yakisoba, the whole selling point is that it tastes cheap. If it's so good that you swoon, that's a fail, don't you think?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに比べて、\\n　やっぱり焼き鳥は素直に\\n　美味しいが一番です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But yakitori's different. Plain old delicious is best.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同意しつつも、\\n　ヤキソバの存在意義に\\n　悲しみすら感じてしまう\\n　俺は何か間違ってますで\\n　しょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I agree, and yet I feel a kind of sorrow for yakisoba's very reason to exist. Is there something wrong with me?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっとー、文化祭とは\\n　思えない屋台発見ー！！\\n　お寿司屋ー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoooa, I've found a stall you'd never expect at a culture festival!! A sushi bar!!\"",
+   "status": "done"
   },
   {
    "id": "sc102_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んなもんよく認めたな、\\n　この学園……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't believe this school approved that...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、\\n　お隣はウナ丼ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And right next door, it's eel on rice.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に全部生徒が\\n運営してるのか、\\nここの屋台……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Are these stalls really all run by students...?",
+   "status": "done"
   },
   {
    "id": "sc102_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うー……全部試したい\\n　けど太りそう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooogh... I want to try them all, but I'll get fat...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、実は結構\\n　ふくよかですもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You are actually on the big side, Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん、勇気と無謀は\\n　履き違えちゃだめよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan, you mustn't confuse courage with recklessness♪\"",
+   "status": "done"
   },
   {
    "id": "sc102_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……亜沙先輩、実は結構\\n　ふくよかですもんね、胸」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You are actually on the big side, Asa-senpai. In the heart, I mean.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん次第で\\n　もっと大きくなっちゃう\\n　かもよ。触ってみたい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My heart might grow even bigger, depending on you, Rin-chan. Want to ask me for a favor while it's feeling generous?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その質問にＮＯと\\n　言える男がいたらぜひとも\\n　教えてほしいもんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there's a man alive who could say no to that, I'd very much like to meet him.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　さっき我慢させたお詫び」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay then, to make up for what I made you miss out on earlier...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人っきりの時にね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When it's just the two of us, 'kay?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスと笑い、耳元で甘く囁く\\n亜沙先輩……この人は\\nもしかしたら、男をダメに\\nする天才かもしれない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai giggled and whispered it to me like a state secret... She may just be a genius at spoiling people rotten...",
+   "status": "done"
   },
   {
    "id": "sc102_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一箇所だけ、稟ちゃんの\\n　好きなところを許して\\n　あげる♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll grant you one wish, Rin-chan. Just one, anything you like♪\"",
+   "status": "done"
   },
   {
    "id": "sc102_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wha—\"",
+   "status": "done"
   },
   {
    "id": "sc102_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "イタズラっぽく舌を出し\\nながら、亜沙先輩は\\n笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai stuck out her tongue mischievously and laughed.",
+   "status": "done"
   },
   {
    "id": "sc102_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー、どこも座れる\\n　ところはいっぱいよね。\\n　さすがにちょっと\\n　休憩したいところだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm, anywhere you can sit down is packed. I could really use a little break, though.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんな時間にしては、\\n　まだ人多いですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are still a lot of people around for this time of day.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「クラスの方が多少空いて\\n　きて、その分生徒たちが\\n　出てきてるみたいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess the classrooms are emptying out a bit, so more of the students are out and about.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこか空いてる\\n　ところないかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't there anywhere free?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昔みたいに、\\n　家庭科室を私物化して\\n　ないんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haven't you made the home ec room your private property, like in the old days?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、普段は\\n　してるわよ。でも今日は\\n　さすがにねえ、家庭科室も\\n　色々と使われてるのよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sure I have, normally. But today, y'know, even the home ec room's being used for all sorts of stuff.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あえて突っ込むのは\\nやめておこう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll refrain from commenting on that...",
+   "status": "done"
   },
   {
    "id": "sc102_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「となると、他に\\n　空いてるところは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, the only other place that's free would be...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここくらいですかねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"About the only one is here, I guess.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「生徒指導室……まさか\\n　こんな部屋が空いてる\\n　なんてねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The student guidance room... Who'd have thought this place would be free...?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「鍵も締めましたし、変に\\n　騒いだりしなければ少し\\n　休むくらい問題ないかと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've locked the door, too, so as long as we don't make a racket, it should be fine to rest here for a bit.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それほど広くない部屋の中。\\nやはり生徒とのやり取りを\\nするための部屋、防音設備は\\nしっかりしているのだろう\\nか、妙に静かだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't a very big room. It's meant for talking things over with students, so maybe the soundproofing is solid. It was strangely quiet.",
+   "status": "done"
   },
   {
    "id": "sc102_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今が文化祭中だって\\n　いうの、忘れちゃいそうな\\n　部屋よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This room kinda makes you forget there's a culture festival going on.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って亜沙先輩は、\\n椅子ではなく机の上に\\nひょいっと乗った。\\n短いスカートの隙間から\\nその中身が少し見えそうに\\nなり、俺は慌てて視線を\\n逸らす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Asa-senpai hopped up onto the desk instead of a chair. The old desk let out a truly alarming creak, and I hastily looked away and pretended I hadn't heard it.",
+   "status": "done"
   },
   {
    "id": "sc102_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の行為の意味を\\n完全に理解しているのか、\\n亜沙先輩はその頬を赤らめ\\nながら小さく笑った。\\nそれでも、今の体勢をやめる\\n気はないらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She must have understood perfectly well why I'd done that, because Asa-senpai blushed and gave a little laugh. Even so, she didn't seem to have any intention of getting down.",
+   "status": "done"
   },
   {
    "id": "sc102_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人きりだけど\\n　どうする？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's just the two of us now. So what'll it be?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "つい先ほどの、冗談じみた\\n亜沙先輩の言葉を唐突に\\n思い出す。まさか本気だ\\nなどと思っていなかった\\nだけに思わず振り返って\\nしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All at once I remembered what Asa-senpai had said earlier, half joking. One wish. It had never occurred to me that she might mean it, and I turned around in spite of myself.",
+   "status": "done"
   },
   {
    "id": "sc102_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は明らかに部屋の\\n色以上に濃く染まった顔で、\\n俺を見つめ返した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai looked back at me, her face clearly a deeper red than the sunset colors in the room.",
+   "status": "done"
   },
   {
    "id": "sc102_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その表情は優しげに\\n俺を迎え入れているものの、\\nどこか緊張に強張っているの\\nが分る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her expression was kind and welcoming, but I could tell that it was a little stiff with nerves.",
+   "status": "done"
   },
   {
    "id": "sc102_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束……みたいなもの\\n　だもんね。\\n　それに、こういう場面で\\n　ちょっぴり無理しないと、\\n　ボクたちってそういう\\n　進展なさそうだし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was... kind of a promise, right? And besides, if I don't push myself a little at times like this, I don't think you and I will ever get any closer...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩の片膝が、\\n机の上で立てられる。\\n惜しげもなく視界に入る\\nその太ももの裏側に、\\n俺は言葉を飲み込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Up on the desk, Asa-senpai curled both hands into paws beside her cat ears. Faced with this all-out lucky-cat pose, I swallowed whatever I'd been about to say.",
+   "status": "done"
   },
   {
    "id": "sc102_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、一応誤解のないように\\n　言っておくけど、そりゃあ\\n　ボクだって恥かしいに\\n　決まってますよ。\\n　もちろん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"J-Just so there's no misunderstanding, of course I'm embarrassed, too. Obviously.\"",
+   "status": "done"
   },
   {
    "id": "sc102_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、\\n　せっかくだし……\\n　どうせなら、絶対忘れない\\n　記憶にしたいじゃない。\\n　初めてだし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, since we're here... I want to make it a memory we'll never, ever forget. It's our first one like this, so...\"",
+   "status": "done"
   },
   {
    "id": "sc102_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こういう思い出だったら、\\n　稟ちゃん、覚えていて\\n　くれるよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's a memory like this, you'll remember it, won't you, Rin-chan...?\"",
+   "status": "done"
   },
   {
    "id": "sc102_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その女性の精一杯の勇気が\\nこめられているだろう言葉と\\n行動。\\nこれを無視するということは\\n間違いなく亜沙先輩に恥を\\nかかせるということで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She must have put every ounce of her courage into those words and that pose. If I ignored them, I'd be putting Asa-senpai to shame, no doubt about it...",
+   "status": "done"
   },
   {
    "id": "sc102_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩はとても綺麗だ。\\nだから……本当はそんな\\nポーズなんて取らなくても、\\n十分に触れたいという\\n気持ちはある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai is really pretty. So... the truth is, even without a pose like that, I already wanted to be close to her.",
+   "status": "done"
   },
   {
    "id": "sc102_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙……先輩。\\n　もう少し傍に行っても、\\n　いいですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa...-senpai. May I come a little closer?\"",
+   "status": "done"
   }
  ]
 }

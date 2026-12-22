@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い、風呂先\\n　もらったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, I went ahead and took the first bath...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バスタオルで頭を\\n拭きながら入った部屋には、\\n楓の姿しか見えなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I walked into the room toweling my hair dry, but Kaede was the only one there.",
+   "status": "done"
   },
   {
    "id": "sc025_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ、プリムラは？\\n　この時間はいつも\\n　テレビ見てるのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh, where's Primula? She's always watching TV around now.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう一度室内を見回すものの\\nやっぱりそこにいつもの姿は\\n見当たらない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked around the room again, but the usual figure in the usual spot was nowhere to be seen.",
+   "status": "done"
   },
   {
    "id": "sc025_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の行動が\\nおかしいのか、\\n楓はクスクスと笑っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something about that must have been funny, because Kaede was giggling.",
+   "status": "done"
   },
   {
    "id": "sc025_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、ちょっと\\n　女の子してたんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan was just being a bit of a little lady, you see.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse me?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今、恥ずかしがって\\n　ちょっと部屋の方に\\n　戻っちゃったんですけど、\\n　見てあげて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She got shy just now and went back to her room, but please, go and have a look at her.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「恥ずかしがって？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She got shy?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes♪\"",
+   "status": "done"
   },
   {
    "id": "sc025_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓の言葉に\\n首を捻りながら、\\n言われるままに\\nリビングを後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Puzzling over Kaede's words, I left the living room as instructed.",
+   "status": "done"
   },
   {
    "id": "sc025_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二階は静まり返っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The second floor was perfectly silent.",
+   "status": "done"
   },
   {
    "id": "sc025_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "防音はしっかりしている\\n家ではあるけれど、\\nそれでも何の音も\\n聞こえてこない。\\n気配すらも感じない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The house is well soundproofed, sure, but I couldn't hear a thing. I couldn't even sense that anyone was there.",
+   "status": "done"
   },
   {
    "id": "sc025_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、元々騒いだりする\\n　タイプでもないしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, she was never the type to make a racket.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はプリムラの部屋の\\n前へと立つと、\\n迷わずノックする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stopped in front of Primula's room and knocked without hesitation.",
+   "status": "done"
   },
   {
    "id": "sc025_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、いるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula, are you in there?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつものことながら\\n返事はない。\\nけれど否定もない。\\n俺はドアノブを握ると\\n迷わず捻った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No answer, as usual. But no objection either. I took hold of the doorknob and turned it without hesitation.",
+   "status": "done"
   },
   {
    "id": "sc025_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えーっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Uhhh...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは、ベッドの上で\\n静かに絵本を読んでいた。\\n昼間と違い、二つのおさげは\\n解いている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula was sitting on her bed, quietly reading a picture book. Unlike in the daytime, her two pigtails were undone.",
+   "status": "done"
   },
   {
    "id": "sc025_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寝るときの、ただ下ろした\\nだけの状態とは違う。\\nきっちりとブラシで\\n梳かれたその髪は、\\n少し離れたこの位置からでも\\n分かるくらいに\\n艶やかだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't the way she simply lets it down for bed, either. Her hair had been brushed with such care that I could see it shine even from the doorway.",
+   "status": "done"
   },
   {
    "id": "sc025_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「髪、下ろしたのか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You let your hair down, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……おめかしだって……\\n　楓がしてくれた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Dressing up, she said... Kaede did it.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一見普段と変わらない表情に\\n思えるが、充分に恥ずかし\\nがっているらしい。\\nその視線を、さっきから\\n合わせようとしない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her expression looked the same as ever at first glance, but apparently she was plenty embarrassed. She'd been avoiding my eyes this whole time.",
+   "status": "done"
   },
   {
    "id": "sc025_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど、これか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see, so this is it...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が言っていた意味を\\n充分以上に理解する。\\n確かに女の子らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now I understood exactly what Kaede had meant. She certainly looked like a proper little lady.",
+   "status": "done"
   },
   {
    "id": "sc025_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なにぶん元が良すぎる\\nプリムラだ。\\nちょっとその気になった\\nだけで破壊力は絶大。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula is adorable to begin with. One small effort on her part, and the effect is devastating.",
+   "status": "done"
   },
   {
    "id": "sc025_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昔から、楓や桜といった\\n美少女を見慣れている\\n俺でも、思わず凝視して\\nしまいたくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I grew up around pretty girls like Kaede and Sakura, and even I had to admit I was impressed.",
+   "status": "done"
   },
   {
    "id": "sc025_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……変……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Strange...?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは俯き、\\n俺の反応をうかがうかの\\nような上目遣いで\\n尋ねてくる。\\nその反応は、普通に\\n歳相応の少女のものだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula looked down, then peeked up to check my reaction. It was exactly what any ordinary girl her age would do.",
+   "status": "done"
   },
   {
    "id": "sc025_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことない。\\n　自信を持っていいと思う」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all. I think you can be proud of it.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……かわいい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Cute?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そ、それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...W-Well, that's...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "直球では言いにくい。\\n美少女に「かわいいね」と\\n言うのは、ふつうは\\n照れるものなんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hard to say straight out. Telling a pretty girl \"You're cute\" to her face is embarrassing for any normal person.",
+   "status": "done"
   },
   {
    "id": "sc025_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……かわいくない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Not cute?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし黙ってても不安に\\nさせるばかりだ……\\n俺はひとつ深呼吸して、\\n緊張をほぐしてから言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But saying nothing would only make her more anxious... I took one deep breath to loosen up, and then I said it.",
+   "status": "done"
   },
   {
    "id": "sc025_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「可愛いよ、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You look cute, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "降参。\\nこういう時は素直に\\n言葉にしておこう……\\nしかし照れるな、\\n転げ回りたいほどに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I surrender. At times like this, it's best to just come out and say it... But boy, is it embarrassing. I want to roll around on the floor.",
+   "status": "done"
   },
   {
    "id": "sc025_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら……はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then... here.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは一人\\n納得したように言うと、\\n手にしていた絵本を\\n閉じ脇に置いた。\\nそのまま自分の膝を\\nポンポンと叩く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As though that settled something, Primula closed her picture book and set it aside. Then she patted her own lap.",
+   "status": "done"
   },
   {
    "id": "sc025_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの、\\n　プリムラさん？\\n　何を……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um, Primula-san? What are you...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙が言ってた。\\n　稟は、かわいい女の子に\\n　膝枕されると喜ぶって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa said it. Rin is happy when a cute girl gives him a lap pillow.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの人は俺を\\n　なんだと思ってるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...What exactly does that woman take me for?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "間違っていないのが\\nかなり悔しい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What really stings is that she's not wrong.",
+   "status": "done"
   },
   {
    "id": "sc025_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから……お礼……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So... a thank-you...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺が褒めたから、\\n　ってことか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You mean, because I complimented you?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはこくん、\\nと頷くと、\\n気持ち顔を赤く染める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula gave a little nod, and her face turned the faintest bit red.",
+   "status": "done"
   },
   {
    "id": "sc025_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "膝枕っていうのは……\\n何をすればいいか分からず、\\n前に聞いたことから\\n俺が喜びそうなことを\\n一生懸命に考えたんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So, a lap pillow... She hadn't known what to do, so she must have thought as hard as she could about what might make me happy, going by what she'd heard.",
+   "status": "done"
   },
   {
    "id": "sc025_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "内容はともかく、\\n凄く嬉しい。\\n俺はプリムラの頭に\\n手を置くと、優しい気持ちを\\n込めて言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind the method, that made me really happy. I put my hand on Primula's head and spoke as kindly as I could.",
+   "status": "done"
   },
   {
    "id": "sc025_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その気持ちで充分嬉しい\\n　からさ、もう気にしなくて\\n　いいんだぞ。俺は可愛い\\n　プリムラが見られただけで\\n　嬉しいから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The thought alone makes me plenty happy, so don't worry about it anymore, okay? Just getting to see you looking so cute is enough for me, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本気でそう思っているのに、\\nプリムラは首を振る。\\nそして、俺の肘をつかんで\\nくいっと引っ張ってきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I honestly meant it, but Primula shook her head. Then she grabbed my elbow and gave it a tug.",
+   "status": "done"
   },
   {
    "id": "sc025_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめ、早く乗せる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. Head here, quickly.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……ひ、膝にか。\\nプリムラの膝枕……\\nそれは確かに、とても、\\nいいものなのかも、\\nいや、だけど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...H-Here, as in, her lap? A lap pillow from Primula... It's a sweet thought, it really is, a very sweet thought, but still...",
+   "status": "done"
   },
   {
    "id": "sc025_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぢ〜っ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Staaare...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　そんなに見つめ\\n　られると……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... when you stare at me like that...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぢ〜〜〜っ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Staaaaaare...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……参りました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You win.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラ、素直な割に\\n結構頑固だからなあ。\\nここは、こちらが折れない\\nことにはどうしようも\\nないな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For such an obedient girl, Primula can be pretty stubborn. We'd be here all night unless I gave in...",
+   "status": "done"
   },
   {
    "id": "sc025_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はプリムラの言葉に従い、\\nベッドの上に乗ると頭を\\nその太ももへと乗せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I did as Primula said, climbed up, and laid my head on her lap.",
+   "status": "done"
   },
   {
    "id": "sc025_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と同時にプリムラの腕が\\n伸び、俺の頭をきっちりと\\n固めると自分側に向けて\\n固定した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Instantly Primula's arms shot out, clamped around my head, and locked it firmly in place, exactly the way she holds her plush cats.",
+   "status": "done"
   },
   {
    "id": "sc025_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmph!!\"",
+   "status": "done"
   },
   {
    "id": "sc025_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "初めはあまりのことに、\\nびっくりして言葉が\\n出なかった。\\nしかし、プリムラに頭を\\n抱えられて少しずつ\\n心が落ち着いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At first I was so startled that I couldn't get a word out. But as Primula went on hugging my head like a stuffed toy, I slowly calmed down.",
+   "status": "done"
   },
   {
    "id": "sc025_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "女の子に膝枕をされる\\nなんてしばらくなかった\\nことだ。\\n柔らかい……心地よくて、\\n寝てしまいそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It had been a long time since anyone had given me a lap pillow. It was cozy... cozy enough that I could have nodded off.",
+   "status": "done"
   },
   {
    "id": "sc025_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……プリムラも\\n　立派に女の子だな。\\n　一流の膝枕ができてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You've really grown up, Primula. This is a first-class lap pillow.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、嬉しい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, happy?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　嬉しい……けどちょっと、\\n　こっち向きは違う\\n　気はするな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm happy... but I get the feeling you're not supposed to hold on quite this tight.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "相手はプリムラ。\\n妹のような存在だし……\\n年上としては、\\nいろいろと大事にしたい\\n気持ちが強い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This was Primula. She was like a little sister to me... and being the older one, I felt strongly that I should be the one taking care of her.",
+   "status": "done"
   },
   {
    "id": "sc025_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがにその、\\n　息苦しくなっちゃう\\n　からな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, it's getting a little hard to breathe...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は慌てて頭を膝の\\n上から下ろそうと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hurriedly tried to lift my head off her lap...",
+   "status": "done"
   },
   {
    "id": "sc025_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "下ろそうと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tried to lift it...",
+   "status": "done"
   },
   {
    "id": "sc025_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……プリムラ？\\n　そんな、切ない目で\\n　見つめられると……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Primula? When you look at me with such sad eyes...\"",
+   "status": "done"
   },
   {
    "id": "sc025_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もう少し\\n　このままでいてほしい。\\n　稟、あったかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Want to stay like this a little longer. Rin is warm.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラの膝の上は\\nいい香りがする。\\n胸がすくような、\\n気分が安らいで\\nゆくような……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was peaceful there on Primula's lap. My chest felt lighter, and little by little my mind was put at ease...",
+   "status": "done"
   },
   {
    "id": "sc025_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このまま眠ってしまおうか。\\nけれどこのままじゃ、\\nプリムラも疲れてしまう\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe I should just fall asleep like this. But then Primula would end up worn out.",
+   "status": "done"
   },
   {
    "id": "sc025_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし……じゃあ、\\n　こうしようか。\\n　一緒に寝よう、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right... how about this? You get into bed, and I'll stay with you until you fall asleep, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いいの？\\n　いつも別々なのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Really? You always go to your own room.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　そういうのも、\\n　たまには悪くない……\\n　と思うんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Once in a while, that's not so bad either... I think.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "膝枕をしていたい、\\nというプリムラの\\nお願いとは少しずれている\\nかもしれない。\\nそう思ったとき……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It might not be quite the same as Primula's wish to go on being my lap pillow. Just as I was thinking that...",
+   "status": "done"
   },
   {
    "id": "sc025_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはにっこりと\\n笑って、俺の提案を\\n聞き……膝の上から\\n降ろしてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula listened to my suggestion, beamed at me... and released my head.",
+   "status": "done"
   },
   {
    "id": "sc025_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りん……そこにいる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... are you there?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。ちゃんといるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm right here.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "眠ろうとしていたプリムラが\\nこちらに向けて手を伸ばす。\\nその手を握ると、きゅっと\\n握り返してくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula, nearly asleep under her blanket, reached a hand out toward me. When I took it from my seat beside the bed, she squeezed back.",
+   "status": "done"
   },
   {
    "id": "sc025_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どこにもいかない……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not going anywhere...?\"",
+   "status": "done"
   },
   {
    "id": "sc025_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、いかない。\\n　っていうか今、\\n　行けなくなっちゃったな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I'm not. Actually, I guess I couldn't now even if I wanted to.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉を聞き、\\nプリムラは嬉しそうに\\n眉を下げる。\\nけれどその表情が、\\n少し申し訳なさそうに\\n陰った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hearing that, Primula's face softened happily. But then it clouded over, a little apologetic.",
+   "status": "done"
   },
   {
    "id": "sc025_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お礼、\\n　ちゃんとできなくて\\n　ごめんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sorry. Could not do the thank-you properly.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうして一緒にいるだけで\\n　俺は幸せなんだけどな……\\n　だから、気にするな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just being together like this makes me happy, you know... so don't worry about it.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私にできること……\\n　りんのためにできることが\\n　あればいいのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Something I can do... I wish there was something I can do for Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あるよ。\\n　こうしてることだって、\\n　そのひとつだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...There is. Being here like this is one of those things.\"",
+   "status": "done"
   },
   {
    "id": "sc025_0090",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは小さく何かを\\nつぶやいたが、それは\\n俺の耳に届かなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula murmured something softly, but it didn't reach my ears.",
+   "status": "done"
   },
   {
    "id": "sc025_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがてプリムラの眠りが\\n深くなったころ、\\n俺はプリムラの身体に\\n毛布をかけて……\\n起こさないように、\\nそっと部屋を後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Eventually, once Primula was sound asleep, I tucked the blanket around her... and slipped quietly out of the room so as not to wake her.",
+   "status": "done"
   }
  ]
 }

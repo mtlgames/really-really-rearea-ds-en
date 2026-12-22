@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "挨拶と共に飛び込んだ教室\\nには、予想通り既に彼女が\\n待っていた。\\n今日は補習もまだない。\\n俺独りの『特別授業』が\\nあるだけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I burst into the classroom with that greeting, and sure enough, she was already there waiting for me. The make-up classes hadn't started yet. Today there was only the \"special lesson,\" for me alone.",
+   "status": "done"
   },
   {
    "id": "sc053_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然ながら、彼女は\\nたった一人で待っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Naturally, she was waiting all by herself.",
+   "status": "done"
   },
   {
    "id": "sc053_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ギリギリだったが、\\n　とりあえずは時間内だな。\\n　セーフだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You cut it close, but you're within the time limit. Safe.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って紅女史は笑って\\nみせる。普段の授業では\\nまず見せない、\\n可愛らしい笑みだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Ms. Beni smiled. It was a sweet smile, the kind you'd never see in one of her normal classes.",
+   "status": "done"
   },
   {
    "id": "sc053_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「門が開いたのは\\n　人間界にとって大きな\\n　出来事ではあったがな、\\n　それは向こうの世界に\\n　とっても同じ事だった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Opening of the Gates was a major event for the Human Realm, but the same was true for the worlds on the other side.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に機械文明との接触。\\n　これは大きかった。\\n　まあ、向こうの世界から\\n　こちらへの移動そのものは\\n　昔から可能だったらしい\\n　からな、当然機械の存在は\\n　知られていたわけだが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Contact with machine civilization, in particular. That was huge. Mind you, they'd apparently been able to cross over from their side to ours since long ago, so naturally they knew that machines existed.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "開門以降、世界史には、\\n神界と魔界も含まれる\\nようになった。\\n当然ながら、この人間界に\\n二世界の歴史を完全把握\\nしている人間なんて\\n存在しない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ever since the Opening of the Gates, world history has included the Realm of Gods and the Realm of Devils as well. Needless to say, there isn't a human being in this Human Realm who has a complete grasp of the history of both.",
+   "status": "done"
   },
   {
    "id": "sc053_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全国の世界史教師達の\\n悲鳴と共に、その歴史は\\n少しずつ浸透している\\n状態だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To the sound of world history teachers screaming all over the country, that history was gradually working its way in.",
+   "status": "done"
   },
   {
    "id": "sc053_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、当時の人間は\\n　他世界や魔法の存在を\\n　認識していなかった。\\n　他世界の住人としては、\\n　大っぴらになるような\\n　ことをするわけにも\\n　いかなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However, the humans of the time weren't aware that other worlds or magic existed. And the people of those other worlds couldn't very well do anything that would bring it out into the open.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当然、機械を勝手に持ち\\n　去るわけにも、詳しく\\n　調べるわけにもいかな\\n　かったのでな、向こうの\\n　住人にとっての機械とは、\\n　私たちにとっての魔法と\\n　同じ存在だったわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Naturally, they couldn't just carry machines off, nor could they examine them closely. So to the people over there, machines were the very same thing that magic was to us.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幸いというべきか不幸にして\\nというべきか、紅女史は\\nそちらに関しての造詣も\\nかなり深く、魔術指導の\\n最精鋭となるバーベナ学園の\\n世界史担当としては\\n正にうってつけだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Fortunately, or perhaps unfortunately, Ms. Beni is extremely well versed in that area, too. She's the perfect person to teach world history at Verbena Academy, which stands at the very forefront of magic education.",
+   "status": "done"
   },
   {
    "id": "sc053_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここで問題だ。\\n　奇跡を叶える神秘の力、\\n　魔法。それを自在に操る\\n　彼らが、なぜ機械などと\\n　いう中途半端な力に\\n　驚いたのか。\\n　そして魅せられたのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here's a question for you. Magic: a mystic power that makes miracles come true. Why would people who wield that at will be astonished by a half-baked power like machines? Why were they enchanted by it?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「機械なら誰でも使える？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because anyone can use a machine?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、中々に冴えてるじゃ\\n　ないかつっちー。\\n　７０点というところだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, you're pretty sharp today, Tsucchi. I'd give that 70 points.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔法は確かに便利だ。\\n　機械では起こすことの\\n　出来ないような神秘すら\\n　実現させる。だがな、\\n　それはあくまで個人の\\n　能力にすぎん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Magic is certainly convenient. It can bring about wonders that no machine could ever produce. But in the end, it's no more than the ability of an individual.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔力の強弱、制御の\\n　緻密さ。その能力は個々に\\n　よって違いすぎる。\\n　Ａに出来たからといって\\n　Ｂに同じ事が出来るとは\\n　限らんというわけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How strong your magic is, how finely you can control it: those abilities differ far too much from person to person. Just because A could do something doesn't mean that B can do the same.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが機械は違う。\\n　その能力は常に一定、\\n　誰が扱おうとも同じ効果を\\n　発揮する」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But machines are different. Their performance is always constant. No matter who operates them, they produce the same effect.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たとえば、この教室を\\n　明るく照らしている\\n　蛍光灯。子供だろうと\\n　大人だろうと、スイッチ\\n　一つ入れるだけで\\n　同じ明るさを長時間\\n　維持出来る」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Take the fluorescent lights that are brightening up this classroom. Child or adult, all you have to do is flip a switch, and you can keep up the same brightness for hours.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが魔法で明かりを\\n　作り出した場合、\\n　その明るさも、\\n　効果時間も、範囲も、\\n　魔法の使用者によって\\n　バラバラだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if you create light by magic, then how bright it is, how long it lasts, and how far it reaches will all vary with the person using the magic.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「誰でも手軽に同じ効果を\\n　発揮できる『機械』という\\n　存在に魅力を感じるのは、\\n　向こうの住人からすれば\\n　当然のことというわけ\\n　だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A 'machine' lets anyone produce the same effect with ease. From the point of view of the people over there, it's only natural that they'd find that appealing.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、つっちー。\\n　ちゃんと聞いてるか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, Tsucchi. Are you actually listening?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……聞いてはいるん\\n　ですが、心がちょっと\\n　別なところにあります」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I am listening, but my mind is on something else a little.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何を考えてるんだ……？\\n　私は勉強を教えているん\\n　だぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And what would you be thinking about...? I'm trying to teach you something here.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呆れたように溜息をつく\\n紅女史に、俺は素直に\\n笑顔を返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ms. Beni sighed in exasperation, and I answered her with an honest smile.",
+   "status": "done"
   },
   {
    "id": "sc053_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうは言われても……\\n　隣に先生がいて意識\\n　しないっていうのも、\\n　嘘ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You say that, but... I'd be lying if I said I wasn't nervous with a teacher sitting right next to me.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく、\\n　お前という奴は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. You really are something.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言いながらも、\\n紅女史の顔は楽しげに\\n笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Despite what she said, Ms. Beni was smiling as if she was enjoying herself.",
+   "status": "done"
   },
   {
    "id": "sc053_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですが、こういう状態で\\n　普通に笑っていられる\\n　先生も相当なものだと\\n　思うんですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd say you're really something yourself, though, Sensei, if you can stay this calm and still smile...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私としてはな、\\n　その『先生』という\\n　呼び名が引っ掛かって\\n　いるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If you ask me, it's that name, 'Sensei,' that bothers me.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は……何と言うか、\\n　昔の教師もののドラマが\\n　好きでな。\\n　ああいう、生徒と対等に\\n　夕陽に向かって走れる\\n　関係というか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I... how shall I put it? I love the old TV dramas about teachers. The kind of bond where you can run toward the setting sun side by side with your students, as equals...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういうのに\\n　憧れていてな。\\n　生徒にはもっとフランクに\\n　接してほしいんだが……\\n　いかんせん壁を作られて\\n　いるようだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've always dreamed of that sort of thing. I'd like my students to be more frank with me... but unfortunately, they seem to put up a wall.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……先生にあだ名を\\n　つけろとか、\\n　そういうことですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So you're saying I should give you a nickname, or something like that?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……麻弓やらは\\n　なっちゃんなどと呼んで\\n　くれているしな。\\n　つっちーも……なんだ。\\n　気軽に呼んでくれて\\n　いいんだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... Mayumi and some others already call me Nacchan, after all. You too, Tsucchi... well, you know. You're free to call me something more casual.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……撫子さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Nadeshiko-san.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「撫子さん……\\n　でいいですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would... Nadeshiko-san be all right?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああ……\\n　そういうことだ。\\n　しかしなんだな、\\n　あっさりしすぎて\\n　いて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes... That's the idea. Still, how can I put it, that was so easy for you that...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これからはそう呼びます。\\n　ただし撫子さんも、\\n　名前で呼んでくれるなら\\n　ですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll call you that from now on. But only if you'll call me by my name, too, Nadeshiko-san.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私も、か？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Me, too?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　つっちーっていうのは、\\n　俺にしては可愛らしすぎて\\n　照れるので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. 'Tsucchi' is too cute for a guy like me. It's embarrassing...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……交換条件か。\\n　確かに生徒を名前呼び\\n　するのは古き良き\\n　ドラマでも見たが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ugh... A trade, is it? True, they did call students by their first names in the good old dramas, but...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。お願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right. If you would, please.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……言いにくい。\\n　どうしても言わなければ\\n　ダメなのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's hard to say. Do I really have to?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに、\\n懇願するような目を俺に\\n向けてくる撫子さん。\\nこういう新鮮な態度を\\n取られると、少しは\\n意地悪したくなるという\\nものだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san looked at me, embarrassed, with pleading eyes. When a drill sergeant shows you a side as new as this, anyone would want to tease her just a little.",
+   "status": "done"
   },
   {
    "id": "sc053_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、ダメです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, you really do.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううぅ〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuugh...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R?\"",
+   "status": "done"
   },
   {
    "id": "sc053_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……りん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ぷしゅう〜と音の聞こえて\\nきそうな湯気を立て、\\n撫子さんの口から\\nその言葉が漏れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Letting off so much steam that I could practically hear the hiss, Nadeshiko-san let the word slip from her lips.",
+   "status": "done"
   },
   {
    "id": "sc053_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……言ってくれましたね。\\n　先生と友達みたいな関係に\\n　なるって、俺にとっても\\n　夢だったんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You said it. You know, it's always been a dream of mine, too, to be like friends with a teacher.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私はだめだな。\\n　自分で言っておきながら、\\n　生徒とそうやって接する\\n　のが恥かしい……\\n　慣れが必要だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm hopeless. I'm the one who brought it up, and yet I'm embarrassed to talk to a student that way... I'll need to get used to it.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それなら、俺を存分に\\n　練習台にしてください」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, please use me for practice as much as you like.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まったく、\\n　お前は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Good grief. You really are...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……ありがとう。\\n　り、稟の気持ちは……\\n　私も嬉しいぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... thank you. I'm... g-glad you feel that way, too, R-Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc053_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは少し緊張した\\n面持ちで言うと、\\nまだ照れがあるのか目を\\nそらしてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san said this with a slightly tense look on her face, and then, maybe because she was still shy about it, she turned her eyes away.",
+   "status": "done"
   },
   {
    "id": "sc053_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そろそろ職員室に\\n　戻らなくてはな……稟も\\n　遅くならないうちに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-It's about time I got back to the staff room... You too, Rin, before it gets late...\"",
+   "status": "done"
   },
   {
    "id": "sc053_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは慌てた様子で\\n立ち上がろうとして……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Flustered, Nadeshiko-san went to stand up, and...",
+   "status": "done"
   },
   {
    "id": "sc053_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あっ……！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...!\"",
+   "status": "done"
   },
   {
    "id": "sc053_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……っ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...!?\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのお寺は、お線香の\\n匂いでいっぱいだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The temple was full of the smell of incense.",
+   "status": "done"
   },
   {
    "id": "sc125_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たくさんの人が来てくれた。\\nボクも驚くくらいに\\nたくさんの人が、お父さんと\\nお母さん、紅葉おばさんに\\nお別れを言いに来てくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Lots of people came. So many that even I was surprised, and all of them had come to say goodbye to Dad and Mom and Momiji-san.",
+   "status": "done"
   },
   {
    "id": "sc125_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お葬式。\\nテレビドラマの中で何回か\\n見たことある。\\nだけど、自分がその真中に\\n立つなんて思ったことも\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A funeral. I'd seen them a few times in TV dramas. But I'd never once thought I'd be standing in the middle of one.",
+   "status": "done"
   },
   {
    "id": "sc125_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、りんくん……\\n　お母さん、どこ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun... where's Mom?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクの横で、楓が普通に\\n聞いてくる。紅葉おばさんが\\n死んじゃったこと、\\nもう知ってるはずなのに、\\n病院で会ったはずなのに……\\nだけど何度でも聞いてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Next to me, Kaede asks it like it's nothing. She should already know that Momiji-san died. She should have seen her at the hospital... but she keeps on asking, over and over.",
+   "status": "done"
   },
   {
    "id": "sc125_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん、どこに\\n　いるのかなあ……\\n　いつ帰ってくるのか\\n　なあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder where Mom is... I wonder when she's coming home...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは何を言って\\nあげたらいいのか\\n分からなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't know what I should say to her.",
+   "status": "done"
   },
   {
    "id": "sc125_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクのお父さん、\\n　お母さんと一緒に\\n　死んじゃった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She died, together with my dad and mom.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうやって本当のことを\\n言うことが、ボクには\\nどうしても出来なかった。\\nお父さんお母さんが\\n死んじゃったことを、\\nまだ認められなくて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was the truth, and I just couldn't say it. I still couldn't accept that Dad and Mom were dead.",
+   "status": "done"
   },
   {
    "id": "sc125_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言ったらきっと\\n泣いてしまう。\\n楓の前では泣きたくない……\\nただそれだけで、ボクは何も\\n言えずにガマンするしか\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I said it, I knew I'd cry. I didn't want to cry in front of Kaede... That was the only reason, but all I could do was hold it in and say nothing.",
+   "status": "done"
   },
   {
    "id": "sc125_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、りんくん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、そこまでにしなさい。\\n　稟くんだって、必死に\\n　ガマンしてるんだ。\\n　お前も……\\n　受け入れなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, that's enough now. Rin-kun is trying as hard as he can to hold it in, too. You have to... accept it...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "事故の前と比べて、\\n幹夫おじさんはすっかり\\n元気がなくなってしまった。\\n十歳くらい、一気に年を\\n取ったみたいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san had lost all his energy since the accident. It was like he'd gotten ten years older all at once.",
+   "status": "done"
   },
   {
    "id": "sc125_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまないね、\\n　稟くん……本当に……\\n　私は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun... Truly... I...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクは全然平気だよ。\\n　ボクは、平気」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm totally okay. I'm okay.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん……？\\n　どうしたの、りんくん……\\n　悲しそう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...? What's wrong, Rin-kun...? You look sad...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、なんでもない。\\n　なんでもないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-uh, it's nothing. It's nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんたちを\\n思い出そうとすると、\\nひとりでに涙が出る。\\nだからボクは、\\n慌てて別のことを頭の中に\\n思い浮かべた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whenever I try to remember Dad and Mom, tears come out all by themselves. So I hurried to think of something else.",
+   "status": "done"
   },
   {
    "id": "sc125_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今ここでボクが泣いたら、\\n楓が気付いちゃうから。\\nきっと苦しんじゃうから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because if I cried here and now, Kaede would figure it out. And then I knew she'd be hurting.",
+   "status": "done"
   },
   {
    "id": "sc125_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきね、親戚の\\n　おじさんが、お母さんが\\n　死んだっていうの。\\n　ねえ、りんくん。\\n　お母さん、いつ帰って\\n　くるのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, one of our relatives just told me Mom's dead. Hey, Rin-kun. When's Mom coming home...?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　少し待ってれば、\\n　きっと帰ってくるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. Just wait a little while, and I'm sure she'll come home.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだよね……\\n　お母さんが死んじゃった\\n　なんて、嘘だよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, you're right... It's a lie that Mom's dead, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's true.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mikio-san!?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然のおじさんの言葉に、\\n楓が不思議そうな顔をする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked puzzled at what Mikio-san had suddenly said.",
+   "status": "done"
   },
   {
    "id": "sc125_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとう、稟くん……\\n　だけどもう、知らなくちゃ\\n　いけないことだよ。\\n　隠せるはずもないんだ、\\n　こんなこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you, Rin-kun... But it's time she knew. We could never have hidden it from her, not something like this...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいかい、楓。\\n　お母さんは、死んだ。\\n　交通事故で、死んだんだ\\n　……もう、二度と帰っては\\n　こないんだっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen to me, Kaede. Your mother is dead. She died in a car accident... She is never... never coming home again.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の顔が固まった。\\nそれから、ゆっくり\\nボクの方を向いて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's face froze. Then she slowly turned to me...",
+   "status": "done"
   },
   {
    "id": "sc125_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嘘……だよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's a lie... right?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちがうよ、と言いたかった。\\nけどボクは……どうしようも\\nなく、ぼろぼろと泣いて\\nしまっていたんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wanted to tell her it was. But... I couldn't help it. The tears were already pouring down my face.",
+   "status": "done"
   },
   {
    "id": "sc125_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はボクを見て、\\n両方の目から涙をこぼした。\\nいっぱいいっぱい……\\n涙をこぼした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked at me, and tears spilled from both her eyes. So many... so many tears.",
+   "status": "done"
   },
   {
    "id": "sc125_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん……\\n　死んじゃった……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom's... dead...?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、まるで壊れた人形\\nみたいだった。突然電池が\\n切れたみたいにバタンって、\\nその場に倒れて……もう、\\n動かなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was just like a broken doll. She fell down right there, with a thud, as if her batteries had suddenly run out... and then she didn't move.",
+   "status": "done"
   },
   {
    "id": "sc125_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はもう……動かなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede... didn't move anymore.",
+   "status": "done"
   },
   {
    "id": "sc125_0035",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんのいない\\n　この世界でも生きて\\n　いこうとする、\\n　そんな理由が必要です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She needs a reason, something to make her want to go on living even in this world without her mother.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お嬢さんが\\n　生きる理由が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your daughter needs a reason to live...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時、お医者さんは\\nそんな風に言ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's what the doctor said back then.",
+   "status": "done"
   },
   {
    "id": "sc125_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "生きる理由があれば、\\n大丈夫だって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That if she had a reason to live, she'd be okay.",
+   "status": "done"
   },
   {
    "id": "sc125_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんも、\\n桜も悲しんでる。\\nボクだってもちろん悲しい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san's sad, and so is Sakura. Of course I'm sad, too.",
+   "status": "done"
   },
   {
    "id": "sc125_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんもいなく\\nなっちゃった。\\nお母さんもいなく\\nなっちゃった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dad's gone. Mom's gone, too.",
+   "status": "done"
   },
   {
    "id": "sc125_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓もいなくなっちゃう\\nなんてやだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't want Kaede to be gone, too.",
+   "status": "done"
   },
   {
    "id": "sc125_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、ボクは泣かない。\\nボクが治す方法を探して\\nみせる。お医者さんが\\n無理だっていうなら、\\nボクがやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I won't cry. I'm going to find a way to make her better. If the doctor says he can't, then I'll do it.",
+   "status": "done"
   },
   {
    "id": "sc125_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓をボクが治すんだ。\\n治してまた、\\n一緒に遊ぶんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll make Kaede better. I'll make her better, and we'll play together again.",
+   "status": "done"
   },
   {
    "id": "sc125_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、起きて。\\n　起きてよ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, wake up. Wake up, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何度揺すっても、\\nどんなに声をかけても、\\nやっぱり楓は起きて\\nくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No matter how many times I shake her, no matter how much I call her, Kaede still won't wake up.",
+   "status": "done"
   },
   {
    "id": "sc125_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも大丈夫。\\nボクは治す方法を\\n知ってるんだ。\\nお医者さんが言ってた\\nあの方法。\\n楓が生きてくれる理由。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But it's okay. I know how to make her better. It's what the doctor said. A reason for Kaede to live.",
+   "status": "done"
   },
   {
    "id": "sc125_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『生きたい』っていう\\n強い気持ち……\\n同じ気持ちなら……\\n『怒る』っていうのも\\n同じだと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A strong feeling, like \"I want to live\"... If it just has to be that strong... then I think \"I'm mad\" is the same.",
+   "status": "done"
   },
   {
    "id": "sc125_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "前にお父さんがボクの大事な\\nプラモを壊したって知った時\\nボクは本当に怒った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One time, when I found out Dad had broken a plastic model I really cared about, I got really, really mad.",
+   "status": "done"
   },
   {
    "id": "sc125_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夜、お父さんに文句を\\n言わなくちゃどうしても\\n気が済まなくて……\\nいつもは十時までなんて\\n起きていられないのに、\\nボクは十一時までガマン\\n出来たんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That night, I just had to tell Dad off or I couldn't settle down... I can never even stay up till ten, but that time I held out until eleven.",
+   "status": "done"
   },
   {
    "id": "sc125_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時みたいに、\\n楓を怒らせれば……\\n楓を本気で怒らせれば、\\nきっと起きてくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I make Kaede mad, like I was then... if I make her really, truly mad, I'm sure she'll wake up.",
+   "status": "done"
   },
   {
    "id": "sc125_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ずっと、\\n起きててくれるよね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she'll stay awake for good, right?",
+   "status": "done"
   },
   {
    "id": "sc125_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは楓の前に立って、\\nドキドキする心臓を\\n一生懸命にガマンして、\\nそして言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stood in front of Kaede, tried my very hardest to bear the pounding of my heart, and said it.",
+   "status": "done"
   },
   {
    "id": "sc125_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓に……言っておかないと\\n　いけないことがあるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede... there's something I have to tell you.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当は、なんとなくだけど\\n分かってた。ここから先は\\n言っちゃいけないんだって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The truth is, I sort of knew. That I mustn't say what came next.",
+   "status": "done"
   },
   {
    "id": "sc125_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言ったら、取り返しの\\nつかないことになるって。\\nボクは楓に嫌われちゃうん\\nだって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That if I did, I could never take it back. That Kaede would hate me...",
+   "status": "done"
   },
   {
    "id": "sc125_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、それでもいいや、\\nって思えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I thought, even so, that's okay.",
+   "status": "done"
   },
   {
    "id": "sc125_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嫌われても、\\n楓が起きてくれる。\\n何もしなかったら\\n起きてくれない。\\n死んじゃうかも\\nしれない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even if she hates me, Kaede will wake up. If I don't do anything, she won't. She might die...",
+   "status": "done"
   },
   {
    "id": "sc125_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんにももう会えない。\\nお母さんにももう会えない。\\n楓も、話をしてくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't see Dad anymore. I can't see Mom anymore. And Kaede won't talk to me, either.",
+   "status": "done"
   },
   {
    "id": "sc125_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "声が聞きたい。\\n遠くからでもいい、\\n笑ってるところを見てたい。\\n起きて欲しい……\\nその一心で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I want to hear her voice. I want to see her laughing, even if it's from far away. I want her to wake up... That was all I could think of.",
+   "status": "done"
   },
   {
    "id": "sc125_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ウソを、ついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so I told a lie.",
+   "status": "done"
   },
   {
    "id": "sc125_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの事故は、\\n　本当は帰ってこなくて\\n　いいときに、無理に\\n　帰ろうとしたから\\n　起きたんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That accident... it happened because they tried to hurry home when they didn't really have to.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしあの時、\\n　おばさんたちが帰ろうと\\n　してなければ、あの事故は\\n　起きなかったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If they hadn't been trying to come home then, there wouldn't have been any accident.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓に……\\n生きててほしかったんだ。\\n楓に……\\n笑っててほしかったんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wanted Kaede... to live. I wanted Kaede... to smile.",
+   "status": "done"
   },
   {
    "id": "sc125_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嫌われてもいい。\\n怒られてもいい。\\n殴られてもいい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She can hate me. She can get mad at me. She can hit me.",
+   "status": "done"
   },
   {
    "id": "sc125_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……楓の目に、\\nボクがうつって\\nなくたってかまわない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I don't even care if Kaede's eyes never see me again.",
+   "status": "done"
   },
   {
    "id": "sc125_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ウソをつくしか\\nなかったんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had to tell a lie. It was the only way.",
+   "status": "done"
   },
   {
    "id": "sc125_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だって、ボクにはもう……\\n楓しかいなかったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because Kaede... was all I had left.",
+   "status": "done"
   },
   {
    "id": "sc125_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時、紅葉おばさんを\\n　呼び寄せたのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who called Momiji-san back that day...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからボクは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so I...",
+   "status": "done"
   },
   {
    "id": "sc125_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでもボクは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, I...",
+   "status": "done"
   },
   {
    "id": "sc125_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣きそうなのを\\n我慢して……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I held back the tears that were about to come...",
+   "status": "done"
   },
   {
    "id": "sc125_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクなんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...was me.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓に、言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I told Kaede.",
+   "status": "done"
   },
   {
    "id": "sc125_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの日、\\n　楓が熱を出したことで\\n　ボク慌てちゃって……\\n　お父さんたちに\\n　電話をしたんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That day, when you got a fever, Kaede, I panicked... and I called my dad and mom on the phone.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が凄い熱を出して\\n　大変だって……\\n　このままじゃ\\n　死んじゃうかもって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I said it was terrible, Kaede had a really high fever... I said you might die if it kept up...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうしたら、\\n　お父さんたち、\\n　すぐに帰るからって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And they said they'd come home right away...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつもよりも\\n　ずっとずっと大急ぎで\\n　車を走らせて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They drove the car in a big, big hurry, way more than usual...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、\\n　事故が起きた……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then the accident happened...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクのせいで……\\n　事故が……\\n　起きたんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's my fault... the accident... happened...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクが、\\n　紅葉おばさんを……\\n　殺しちゃったんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm the one... who killed Momiji-san...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その日、少しだけボクらの\\n関係が変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day, things between us changed, just a little.",
+   "status": "done"
   },
   {
    "id": "sc125_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一番失くしたくないものが\\n残って、その代わり……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The thing I wanted least in the world to lose stayed with me. And in its place...",
+   "status": "done"
   },
   {
    "id": "sc125_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二番目に失くしたくない\\nものが失くなった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I lost the thing I wanted second least to lose...",
+   "status": "done"
   },
   {
    "id": "sc125_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね、\\n　お父さん。\\n　心配させちゃって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Dad. I made you worry.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくだ。\\n　子供が父親を心配させ\\n　ようなんて、百年早いぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You certainly did. You're a hundred years too young to go making your father worry.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、\\n本当に久しぶりに見る、\\nおじさんの笑顔だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the first time in a really long while that I'd seen Mikio-san smile.",
+   "status": "done"
   },
   {
    "id": "sc125_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも本当によかったよ。\\n　楓ちゃんが話せるように\\n　なって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I'm so glad you can talk again, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に久しぶりに見る、\\n桜の笑顔だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the first time in a really long while that I'd seen Sakura smile.",
+   "status": "done"
   },
   {
    "id": "sc125_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　わたしも、また桜ちゃんと\\n　話せて凄く嬉しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm super happy I get to talk to you again too, Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は笑えるように、なった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede could smile again.",
+   "status": "done"
   },
   {
    "id": "sc125_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ少し、\\nどこかぎこちないけど、\\nそれでも昔みたいに\\n笑ってくれるようになった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was still a little bit awkward somehow, but she'd started smiling for us like she used to.",
+   "status": "done"
   },
   {
    "id": "sc125_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それと同時に、\\nおじさんも桜も笑って\\nくれるようになった。\\nそれだけで、ボクも\\n本当に嬉しくなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then Mikio-san and Sakura started smiling, too. Just that was enough to make me really happy.",
+   "status": "done"
   },
   {
    "id": "sc125_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いったい何が\\n　きっかけになったかは\\n　分かりませんが、\\n　もう大丈夫です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't tell you what it was that brought her back, but she's going to be fine now.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「身体機能も完全に\\n　取り戻していますし、\\n　これなら多少休養さえ\\n　取れば、すぐに\\n　退院出来ますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Physically, she has made a complete recovery. With a little rest, she'll be able to go home very soon.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お医者さんもそう言って、\\n楓が元気になったのを\\n喜んでくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The doctor said so too, and he was glad that Kaede was better.",
+   "status": "done"
   },
   {
    "id": "sc125_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うん。ボクも嬉しい。\\n本当に嬉しい。\\n楓が、笑ってくれるんだ。\\nおじさんも、桜も、\\nみんな笑ってくれてるんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah. I'm happy, too. I'm really happy. Kaede's smiling. Mikio-san and Sakura, too. Everybody's smiling.",
+   "status": "done"
   },
   {
    "id": "sc125_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お医者さんは、\\n　体力が回復すれば\\n　すぐにでも退院できるって\\n　言ってたが、どうだ？\\n　どこか辛いところとか\\n　ないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The doctor said you can go home as soon as you've got your strength back. How are you feeling? Does it hurt anywhere?\"",
+   "status": "done"
   },
   {
    "id": "sc125_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、大丈夫。\\n　身体もなんともないから、\\n　すぐに退院できると\\n　思うよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I'm okay. I feel just fine, so I think I can go home real soon.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか……\\n　そうか、うん。\\n　本当に良かった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... I see. Good. I'm so glad...\"",
+   "status": "done"
   },
   {
    "id": "sc125_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その分なら、\\n　学校もすぐに来れるように\\n　なりそうだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then it looks like you'll be able to come back to school soon, too.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、大丈夫。\\n　また一緒に遊べるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I'll be okay. We can play together again.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「クラスのみんな、\\n　待ってるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Everybody in class is waiting for you.\"",
+   "status": "done"
   },
   {
    "id": "sc125_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたら、\\n桜だったら気付いちゃう\\nかもなって、それだけが\\n不安だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was just one thing I was worried about. That Sakura, if anyone, might notice.",
+   "status": "done"
   },
   {
    "id": "sc125_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が、ボクの方を\\n一度も見ようとして\\nいないことに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That Kaede hadn't tried to look my way, not even once.",
+   "status": "done"
   },
   {
    "id": "sc125_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもどうやら\\n平気だったみたいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But it looked like I was safe.",
+   "status": "done"
   },
   {
    "id": "sc125_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明るくてあったかい、\\nまるでコタツの中で\\nぬくぬくとしているような\\n気分。\\n楓が笑ってくれている\\nだけで、昨日とはまったく\\n違う部屋にいるみたいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's bright and warm, like being all snug under a kotatsu. Just because Kaede's smiling, it feels like a totally different room from yesterday.",
+   "status": "done"
   },
   {
    "id": "sc125_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うん。大丈夫。\\n良かったんだ。\\nやっぱり、\\n言って良かったんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah. It's okay. It was the right thing. I was right to tell her after all.",
+   "status": "done"
   },
   {
    "id": "sc125_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "多分、これから\\n少しガマンしなくちゃ\\nいけないだろうけど、\\nうん、大丈夫。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll probably have to put up with some stuff from now on, but yeah, it's okay.",
+   "status": "done"
   },
   {
    "id": "sc125_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "ボクは、\\nガマンは得意だから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm good at putting up with things.",
+   "status": "done"
   }
  ]
 }

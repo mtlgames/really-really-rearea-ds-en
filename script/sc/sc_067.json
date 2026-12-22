@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おお、稟くん、\\n　よく来たねえ。\\n　さあ、遠慮せず\\n　上がってくれたまえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ohh, Rin-kun, good of you to come! Now, now, don't be shy, come right in!\"",
+   "status": "done"
   },
   {
    "id": "sc067_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　お邪魔します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, thanks for having me.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓のやつは、\\n　今母さんと一緒に料理の\\n　練習中でねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our Kaede's in the middle of cooking practice with her mother just now, you see.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とある個人のために\\n　料理を覚えようと頑張る\\n　娘の姿。\\n　いやあ、父親として\\n　嬉しいやら寂しいやら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My daughter, striving to learn to cook for the sake of one certain individual! Ahh, as her father, I don't know whether to be happy or heartbroken.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓が料理覚えると\\n　何かあるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Does something happen when Kaede learns to cook?\"",
+   "status": "done"
   },
   {
    "id": "sc067_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやいや。稟くんが\\n　もう少し大人になれば\\n　自然に分かることさ。\\n　だからまあ、楓のことは\\n　頼んだよ。稟くん\\n　だったら、私もガマン\\n　出来そうだからねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, no. You'll understand by yourself when you're a little more grown up, Rin-kun. So, well, take good care of Kaede for me. If it's you, Rin-kun, I believe even I could bear it.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんは、いつもより\\n大きく笑いながら、\\nボクを台所の方に\\n案内してくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san laughed louder than usual and led me to the kitchen.",
+   "status": "done"
   },
   {
    "id": "sc067_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、ここだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here we are.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋の奥の方で、\\n一生懸命に包丁の音を\\n立てている楓と、\\n紅葉おばさんの姿が\\n見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the far end of the room, I could see Kaede, chopping away with all her might, and Momiji-san.",
+   "status": "done"
   },
   {
    "id": "sc067_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、そこ。急がないって\\n　言ったでしょ……\\n　ゆっくりでいいから\\n　大きさを整えましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, stop there. I told you not to rush, didn't I...? Take it slowly, and make all the pieces the same size.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、テレビの中の先生は\\n　もっと早かったよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But the teacher on TV was way faster.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれは当然ながら\\n　それだけの練習を\\n　しているの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's because she's done all the practice it takes, of course.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それとも何かな？\\n　楓は、お料理の練習始めて\\n　わずか数日で、この\\n　お母さんをあっさり\\n　乗り越えられると思ってる\\n　のかなあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Or what's this? Do you think you can breeze right past your own mother just a few days after you started practicing, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc067_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お母さん怖い……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mom, you're scary...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この私だって、\\n　最初は傷薬とバンソウコウ\\n　がお友達だったの。\\n　それを一度も経験せずに\\n　通り抜けようなんて、\\n　お母さんに対する冒涜よ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even I started out with ointment and Band-Aids for my best friends. Trying to slip through without going through that even once is blasphemy against your mother.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、こら。\\n　調味料の分量は最初は\\n　ちゃんと量りなさい。\\n　塩と砂糖を間違えただと\\n　か、洗剤でお米を研ぐ、\\n　みたいな漫画的失敗は\\n　許しませんからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, hey! Measure your seasonings properly at first. I will not tolerate comic-book blunders like mixing up the salt and the sugar, or washing the rice with dish soap.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最初から自分は\\n　プロの料理人みたいな\\n　ことが出来る、なんて\\n　思ったら大間違い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you think you can do what a professional chef does right from the start, you are very much mistaken.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, ma'am.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いい、楓。少なくとも今の\\n　あなたは、料理に関しては\\n　ただの素人なの。\\n　ピラミッドの底辺なの。\\n　いわゆる虫ケラなの。なん\\n　の役にも立たないの戦力外\\n　なのゴミなのカスなの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen, Kaede. Right now, when it comes to cooking, you are a mere amateur. You are the bottom of the pyramid. You are what we call a worm. You're no use to anyone, you're dead weight, you're garbage, you're dregs.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなに？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That bad?\"",
+   "status": "done"
   },
   {
    "id": "sc067_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなに。\\n　はい、復唱。繰り返し」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That bad. All right, repeat after me! Say it back.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、わたしはただの\\n　素人です。\\n　ピラミッドの底辺です。\\n　虫ケラです。戦力外です。\\n　ゴミですカスです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I am a mere amateur. I am the bottom of the pyramid. I am a worm. I am dead weight. I am garbage, I am dregs...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、もう一回」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, once more!\"",
+   "status": "done"
   },
   {
    "id": "sc067_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わたしはただの\\n　素人ですっ。\\n　ピラミッドの底辺ですっ。\\n　虫ケラです戦力外です\\n　ゴミですカスです……\\n　ううううう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am a mere amateur! I am the bottom of the pyramid! I am a worm, I am dead weight, I am garbage, I am dregs... Uuuuuu...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいよろしい。\\n　料理なんていうのは、\\n　本をよく読んで、味見を\\n　しながらその通りに\\n　作れば、明らかにおかしい\\n　失敗なんてものはしない\\n　ものなの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, very good. Now, cooking is a thing where, if you read the book carefully and do just what it says, tasting as you go, you will never make any truly bizarre mistakes.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それをするのは、自分は\\n　プロにも負けない逸材だー\\n　才能があるはずだー……\\n　なんて勘違いをして好きに\\n　作るから。まずは自分に\\n　そんな腕はないんだって\\n　ことを自覚しなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The people who do are the ones who get the wrong idea, 'I'm a prodigy who can beat the pros, I must have talent,' and cook however they please. So first of all, be aware that you have no such skill.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……ゴミとして\\n　カスとしてお料理をさせて\\n　いただけることを神様に\\n　感謝しながら一生懸命本の\\n　通りにつくらせて\\n　いただきます……\\n　うううううううう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, ma'am... I will thank God that garbage and dregs like me are allowed to cook at all, and make it just like the book says with all my might... Uuuuuuuuu...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えっとお……\\n　さすがにちょっと\\n　かわいそうな気が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ummm... I kinda feel sorry for her now...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ゴミですカスです\\n　芙蓉楓あらため\\n　不要楓ですぅぅぅぅ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am garbage, I am dregs, I am no longer Kaede Fuyou, I am Kaede Few-Useeee...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うえーん……\\n　わたし、わたしぃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Waaah... I'm, I'm...\"",
+   "status": "done"
   },
   {
    "id": "sc067_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "泣きじゃくりながら料理を\\n続ける楓に、ボクは何も声が\\nかけられなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede went on cooking while she sobbed, and I couldn't find a single thing to say to her.",
+   "status": "done"
   },
   {
    "id": "sc067_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ……母さんの\\n　教えは、相変わらず\\n　魂に染み渡るなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh... Mother's teachings sink deep into the soul, as always.\"",
+   "status": "done"
   },
   {
    "id": "sc067_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これって……\\n　心の傷っていうやつに\\n　なるんじゃないの、\\n　おじさん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't this what they call... emotional scars, sir...?\"",
+   "status": "done"
   },
   {
    "id": "sc067_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは心の中で、\\nただがんばれって言うしか\\n出来なかった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All I could do was tell her \"hang in there\" inside my head...",
+   "status": "done"
   }
  ]
 }

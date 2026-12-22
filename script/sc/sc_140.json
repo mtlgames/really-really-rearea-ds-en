@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっ待たせー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry to keep you waiting♪\"",
+   "status": "done"
   },
   {
    "id": "sc140_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "にこやかな笑顔と共に、\\n桜はぴょこんと姿を見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a sunny smile, Sakura popped into view.",
+   "status": "done"
   },
   {
    "id": "sc140_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、ちゃんと置いてきた\\n　みたいだな、でかいのは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good, I see you left the big guy at home.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、\\n　あれを置いてくるための\\n　再集合だよ。\\n　うう、重かった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Leaving it at home was the whole point of meeting up again. Uuu, it was so heavy...\"",
+   "status": "done"
   },
   {
    "id": "sc140_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから持ってやろうかって\\n　言ってたんだけどなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why I kept offering to carry it for you.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいんだよ。\\n　重かったけど、\\n　りんくんの重みだもん。\\n　私自身で感じていたかった\\n　から」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's fine. It was heavy, but that's the weight of Rin-kun, you see. I wanted to feel it for myself.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのりんくんが、\\n　俺を重ねての稟くんだった\\n　ら嬉しいんだけどな、\\n　まあ、ぬいぐるみに嫉妬\\n　しても仕方ないけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd be happy if that Rin-kun was a Rin-kun that stood for me, you know. Well, there's no use being jealous of a plush toy, though.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ちなみにだけど、\\n　制服に着替えたところで\\n　桜は関係者じゃないって\\n　こと知ってるか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, just for the record, you do know that changing into your uniform doesn't make you any less of an outsider, right, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc140_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……すでに着替えてきて\\n　から言われても困っちゃ\\n　うんですけどぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's a bit of a problem if you tell me that after I've already changed...\"",
+   "status": "done"
   },
   {
    "id": "sc140_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、見かけによらず\\n　オープンな学園だから、\\n　なんとかなるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, this school's more open than it looks. We'll manage somehow.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、俺は昇降口へと\\n歩き始めた。\\n慌てて駆け出した桜が、\\n俺の横にならぶ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, I started walking toward the entrance. Sakura hurriedly ran after me and fell into step at my side.",
+   "status": "done"
   },
   {
    "id": "sc140_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ稟くん。\\n　私もちなみに、\\n　なんだけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, Rin-kun. Just for the record, on my side, too...\"",
+   "status": "done"
   },
   {
    "id": "sc140_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきの当ってるからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What you said before? You guessed right.\"",
+   "status": "done"
   },
   {
    "id": "sc140_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc140_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思わず立ち止まる俺を、\\nイタズラっぽく笑ってる桜。\\nさっきのって……さっきの？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stopped in my tracks, and Sakura gave me a mischievous smile. What I said before... Before?",
+   "status": "done"
   },
   {
    "id": "sc140_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『そのりんくんが、俺を\\n　重ねての稟くんだったら\\n　嬉しいんだけどな、\\n　まあ、ぬいぐるみに嫉妬\\n　しても仕方ないけど』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'I'd be happy if that Rin-kun was a Rin-kun that stood for me, you know. Well, there's no use being jealous of a plush toy, though.'",
+   "status": "done"
   },
   {
    "id": "sc140_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、れっつごー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, let's gooo♪\"",
+   "status": "done"
   },
   {
    "id": "sc140_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "唖然と立ちすくむ俺を\\n尻目に、校舎の中へと\\n入っていく桜。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving me rooted to the spot in astonishment, Sakura went off into the school building.",
+   "status": "done"
   },
   {
    "id": "sc140_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……やるなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...She's good...\"",
+   "status": "done"
   },
   {
    "id": "sc140_0019",
@@ -305,8 +305,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺は敗北宣言よろしく\\n呟くと、慌てて桜の後を\\n追った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I murmured it like a declaration of defeat, and hurried after Sakura.",
+   "status": "done"
   }
  ]
 }

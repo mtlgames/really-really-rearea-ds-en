@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、起きる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin. Wake up...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……時間……\\n　遅刻する……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... Time... Will be late...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "耳元で囁かれる甘い声。\\nなんていうか聞いてて\\n心地いい。\\nこのままもう一眠り……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A soft voice whispering right by my ear. It's kind of soothing to listen to. Maybe I'll sleep just a little longer...",
+   "status": "done"
   },
   {
    "id": "sc057_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟……\\n　気持ちいい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin... Sleepy...?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はい、気持ちいいです……\\n気持ちいいから\\n寝かせて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, very sleepy... So please let me sleep...",
+   "status": "done"
   },
   {
    "id": "sc057_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心の中で呟いて、海の底に\\nゆっくりと沈んでいくような\\n感覚。\\nそのまま静かに目を閉じて、\\nその感覚に身をすべて任す。\\nただ沈むがままに……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Murmuring that in my mind, I feel as if I'm slowly sinking to the bottom of the sea. I quietly close my eyes and give myself up to it. Just sinking, down and down...",
+   "status": "done"
   },
   {
    "id": "sc057_0006",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不意に、身体が重くなる。\\n何かが首に抱きついた\\nように……何かが……\\n首に……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Suddenly my body gets heavy. As if something's grabbed hold of my neck... Something... on my neck...",
+   "status": "done"
   },
   {
    "id": "sc057_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "抱きついたままっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And it's not letting go!",
+   "status": "done"
   },
   {
    "id": "sc057_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は努力と根性で、\\n強引に目を開く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By sheer effort and willpower, I forced my eyes open.",
+   "status": "done"
   },
   {
    "id": "sc057_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……あったかい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... Warm...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……プリムラさん、\\n　人の首筋に抱きついて、\\n　何していらっしゃい\\n　ますか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Primula-san, may I ask what you're doing, hanging on to a person's neck?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「添い寝」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Naptime.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そんなあっさりと\\n　言われても……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't just say that like it's nothing...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の首にその顔を擦り寄せ\\nながら、ピッタリ密着され\\nてるプリムラさん。\\nなんというか、柔らかくて\\n気持ちいい……\\nじゃなくてだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula-san was curled up on top of the covers like an oversized cat, butting her head against my neck. Honestly, she's as warm and cozy as a hot-water bottle... No, wait, that's not the point.",
+   "status": "done"
   },
   {
    "id": "sc057_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで、俺の部屋で\\n　寝てますか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why are you sleeping in my room?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、起きない。\\n　起きないから、\\n　起きるまで一緒……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin doesn't wake up. Doesn't wake up, so... staying until Rin wakes up...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、起きないも何も、\\n　前も言ったが俺は\\n　今夏休み……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never mind waking up. I told you before, I'm on summer vaca—\"",
+   "status": "done"
   },
   {
    "id": "sc057_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、今日は登校日だって\\n　言ってた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin said today is... attendance day.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「中でも寝てばかりってのは\\n　いけないな。うん。よし、\\n　起きようかプリムラ。\\n　今日も一日頑張ろー、\\n　おー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"—tion, and even then, one mustn't just sleep all the time. Nope. All right, let's get up, Primula! Let's do our best today, too! Yeah!\"",
+   "status": "done"
   },
   {
    "id": "sc057_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……壊れた……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... broken...?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラさんの\\nストレートな一撃……\\nすいません、完全に\\n忘れてました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A direct hit from Primula-san... I'm sorry, I'd completely forgotten.",
+   "status": "done"
   },
   {
    "id": "sc057_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しっかし、気付けば\\n　もう登校日か。\\n　夏休みなんてあっという間\\n　だよなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, it's attendance day already, huh? Summer vacation goes by in a flash...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一月なんて実際はそれほど\\n　長くないですからね。\\n　少し楽しいことがあれば\\n　あっ、という間に\\n　過ぎちゃいます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A month isn't actually all that long, after all. If there's even a little something fun, it's gone just like that.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、今日は\\n　終わったら亜沙先輩と家、\\n　でしたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll be going to Asa-senpai's house after school today, won't you, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "席についた俺の前に\\nご飯の盛られた茶碗を\\n置きながら楓が尋ねてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede asked me this as she set a bowl heaped with rice in front of my seat.",
+   "status": "done"
   },
   {
    "id": "sc057_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。ちょっと\\n　荷物持ちやってくる。\\n　ついでに美味いものでも\\n　ご馳走になってくるつもり\\n　だけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm off to carry some bags for her. I do plan on getting treated to something tasty while I'm at it, though.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昨日電話で話しました\\n　けど、何作ろうかなって\\n　かなり張り切って\\n　ましたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I talked to her on the phone yesterday, and she was very excited about what she was going to make.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そいつは期待\\n　出来そうだな。\\n　なんといっても\\n　楓の師匠だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that sounds promising. She's your master in the kitchen, after all, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな。\\n　私の腕じゃあ、\\n　まだまだ亜沙先輩を\\n　師匠なんて呼べませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no. With skills like mine, I couldn't possibly call Asa-senpai my master yet!\"",
+   "status": "done"
   },
   {
    "id": "sc057_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大慌てで両手を振って\\n謙遜する楓。\\n亜沙先輩の料理の腕は\\n確かだけれど、楓だって\\n決して負けてはいない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede hurriedly waved both hands in modesty. There's no doubting Asa-senpai's skill as a cook, but Kaede certainly isn't losing to her.",
+   "status": "done"
   },
   {
    "id": "sc057_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この前、亜沙先輩\\n　言ってたぞ。\\n　俺好みの味に関しては、\\n　楓の方が先生だってな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai said it herself the other day. When it comes to flavors I like, you're the teacher, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それはっ……\\n　あの……\\n　自信あります……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's...! Um... I am confident about that...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、恥ずかしさの\\nあまりに俯いてしまう楓。\\nそれだけ俺の好みを研究して\\nくれたっていうのは嬉しい\\nことだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Kaede hung her head, overcome with embarrassment. It makes me happy to know she's studied my tastes that thoroughly.",
+   "status": "done"
   },
   {
    "id": "sc057_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、楓、時間」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin. Kaede. Time.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc057_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "シンクロしつつ振り向いた\\n先、プリムラの手にしていた\\n円い文字盤は、現実の\\n厳しさを刻んでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We turned around in perfect sync, and the round clock face in Primula's hands was ticking out just how harsh reality is.",
+   "status": "done"
   },
   {
    "id": "sc057_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やばい！\\n　楓、走るぞ！！\\n　急がないと遅刻だ！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C-Crap! Kaede, we've gotta run!! If we don't hurry, we'll be late!!!\"",
+   "status": "done"
   },
   {
    "id": "sc057_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ミニゲーム\\n『リアリア猛レース』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Minigame: \"ReaRea Mad Dash\"",
+   "status": "done"
   },
   {
    "id": "sc057_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プレイヤーを操作して、\\n遅刻しないように走り\\n学校までの到着タイムを\\n競うミニゲームです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In this minigame, you control a runner and race to reach school in the best time you can, without being late.",
+   "status": "done"
   },
   {
    "id": "sc057_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プレイヤーを十字ボタン、\\nもしくはタッチペンの\\nラインのタッチによる操作\\nで出現する障害物を\\nかわしていきましょう。\\n障害物をかわすと一定時間\\nスピードが上がります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Move your runner with the +Control Pad, or by touching a lane with the stylus, and dodge the obstacles that appear. Each obstacle you dodge raises your speed for a while.",
+   "status": "done"
   },
   {
    "id": "sc057_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうしてもライン移動で\\nかわせないときは、\\n障害物をタッチペンで\\nタッチすると除去する\\nことができます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If there's no way to dodge an obstacle by changing lanes, you can touch it with the stylus to remove it.",
+   "status": "done"
   },
   {
    "id": "sc057_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし除去すると\\nスピードが少し下がる\\nのでなるべくかわすように\\nしましょう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Removing one slows you down a little, though, so try to dodge whenever you can.",
+   "status": "done"
   },
   {
    "id": "sc057_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "また、画像内にある\\n稟人形にぶつかると\\n上画面に応援メッセージ\\nが出てきます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If you run into one of the Rin dolls on the screen, a cheer message appears on the top screen.",
+   "status": "done"
   },
   {
    "id": "sc057_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この表示された応援\\nメッセージをマイクに\\n向かって読むことで、\\nキャラを応援します。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Read the message aloud into the microphone to cheer your character on.",
+   "status": "done"
   },
   {
    "id": "sc057_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "応援されたキャラは\\n一定時間無敵で\\nダッシュを行います。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A character who's been cheered on is invincible for a while and breaks into a dash.",
+   "status": "done"
   },
   {
    "id": "sc057_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしがらずに\\n応援しましょう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't be shy, cheer away!",
+   "status": "done"
   },
   {
    "id": "sc057_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ダッシュを上手く\\nつかいつつ、障害物を\\nさけるのがこのゲーム\\nのポイントです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The key to this game is to make good use of your dashes while avoiding the obstacles.",
+   "status": "done"
   },
   {
    "id": "sc057_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでは、\\nレッツ・スタート！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All right, let's start!",
+   "status": "done"
   },
   {
    "id": "sc057_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はぁ、はぁ、はぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haah, haah, haah...\"",
+   "status": "done"
   },
   {
    "id": "sc057_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やばい。\\n体力の限界が……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is bad. I'm just about at my limit...",
+   "status": "done"
   },
   {
    "id": "sc057_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし遅刻なんて\\nもってのほかだ。\\n何を言われるか\\nわかったもんじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But being late is out of the question. There's no telling what I'd have to listen to.",
+   "status": "done"
   },
   {
    "id": "sc057_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くっ……\\n　もうひと頑張りだ！\\n　行くぞ楓！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Khh... Just a little more! Let's go, Kaede!!\"",
+   "status": "done"
   },
   {
    "id": "sc057_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はぁはぁ……\\n　なんとか着いたな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haah, haah... We made it, somehow.\"",
+   "status": "done"
   },
   {
    "id": "sc057_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "全力疾走のおかげで\\nなんとか遅刻は\\n免れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Thanks to our all-out sprint, we just barely escaped being late.",
+   "status": "done"
   },
   {
    "id": "sc057_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし肺が痛い。\\n楓も苦しそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But my lungs hurt. Kaede looks like she's in pain, too.",
+   "status": "done"
   },
   {
    "id": "sc057_0056",
@@ -860,8 +860,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「……これからは\\n　毎朝ランニングを\\n　しようか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Maybe we should go for a run every morning from now on.\"",
+   "status": "done"
   }
  ]
 }

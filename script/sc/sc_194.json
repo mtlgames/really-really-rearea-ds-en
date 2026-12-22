@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みなさん、おはよう\\n　ございま……す？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, everyo... ne?\"",
+   "status": "done"
   },
   {
    "id": "sc194_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん？\\n　リムちゃん、\\n　何か機嫌悪くないですか？\\n　あの表情……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun? Doesn't Rim-chan seem to be in a bad mood? That expression...\"",
+   "status": "done"
   },
   {
    "id": "sc194_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昨日の疲れがまだ\\n　取れてないのかもな。\\n　まだ眠たそうだが……\\n　大丈夫、記憶を取り戻す\\n　までは疲れたなんて\\n　言ってられないさ。\\n　だから気にするな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe she still hasn't shaken off yesterday's fatigue. She does look sleepy... but it's all right. Until we get those memories back, we can't afford to say we're tired. So don't worry about it.\"",
+   "status": "done"
   },
   {
    "id": "sc194_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かりました。\\n　それじゃあ、今日も\\n　よろしくお願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I understand. Well then, I'm counting on you again today.\"",
+   "status": "done"
   }
  ]
 }

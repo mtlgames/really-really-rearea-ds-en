@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー来た来たー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, they're here, they're here!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちの姿をいち早く\\n見つけたシアが、\\n大きく手を振って、\\n集合位置を教えてくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia was the first to spot us, and she waved her arms wide to show us where everybody was meeting.",
+   "status": "done"
   },
   {
    "id": "sc063_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんなシアの姿に、\\n他のみんなもすかさず\\n反応した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And when they saw Sia waving, all the others reacted at once.",
+   "status": "done"
   },
   {
    "id": "sc063_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅いぞー、稟ちゃーん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're laaate, Rin-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟って結構お寝坊さん\\n　なのよね。そこがまた\\n　可愛いんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're kind of a sleepyhead, aren't you, Rin? Not that it isn't cute.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さん、おはよう\\n　ございますわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning to you, Rin-san.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おにーさん、\\n　ちょっぴり遅刻です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're just a teeny bit late, Rin-oniisan.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、おっきい遅刻」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, big late.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこには既に、俺達以外\\n全員の顔が揃っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everybody except the two of us was already there.",
+   "status": "done"
   },
   {
    "id": "sc063_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すみません。\\n　私の準備が手間取って\\n　しまって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm sorry. It took me too long to get ready...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、土見くんの分まで\\n　全部準備してるわけだし、\\n　仕方ないわよねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you do have to get everything ready for Tsuchimi-kun too, so I guess it can't be helped.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、\\n　土見くんは会費二倍なの\\n　ですよー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And therefore, Tsuchimi-kun pays double the fee, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、横暴だっ！\\n　予算の組み直しを\\n　要求するっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's tyranny! I demand a revision of the budget!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「横暴かどうか、みんなに\\n　確認してみるかい？\\n　麻弓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Shall we ask everyone whether it's tyranny or not, Mayumi?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいは〜い♪\\n　公平な生活は、\\n　まずは公平な意見から。\\n　民意の集計は、みなさん\\n　おなじみ日本野獣の会の\\n　緑葉樹さん、よろしく\\n　お願いしま〜す」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay♪ A fair life begins with fair opinions. And here to count the will of the people is a man you all know well, from the Wild Beast Society of Japan: Itsuki Midoriba-san. Over to youuu!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、ご紹介に預かり\\n　ました、日本野獣の会\\n　会員、緑葉樹です。\\n　それではお集まりの\\n　みなさん、賛成と思われる\\n　方、お手をどうぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you for that introduction. Itsuki Midoriba, member of the Wild Beast Society of Japan. Now then, ladies and gentlemen, all those in favor, please raise your hands.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "爽やかな樹の笑顔のもと、\\nおずおずといくつかの手が\\n挙がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Itsuki's fresh and breezy smile, a few hands timidly went up.",
+   "status": "done"
   },
   {
    "id": "sc063_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね、稟くん……\\n　今月お小遣いちょーっぴり\\n　厳しいのっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, Rin-kun... My allowance is juuust a little tight this month!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、愛のムチって\\n　いうしね。たまには」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, they do say you've gotta be cruel to be kind. Once in a while.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅刻はダメ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Late is bad.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いくつかの手が……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A few hands...",
+   "status": "done"
   },
   {
    "id": "sc063_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この時雨亜沙っ！\\n　ここでＮＯと言えるほどに\\n　裕福な生活は送って\\n　おりませーんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Asa Shigure! Do not live a life of such luxury that I could say NO at a time like thiiis!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙ちゃんが\\n　お望みのままに♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whatever Asa-chan desires♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、あのあの、\\n　あたしはその……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? U-Um, um, I'm, well...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、今月新しいお洋服\\n　買っちゃったんですーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I went and bought new clothes this monthhh!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、私たちは当然\\n　賛成なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, and we're in favor too, naturally, so there♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いくつか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A few...",
+   "status": "done"
   },
   {
    "id": "sc063_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、\\n　楓以外全員かいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait, that's everybody except Kaede!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「賛成８、反対２。\\n　会場の麻弓さーん。\\n　以上の結果となりました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eight in favor, two against. Mayumi-san, at the venue? Those are the final results.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、緑葉さん大変\\n　ご苦労様でしたー。\\n　これこそが民主主義。\\n　これこそが国民主権！\\n　私たちは、民意の反映に\\n　全力で尽くします！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you so much for all your hard work, Midoriba-san! This is democracy. This is the sovereignty of the people! We will do everything in our power to see the will of the people reflected!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こういうときだけ\\n　やたらと協力体制作り\\n　やがって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The only time you two ever cooperate is for something like this...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「以上、みんなのお金が私の\\n　財産、麻弓＝タイムと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This has been Mayumi Thyme, for whom everybody's money is her own personal fortune, and...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「男に払う金はない。\\n　緑葉樹がお送り致し\\n　ましたーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Itsuki Midoriba, who has no money to spend on men. Good night!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前ら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You two...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "民主主義なんて嫌いだ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hate democracy...",
+   "status": "done"
   },
   {
    "id": "sc063_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、私も\\n　半分出しますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, I'll pay half of it.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……ここは\\n　動じずに払ってこそ、\\n　器の大きさを示せるって\\n　もんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... Paying up without batting an eye is how a man shows what he's made of.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだー。\\n　頑張れ男の子ー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right! Go for it, be a man!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩はもう少し\\n　女の子を頑張って\\n　下さいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai, please try a little harder to be a lady!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃきゃきゃあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek, eek, eek♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……あんたら、\\nいったいどういう妄想を\\nしましたか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...And what sort of fantasy are you two having, exactly...?",
+   "status": "done"
   },
   {
    "id": "sc063_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、これで\\n　とりあえずの精算が\\n　終わったわけ\\n　だけれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that settles the bill for the time being, but...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、遅刻を責める前に\\n　一つだけ確認しておきたい\\n　ことがある」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, before we take you to task for being late, there is just one thing I wish to confirm.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……気安く人の肩に腕を\\n　回すな。\\n　というか、充分以上に\\n　責められた気がするのは\\n　俺の気のせいか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Don't throw your arm around me like we're pals. And am I imagining it, or have I already been taken to task more than enough?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気のせいだ。\\n　楓ちゃんの弁当は\\n　どうなった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're imagining it. What has become of Kaede-chan's lunch...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「血走った目で\\n　そういうことを聞かれると\\n　全速力で逃げ出したく\\n　なるな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When you ask me that with bloodshot eyes, I get the urge to run away at full speed...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえずは安心しろ。\\n　頑張って用意してくれた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You can relax. She worked hard and got it made.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、多少の遅刻は\\n　仕方ないんじゃないか、\\n　みんな！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'd say a little lateness can't be helped, can it, everyone!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんといっても\\n　相思相愛な若き男女が\\n　一つ屋根の下。\\n　その気になれば朝まで\\n　だって起きていることも\\n　あるさっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all, here we have a young man and a young woman, deeply in love, under one roof. If the mood takes them, they may even sit up hand in hand until the break of dawn!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……別に夜更かしする\\n　ことくらいは普通に\\n　あるが、随分含みの\\n　ある言い方だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Staying up late is a perfectly normal thing to do, but you make it sound awfully loaded.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんなに誤解される\\n　からやめてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Cut it out. Everyone's going to get the wrong idea.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "庇っているのか煽って\\nいるのか分からないと\\n見せつつ、実は絶対\\n後者だろうと思われる\\n樹の演説。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki's speech made it hard to tell whether he was covering for me or fanning the flames, but I was certain that it was the latter.",
+   "status": "done"
   },
   {
    "id": "sc063_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあさすがにいつもの\\nことなので、こんなの\\nを真に受けたりは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, he was always like this, so surely nobody would take him seri...",
+   "status": "done"
   },
   {
    "id": "sc063_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えぇーっ……稟くん、\\n　ほんとに？\\n　朝までカエちゃんと一緒に\\n　なにしてるのっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whaaat...!? Rin-kun, is that true? What do you and Kae-chan do together until morning!?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それって\\n　そういうこと！？\\n　そういうことなの、稟！？\\n　楓ずるいー！！\\n　稟、あたしもー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So that's how it is!? You two hold hands all night, Rin!? No fair, Kaede!! Rin, me tooo!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……思いっきり\\n　真に受けてますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...They're taking him completely seriously.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いくらなんでも\\n　時と場合は考えます！\\n　約束の前日になんて……\\n　あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Even I consider the time and the place! The night before a promise, I would never... Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……語るに落ちるとは、\\nまさにこのことか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Condemned by her own mouth. This must be what they mean by that.",
+   "status": "done"
   },
   {
    "id": "sc063_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "というか楓さん、\\n誤解を招くような\\n言い方はやめて下さい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede-san, kindly refrain from putting things in a way that invites misunderstandings.",
+   "status": "done"
   },
   {
    "id": "sc063_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時々は一緒に朝まで\\n　起きてるわけね。\\n　恋人同士の夜更かしって\\n　何するのかしらね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So sometimes you do sit up together till morning, huh? What do couples even find to talk about all night long?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、墓穴」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede dug own grave.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、それは、\\n　あの、でも稟くんですし、\\n　あ、あうう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I, that's, um, but it's Rin-kun, so, a-auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……\\n　いくらそういう仲とは\\n　分かっていても、\\n　やっぱり羨ましいの\\n　です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu... I know the two of you are a couple, but I'm still jealous, I really am...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ稟は男の子だし、\\n　楓は女の子だし、\\n　好き合ってれば必然よね。\\n　でも、いいなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Rin and Kaede like each other that much, so staying up talking all night is bound to happen. Still, must be nice...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前ら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You guys...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「朝の日差しの中、\\n　目覚めて最初に見る\\n　稟さんの寝顔……\\n　まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"One goes to wake him in the morning sunlight, and the very first thing one sees is Rin-san's sleeping face... My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「目の前で気持ちよさそうに\\n　眠ってる稟おにーさん……\\n　寝言であたしの名前を\\n　呼んでくれたりして……\\n　きゃきゃきゃあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-oniisan, dozing so happily right in front of me... and then he calls my name in his sleep... Eek, eek, eek♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だめですよっ。\\n　稟くんが最初に呼んで\\n　くれる名前は、\\n　私なんですからっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You can't! The first name Rin-kun calls has to be mine!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓さんの\\n　自己主張……\\n　まままあっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, Kaede-san is standing up for herself... My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあ、楓さんと\\n　おにーさんの大人の関係、\\n　きゃきゃきゃあっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek, Kaede-san and Rin-oniisan are just like newlyweds! Eek, eek, eek♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「君達……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All of you...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、愛されてるねえ、\\n　稟。殴っていいかい？\\n　記憶も飛ぶほど刺激的に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, aren't you loved, Rin. May I punch you? Stimulatingly enough to knock out your memory?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、庇う気\\n　ないだろ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You have no intention of covering for me, do you...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いやまあ、俺が樹の\\n立場だったら、\\nやっぱりいじめまくったと\\n思うけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if I were in Itsuki's place, I'm sure I'd have picked on me mercilessly too.",
+   "status": "done"
   },
   {
    "id": "sc063_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただいろいろ想像を\\nめぐらせて頂いて\\n申し訳ないが、俺と楓はまだ\\nプラトニックな関係だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But I'm sorry to say, after all the imagination you've put into it, that Kaede and I are still a perfectly proper couple.",
+   "status": "done"
   },
   {
    "id": "sc063_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二人とも大人になったら……\\nという暗黙の了解というか。\\nおじさんに対する義理立てと\\nいうかだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The future can wait until we're both grown up... Call it an unspoken understanding. Or call it what I owe to Mikio-san.",
+   "status": "done"
   },
   {
    "id": "sc063_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、あのあの、\\n　稟おにーさんの、\\n　楓お姉さんに対する\\n　告白ってどういうもの\\n　だったんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, um, um, how did Rin-oniisan tell Kaede-oneesan that he loved her?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、それ私も\\n　聞きたいッスー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooh, I totally wanna hear that too!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「右に同じー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Same here!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あなた達……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You people...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「実はねえ、とある夜に\\n　牛乳を買いに出ようとした\\n　楓を稟ちゃんが\\n　追っかけてー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Weeell, actually, one night Kaede was heading out to buy some milk, and Rin-chan went running after her, and...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、なんであんたが\\n　知ってんだ\\n　こんちくしょーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, how the hell do you know about that, dammit!?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　すみません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんの決意の\\n　結果だもんねー。\\n　女の子なら誰かに聞いて\\n　ほしくなっちゃうものよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's what came of Rin-chan's resolve, after all. Any girl would end up wanting somebody to hear about it.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "決意の結果だからこそ、\\n内緒にしていてくれませんか\\nねえ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Precisely because it came of my resolve, I'd have liked you to keep it to yourself...",
+   "status": "done"
   },
   {
    "id": "sc063_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『決意』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Resolve\"",
+   "status": "done"
   },
   {
    "id": "sc063_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "機会は待つものではなく作る\\nもの。一緒に牛乳を買いに\\n行ったことが今の状況を生ん\\nだように、向こうが行動を終\\nえる前にこちらから飛び込む\\nくらいの意思が必要だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You don't wait for a chance, you make one. Going to buy milk together led to where things are now. In the same way, you need the will to jump in yourself before the other side has finished making its move.",
+   "status": "done"
   },
   {
    "id": "sc063_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さてまあ、土見くん\\n　いぢりも八分目くらいに\\n　しておいて、本日の\\n　メインといきましょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, let's stop teasing Tsuchimi-kun at about eighty percent full, and move on to today's main event.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今ので八分かよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was only eighty percent!?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「六分くらいの方が\\n　よかったかしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would sixty percent have been better?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「八分で\\n　お願いします……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eighty percent will do, please...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は完全なる敗北をその胸に\\n刻み込みながら、すごすごと\\n引き下がる。\\n負け犬。そう呼ばれる者達\\nは、きっと今の俺のような\\n気持ちで日々を生きているん\\nだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With my total defeat carved deep into my heart, I slunk away. A loser. I bet the people they call by that name go through every day feeling just the way I do now...",
+   "status": "done"
   },
   {
    "id": "sc063_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、奥の方に\\n　いい場所見つけて\\n　あるから、乗り込むの\\n　ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay then, I found us a good spot farther in, so let's move out, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は言うと、\\n芝生に入るな、という\\n注意がないのをいいことに\\n柵の中へと堂々と\\n入り込んでいく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Mayumi marched boldly over the fence, taking full advantage of the fact that there was no sign telling us to keep off the grass.",
+   "status": "done"
   },
   {
    "id": "sc063_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、そんな注意が\\n　あっても、抜いてどこかに\\n　捨てちゃうのですよ〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, even if there was a sign, I'd just pull it up and toss it away somewhere, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様達が来た時から\\n　そんなものは\\n　ありませんでした、\\n　で完全解決だからねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There was no such thing here when we arrived. That's all one has to say, and the matter is completely resolved.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この国は民主主義の国、\\n　いわゆる数が力、\\n　数がすべて、数が正義！\\n　この人数で訴えれば\\n　問題無しっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This country is a democracy! In other words, numbers are power, numbers are everything, numbers are justice! With this many of us to plead our case, there's no problem!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それはさっき嫌というほど\\n　思い知った……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I learned that lesson a little while ago, more than I ever wanted to...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様は、負ける戦は\\n　しない主義だよ、稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The great Itsuki makes it a principle never to fight a losing battle, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お前の場合は、負けた戦でも\\n情報操作で勝ったことに\\nする、の間違いだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In your case, I think you mean that you manipulate the information until even a battle you lost becomes one you won.",
+   "status": "done"
   },
   {
    "id": "sc063_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "女性陣の手によって\\n着々と準備が進む宴会会場を\\n眺めながら、俺は心の中で\\n呟いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I muttered that in my heart as I watched the girls steadily turn the place into a proper party venue.",
+   "status": "done"
   },
   {
    "id": "sc063_0102",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "暴走するのに時間は\\nいらなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It took no time at all for things to run wild.",
+   "status": "done"
   },
   {
    "id": "sc063_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓と樹、二人の乾杯の\\n音頭とともに、祭事実行破壊\\n委員長『時雨亜沙』先輩が\\n突撃をかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment Mayumi and Itsuki had led us in a toast, Asa Shigure-senpai, Chairwoman of the Festival Planning and Demolition Committee, went on the attack.",
+   "status": "done"
   },
   {
    "id": "sc063_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この人は女を捨ててるのでは\\nないかと思えるギリギリの\\n攻撃を繰り広げ、\\nシアとネリネが後へと続く。\\nそして、それを煽る麻弓と\\nカレハ先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Armed with ribbons and a face-paint pen, she launched an assault so ruthless that I wondered whether she'd thrown away all claim to being a lady. Sia and Nerine followed her in, while Mayumi and Kareha-senpai egged them on.",
+   "status": "done"
   },
   {
    "id": "sc063_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんで、始まって\\n　十五分足らずで半裸に\\n　されなきゃいけないん\\n　ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Why, not even fifteen minutes in, do I have to have ribbons in my hair and whiskers on my face...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ズボンにまで手が\\n　伸びなかったことを\\n　感謝してほしいくらい\\n　だけど？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You oughta be thanking me that I never got as far as the lipstick, y'know?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　スタイルいいっす……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you totally pull it off...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟って……\\n　細い割に結構……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... For a guy, you're actually pretty...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが……\\n　稟くんが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun is... Rin-kun is...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、思い切り\\n陵辱された気分です……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How should I put this? I feel as though my dignity has been thoroughly trampled underfoot...",
+   "status": "done"
   },
   {
    "id": "sc063_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さん……思っていた\\n　以上に男らしいですわ……\\n　まあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-san... Ribbons become you even more than I had imagined... My♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわぁ、カレハ先輩\\n　スイッチ寸前なの\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-oh, Kareha-senpai's switch is just about to flip, and that's a fact...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……ままあ……\\n　まままま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My... My, my... My, my, m...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お姉ちゃんっ？\\n　お姉ちゃんしっかり！\\n　おねーちゃーん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sis? Sis, pull yourself together! Siiis!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こうしてみてみると、\\n本当にまともな人少ないん\\nだな、このメンバー……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looking at them like this, there really aren't many normal people in this group, are there...?",
+   "status": "done"
   },
   {
    "id": "sc063_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、外見的にも通常の\\nレベルを遥かに凌駕してる\\nわけだけど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Though when it comes to looks, they're miles above the normal level too...",
+   "status": "done"
   },
   {
    "id": "sc063_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー……稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nnn... Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと溜息をつきながら\\n服を直したところで、\\n今まで妙に静かだった\\nプリムラが抱きついてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sighed to myself as I pulled out the ribbons and wiped off the whiskers. Just then Primula, who had been strangely quiet until now, threw her arms around me.",
+   "status": "done"
   },
   {
    "id": "sc063_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「甘えん坊だな……って、\\n　お前、どうしたんだ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aren't you a big baby today... Wait, what's gotten into you!?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... Riiin...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すりすり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuzzle, nuzzle...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、リムちゃん、\\n　とってもとっても\\n　ずるいですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aah, Rim-chan, that's so, so unfair!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あたしもあたしも\\n　したいです〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Me too, me too, I wanna do it tooo!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメ……ここは私の\\n　特等席……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... This is my special seat...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うー、先を越されて\\n　しまったっス……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu, she beat me to it...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、やっぱり\\n　怯んじゃダメだったかあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, I knew I shouldn't have chickened out.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　あたしもあたしも\\n　混ぜてください〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, let me join in, me too, me too!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなツボミちゃんを\\n牽制するかのように、\\nプリムラはズイっと顔を\\n突き出した。\\nもう少しで唇が触れ合うん\\nじゃないかという距離に、\\nプリムラの顔がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if to keep Tsubomi-chan at bay, Primula suddenly thrust her face forward, so far that she nearly bumped noses with me.",
+   "status": "done"
   },
   {
    "id": "sc063_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プ、プリムラ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Primula...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nnn...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mine.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言い切った途端、\\n俺の胸の中にポテっと\\n落ちた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment she'd declared it, she flopped down against my chest.",
+   "status": "done"
   },
   {
    "id": "sc063_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すりすり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuzzle, nuzzle...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううう〜、入り込む\\n　余地がありません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu, there's no room for me to squeeze in!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……宴会の空気につられて、\\nプリムラも開放的に\\nなってるのかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I wonder if the party mood is catching, and Primula's loosening up a little too.",
+   "status": "done"
   },
   {
    "id": "sc063_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうなるのが分かってて\\n　ピクニックを発案したん\\n　じゃないだろうな……\\n　誰が言い出したんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't tell me somebody proposed this picnic knowing it'd turn out like this... Whose idea was it, anyway?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「細かいことは\\n　気にしないでくれ。\\n　友よ、思いきり楽しんで\\n　いこうじゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't trouble yourself with the details. Come, my friend, let us enjoy ourselves to the fullest!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹はさっきから、\\n小さなビンを抱えているが\\nあれは一体……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki had been cradling a small bottle for a while now. What on earth was that...?",
+   "status": "done"
   },
   {
    "id": "sc063_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉くんが『友』っていう\\n　言葉使うと、まったく別の\\n　意味に取れるから不思議\\n　よねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's so weird, Midoriba-kun. When you use the word 'friend,' it sounds like it means something else entirely.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「強敵と書いてもそう読む\\n　時代さ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We live in an age when one writes 'archrival' and reads it as 'friend'!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "胸を張りつつ、\\n大声で笑う樹。\\nが、瞬間移動でもしたかの\\nような唐突さで起き上がった\\nプリムラがその背後に\\n音もなく立った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki puffed out his chest and roared with laughter. But Primula got up, as suddenly as if she had teleported, and appeared behind him without a sound.",
+   "status": "done"
   },
   {
    "id": "sc063_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹、うるさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki, noisy.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauh!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは樹の持っている\\nビンを奪い取ると、問答\\n無用で頭にたたきつけた。\\n柔らかいガラスだったのか、\\n気持ち良く割れてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula snatched the bottle that Itsuki was holding and, without further discussion, smashed it over his head. Maybe it was soft glass, because it shattered beautifully.",
+   "status": "done"
   },
   {
    "id": "sc063_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボッ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "FWOOSH!!",
+   "status": "done"
   },
   {
    "id": "sc063_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボッ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "FWOOSH!!",
+   "status": "done"
   },
   {
    "id": "sc063_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うああああーーーーー！！\\n　火が！\\n　火がー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaagh!! Fire! I'm on fiiire!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「熱い！\\n　なんて熱いんだ！\\n　プリムラちゃん、\\n　この熱さが\\n　君の想いなんだねっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's hot! Oh, how hot it is! Primula-chan, so this heat is what you feel for me!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "マジかっ……\\nあのビンの中身、\\n火がつくようなものが\\n入ってたのか！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seriously...!? The stuff in that bottle was flammable!?",
+   "status": "done"
   },
   {
    "id": "sc063_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様はこの想い、\\n　受けきって\\n　みせるよおおおっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The great Itsuki shall take these feelings of yours, every last one of theeem!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃあもう二、三発\\n　いってみよっか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So should we give him another two or three?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、麻弓ちゃ〜ん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mayumi-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いい友達を持ったな、\\n　樹よ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You've got yourself some good friends, Itsuki...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り〜ん〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな、命がけで愛に応える\\n男をよそに、プリムラは\\n相変わらず子猫のように\\n俺に甘え続けていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Paying no attention to the man who was answering love at the risk of his life, Primula went on snuggling up to me like a kitten.",
+   "status": "done"
   },
   {
    "id": "sc063_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これさあ、誰かに\\n　通報されたら凄いことに\\n　なるわよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y'know, if somebody reports this, it's gonna be a pretty big deal.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、凄いことで\\n　済むんでしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Will it stop at a big deal, I wonder...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「新聞の一面くらいは\\n　飾れるんじゃないかと\\n　思いますわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do believe we could at least grace the front page of the newspaper.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それはまずいのです！\\n　リンちゃん、水！\\n　水の魔法！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That would be really bad! Lin-chan, water! Water magic!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「水圧で樹も粉々に\\n　なっちゃうかも\\n　だけどいい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The water pressure might smash Itsuki to bits too. That okay?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと……\\n　さすが魔界の王女様、\\n　というべきなんで\\n　しょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Should I say that's just what one would expect from the princess of the Realm of Devils...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リンちゃんオッケー。\\n　やっちゃって♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's okay, Lin-chan! Let him have it♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0166",
@@ -2510,8 +2510,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だめです麻弓ちゃん！\\n　問題になった場合の責任、\\n　撫子先生にいっちゃうん\\n　ですよ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You mustn't, Mayumi-chan! If this turns into a problem, Nadeshiko-sensei will be the one held responsible!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0167",
@@ -2525,8 +2525,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……\\n　この場合の問題は\\n　そこでいいんですか？\\n　おにーさん……\\n　緑葉先輩の命とか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Is that really the problem here, Rin-oniisan? What about, you know, Midoriba-senpai's life...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0168",
@@ -2540,8 +2540,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、実に正しい。\\n　むしろここであいつを\\n　滅ぼせるなら、紅女史も\\n　涙を流して分かって\\n　くれるんじゃないかと\\n　思うくらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, she's absolutely right. In fact, if we could wipe him out here and now, I think even Ms. Beni would understand, with tears in her eyes.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0169",
@@ -2555,8 +2555,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リンちゃん、\\n　ＧＯッスー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lin-chan, GOOO!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0170",
@@ -2570,8 +2570,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「オッケー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0171",
@@ -2585,8 +2585,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「て、手加減して\\n　下さいねーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please go easy on him!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0172",
@@ -2600,8 +2600,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うあーーーーーー！！\\n　リ、リンちゃん君も\\n　かい！？\\n　この激しい恋の雨！！\\n　俺様は受け止め、\\n　あああーーーーー！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Uwaaaaagh!! L-Lin-chan, you too!? This violent rain of love!! The great Itsuki shall take it a— aaaaaaaagh!!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0173",
@@ -2615,8 +2615,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えーと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ummm...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0174",
@@ -2630,8 +2630,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「き、危険ですので、\\n　よい子は決して\\n　真似しないで\\n　下さいね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-This is dangerous, so all you good children must never, ever try it at home, all right♪\"",
+   "status": "done"
   },
   {
    "id": "sc063_0175",
@@ -2645,8 +2645,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん。\\n見限りましたね、あなた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san. You've just given up on him, haven't you?",
+   "status": "done"
   },
   {
    "id": "sc063_0176",
@@ -2660,8 +2660,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……みんなの……\\n　想い……俺様……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Everyone's... feelings... The great... Itsuki...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0177",
@@ -2675,8 +2675,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「凄い、\\n　まだ生きてますっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, he's still alive!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0178",
@@ -2690,8 +2690,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、ツボミちゃん？\\n　近づかない方がいいの\\n　ですよー。\\n　どんな病気がうつるやら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, Tsubomi-chan? You'd better not go near him, you know. There's no telling what you might catch.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0179",
@@ -2705,8 +2705,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「火で焼いても\\n　うつるんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you can catch it even after he's been roasted...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0180",
@@ -2720,8 +2720,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、樹だからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0181",
@@ -2735,8 +2735,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その俺の一言に、\\n誰一人として異論を\\n挟まなかったのは、\\nやはりそういうこと\\nなのだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not one single person raised an objection to those words of mine, which I suppose says it all.",
+   "status": "done"
   },
   {
    "id": "sc063_0182",
@@ -2750,8 +2750,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラちゃんの\\n　とろけるような熱い想い、\\n　確かに受け止めたよ。\\n　ああ、今の俺様の心は、\\n　溢れる愛に満ち満ちて\\n　いるっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula-chan, your searing hot feelings have most certainly reached me. Ah, the great Itsuki's heart is now filled to the brim with overflowing love!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0183",
@@ -2765,8 +2765,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺的には、お前が\\n　まだ生きてることに\\n　ビックリだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Personally, I'm just amazed that you're still alive...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0184",
@@ -2780,8 +2780,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この緑葉樹！\\n　いかなる生命の危機で\\n　あろうと、美少女の\\n　熱き思いがあるなら\\n　それだけで生きて\\n　いけるっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Itsuki Midoriba! No matter what mortal peril I may face, as long as I have the ardent feelings of a lovely girl, I can live on that alone!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0185",
@@ -2795,8 +2795,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、プリムラちゃん！\\n　もしまだその心が\\n　燃えているというのなら、\\n　いくらでも受け止めて\\n　見せるよ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come, Primula-chan! If your heart is still ablaze, I shall take as much of it as you care to give!!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0186",
@@ -2810,8 +2810,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Understood.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0187",
@@ -2825,8 +2825,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあああああーーー！\\n　きた！\\n　きたよ、プリムラちゃん！\\n　これが、これが君の\\n　愛なんだねーーー！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaagh! Here it is! Here it comes, Primula-chan! This, this is your looooove!\"",
+   "status": "done"
   },
   {
    "id": "sc063_0188",
@@ -2840,8 +2840,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、\\n　絶対違うと思うぞ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, no, I really don't think so.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0189",
@@ -2855,8 +2855,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのお……これ、本当に、\\n　とってもとっても凄い\\n　ことになるんでは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... Isn't this going to turn into a really, really big deal...?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0190",
@@ -2870,8 +2870,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……愛……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Love...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0191",
@@ -2885,8 +2885,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがにここまでくると\\n　誉めてあげたくなるかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When he takes it this far, it kinda makes me want to praise him.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0192",
@@ -2900,8 +2900,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「人の執念って\\n　凄いわよねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Human tenacity sure is something, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc063_0193",
@@ -2915,8 +2915,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、樹だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0194",
@@ -2930,8 +2930,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この一言ですべてを\\nまとめられるこの男は、\\n実は俺が思っている以上に\\n凄いのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A man who can be summed up completely in those few words. Maybe he's actually more amazing than I think he is.",
+   "status": "done"
   },
   {
    "id": "sc063_0195",
@@ -2945,8 +2945,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、この魔界の王女様、\\n　ちょっと勇ましすぎる\\n　から……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, see, this princess of the Realm of Devils is a little too gung-ho...\"",
+   "status": "done"
   },
   {
    "id": "sc063_0196",
@@ -2960,8 +2960,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺の知ってる\\n　魔界の王女様は、\\n　もっと慎ましいんで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The princess of the Realm of Devils that I know is a lot more modest.\"",
+   "status": "done"
   },
   {
    "id": "sc063_0197",
@@ -2975,8 +2975,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、全部のネリネが\\n　戻るのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder if this brings back all of Nerine.\"",
+   "status": "done"
   }
  ]
 }

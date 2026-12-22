@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、試験の直前って\\n　いったら、何もかも忘れて\\n　開き直るのが一番よね。\\n　二日酔いには迎え酒？\\n　中途半端にせずに飲み\\n　尽くせっ！昔の人は\\n　いいこと言うわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When exams are right around the corner, there's really nothing like forgetting it all and throwing caution to the wind! Hair of the dog for a hangover? Don't stop halfway, drink the place dry! The ancients had such a way with words♪\"",
+   "status": "done"
   },
   {
    "id": "sc165_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「昔から一言言いたかったん\\n　だけれど……麻弓、実は\\n　かわいそうな子だろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's something I've been wanting to say to you for years... Mayumi, you're actually a bit of a sad case, aren't you?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なぜにっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How come!?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今の会話にそういった\\n　疑問を返すからだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because after what you just said, you still have to ask.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時々本気で思うことがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are times when I seriously think it.",
+   "status": "done"
   },
   {
    "id": "sc165_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓お前、本っ気で\\nかわいそうな子だろ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi, you really and truly are a sad case, aren't you?",
+   "status": "done"
   },
   {
    "id": "sc165_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、そもそもなんで一緒に\\n　同じ道を帰ってるんだ？\\n　電車通学組のお二人さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, why are you two walking home the same way as us in the first place? You both take the train.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "駅とはどう考えても\\n反対方向にある芙蓉家。\\nそこに真っ直ぐ向かう俺と\\n楓の後を、何の迷いもなく\\n付いてくる一組の男女。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Fuyou house lies in what is, by any reckoning, the opposite direction from the station. Kaede and I were heading straight for it, and a certain boy and girl were following along without a moment's hesitation.",
+   "status": "done"
   },
   {
    "id": "sc165_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに気にしないで\\n　いいよ。たまたまパーッと\\n　騒げる場所を俺様達が\\n　探していただけのことさ。\\n　出来ればシアちゃんや\\n　リンちゃんも呼びたい\\n　ところだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, don't mind us. The great Itsuki and company merely happened to be looking for a place to live it up. If possible, I'd like to invite Sia-chan and Lin-chan as well.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつ承諾した……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When did we ever agree to this...?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ー、今日遊びに\\n　行ってもいーいー？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaedeee, can we come over to your place todaaay?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、あの、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, um, yes...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just now.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……貴様ら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Why, you two...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こういう時に限って、\\nなんでこうも完璧な\\nチームワークを見せるんだ、\\nこいつらは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why is it only at times like these that they display such perfect teamwork...?",
+   "status": "done"
   },
   {
    "id": "sc165_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ったく。\\n　楓が承諾した以上は\\n　仕方ないけどな、\\n　あまり騒ぎすぎるなよ。\\n　楓が片付けることに\\n　なるんだからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sheesh. If Kaede says it's okay, then I guess I'm stuck with it, but don't get too rowdy. She's the one who'll have to clean up after you.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "門を開けつつ背後の\\n二人に念を押す。\\nまあ、こう言ったくらいで\\n聞いてくれるなら、紅女史の\\n仕事も今の十倍は楽になる\\nだろうに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I made sure to drive it home to the two behind me as I opened the gate. Mind you, if they were the kind to listen after being told once, Ms. Beni's job would be ten times easier than it is.",
+   "status": "done"
   },
   {
    "id": "sc165_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに、この俺様が\\n　楓ちゃんのマイナスになる\\n　ようなことをするわけない\\n　だろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come now. As if the great Itsuki would ever do anything to the detriment of dear Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前の発する言葉の中で、\\n　それ以上はないと\\n　言い切れるほど信頼出来る\\n　言葉だな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Out of everything that comes out of your mouth, I can safely say there's nothing I trust more than that...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "決して誉め言葉ではない\\n言葉を投げかけつつ、\\n生暖かい視線をプレゼント\\nしてやる。\\nその様子に楓は笑顔を\\n引きつらせつつ、\\n鍵を取り出し……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Along with those words, which were by no means a compliment, I made him a present of a lukewarm stare. Kaede's smile twitched at the sight as she took out her key, and...",
+   "status": "done"
   },
   {
    "id": "sc165_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さな疑問を口にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She let out a small, puzzled sound.",
+   "status": "done"
   },
   {
    "id": "sc165_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかしたか、楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Something wrong, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、鍵が開いてるんです\\n　けど……私、朝、鍵閉め\\n　忘れてたんでしょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's just that the door is unlocked... I wonder if I forgot to lock it this morning.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日の朝は、別に慌てていた\\n様子も無かったし、楓特有の\\nドジっぽい行動も無かった。\\nその状況で鍵を忘れるって\\nいうのは少し考えにくい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She hadn't seemed to be in any hurry this morning, and there hadn't been any of those little blunders that are so very Kaede, either. It was a bit hard to believe she'd forget to lock up under those conditions.",
+   "status": "done"
   },
   {
    "id": "sc165_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……念のため、俺と樹が\\n　先に入って様子を見る」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Just in case, Itsuki and I will go in first and take a look.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓ちゃんを\\n　守るためなら仕方ないね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if it's to protect dear Kaede-chan, I suppose I have no choice.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は女性陣二人を\\n後ろにやると、\\nそっと扉に手をかけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We moved the two girls behind us and quietly put a hand to the door.",
+   "status": "done"
   },
   {
    "id": "sc165_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……\\n　気をつけて下さいね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... please be careful...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、緑葉樹ですっ。\\n　完全にアウトオブ眼中\\n　ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, hello, Itsuki Midoriba here! Completely and utterly invisible, it would appear!\"",
+   "status": "done"
   },
   {
    "id": "sc165_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「行くぞ、樹」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's go, Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一気に扉を開いて中へと\\n入る。そこには、小さな\\n靴が一足、綺麗に並べ\\nられていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We threw the door open and went in. There, neatly lined up, was a single pair of small shoes.",
+   "status": "done"
   },
   {
    "id": "sc165_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この靴……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"These shoes...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　これって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? Aren't these...?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろから顔を出した楓が、\\nその靴を見てやはり声を\\n上げる。どうやら俺達は\\nまったく同じ疑問を\\n抱いているようだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had poked her head out from behind me, and she too spoke up when she saw the shoes. Apparently we were both wondering exactly the same thing.",
+   "status": "done"
   },
   {
    "id": "sc165_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな騒ぎを\\n聞きつけたのか、奥の部屋\\nからひょこっと姿を見せる\\n少女が一人。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, perhaps because she'd heard all the commotion, a girl popped her head out of the room at the back.",
+   "status": "done"
   },
   {
    "id": "sc165_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、楓、お帰りなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, Kaede, welcome home.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula!?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan!?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが夢や幻なんかで\\nないことを確認するかの\\nような俺達の呼びかけに、\\nプリムラは少し照れたような\\nそぶりを見せると、\\nそっと口を開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We called her name as if to make sure this wasn't a dream or an illusion. Primula looked a little bashful, then softly opened her mouth.",
+   "status": "done"
   },
   {
    "id": "sc165_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ただいま」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm home.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、今夜は\\n　何が食べたいですか。\\n　なんでも言って\\n　下さいね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, what would you like to eat tonight? Please, ask for anything you want♪\"",
+   "status": "done"
   },
   {
    "id": "sc165_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……花丸ハンバーグ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Gold star hamburger steak.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、分かりました。\\n　すぐ準備しますね、\\n　おなか減ってるでしょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, of course. I'll get it ready right away. You must be hungry.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、何か飲みたい\\n　ジュースとかあるか。\\n　あるなら買ってくるぞ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula, is there any juice you'd like to drink? If there is, I'll go out and buy it♪\"",
+   "status": "done"
   },
   {
    "id": "sc165_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……牛乳」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Milk.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、俺のが残ってた\\n　はずだな。\\n　特別にそれをやろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, there should still be some of mine left. As a special treat, it's yours.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、洗濯物\\n　しまっておいてくれたん\\n　ですね、ありがとう\\n　ございます。\\n　ちゃんと覚えていてくれ\\n　たんですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, you brought the laundry in and put it away for me, didn't you? Thank you. You remembered how to do it.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに！？\\n　プリムラ、洗濯物の手伝い\\n　とかまでしてたのか。\\n　凄いなっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What!? You even helped with the laundry, Primula? That's amazing!\"",
+   "status": "done"
   },
   {
    "id": "sc165_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「洗濯……\\n　そんなに難しくない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Laundry... is not that hard.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、めんどくさがらずに\\n　自分からやれるって\\n　いうのは凄いことだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, doing it on your own without thinking it's a pain is an amazing thing.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですよリムちゃん。\\n　ご褒美代わりに、あとで\\n　ホットケーキ焼きますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right, Rim-chan. I'll make you some pancakes later as a reward.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓のホットケーキ、\\n　美味しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede's pancakes, tasty.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あー、まあなんと\\n　いいますかー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Ahh, well, how shall I put thiiis...?\"",
+   "status": "done"
   },
   {
    "id": "sc165_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「親バカ、だね。それも\\n　すこぶる性質の悪い……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Doting parents, the pair of them. And an exceedingly severe case at that...\"",
+   "status": "done"
   },
   {
    "id": "sc165_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、どうせなら\\n　明日とかどうですか。\\n　下着選び。リムちゃんの\\n　無事帰還祝いにして」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, how about tomorrow, while we're at it? For picking out her pajamas, I mean. We could make it a celebration of Rim-chan's safe return.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。お祝いとしての\\n　方がプリムラも受け取り\\n　やすいだろうし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good idea. It'll be easier for Primula to accept them if it's a celebration.\"",
+   "status": "done"
   },
   {
    "id": "sc165_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟も楓も……変？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin and Kaede are both... strange?\"",
+   "status": "done"
   }
  ]
 }

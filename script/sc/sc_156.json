@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーっはっはっはっはっ\\n　はっはっは！！\\n　どーしたまー坊っ！\\n　俺はこっちだぞー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah-hah-hah-hah-hah-hah-hah-hah!! What's the matter, Maa-bou!? I'm over heeere!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんのなんのーっ！\\n　まだまだだよ\\n　神ちゃーんっ！\\n　ほーら、捕まえちゃう\\n　よっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all, not at aaall! I'm only getting started, Shin-chaaan! Look out, I'm going to caaatch you!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあああああああああああ\\n　ああああーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "絶望溢れる悲鳴と共に、\\n一人の恐れを知らぬ若者が\\n散った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a scream full of despair, a young man who knew no fear met his end.",
+   "status": "done"
   },
   {
    "id": "sc156_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今は夏。\\n世界を白く染め上げる眩い\\n太陽の下、俺たちは青く\\n広がる大海原へと遊びに\\n来ている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's summer now. Under a dazzling sun that bleaches the whole world white, we've come to have fun at the wide blue ocean.",
+   "status": "done"
   },
   {
    "id": "sc156_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、その一発目にしては、\\n予想よりもちょっとばかし\\n派手だったかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, for an opening number, that was maybe a touch flashier than I'd expected.",
+   "status": "done"
   },
   {
    "id": "sc156_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しっかしまあ、結構頭の\\n　痛くなるメンバーで\\n　来ちゃったんだなあ、\\n　俺達は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, we really did come here with a bunch that's enough to give a guy a headache.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他のメンバーを探そうと\\n周囲を見回す俺。鮮やかな\\n金髪と緑の長髪が、\\nあっさりと視界に入った。\\n隣にいるのは楓だな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked around to find the rest of the group. Bright blonde hair and long green hair came into view with no trouble at all. That's Kaede next to them.",
+   "status": "done"
   },
   {
    "id": "sc156_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、稟ちゃーん。\\n　ちょっと来てー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah, Rin-chaaan! C'mere a sec!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "丁度向こうの方も\\n俺に気付いたらしい。\\n振り向いた亜沙先輩が俺を\\n呼んだ。なんだ？\\n数人の男つきで……って、\\nまたナンパか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They seem to have noticed me at the same moment. Asa-senpai turned around and called me over. What's this? She's got several guys with her... Oh, more pickup artists.",
+   "status": "done"
   },
   {
    "id": "sc156_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー、カレハ先輩に楓まで\\n一緒か。そりゃ声かけられ\\nないはずがないよな。\\n俺は溜息をつきつつ三人の\\n下へと足を向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, and Kareha-senpai and Kaede are there too. No wonder somebody tried to talk to them. I sighed and headed over to the three of them.",
+   "status": "done"
   },
   {
    "id": "sc156_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、紹介するわね。\\n　ボクたちの彼氏」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, let me introduce you. This is our boyfriend.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおい、いくらなんでも\\n　そのごまかしはないだろ？\\n　たった一人しかいない\\n　じゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, come on, you can't bluff your way out with that one. There's only one of him.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうそう。\\n　こんなんで押し通すつもり\\n　ならさあ、余ってる子\\n　だけでも相手してよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, yeah. If that's the story you're sticking to, then at least let the leftover girls come hang out with us.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何か問題ある？\\n　カレハ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is there some kind of problem with that? Kareha?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくありませんわ。\\n　神界は一夫多妻制ですし、\\n　素敵な男性には、やはり\\n　それ相応のお世話役が\\n　必要ですもの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"None whatsoever. The Realm of Gods allows a man to have many wives, and a wonderful gentleman does require a suitable number of people to look after him.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですわよね、\\n　稟さん……ご主人さま」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that not so, Rin-san... or rather, my lord?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "艶やかな笑みを浮かべ\\nながら、カレハ先輩は俺へと\\n強く抱きついた。この人は\\n普段ポケポケしている割に、\\nいざとなると天然なのか知識\\nがないのか本当に大胆に\\nなるから困る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a radiant smile, Kareha-senpai threw her arms tightly around me. For someone who's usually so spacey, she gets seriously bold when it counts, whether by nature or because she just doesn't know any better. It's a problem.",
+   "status": "done"
   },
   {
    "id": "sc156_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うおおっ、完全密着っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoaaa, a point-blank hug!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kareha-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ、ですわ。\\n　ご主人さま」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It is simply 'Kareha,' my lord.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、ずるいわよカレハ。\\n　いつも三人平等って\\n　言ってるでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aah, no fair, Kareha. Don't I always say that the three of us get equal shares?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言うが早いか、今度は\\n亜沙先輩がその身体を俺へと\\n密着させる。俺にしか\\n見えないような角度で見せた\\nその小悪魔的いたずら笑顔\\nは、間違い無い、狙って\\nやってるなこの人。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No sooner had she said it than Asa-senpai latched on to me too. She flashed me an impish little smile at an angle only I could see. No doubt about it, she's doing this on purpose.",
+   "status": "done"
   },
   {
    "id": "sc156_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あなたの胸はこのアイドル\\n三人衆の中でも最も破壊力が\\nあるのですから、もう少し\\nご自重下さい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Your hugs have the greatest destructive power of anyone's in this trio of idols, so kindly show a little more restraint.",
+   "status": "done"
   },
   {
    "id": "sc156_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うああっ、あ、\\n　溢れるボリューム！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaah, th-the overwhelming force of it!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、楓も来なさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C'mon, Kaede, you get over here too.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、でも、その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? But, um...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクたちだけ幸せ\\n　モードでいいのかなあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you sure it's okay for just the two of us to be in happy mode?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ぴと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Squeeze.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あなたもですか楓さんっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You too, Kaede-san!?",
+   "status": "done"
   },
   {
    "id": "sc156_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「に、肉布団っ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-A human sandwich!?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私の身も心も、\\n　稟くんだけのもの\\n　ですからっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-My heart and soul belong to Rin-kun and nobody else!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ち、ちくしょおおおおおぉ\\n　ぉぉぉぉぉぉっっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Dammiiiiiiiiiiiiiiiiiiit!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、本気で泣いて\\n　ましたけど。今の方々」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, they were crying for real. Those gentlemen just now.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の問題発言が原因よね、\\n　やっぱり」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd say it was Kaede's bombshell that did it.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すみません。あの、\\n　つい思ったまま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm sorry. Um, I just said what I was thinking...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ということはやはり\\n　先ほどの発言は本心で、\\n　つまりお二人はもう……\\n　まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which would mean that what she said just now came from the heart, and therefore the two of you are already promised to... My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc156_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、入った」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, she's gone in.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかもかなり本気で\\n　入ってるわね、これ。\\n　当分はあっちかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And she's gone in pretty deep this time. She'll be over there for a while, I bet.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、え、ええ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Wh-Whaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ところであの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, um...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつまで抱きつかれて\\n　るんでしょうか、俺……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How much longer am I going to be hugged, exactly...?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……きゃああっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Eeeeek!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「水着一枚での密着だもん。\\n　嬉しいでしょ、稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a group hug from three school idols, you know. Doesn't it make you happy, Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しいんですけど、\\n正直どう対処していいかに\\n困ります。なんか周囲の\\n視線集中してるし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It does make me happy, but honestly, I have no idea how I'm supposed to deal with it. And everybody around us is staring.",
+   "status": "done"
   },
   {
    "id": "sc156_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩もカレハ先輩も\\n　そのままなら、私も……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If Asa-senpai and Kareha-senpai are going to stay like that, then I will too...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、君達ねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, listen, you three...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "確かに、男としてこれ以上の\\nパラダイスはないです\\nけれど、人としての理性の\\n方が、ちょーっとヤバく\\nなってるんですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's true that, as a man, there could be no greater paradise than this, but as a human being, my ribs are getting into juuust a bit of trouble...",
+   "status": "done"
   },
   {
    "id": "sc156_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ……まあ……\\n　まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My... my... My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc156_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー、稟ちゃん細身な\\n　割に結構いける\\n　身体つきよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmm, for such a skinny guy, you're surprisingly sturdy to hang on to, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの……素肌……\\n　稟くんの……素肌……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun's... arm... Rin-kun's... arm...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ダメだこりゃ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's no use.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "次いってみよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And now for something completely different.",
+   "status": "done"
   },
   {
    "id": "sc156_0055",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはなんというか、\\n実に珍しい……実に人の\\nやさしさ溢れる光景だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was, how shall I put this, a truly rare sight... a sight truly overflowing with human kindness.",
+   "status": "done"
   },
   {
    "id": "sc156_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい。\\n　ちょっと待てよ。\\n　いくらなんでも\\n　あの胸は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, hold on a sec. I'm sorry, but the way that one's standing there is just too...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああ。\\n　どこから見ても……\\n　だよなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. No matter how you look at it... that's a guy, right...?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんていうかさあ、\\n　こういうの、実物\\n　見ちゃうとやっぱり\\n　かわいそうだよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How do I put it? When you see it in person, you can't help feeling kinda sorry for him...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だよなあ。せっかくこんな\\n　美人なのに……ちゃんと\\n　正しい性別に生まれて\\n　れば……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know, right? And with such a pretty face, too... If only he'd been born the right sex...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「がんばって生きて\\n　下さいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please hang in there and live strong!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで男に同情されな\\n　きゃいけないですか\\n　ああああ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why do I have to be pitied by a bunch of guuuys!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ナンパ師といえどもやはり\\n人の子。その悲しみ苦しみは\\n充分理解出来るのだろう。\\nナンパする人される人。\\n正反対の二人が分かり\\n合った、実に感動的な\\nシーンだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even pickup artists are human beings, after all. They know sorrow and suffering when they see it. Those who pick up, and those who get picked up. A deeply moving scene, in which two opposites came to understand each other.",
+   "status": "done"
   },
   {
    "id": "sc156_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっき向こうにも\\n　凄いレベル高い子いたぜ。\\n　金髪の神族。\\n　やっぱりいいレベルの、\\n　緑の髪の子と一緒」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There was a crazy cute girl over there earlier, too. A blonde god. She was with a girl with green hair who was just as cute.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺はあっちの方で見た\\n　オレンジの髪の子かな。\\n　ちょっとオットリした\\n　感じの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I liked the one I saw over that way, with the orange hair. Kinda gentle and dreamy.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、\\n　今日は大豊作だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Man, today's a bumper crop.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。なんとしてでも\\n　一人くらいは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Come hell or high water, we've got to get at least one of them to...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「死にさらせぇ！！\\n　サンダル爆弾！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Drop dead!! Sandal bomb!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んがあっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ngaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、失礼ぶっこい\\n　ちゃうのですよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly, the nerve of some people, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、近年稀に見る素直な\\n　少年達だったな。\\n　ナンパ師なんかさせとく\\n　のが実に勿体無い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't know, those were some of the most honest boys I've seen in years. They're wasted on being pickup artists.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「素直どころか思い切り人の\\n　心を弄んでくれたの\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honest, nothing! They toyed with my feelings as hard as they could, yes indeed...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、今日のビーチは\\n　私の魅力を分かってくれる\\n　人がいなくて悲しく\\n　なっちゃうわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Really, there's nobody on the beach today who appreciates my charms. It's enough to make a girl sad.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹に言わせれば、全ての\\n　男は二種類に分けられる。\\n　大小のどちらかが好き、\\n　らしいぞ。\\n　その理論に従えば、ここに\\n　いる半数はお前の下僕だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"According to Itsuki, all men can be divided into two types. The ones who like them loud and the ones who like them quiet. By that theory, half the guys here are your loyal servants.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな理論で分かれた\\n　世界は、きっと平和なの\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sure a world divided by that theory would be a peaceful one, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、本能であるが\\n故に今より激しい対立して\\nそうな気がするぞ、俺は。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, precisely because it's instinct, I have a feeling they'd be fighting even more fiercely than people do now.",
+   "status": "done"
   },
   {
    "id": "sc156_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、土見くんは\\n　一人してるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, are you here all by yourself, Tsuchimi-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあな。\\n　あまりに寂しくて、\\n　女性陣をナンパから守る\\n　自警団を発足していた\\n　くらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I got so lonely that I founded a vigilante corps to protect our girls from pickup artists.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たった一人で円陣組んで、\\n　おー！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I got into a huddle all by myself and went, 'Goooo, team!'\"",
+   "status": "done"
   },
   {
    "id": "sc156_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふーん。\\n　ならさあ、私も一緒して\\n　あげようか。\\n　一人じゃ寂しいでしょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm. Well then, want me to keep you company? You must be lonely all alone.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、俺そっちの\\n　ケないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, I'm not into guys.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正真正銘女の証明、\\n　見せたろかーいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You want proof I'm a bona fide, genuine woman!? Oh, I'll show you proooof!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、その胸じゃ\\n　むしろ逆効果」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With a war cry like that, I think you'd only prove the opposite.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "水着のブラをずり上げようと\\nする麻弓を冷たく流す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I coolly brushed off Mayumi, who was already striking a fighting pose.",
+   "status": "done"
   },
   {
    "id": "sc156_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「女は度胸っ！下だったら\\n　文句ないでしょっ！！\\n　ちょっと向こうの岩場まで\\n　来なさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A woman's got to have guts! You can't complain if it's down in black and white on my student ID, can you!! My bag's by those rocks over there, so get moving!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？\\n　いや、麻弓さん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Pardon? Er, Mayumi-san?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいさっさとくーる！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, on the double, move it!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "半ば引きずられるようにして\\n岩場へと連れていかれる俺。\\nいやちょっと待て？なんか、\\nこのままいったら凄く大変な\\nことになるんじゃないか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Half dragged along, I was marched off toward the rocks. No, wait a second. If she really pulls out her student ID, aren't we both going to regret this?",
+   "status": "done"
   },
   {
    "id": "sc156_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、分かったから麻弓、\\n　ちょっと待て！今お前が\\n　やろうとしていることは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I get it, Mayumi, so just wait! You don't have to pull out your ID photo right here...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう慌てて叫んだ瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I frantically yelled that...",
+   "status": "done"
   },
   {
    "id": "sc156_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃいんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yipe!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "近年まれにみる見事な角度で\\n麻弓はダイナミックに\\nスッ転んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi went flying, dynamically, at one of the most splendid angles seen in recent years.",
+   "status": "done"
   },
   {
    "id": "sc156_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、大丈夫か？\\n　今モロに顔から\\n　落ちてたけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, are you okay? You landed smack on your face just now...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今時コントでもあれだけの\\n一撃は見られんぞ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You don't get to see a hit like that even in slapstick comedy these days.",
+   "status": "done"
   },
   {
    "id": "sc156_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うう〜……\\n　無事とはどうにも言い難い\\n　のですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuh... I really can't say that I'm unharmed, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は涙目で起き上がると、\\nまずは顔についた砂を払い\\n落とす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi sat up with tears in her eyes and first of all brushed the sand off her face.",
+   "status": "done"
   },
   {
    "id": "sc156_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、\\n俺の視線に気付くと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then she noticed me looking, and...",
+   "status": "done"
   },
   {
    "id": "sc156_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへぇ。\\n　やっちゃいました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eheheee. Oopsie.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "可愛らしい言葉と共に、\\n自分の頭をコツンと叩いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With those adorable words, she gave her own head a little bonk.",
+   "status": "done"
   },
   {
    "id": "sc156_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり砂浜は危険よね。\\n　いつものノリで歩いてると\\n　突然悲劇が襲って\\n　くるんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Beaches really are dangerous, huh? You walk along the way you always do, and suddenly tragedy strikes.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「石とかも結構多いからな。\\n　気をつけた方がいいぞ。\\n　顔に傷でもついたら\\n　シャレにならんし、\\n　足切って破傷風、\\n　なんてこともあるからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are a lot of rocks and things, too. You'd better be careful. It'd be no joke if you scarred your face, and you could cut your foot and get tetanus.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、まったくもって\\n　面目ないのです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh my, I'm truly, deeply ashamed of myself, yes indeed.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は、ペロリといたずら\\nっぽく舌を出し、上目遣いで\\n俺を見る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi stuck out the tip of her tongue mischievously and peeked up at me.",
+   "status": "done"
   },
   {
    "id": "sc156_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー、なんだ。\\nこんな表情見せていたら、\\nさっきの連中にあんなことを\\n言われたりはしなかったん\\nだろうな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, well. If she'd shown those guys an expression like this, I bet they would never have said what they did.",
+   "status": "done"
   },
   {
    "id": "sc156_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おやあ？\\n　その顔、土見くん、\\n　もしかして私に\\n　惚れちゃったぁ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, myyy? That look on your face, Tsuchimi-kun. Could it be you've fallen for me?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これがいわゆる一つの\\n　ボーイズラブってやつ\\n　なのかっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is this the thing they call... Boys' Love!?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「断固違うから\\n　安心しなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It most definitely is not, so rest easy.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「てゆーかもう見せる！\\n　絶対見せる！\\n　納得させる！！\\n　岩場行くわよー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Actually, that does it, I'm showing you! I'm definitely showing you! I'll make you believe it!! We're going to those rocks!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、しまった！\\n　そう行くか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Damn! So that's how she's playing it!?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待て、待つんだ\\n　麻弓落ち着けえ！！\\n　お前は今、女として\\n　一番大切なものを捨てよう\\n　としている！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, hold on, Mayumi, calm down!! You're about to throw away the thing a woman holds most dear, the secret of her student ID photo!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「女であることを\\n　捨てられるよりマシよ！！\\n　さっさと来なさい！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It beats throwing away being a woman altogether!! Now hurry up and get over here!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ああ、なるほどね。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, I see. Fair point.",
+   "status": "done"
   },
   {
    "id": "sc156_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、\\n　マシなわけあるかー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait, no, it doesn't beat anythiiing!!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0116",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well? What do you say now...?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみませんでした……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am terribly sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふ、ふんっ。\\n　分かればいいのよ、\\n　分かればっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hmph! As long as you understand. As long as you understand!\"",
+   "status": "done"
   },
   {
    "id": "sc156_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いくら引っ込みが\\nつかなくなったとはいえ、\\nまさか本当に……いや、\\nマジですみませんでした\\n麻弓さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I know she was past the point of backing down, but I never thought she'd really... No, seriously, I am so very sorry, Mayumi-san.",
+   "status": "done"
   },
   {
    "id": "sc156_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、やはり体型は\\nほとんど成長……\\nいや、やめよう。\\nやめてさっさと忘れてやる\\nのがあいつのためだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Still, in the middle of a sneeze, of all possible moments... No, let's stop there. Stopping and forgetting it as fast as I can is the kindest thing I can do for her.",
+   "status": "done"
   },
   {
    "id": "sc156_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ばか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Dummy...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0126",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふむ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "呟きながら、\\n砂浜全体を見回していく。\\nやはり見当たらない。\\nここしばらく見かけないん\\nだが、さてどこに行ったの\\nやら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I muttered to myself as I looked over the whole beach. No, I still can't find her. I haven't seen her for a while now. Where could she have gone?",
+   "status": "done"
   },
   {
    "id": "sc156_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、プリムラ\\n　見なかったか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, have you seen Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん？\\n　そういえば……\\n　ここしばらく見て\\n　ないッス」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan? Now that you mention it... I totally haven't seen her for a while.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんのことですし、\\n　あまり一人で遠出する\\n　ようなことはないと\\n　思うんですけれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Knowing Rim-chan, I do not think she would go very far on her own...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "基本的にはそうかもしれ\\nないが、一人でこの人間界\\nまで来ちゃうような娘さん\\nでもあるんだよな、これが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That may be true as a rule, but she's also the kind of young lady who came all the way to the Human Realm by herself.",
+   "status": "done"
   },
   {
    "id": "sc156_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと前まで一緒に\\n　いましたよ。お昼ご飯\\n　食べてからどこかに行った\\n　みたいですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She was with us until a little while ago. She seems to have gone off somewhere after we ate lunch, though...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「捜した方が\\n　いいでしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you think we should look for her...?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、プリムラの場合\\n　ブラリと散歩ってことも\\n　よくあるし、そこまで急に\\n　慌てることもないだろ。\\n　とりあえず、軽く見回って\\n　くるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, Primula often just wanders off for a walk, so there's no need to panic yet. I'll go take a quick look around for now.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とまあ、出てきてみたは\\nいいものの、あんなスク水\\n美少女、いたら相当目立つ\\nはずなんだよなあ。\\nそれが周囲にまるで\\n見当たらない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I said, and off I went, but a pretty girl like that ought to stand out quite a bit if she were here. And yet there's no sign of her anywhere around.",
+   "status": "done"
   },
   {
    "id": "sc156_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「となると、この視界に\\n　入らない範囲でそれほど\\n　遠いというわけでもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which means she's somewhere out of my sight, but not all that far away.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり岩場の方か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The rocks, then, I guess.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "岩場の方は本当に人いない\\nからな。何かケガでもしたら\\n本当に動けなくなる。\\nやっぱり、少し様子を見に\\nいっておいた方がよさそう\\nだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's really nobody over by the rocks. If she got hurt or something, she wouldn't be able to get back. Yeah, I'd better go and see how she's doing.",
+   "status": "done"
   },
   {
    "id": "sc156_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱりここか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew you'd be here.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想通り、人影のまるでない\\n岩場の方に、その少女の姿は\\nあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as I'd expected, there she was, over by the rocks without another soul in sight.",
+   "status": "done"
   },
   {
    "id": "sc156_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうした、\\n　こんなところで。\\n　お城はもういいのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you doing in a place like this? Are you done with your castle?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Done.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこか寂しげな声に、\\n俺は首を傾げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her voice sounded somehow lonely, and I tilted my head.",
+   "status": "done"
   },
   {
    "id": "sc156_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、何かあったのか？\\n　といっても、顔にはっきり\\n　書いてあるけどな。\\n　何かありましたって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's wrong, did something happen? Then again, it's written all over your face. 'Something happened,' it says.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はプリムラの横の砂地に\\n腰を下ろすと、その顔を\\n覗き込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sat down on the sand next to Primula and looked into her face.",
+   "status": "done"
   },
   {
    "id": "sc156_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうした？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is it?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分からない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't know...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分からない？\\n　何がだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't know? Don't know what?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが分からない。だけど\\n　……私の知らない気持ちが\\n　私の中にある……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't know what. But... there is a feeling inside me... a feeling I do not know...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが何か解らなくて……\\n　怖い……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't understand what it is... Scared...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは自分が感じて\\nいるものを、どう理解して\\nいいのかわからないの\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula probably has no idea how she's supposed to understand the thing she's feeling.",
+   "status": "done"
   },
   {
    "id": "sc156_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして……そんな不安を\\n感じている中で、俺に向ける\\n視線は。ほんの少し、熱を\\n帯びているようにも見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And... even in the middle of all that anxiety, the look she gave me seemed to hold just a little bit of warmth.",
+   "status": "done"
   },
   {
    "id": "sc156_0158",
@@ -2390,8 +2390,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0159",
@@ -2405,8 +2405,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0160",
@@ -2420,8 +2420,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……変……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Am I... strange...?\"",
+   "status": "done"
   },
   {
    "id": "sc156_0161",
@@ -2435,8 +2435,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで泣いてるような、\\nそんな気持ちを言葉に\\n感じる。それはプリムラが\\n今の自分を本気で怖がって\\nいるという証なんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can feel it in her words, a feeling almost as if she were crying. It must be proof that Primula is truly frightened of what she is right now.",
+   "status": "done"
   },
   {
    "id": "sc156_0162",
@@ -2450,8 +2450,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから俺は、笑ってやる。\\n笑って頭を撫でて、そして\\n当たり前にいってやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I smile for her. I smile, I pat her head, and I tell her, as if it were the most natural thing in the world.",
+   "status": "done"
   },
   {
    "id": "sc156_0163",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全然変じゃないぞ、\\n　誰にでもあることだ。\\n　俺もさ、そういう気持ちを\\n　初めて知ったときは\\n　不安になったし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not weird at all. It happens to everybody. Me too. The first time I felt something like that, it made me pretty uneasy.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、その気持ちを知った\\n　おかげで、今の俺があるん\\n　だけどな。いつかは\\n　知らないといけないもの\\n　で、それが早まっただけ\\n　だったんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then again, it's thanks to that feeling that I'm who I am today. Everybody has to learn it sooner or later. For me it just came a little sooner.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不安にもいろいろある。\\nけど……子供が大きくなる\\n過程で覚える不安は、必要な\\n通過儀礼だと俺は思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are all kinds of unease. But... the kind a child picks up while growing, I think, is a rite of passage nobody should skip.",
+   "status": "done"
   },
   {
    "id": "sc156_0166",
@@ -2510,8 +2510,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラはさ、もっと\\n　知ってもいいんだよ。\\n　もっともっと、色んな\\n　ことを知ったら、今より\\n　魅力的な女の子になれる\\n　から」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're allowed to learn more, Primula. Learn more and more, all sorts of things, and you'll grow into an even more wonderful girl than you are now.\"",
+   "status": "done"
   },
   {
    "id": "sc156_0167",
@@ -2525,8 +2525,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0168",
@@ -2540,8 +2540,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうやって俺の名前を\\n呼ぶプリムラの瞳には……\\n紛れもない。\\n俺に対する親愛みたいな\\nものが込められていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was no mistaking what was in Primula's eyes as she said my name... It was affection, plain and simple, and it was meant for me.",
+   "status": "done"
   }
  ]
 }

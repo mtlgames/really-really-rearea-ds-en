@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「１−Ｂ、\\n　で間違いないよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Class 1-B. This is definitely it, right?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の確認の言葉にはっきりと\\n返ってくる楓の声。\\n何よりも信用できるその声に\\n背中を押され、俺は\\nそのドアへと手を伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's voice came back clearly in answer to my question. With that voice, which I trust more than anything, to give me a push, I reached for the door.",
+   "status": "done"
   },
   {
    "id": "sc005_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園での新生活。\\nその始まりとなる一年目を\\n共に過ごすクラスメイト達。\\n不安と期待の両方を胸に抱き\\n俺はドアを一気に開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A new life at Verbena Academy. The classmates I'd be spending the first year of it with. With both anxiety and hope in my heart, I threw the door open.",
+   "status": "done"
   },
   {
    "id": "sc005_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、ちゃーんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, yes?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様の胸の中へ\\n　ようこそ〜っ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Welcome to the great Itsuki's embrace♪\"",
+   "status": "done"
   },
   {
    "id": "sc005_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃああっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeek!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede!!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ドアを開けた瞬間、\\n楓へと抱きつこうとする\\n変質者指数１８０％な男。\\n俺は条件反射のように、\\n楓を押しのけて二人の\\n間に割り込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I opened the door, a man with a weirdo rating of 180% tried to throw his arms around Kaede. By pure reflex, I pushed her aside and cut in between the two of them.",
+   "status": "done"
   },
   {
    "id": "sc005_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の身体を吸い込むように、\\n男の胸が飛び込んで\\nくる……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The man's arms came flying at me, as if to swallow me whole...",
+   "status": "done"
   },
   {
    "id": "sc005_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それはほんの一瞬の、\\nまるで、この瞬間こそが\\n運命であったかの\\nような……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It lasted only an instant, and yet it was as if this very moment had been destined to be...",
+   "status": "done"
   },
   {
    "id": "sc005_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なぜにこの俺様が、\\n　稟を胸にようこそしなく\\n　ちゃいけないんだっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Why on earth must the great Itsuki welcome RIN into his embrace!?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明確な説明と納得と\\n　謝罪と賠償を要求する！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I demand a clear explanation, satisfaction, an apology and reparations!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それをほとんどそのまま、\\n　あえて言うなら『俺様』を\\n　『俺』に変更するくらいの\\n　修正でお前に送り返して\\n　やりたいんだがなっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd love to send that right back to you, almost word for word! The only edit I'd make is changing 'the great Itsuki' to 'I'!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "運命であったかのような、\\n地獄絵図だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a vision of hell, as if it had been destined to be.",
+   "status": "done"
   },
   {
    "id": "sc005_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　大丈夫ですかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, are you all right!?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は駆け寄ってくる楓に\\n大丈夫と答えながら、\\n上に乗っていた男を\\n押しのけて立ち上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede came running over. I told her I was fine, shoved off the man who was on top of me, and got to my feet.",
+   "status": "done"
   },
   {
    "id": "sc005_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　これから始まる三年間の\\n　スクールライフを、\\n　麗しき楓ちゃんの柔らかな\\n　胸の中からスタート\\n　させようと思っていたと\\n　いうのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. And here I was planning to start the next three years of school life in the gentle arms of the lovely Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな男の言葉に、\\n楓は顔を赤らめながら\\n慌てて両手で胸を隠した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the man's words, Kaede blushed and hurriedly held up her school bag in front of her like a shield.",
+   "status": "done"
   },
   {
    "id": "sc005_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんでお前、\\n　楓のことを\\n　知ってるんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...How do you know about Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愚問だね。芙蓉楓といえば\\n　この一帯に住む男子の間で\\n　知らないものなどいない、\\n　まさに現代のプリンセス」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What a foolish question. There isn't a boy living in these parts who doesn't know the name Kaede Fuyou. She is nothing less than a modern-day princess.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「容姿端麗・頭脳明晰・\\n　運動神経万能・家事抜群の\\n　完璧超人！\\n　さあ、俺様の胸の中へ\\n　ようこそっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Beautiful, brilliant, good at every sport, and outstanding at housework: a perfect superhuman! Now, welcome to the great Itsuki's embrace!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本っ気で懲りない奴だな、\\n　お前」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You seriously never learn, do you?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟、俺様の\\n　無念の中へようこそ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin, welcome to the great Itsuki's disgrace...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "抱きつき魔は俺を抱えた\\nまま、さめざめと泣く。\\n色々と相手をするのが\\n大変な男だな……\\nそれに楓狙いとは、\\n言葉だけでも許せん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The serial hugger wept bitter tears, still holding on to me. This guy is a lot of work in all sorts of ways... And if he's after Kaede, I can't forgive that, even if it's only talk.",
+   "status": "done"
   },
   {
    "id": "sc005_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん、もう\\n　教室に入らないと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin-kun, we really should go into the classroom now...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「げ、もうそんな時間か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ugh, is it that late already?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時間的には余裕をもって\\n着いたはずなのに……\\nええい、とんだ邪魔が\\n入った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We should have arrived with plenty of time to spare... Argh, what a nuisance to run into.",
+   "status": "done"
   },
   {
    "id": "sc005_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに初日から要注意\\nマーク付の生徒に\\n認定されたくはない。\\n俺は男を再び脇に\\n押しやると、楓と一緒に\\n教室に飛び込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sure didn't want to get myself marked as a problem student on the very first day. I shoved the man aside again and dashed into the classroom with Kaede.",
+   "status": "done"
   },
   {
    "id": "sc005_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれが芙蓉楓かあ……\\n　いや、想像以上だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So that's Kaede Fuyou... Man, she's even more than I imagined.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「芙蓉楓親衛隊と言えば\\n　前の学校では、ヤクザも\\n　裸足で逃げ出したとか\\n　聞くぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I heard the Kaede Fuyou fan club at her old school even had the yakuza running for their lives.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓お姉さま……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-oneesama...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、あのやたらと\\n　親しい男誰よ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And who's that guy who's so friendly with her...?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入った途端に、クラスの\\nそこかしこからそんな囁きが\\n聞こえてくる。まあ、\\n予想はしていたといえ、\\n出来ればもう少し聞こえない\\nように言ってほしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment we stepped inside, I heard whispers like that from all over the classroom. Well, I'd expected it, but I wish they'd at least try to keep it from reaching my ears.",
+   "status": "done"
   },
   {
    "id": "sc005_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入り口であれだけ騒いで\\nいれば観察もされるという\\nもの。特に楓は黙っていても\\n目立つ容姿の持ち主だし、\\nあれだけ名前を大声で\\n叫ばれれば、その素性も\\nばれて当然だろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After all that noise at the entrance, of course people would stare. Kaede stands out even when she isn't saying a word, and with her name being yelled that loudly, it was only natural they'd figure out who she was.",
+   "status": "done"
   },
   {
    "id": "sc005_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嫉妬と疑問に満ちた視線が\\n全方向から降り注ぐ。\\n針のムシロとは\\nこのことだ……視線は人を\\n殺せるのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Looks full of envy and suspicion rained down on me from all directions. So this is what they mean by a bed of nails... Maybe looks really can kill.",
+   "status": "done"
   },
   {
    "id": "sc005_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……っていうか、楓は\\n女子にも人気があるのか。\\n純粋な女の子どうしの\\n友情ならいいんだけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Wait, so Kaede's popular with the girls too? As long as it's plain old friendship, I guess that's fine.",
+   "status": "done"
   },
   {
    "id": "sc005_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの、稟くん……\\n　私、やっぱり離れて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um, Rin-kun... Maybe I should keep my distance after all...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にするな。\\n　俺が楓と一緒にいたいんだ\\n　からいいんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry about it. I want to be with you, Kaede, so it's fine.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は軽く笑うと、\\n楓の頭にポンと手を置いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave a little laugh and put my hand on Kaede's head.",
+   "status": "done"
   },
   {
    "id": "sc005_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺たちは俺たち、\\n　まわりはまわりだ。な？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're us, and they're them. Right?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかい髪を少しだけ\\n撫でて手を離す。\\nすると楓は、\\n少し遠慮しながらも\\n微笑んでくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stroked her soft hair a little and let go. Kaede still looked a bit hesitant, but she smiled at me.",
+   "status": "done"
   },
   {
    "id": "sc005_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が人気者である以上、\\nみんなの関心を引くのは\\n仕方がない。\\nでも、それに合わせてたら\\n気の遣い過ぎで疲れて\\nしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As long as Kaede is popular, there's no helping that she draws everybody's attention. But if we tried to accommodate them all, we'd wear ourselves out with worrying.",
+   "status": "done"
   },
   {
    "id": "sc005_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、あんまり気にしない\\nことだ……そう思いつつ、\\n二人で黒板に貼られた席順を\\n確認する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So it's best not to let it bother us too much... With that in mind, the two of us checked the seating chart posted on the blackboard.",
+   "status": "done"
   },
   {
    "id": "sc005_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "隣同士になっていたそれは、\\nもしかしたら俺達の家庭の\\n事情を考えて、担任の先生が\\n気を遣ってくれたのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our seats were next to each other. Maybe our homeroom teacher knew about our situation at home and had been considerate enough to arrange it.",
+   "status": "done"
   },
   {
    "id": "sc005_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だとすれば、\\n　結構話の分かる担任に\\n　当たったかもな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If so, we might've gotten a pretty understanding homeroom teacher.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違いなく大当たりだね。\\n　紅薔薇撫子。\\n　バーベナ学園が誇る\\n　最高の美女にして\\n　最大のバストの持ち主。\\n　担当は世界史」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You've hit the jackpot, no doubt about it. Nadeshiko Benibara. The greatest beauty and the most commanding presence Verbena Academy has to offer. She teaches world history.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0052",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだ教師になってからの\\n　日は浅いけれど、\\n　その指導力は絶大。\\n　学園長からの覚えもよく、\\n　学生達からの信頼も高い。\\n　多少暴力的な部分が\\n　またゾクゾクするね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She hasn't been a teacher for long, but her leadership is second to none. The headmaster thinks highly of her, and the students trust her deeply. And that slightly violent streak of hers sends a delightful shiver down my spine.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0055",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉樹。\\n　全宇宙の全世界、\\n　全空間に生きとし生ける\\n　女性の味方。\\n　以後お見知りおきを、\\n　楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki Midoriba. Ally of every woman who lives and breathes in every world and every space in the entire universe. Do remember me, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "爽やかながらもキザっぽい\\n笑顔と共に振り向いたその\\n顔は、紛れもないさっきの\\n不審者。よく考えてみれば、\\nこいつは初めこの教室から\\n出てきたわけで……\\nクラスメイトだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The face that turned around with a fresh yet affected smile was unmistakably that of the suspicious character from before. Come to think of it, he'd come out of this classroom in the first place... so he's a classmate.",
+   "status": "done"
   },
   {
    "id": "sc005_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……よりにもよって\\n俺の前の席かよ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...And he sits right in front of me, of all places...",
+   "status": "done"
   },
   {
    "id": "sc005_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、ついでに稟も」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, and you too while I'm at it, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "先ほどの件を少しも気にして\\nいないのか、というか完全に\\n気にしていない実に\\nあっさりとした挨拶。\\nこれは運命なのか宿命なのか\\n前世の呪いなのか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a thoroughly breezy greeting. Either he wasn't the least bit bothered by what had just happened, or rather, he'd completely forgotten to care. Is this fate, or destiny, or a curse from a past life...?",
+   "status": "done"
   },
   {
    "id": "sc005_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よ、よろしく\\n　お願いします……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Pleased to meet you...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困りながらもしっかり挨拶を\\n返すあたりは、\\nさすがに楓というべきか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was troubled, but she still greeted him back properly. That's Kaede for you, I suppose.",
+   "status": "done"
   },
   {
    "id": "sc005_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓、時には正直に思いを\\nぶつけることも大事だぞ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede, sometimes it's important to tell people honestly how you feel, you know.",
+   "status": "done"
   },
   {
    "id": "sc005_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、だ。\\n　確か稟にはもう一人、\\n　幼馴染みがいたと聞いて\\n　いるんだけれどもねえ。\\n　楓ちゃんと並んでも\\n　遜色ない美少女だって\\n　話だけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, Rin, I've been told you have one more childhood friend. A beautiful girl who doesn't pale even beside Kaede-chan, or so they say.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いったいどこから\\n　そういう情報を\\n　手に入れるんだ、お前は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Where in the world do you get that kind of information?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愚問だね。\\n　なぜだと言うのなら\\n　答えは一つ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What a foolish question. If you ask me why, there is but one answer.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが俺様だからさっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because I am the great Itsuki!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはい……\\n　大した奴だよ、おまえは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, yeah... You're really something, you know that?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "説得力がありすぎて\\n何も言えない……\\n『俺様だから』で\\n大統領になってもおかしく\\nなさそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was so convincing that I had no comeback... It wouldn't even be strange if he became president on the strength of \"Because I am the great Itsuki\".",
+   "status": "done"
   },
   {
    "id": "sc005_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それで、\\n　その女性の味方様が、\\n　さっきはなんでまた、\\n　いきなり抱きついてきたり\\n　なんてしたわけだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So, Mr. Ally of All Women, what made you suddenly try to hug somebody back there?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大愚問だねっ、\\n　決まっているだろうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What a supremely foolish question! Isn't it obvious!?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "緑葉は、まるでこれから\\n一大演説でもするかのような\\n大げさな動作で言い切ると\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Midoriba declared this with sweeping gestures, as if he were about to launch into the speech of a lifetime, and...",
+   "status": "done"
   },
   {
    "id": "sc005_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこに美女がいるからだ、\\n　なんてありきたりな\\n　返答は禁止な」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And no clichés like 'Because there was a beautiful woman there', got it?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0076",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺に機先を制され見事に\\n石像と化した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...as I'd beaten him to it, he turned splendidly to stone.",
+   "status": "done"
   },
   {
    "id": "sc005_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありきたり……\\n　俺様の返答が\\n　ありきたり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A cliché... The great Itsuki's answer, a cliché...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそのまま、\\nゆっくりと床に\\n崩れ落ちていく。\\n青白い顔で何事かを\\nぶつぶつ呟いているが……\\n大丈夫だろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then he slowly crumpled to the floor. His face was pale and he was muttering something under his breath... Is he going to be all right?",
+   "status": "done"
   },
   {
    "id": "sc005_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　なんなんだこいつは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief... What is with this guy?\"",
+   "status": "done"
   },
   {
    "id": "sc005_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「相変わらず賑やかな\\n　人たちよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You people are as lively as ever, I see!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "疲れ果てた俺に、\\n元気のいい声がかけられる。\\nタイミングがいいというのか\\nなんというか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A cheerful voice called out to me in my exhaustion. I'm not sure whether to call that good timing or what.",
+   "status": "done"
   },
   {
    "id": "sc005_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、こういう騒ぎに\\n乗り出してこないはずが\\nなかったな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, there was no way she'd stay out of a commotion like this.",
+   "status": "done"
   },
   {
    "id": "sc005_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず紹介してやる。\\n　お前の言ってたもう一人の\\n　幼馴染だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, let me introduce you. This is the other childhood friend you were talking about.\"",
+   "status": "done"
   },
   {
    "id": "sc005_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはーい、\\n　みんなのアイドル。\\n　麻弓＝タイムちゃん\\n　なのですよー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, yes, hello there! Everybody's idol, Mayumi Thyme-chan, at your service, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……当たり前のように\\n登場する麻弓。\\nだが、俺たちは理屈を\\n超えてツッコミを入れずには\\nいられなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Mayumi made her entrance as if it were the most natural thing in the world. But we were compelled, beyond all reason, to object.",
+   "status": "done"
   },
   {
    "id": "sc005_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自称みんなのアイドル、\\n麻弓＝タイムといえば……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When you say Mayumi Thyme, the self-proclaimed idol of everybody...",
+   "status": "done"
   },
   {
    "id": "sc005_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その貧しくない胸は\\n　なんだ、本物の麻弓を\\n　どこへやった！\\n　去れ悪霊、リアリー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's with that overflowing elegance!? What have you done with the real Mayumi!? Begone, evil spirit! Really!!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓……だめだ\\n　却下だやり直しだ！！\\n　リアリー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mayumi... No good, rejected, do it over!! Really!!\"",
+   "status": "done"
   },
   {
    "id": "sc005_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……スタイルが\\n　ちょっと違うかも……\\n　り、りありい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... I think her poise might be a little different... R-Reeeally...\"",
+   "status": "done"
   },
   {
    "id": "sc005_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうあーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauaaah!!\"",
+   "status": "done"
   }
  ]
 }

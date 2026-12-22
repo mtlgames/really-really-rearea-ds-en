@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは芙蓉家の中でも\\n特に珍しい光景だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even for the Fuyou house, it was an especially rare sight.",
+   "status": "done"
   },
   {
    "id": "sc061_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede...?\"",
+   "status": "done"
   },
   {
    "id": "sc061_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が誰かに起こされた\\nわけでもなく、きっちりと\\n朝起きたことはもちろんの\\nこと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was the fact that I'd woken up right on time in the morning without anybody waking me, of course, but on top of that...",
+   "status": "done"
   },
   {
    "id": "sc061_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の部屋にいながら、\\n起こそうとするでもなく、\\nただボーっと立っている\\nだけの楓の姿。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was in my room, and she wasn't trying to wake me. She was just standing there in a daze.",
+   "status": "done"
   },
   {
    "id": "sc061_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……もしかして俺、\\n　ずっと前から起こされ\\n　続けてたとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Don't tell me you've been trying to wake me up for ages...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いいえっ……す、\\n　すみません、ただ私が\\n　稟くんの寝顔を眺めて\\n　しまっていただけで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, not at all...! I-I'm sorry, it's only that I was gazing at your sleeping face, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それはそれで結構\\n　恥ずかしかったりするもん\\n　なんですが、楓さん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That happens to be rather embarrassing in its own way, Kaede-san...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "苦笑する俺に、恥ずかし\\nそうに顔を赤らめる楓。\\nまあ、このあたりは\\n結構よくある光景では\\nあるけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave a wry smile, and Kaede blushed bashfully. Well, that much was a pretty common sight, but...",
+   "status": "done"
   },
   {
    "id": "sc061_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、熱でもあるんじゃ\\n　ないのか？\\n　楓がそんなボーっとする\\n　なんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you sure you don't have a fever, though? It's not like you to space out like that, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなことない\\n　ですよ。\\n　全然大丈夫で……\\n　あっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, nothing of the sort. I'm perfectly fine... Ah!!\"",
+   "status": "done"
   },
   {
    "id": "sc061_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想通り、全然大丈夫です\\nコールを続ける楓の額に、\\n俺は自分の手のひらを\\n当てる。\\nうん、俺と比べても\\n特に問題ない。\\n本当に大丈夫そうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as I'd expected, Kaede kept up a steady chant of \"I'm perfectly fine,\" so I put my palm to her forehead. Yep, no real difference from mine. She did seem to be fine after all.",
+   "status": "done"
   },
   {
    "id": "sc061_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あうう〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Au, auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、なんか急に\\n　上がってきたような気が\\n　するのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hang on, why do I get the feeling it's suddenly going up...?\"",
+   "status": "done"
   },
   {
    "id": "sc061_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くんの……手……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun's... hand...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり俺のせい\\nだよなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So it is my fault, then...",
+   "status": "done"
   },
   {
    "id": "sc061_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日は登校日。\\n夏休みのうち一日だけ、\\n学園に行ってクラスメイトの\\n日焼け度合いを確認\\n出来る日だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today was attendance day. The one day of summer vacation when you go to school and check how tanned your classmates have gotten.",
+   "status": "done"
   },
   {
    "id": "sc061_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……夏休みデビューした奴は\\n休んじゃったりするん\\nだよな、髪の毛とか\\n染めちゃって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...The ones who've reinvented themselves over the summer tend to skip it, don't they? Because they've dyed their hair or something.",
+   "status": "done"
   },
   {
    "id": "sc061_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうぞ、稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Here you are, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Thanks.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで俺を怖がっている\\nように、オドオドと茶碗を\\n差し出してくる楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede timidly held out my rice bowl, almost as if she were afraid of me.",
+   "status": "done"
   },
   {
    "id": "sc061_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを受け取る瞬間わずかに\\n指が触れ、と同時に、楓の\\n身体がビクンと大きく\\n跳ねた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I took it, our fingers touched ever so slightly, and at that same instant Kaede gave a great start.",
+   "status": "done"
   },
   {
    "id": "sc061_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、す、すみません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, I-I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、\\n　特に気にしてないから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, it's fine, I don't mind at all.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌ててそうは言うものの、\\n普段からすればありえない\\nその態度にさすがに\\n少し落ち込む。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was quick to say so, but she would never normally act like this, and I couldn't help feeling a little down.",
+   "status": "done"
   },
   {
    "id": "sc061_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー……昨夜やっちゃった\\nもんなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh... I really did it last night, didn't I...",
+   "status": "done"
   },
   {
    "id": "sc061_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "多分、それだよなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's probably about that, isn't it...",
+   "status": "done"
   },
   {
    "id": "sc061_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この芙蓉家で一緒に暮らす\\nようになってかなりの年月が\\n経つけれど、その間に一度も\\nなかったイベント。\\nそれをついに昨夜起こして\\nしまったわけで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd been living together here in the Fuyou house for a good many years, and in all that time there was one event that had never happened. Last night, I finally went and triggered it...",
+   "status": "done"
   },
   {
    "id": "sc061_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ……いわゆる脱衣所で\\nハッピー！というやつな\\nわけだけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was, well... what you might call the Surprise Concert in the Changing Room!",
+   "status": "done"
   },
   {
    "id": "sc061_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の、その細い身体を\\n覆った、薄い黄色の下着……\\n伸びた四肢と張りのある、\\nきめ細かな肌……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede, in pale yellow duckling pajamas, singing into a hairbrush in front of the mirror... Arms flung wide, one leg kicked up, right in the middle of the big finish...",
+   "status": "done"
   },
   {
    "id": "sc061_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、男として\\nあの光景を見て少しも\\n気にせずいられる奴は\\nちょっとおかしいんじゃ\\nないか、というくらいの\\nプロポーションで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How should I put it? If anyone could witness that and not be the least bit affected, I'd say there was something wrong with him. That was the caliber of the performance...",
+   "status": "done"
   },
   {
    "id": "sc061_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかもそれは、\\n楓のものなわけで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And what's more, the performer was Kaede, of all people...",
+   "status": "done"
   },
   {
    "id": "sc061_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、\\nまだ気にしてるのか……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So is it still bothering her...?",
+   "status": "done"
   },
   {
    "id": "sc061_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……いや、普通は\\n気にするよなあ、それ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, yeah. Of course that would bother anybody.",
+   "status": "done"
   },
   {
    "id": "sc061_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達はギクシャクとした\\n動きの中、必要以上に互いを\\n意識し、そしてやっぱり\\nギクシャクと家を出た。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Moving like a pair of rusty robots, far more aware of each other than we needed to be, we left the house just as awkwardly as we'd done everything else.",
+   "status": "done"
   },
   {
    "id": "sc061_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ぽー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Haaah...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうかしたのか、楓？\\n　なんかポーッとしてる\\n　けど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is something the matter, Kaede? You seem kind of dazed...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……え？\\n　い、いえ、なんでも\\n　ないんです！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Huh? N-No, it's nothing at all!!\"",
+   "status": "done"
   },
   {
    "id": "sc061_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を真っ赤に染めながら、\\n逃げるようにして楓は\\n離れていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her face bright red, Kaede hurried off as if she were running away from me.",
+   "status": "done"
   },
   {
    "id": "sc061_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー、普通を装ってみても\\nダメかあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, so acting normal doesn't work either...",
+   "status": "done"
   },
   {
    "id": "sc061_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……やっぱり\\n　怒ってるのか？\\n　昨日のこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So she is angry? About yesterday...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、怒ってるよなあ。\\n女の子としてはやっぱ\\n当然だよな。\\n結局、気まずいからって、\\nあのあと謝りもせずに部屋に\\n逃げちゃったもんなあ、俺。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, sure she's angry. Any girl would be, that's only natural. After all, I felt so awkward that I fled to my room without even apologizing.",
+   "status": "done"
   },
   {
    "id": "sc061_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「謝んなきゃいけないような\\n　ことをしたわけ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you did something you need to apologize for?\"",
+   "status": "done"
   },
   {
    "id": "sc061_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、あくまでも\\n　偶然だったわけなん\\n　だけどな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I mean, it was purely an accident, but...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふーん。\\n　ぜひとも詳しく聞きたい\\n　ねえ、そのあたり」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm. I would simply love to hear all about that part.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、簡単なこと\\n　なんだけども……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's a simple enough story...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふんふん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-huh, uh-huh.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then?\"",
+   "status": "done"
   },
   {
    "id": "sc061_0048",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと集まってくる連中を\\n追い返しながら、俺は楓に\\n謝る機会を窺い続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "While driving off the crowd that kept gathering like this, I went on watching for a chance to apologize to Kaede.",
+   "status": "done"
   },
   {
    "id": "sc061_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "謝ると決めたからには\\n早い方が当然いい。\\nだからといって、みんなの\\n前で謝ろうものなら、\\n楓を辱めることになる。\\nそれだけは避けたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now that I'd decided to apologize, sooner was obviously better. That said, if I did it in front of everybody, I'd only be humiliating Kaede. That was the one thing I wanted to avoid.",
+   "status": "done"
   },
   {
    "id": "sc061_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……やっぱり、家に\\n帰ってからしかないか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...So it'll have to wait until we get home after all...",
+   "status": "done"
   },
   {
    "id": "sc061_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、本日は解散っ。\\n　各自、残りの夏休みも\\n　元気に生活するように」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, that's it for today. Dismissed! I want every one of you to stay healthy for the rest of summer vacation.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結局、考え込みながら\\n聞いていたホームルーム。\\n恒例の樹と紅女史の漫才は\\nもちろん、紅女史らしい\\n締めくくりの言葉をもって、\\n登校日そのものが終わりを\\n告げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, I spent all of homeroom lost in thought. After the traditional comedy routine by Itsuki and Ms. Beni, naturally, and some closing words that were just like Ms. Beni, attendance day itself came to an end.",
+   "status": "done"
   },
   {
    "id": "sc061_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……よしっ。\\nこういうことは何事も\\n男からいくべきだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Okay. In matters like this, it's up to the guy to make the first move.",
+   "status": "done"
   },
   {
    "id": "sc061_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はカバンを持つと\\n立ち上がり、帰る準備を\\n万端に整えた状態で声を\\nかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I picked up my bag and got to my feet, and once I was completely ready to leave, I called out to her.",
+   "status": "done"
   },
   {
    "id": "sc061_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、帰ろうぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, let's go home.\"",
+   "status": "done"
   },
   {
    "id": "sc061_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、は、はいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, y-yes!\"",
+   "status": "done"
   },
   {
    "id": "sc061_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はそんな俺の呼びかけに\\n慌てて立ち上がると……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the sound of my voice, Kaede hastily stood up, and then...",
+   "status": "done"
   },
   {
    "id": "sc061_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kyaa!\"",
+   "status": "done"
   },
   {
    "id": "sc061_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "足を大きくもつれさせ、\\n俺を巻き込みながら\\n床の上へと倒れこんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...her feet got badly tangled, and she fell to the floor, taking me down with her.",
+   "status": "done"
   },
   {
    "id": "sc061_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこから先のことは、\\n正直よく覚えていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To be honest, I don't really remember what happened after that.",
+   "status": "done"
   },
   {
    "id": "sc061_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、違う。あまりに明確に\\n覚えていすぎて、逆に実際に\\n起きたことだと思えない。\\nまるで夢の中での出来事か、\\n蜃気楼でも見ていたみたいに\\n現実味が無い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, that's not true. I remember it so clearly that I can't believe it really happened. It feels unreal, like something out of a dream, or as if I'd been looking at a mirage.",
+   "status": "done"
   },
   {
    "id": "sc061_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その吐息までも顔に\\nかかるほどに目の前に\\nある楓の端整な顔。\\n潤んだ瞳に映った俺の顔。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's lovely face, so close in front of me that I could feel her breath. My own face, reflected in her glistening eyes.",
+   "status": "done"
   },
   {
    "id": "sc061_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何が起こったのだろうと\\n集まってくるクラスメイト達\\nの喧騒の中、楓の小さく\\n整った唇がゆっくりと\\n動き……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Amid the clamor of our classmates, who were gathering to see what had happened, Kaede's small, delicate lips slowly moved...",
+   "status": "done"
   },
   {
    "id": "sc061_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm...\"",
+   "status": "done"
   },
   {
    "id": "sc061_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二つの唇が、\\n一つに重なった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And our lips met, and became one...",
+   "status": "done"
   }
  ]
 }

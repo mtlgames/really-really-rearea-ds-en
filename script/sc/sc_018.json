@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「て、停電か！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-A power cut!?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "屋外でそんなことあるかっ。\\n心の中で自分にツッコミを\\n入れつつ、落ち着いて\\n現状を考える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Outdoors? As if! While I heckled myself in my head, I calmed down and considered the situation.",
+   "status": "done"
   },
   {
    "id": "sc018_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いきなり黒く途絶えた視界。\\nふさいでる柔らかい\\nそれは……女の子の手？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My view had suddenly gone black. And the soft things covering my eyes were... a girl's hands?",
+   "status": "done"
   },
   {
    "id": "sc018_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ〜れでしょう♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Guess whooo♪\"",
+   "status": "done"
   },
   {
    "id": "sc018_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見計らったような\\nタイミングで耳に\\n届いたそれは、やっぱり\\n女の子の声で──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The voice that reached my ears, as if it had been waiting for its cue, was a girl's too, and—",
+   "status": "done"
   },
   {
    "id": "sc018_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜かっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura!?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正に『噂をすれば影が射す』\\nを体現したような、幼馴染の\\n声だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Speak of the devil, as they say. It was the voice of my childhood friend.",
+   "status": "done"
   },
   {
    "id": "sc018_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、私でした♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, it was me♪\"",
+   "status": "done"
   },
   {
    "id": "sc018_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の声、ちゃんと\\n　覚えてくれてたんだね。\\n　嬉しくて声出しそうに\\n　なっちゃった♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you still remember my voice. That makes me so happy, I nearly squealed♪\"",
+   "status": "done"
   },
   {
    "id": "sc018_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "解放された視界をすかさず\\n背後に動かせば、楽しそうに\\n笑う桜の姿。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment my eyes were free I spun around, and there was Sakura with a delighted smile.",
+   "status": "done"
   },
   {
    "id": "sc018_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません。\\n　教えちゃだめですって、\\n　目で合図されてしまって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. She signaled me with her eyes not to tell you.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、それは問題ないと\\n　して……なんで桜が\\n　ここに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, that part doesn't matter, but... what are you doing here, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、私の家\\n　この近くだから。\\n　帰るついでに、\\n　ちょっと散歩を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, my house is near here. I was taking a little stroll on my way home.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人はデート中？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you two on a date?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「デ、デートだなんて、\\n　そんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A d-date? Oh, no, nothing like...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、相変わらず\\n　だね……二人の関係から\\n　すれば、デートの方が\\n　今更なんだけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You never change, do you, Kaede-chan...? Considering how things are with you two, a date would be a bit late in the day...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「残念ながら、そんな嬉し\\n　恥ずかしなものじゃない。\\n　ちょっと危険な組織に\\n　追われててな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sadly, it's nothing so sweet and bashful. We're being chased by a rather dangerous organization.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その組織名はＫ３……\\n　今そいつらから逃げてる\\n　ところなんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The organization is called K3... and we're on the run from them right now.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　それ危険すぎ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, that sounds way too dangerous...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、正式名称は\\n　『きっときっと楓ちゃん』\\n　というらしいんだけれ\\n　ども……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, apparently the official name is 'Kitto Kitto Kaede-chan'...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、別の意味で\\n　危険すぎ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That sounds way too dangerous in a different sense...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんにせよ、その連中に\\n　追われているわけだ。\\n　こちらとしては穏便に\\n　すませたいんだけどなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, those are the people chasing us. I'd like to settle it peacefully, personally.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、敵対視されて\\n　しまっていて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They've come to see Rin-kun as their enemy...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ光陽学園時代も、\\n　稟くん、ブラックリストの\\n　トップだったもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, even back at Koyo Academy, you were always at the top of the blacklist, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの親衛隊から\\n　すれば、邪神に捧げる\\n　生贄候補だよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To Kaede-chan's fan club, you must be a prime candidate for a sacrifice to their evil god.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神界の存在すら明らかに\\n　なってるこの時代に、\\n　邪神も何もあったもんじゃ\\n　なかろうに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is an age where even the Realm of Gods is out in the open. What would anybody want with an evil god?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。これでも\\n　まっとうに生きてきた\\n　つもりなんだけどなあ、\\n　何が気に入らないんだか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly. I like to think I've lived a pretty decent life. What is it they don't like about me?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーっと……\\n　幸せすぎるところ\\n　なんじゃないかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me see... Maybe the part where you're too happy?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当たり前だとばかりに\\n苦笑する桜。\\nいやまあ、俺も自分の\\n幸せの度合いの大きさは\\n理解してるけどな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura gave a wry smile, as if it were obvious. Well, sure, I do realize just how lucky I am...",
+   "status": "done"
   },
   {
    "id": "sc018_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、いつまでも\\n　ここにいるわけにも\\n　いきませんし……\\n　どうしましょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But we can't stay here forever, either... What should we do...?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあな。幸い、\\n　ここに逃げ込んでから\\n　追っ手も見ないし、\\n　逃げるなら今のうちって\\n　ことなのかも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"True. Luckily we haven't seen anyone after us since we fled in here, so maybe now's our chance to get away.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここに逃げ込んでって……\\n　普通は一番注意する\\n　場所じゃないの？\\n　ここ、出口結構あるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Since you fled in here...? Isn't this the first place anyone would keep an eye on? It has quite a few exits, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それって、逆に言えば、\\n　ここにいるって気付かれ\\n　てる証拠なんじゃあ。\\n　すでに包囲網敷かれてるん\\n　じゃないかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So if you turn that around, doesn't it prove they know you're here? Maybe they already have you surrounded.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……その手が\\n　あったか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So they had that move up their sleeve...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言われてみればごもっとも。\\n広くて隠れやすく、複数方向\\nへと繋がる出口も存在。\\n普通は、一番逃げ込まれる\\nことを注意する場所だよな。\\n逆に追い込まれたって\\nことか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now that she said it, she had a point. A big place, easy to hide in, with exits in several directions. Normally it's the first place you'd watch in case someone ran for it. In other words, we were the ones who'd been cornered.",
+   "status": "done"
   },
   {
    "id": "sc018_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この場所はすでにバレバレ。\\nより確実に捕まえるために\\n人数を集めている。\\n追っているのが俺だったら\\n同じ追い込み方をした\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They already knew exactly where we were, and they were gathering more people to make sure of catching us. If I'd been the one doing the chasing, I'd have driven us into a corner the same way.",
+   "status": "done"
   },
   {
    "id": "sc018_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも俺、さすがにそこまで\\nされるようなことはして\\nないぞ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But come on, I haven't done anything to deserve all that...",
+   "status": "done"
   },
   {
    "id": "sc018_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『わ、私はもう、身も心も\\n　稟くんに捧げました\\n　からっ！！』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "'I-I've already given Rin-kun my heart and soul!!'",
+   "status": "done"
   },
   {
    "id": "sc018_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……罪はいつも、気付かない\\nままに犯しているものなの\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Maybe sins are always the things we commit without noticing.",
+   "status": "done"
   },
   {
    "id": "sc018_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「完全に包囲される前に、\\n　無理やり突破する方が\\n　無難かなあ、これは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Before they've got us completely surrounded, I guess the safest thing is to force our way through...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「変に逃げ回るよりも、\\n　そのまま家まで一気に\\n　行ってしまった方がいい\\n　かもしれませんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Instead of running all over the place, it might be better to make straight for home in one go.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、賛成。\\n　その方がきっと安全だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I agree. I'm sure that's safer.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、なぜ桜はアキレス腱を\\n　伸ばしてるのかな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And why, may I ask, is Sakura stretching her Achilles tendons?\"",
+   "status": "done"
   },
   {
    "id": "sc018_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せっかく会えたんだし、\\n　私も付き合います♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Since we've finally run into each other, I'm coming along♪\"",
+   "status": "done"
   },
   {
    "id": "sc018_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "両手に花は、余計火に油を\\n注ぐ結果になりそうな予感が\\nあるんですが……まあ、\\n本人やる気だし仕方ないか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I have a hunch that having a flower on each arm will only add fuel to the fire... Oh well. She's all fired up, so there's no helping it.",
+   "status": "done"
   },
   {
    "id": "sc018_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ちなみにあっちは\\n　多分ダメだと思う。\\n　駅から歩いてきた時に\\n　ちょっと怖い感じの\\n　バーベナの生徒さん\\n　見たから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, by the way, I think that direction is probably no good. On my way here from the station, I saw some slightly scary-looking Verbena students.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの人達、きっとその\\n　Ｋ３の人じゃないかな。\\n　雰囲気から」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet they're from that K3 of yours. They had the air about them.\"",
+   "status": "done"
   },
   {
    "id": "sc018_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「思い切り家の方ですね、\\n　それ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's exactly the way to our house...\"",
+   "status": "done"
   },
   {
    "id": "sc018_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あぶなかった……\\n桜いなかったら\\n突撃してたかもな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was close... Without Sakura, we might have charged right into them...",
+   "status": "done"
   }
  ]
 }

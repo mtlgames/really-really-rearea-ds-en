@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと、\\n　あの……稟ちゃん……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Umm, er... Rin-chan...?\"",
+   "status": "done"
   },
   {
    "id": "sc198_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぎくうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Gulp!\"",
+   "status": "done"
   },
   {
    "id": "sc198_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと聞きたいん\\n　だけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's a little something I wanna ask you...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...?\"",
+   "status": "done"
   },
   {
    "id": "sc198_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクたち、あんなこと\\n　してないよね……？\\n　キスするのが当然の仲とか\\n　膝にチューとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We've never done anything like that, have we...? Being so close that a kiss is no big deal, all those lap pillows...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、ええ……\\n　残念ながら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, we haven't... unfortunately.\"",
+   "status": "done"
   },
   {
    "id": "sc198_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ってことは……\\n　楓の想像力も大した\\n　ものね、ってこと？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Which means... Kaede's got quite the imagination, is that it?\"",
+   "status": "done"
   },
   {
    "id": "sc198_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は笑うしかない。\\n楓……心配性にもほどが\\nあるぞ。俺と先輩はずっと\\n先輩後輩以上の関係には\\nなってない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All I could do was laugh. Kaede... there's such a thing as worrying too much. Asa-senpai and I have never been anything more than senpai and underclassman.",
+   "status": "done"
   },
   {
    "id": "sc198_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、夢みたいな\\n　ものですから。俺たちが\\n　覚えてるってのは、\\n　ちょっとした\\n　悲劇ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, it's basically a dream. It's just a minor tragedy that we happen to remember it...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふーん……\\n　稟ちゃんにとっては、\\n　ボクとあんなことするのは\\n　悲劇なんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm... So being lovey-dovey with me is a tragedy to you, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc198_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「キスしてるとき、あんなに\\n　嬉しそうだったのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even though you looked so happy when we were kissing.\"",
+   "status": "done"
   },
   {
    "id": "sc198_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩……\\n　露骨ですから……\\n　亜沙先輩だって女の子\\n　なんですからほら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai... could you be a little less blunt about it...? I mean, you're a girl too, Asa-senpai, so, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは、ごめんねぇ。\\n　ちょっと驚いちゃって……\\n　で、でもまあ愛が\\n　あればってやつなのかしら\\n　ねえ、やっぱり……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, ahaha, sorry, sorry. It just kinda startled me... B-But hey, I guess it's one of those 'as long as there's love' things after all...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……夢の中とはいえ、\\n　気持ちの方までリアル\\n　なんですよね。何が現実か\\n　分からなくなるくらい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Even though it's in a dream, the feelings are real too. So much that you can't tell what's reality anymore.\"",
+   "status": "done"
   },
   {
    "id": "sc198_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それにそういうことに\\n　なっても良い相手かどうか\\n　とかもありますし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then there's also the question of whether it's someone you wouldn't mind that happening with.\"",
+   "status": "done"
   },
   {
    "id": "sc198_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「良い相手……か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Someone you wouldn't mind... huh...\"",
+   "status": "done"
   },
   {
    "id": "sc198_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What is it?\"",
+   "status": "done"
   },
   {
    "id": "sc198_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、なんでもない。\\n　ちょっとね、遅かったなあ\\n　って思っちゃっただけ。\\n　それじゃあ、次いきま\\n　しょうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, it's nothing. I just thought, you know, I was a little too late. That's all. Okay, shall we head for the next one?\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　稟、くん……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Rin... kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc196_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……桜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのあと、デートは……\\n　してないよね、確か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After that, we never... went on a date, did we? I'm pretty sure.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、ほんとだよな。\\n　俺もあんな感傷的に\\n　なって、ボロボロ泣いた\\n　わけじゃないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, exactly. And it's not like I got all sentimental and bawled my eyes out, either.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも……\\n　嬉しかったな。\\n　稟くんの肩に頭、\\n　預けたりしてて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But... it made me happy. Getting to rest my head on your shoulder and everything, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……嘘の記憶では\\n　あるけど。\\n　なんか、俺たちなら\\n　ありそうって気もした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It was a false memory, though. But somehow, I got the feeling it could have happened with us.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんの\\n　想像力はすごいね……\\n　今のはいい思い出に\\n　しちゃおうかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan has an amazing imagination... Maybe I'll just keep that one as a happy memory.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうだな。\\n　俺も覚えておく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Good idea. I'll remember it, too.\"",
+   "status": "done"
   },
   {
    "id": "sc196_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……手をつないじゃったり\\n　もしてたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...We were even holding hands, weren't we?\"",
+   "status": "done"
   },
   {
    "id": "sc196_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は言って、俺の手を\\nじーっと見つめている。\\nそして、慌てたように手を\\n振って誤魔化した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura said that and stared hard at my hand. Then she hastily waved her own hands as if to take it back.",
+   "status": "done"
   },
   {
    "id": "sc196_0010",
@@ -170,8 +170,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「友達でも、手をつなぐ\\n　くらいは大丈夫だよね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even friends can hold hands, at least. Right♪\"",
+   "status": "done"
   }
  ]
 }

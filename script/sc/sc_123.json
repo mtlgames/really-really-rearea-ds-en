@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおい、皿洗いくらい\\n　やっておくから、\\n　準備してしまえ。\\n　鉢廉達、もう待ってるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey now, I'll take care of the dishes, so go and finish getting ready. Hachiyasu and his wife are already waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ、本当っ！？\\n　ごめんなさい、急いで\\n　準備してくるから\\n　お願いしますっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek, really!? I'm sorry, I'll go get ready as fast as I can, so please take over for me!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、急げ急げー。\\n　鉢廉は時間には\\n　うるさいからな、\\n　晩飯代くらいは\\n　出させられるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right, hurry, hurry! Hachiyasu's a stickler for time. He'll make you pay for dinner, at the very least.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その時は、幹夫くんの\\n　お酒代から出して\\n　おきますねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If he does, I'll take it out of your drinking money, Mikio-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私に被害がっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm the one who suffers!?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愛する妻のためですよー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's for the sake of your beloved wife!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんて笑いながら、\\n紅葉おばさんは部屋を\\n飛び出して行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji-san said it with a laugh and went flying out of the room.",
+   "status": "done"
   },
   {
    "id": "sc123_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん、まだ\\n　準備してなかったの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom wasn't ready yet?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん荷物は\\n　準備してあるぞ。\\n　まあ、化粧とかだな。\\n　すまないが稟くん、\\n　お父さん達にはもう少し\\n　待ってもらってくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Her luggage is ready, of course. It's more her makeup and so on. Sorry, Rin-kun, but could you ask your dad and mom to wait a little longer?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ、おじさん。\\n　お父さんたち、\\n　普通にテレビ見て\\n　くつろいでるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay, Mikio-san. Dad and Mom are just watching TV and relaxing like normal.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おや、そうかい。すっかり\\n　勝手知ったる他人の家に\\n　されてしまったなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, are they? They've really started treating somebody else's house like their own, haven't they?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんて言いながら\\n笑うおじさんの前で、\\n楓が小さくくしゃみをする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san was laughing as he said it. And right in front of him, Kaede gave a little sneeze.",
+   "status": "done"
   },
   {
    "id": "sc123_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫か？\\n　昨日から少しクシャミが\\n　多いみたいだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you all right? You've been sneezing quite a bit since yesterday.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんな雨の中を\\n　帰ってきたりしたからじゃ\\n　ないのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't it because you came home through all that rain?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、それは大丈夫。\\n　すぐにりんくんとお風呂\\n　入って温まったから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nuh-uh, that's not it. I got warm right away. I had my bath, and then Rin-kun and I had hot cocoa out of the same mug.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の話を聞いて、\\nおじさんはやけに嬉しそうな\\n顔でボクを見る。\\nそして何度も頷いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When he heard what Kaede said, Mikio-san looked at me with a really, really happy face. Then he nodded over and over.",
+   "status": "done"
   },
   {
    "id": "sc123_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほう、稟くんとか。\\n　もうそんなところまで\\n　進展しているとは、\\n　我が娘ながら将来が\\n　楽しみだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oho, with Rin-kun? To think you two have already gotten as far as sharing a mug! She may be my own daughter, but I can't wait to see her future.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、ちゃんと\\n　責任は取ってくれよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you will take proper responsibility, won't you?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「責任？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Responsibility?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん……\\n　責任って、なんの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad... Responsibility for what?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人とももう少し大きく\\n　なれば自然と分かるぞ。\\n　稟くんは間違いなく\\n　いい男になるからな、\\n　きっちりと捕まえておけ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll both understand all by yourselves once you're a little bigger. Rin-kun's going to grow up to be a fine man, no doubt about it, so you be sure to keep a firm hold on him.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの言ってることは\\nよく意味が分からなかった\\nけれど、喜んでくれてるんだ\\nなあっていうことは\\nなんとなく分かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't really get what Mikio-san was talking about, but I could sort of tell that he was happy.",
+   "status": "done"
   },
   {
    "id": "sc123_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクと楓がお風呂に\\n一緒に入ったことで、\\n何か嬉しいことが\\nあったらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I guess there was something nice about Kaede and me sharing a mug.",
+   "status": "done"
   },
   {
    "id": "sc123_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おいおい、\\n　本当に大丈夫か、楓？\\n　なんならすぐ医者に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey now, are you really all right, Kaede? If you like, we can go straight to the doctor...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。本当に大丈夫。\\n　具合がわるいとか、\\n　そういうのじゃないから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm really okay. It's not like I feel sick or anything.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ならいいんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if you say so...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうは言っているけど、\\nおじさんはどこか心配そうな\\n顔で楓を見ていた。\\n本当のことを言うと、\\nボクもちょっと心配だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's what he said, but Mikio-san was watching Kaede with a kind of worried face. To tell the truth, I was a little worried, too.",
+   "status": "done"
   },
   {
    "id": "sc123_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、心配しすぎるのも\\n逆に迷惑になるし、\\n楓が大丈夫だっていうなら\\nきっと大丈夫なんだと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But if you worry too much, that's just a bother, too. If Kaede said she was okay, then I thought she must be okay.",
+   "status": "done"
   },
   {
    "id": "sc123_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからボクは、それ以上\\n楓のクシャミのことは\\n考えないようにした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I decided not to think about Kaede's sneezes anymore.",
+   "status": "done"
   },
   {
    "id": "sc123_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行って来ますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we're off!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。お土産い〜っぱい、\\n　お願いね。りんくんと、\\n　わたしと、お父さんの分」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Bring us lots and lots of souvenirs, all right? For Rin-kun, and me, and Dad.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふ〜ん……最初に\\n　稟くんの分からなのねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm... So Rin-kun's come first, do they?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……\\n　何かおかしかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Did I say something funny?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、全然。\\n　それじゃあ、稟くん。\\n　楓のこと、お願いね。\\n　出来ればこれから\\n　ず〜っと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, not at all. Well then, Rin-kun. Take care of Kaede for me, okay? If you can, from now on and for always.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉おばさんの言葉に、\\n同じ車に乗ってるお父さんと\\nお母さんが笑ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Momiji-san said that, my dad and mom, who were in the same car, laughed.",
+   "status": "done"
   },
   {
    "id": "sc123_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓ちゃんが相手なら、\\nまさに願ったり叶ったり\\nだな、なんて言ってたけど、\\nこれってどういう意味\\nなんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They said something like, \"If it's Kaede-chan, we couldn't ask for anything better.\" I wonder what that means.",
+   "status": "done"
   },
   {
    "id": "sc123_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明後日には戻りますから、\\n　幹夫くん、家のこと\\n　お願いしますねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll be back the day after tomorrow, so please look after the house, Mikio-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、任せておきなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　それじゃあ、\\n　いってらっしゃ〜い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Okay, have a nice triiip!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクたちの振る手に\\n見送られて、紅葉おばさんの\\n運転する車が走り出す。\\nそれはすぐに角を曲がると、\\nあっという間に見えなく\\nなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We waved goodbye, and the car drove off with Momiji-san at the wheel. It turned the corner right away, and before we knew it, we couldn't see it anymore.",
+   "status": "done"
   },
   {
    "id": "sc123_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんも、明後日までは\\n　うちで生活だな。\\n　いつも通り、なんの\\n　気遣いもいらないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you'll be living with us until the day after tomorrow, Rin-kun. Same as always, there's no need to be shy.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　一緒にご飯食べて、\\n　一緒にお風呂入って、\\n　一緒のお布団で眠ろうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Let's eat together, and play together, and read picture books together until we fall asleep, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクには兄弟がいないから、\\n楓と一緒に食べる晩御飯は\\nとっても楽しみだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't have any brothers or sisters, so I was really looking forward to eating dinner with Kaede.",
+   "status": "done"
   },
   {
    "id": "sc123_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクたちは笑いながら\\n楓の家の中に入って、\\nそれでいつも通りに\\n遊び始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We went into Kaede's house laughing, and then we started playing like we always did.",
+   "status": "done"
   },
   {
    "id": "sc123_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫？\\n　くしゃみ凄いよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you okay? You're sneezing an awful lot.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん、大丈夫、\\n　だと思うんだけど……\\n　ちょっと、\\n　はあ……寒いかも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, I think I'm okay, but... I'm a little... haah... cold, maybe...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつの間にか、\\n楓の顔が赤くなってた。\\nそれからすごく\\n苦しそうな顔で、\\n床の上に倒れてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, Kaede's face had turned red. Then, looking like it hurt a whole lot, she fell down on the floor.",
+   "status": "done"
   },
   {
    "id": "sc123_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、大丈夫……\\n　はあ……だよ……\\n　はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm... haah... okay... haah...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓っ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede!?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はあ……\\n　はあ……\\n　はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haah... haah... haah...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでもっと早く\\n気付かなかったんだろう。\\n楓は苦しそうに息を\\nしながら、真っ赤な顔で\\nボクを見る。\\nきっと、ずっと我慢\\nしてたんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why didn't I notice sooner? Kaede was having trouble breathing, and she looked at me with a bright red face. I bet she'd been putting up with it the whole time.",
+   "status": "done"
   },
   {
    "id": "sc123_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すぐにおじさん\\n　呼ぶからっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll go get Mikio-san right now!\"",
+   "status": "done"
   },
   {
    "id": "sc123_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなボクの声が\\n聞こえたかは分からない。\\n楓を床に寝かせたままで、\\nボクは大急ぎ、おじさんを\\n捜しに部屋を飛び出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know if she heard me. I left Kaede lying on the floor and ran out of the room as fast as I could to look for Mikio-san.",
+   "status": "done"
   },
   {
    "id": "sc123_0057",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまないね、\\n　心配かけさせて。\\n　楓はどうだい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry to have worried you. How is Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、やっと落ち着いた\\n　みたい。手を繋いでたら\\n　安心したみたいだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She finally settled down, I think. I was holding her hand, and that made her feel better.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうかい、なら安心だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. Then I can rest easy.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「完全に風邪だね。\\n　まあ薬も飲ませたし、\\n　大丈夫だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's a cold, plain and simple. Well, I've given her some medicine, so she'll be all right.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おばさんたちは？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What about Momiji-san and my mom and dad?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そっちも\\n　大丈夫だよ。心配ない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, they're all right, too. There's nothing to worry about.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ごめんなさい。\\n　やっぱり昨日、雨の中を\\n　走ったりしたから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm sorry. It really is because we ran through the rain yesterday, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、稟くんのせいじゃ\\n　ないよ。元々風邪気味\\n　だったみたいだからね、\\n　その状態で無理をした\\n　楓が悪い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it isn't your fault, Rin-kun. She seems to have been coming down with a cold already. It's Kaede's own fault for overdoing it in that state.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ、今日稟くんが\\n　いてくれて助かったよ。\\n　私は看病は本当に下手で\\n　ねえ、安心なんか到底\\n　させられない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anything, I'm glad you were here today, Rin-kun. I'm truly hopeless at nursing people. I could never put her at ease.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんさえいてくれれば、\\n　とりあえずは安静にして\\n　休んでいてくれそうだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As long as you're here with her, Rin-kun, it looks like she'll lie quietly and rest, for now at least.\"",
+   "status": "done"
   },
   {
    "id": "sc123_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、この調子なら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, at this rate...\"",
+   "status": "done"
   },
   {
    "id": "sc123_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おや、電話か。\\n　ちょっと待ってて\\n　くれるかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, the telephone. Would you wait here a moment?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、芙蓉ですが……\\n　病院、ですか？\\n　いったい……え？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, this is Fuyou... The hospital? What in the world... What?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの顔が、\\n突然に引きつった。\\nそして、その顔がみるみる\\nうちに青ざめていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All of a sudden, Mikio-san's face went stiff. Then it got paler and paler while I watched.",
+   "status": "done"
   },
   {
    "id": "sc123_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「も、もう一度\\n　お願いします！\\n　い、いったい何が！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please say that again! Wh-What on earth happened!?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「事故……？\\n　衝突……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"An accident...? A collision...?\"",
+   "status": "done"
   },
   {
    "id": "sc123_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「死んだ……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They're dead...?\"",
+   "status": "done"
   }
  ]
 }

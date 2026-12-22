@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっと。もしかして\\n　起こしてしまったかい、\\n　すまないね。\\n　だけど、寝るならやっぱり\\n　ベッドを使った方が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoops. Did I wake you? I'm sorry about that. But if you're going to sleep, you really would be better off in your bed...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目が覚めてみれば、\\n目の前に心配そうな顔をした\\n幹夫おじさんが、\\n俺の顔を覗き込んでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I woke up, Mikio-san was right in front of me, peering into my face with a worried look.",
+   "status": "done"
   },
   {
    "id": "sc129_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうやら、いつの間にか\\nソファーで寝てしまって\\nいたらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Apparently I'd fallen asleep on the sofa at some point.",
+   "status": "done"
   },
   {
    "id": "sc129_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……おじさん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mikio-san...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそこにいるおじさんが\\n本物かどうか尋ねるように\\n呟くと、ゆっくり身体を\\n起き上がらせる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I murmured it as if to ask whether the Mikio-san in front of me was the real one, and slowly sat up.",
+   "status": "done"
   },
   {
    "id": "sc129_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夢の中、逃げ出す楓の\\n後ろ姿が視界から\\n消えてくれない。\\nまるで脳の最奥に焼きついて\\nしまったかのように、\\nはっきりと残っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sight of Kaede from behind, running away in the dream, wouldn't leave my eyes. It was still so clear, as if it had been burned into the deepest part of my brain.",
+   "status": "done"
   },
   {
    "id": "sc129_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "吹き飛ばすように\\n頭を振ってみたものの、\\nやはり消えない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I shook my head to blow the image away, but it still wouldn't go.",
+   "status": "done"
   },
   {
    "id": "sc129_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……どうかしたのかね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is something the matter?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の様子に何かを\\n感じたのか、おじさんが\\n訝しげに尋ねてくる。\\n俺はどうするべきか少し\\nだけ考え、そして決めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe he sensed something from the way I was acting, because Mikio-san asked with a puzzled look. I thought for a moment about what I should do, and then I decided.",
+   "status": "done"
   },
   {
    "id": "sc129_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少し時間いいですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you have a minute?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0010",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど。\\n　昨日話していたことを、\\n　どうやら聞かれて\\n　いたらしいと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. So it seems she overheard what we were talking about yesterday.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「元々頭もいいですから、\\n　いずれは気付く時も\\n　くるとは思ってました。\\n　だけど、それは今じゃ\\n　まずいんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's always been smart, so I figured the day would come when she'd work it out. But it can't be now.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでだね。\\n　どうせバレるというなら、\\n　少しでも早く真実を\\n　教えてやるべきだとは\\n　思わないかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why not? If she's going to find out regardless, don't you think we ought to tell her the truth as soon as we can?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まだ、早いんです。\\n　今の楓じゃまだ、\\n　事実を受け入れられない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's still too soon. The way Kaede is now, she can't accept the facts yet.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺がついた嘘が、\\n　楓を苦しめ始めてるの\\n　なら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If the lie I told has started to hurt Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "──俺がいることで、\\n楓を苦しめることしか\\nできないなら。\\nいなくなればいい……\\nそれだけの話。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "—If all I can do by being here is hurt Kaede, then I should be gone. It's as simple as that.",
+   "status": "done"
   },
   {
    "id": "sc129_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを言葉として\\n繋げようとした瞬間、\\n不意に部屋の扉が\\n思い切り開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant I tried to put that into words, the door to the room suddenly flew open.",
+   "status": "done"
   },
   {
    "id": "sc129_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "驚き振り返ると、\\n感情のない楓の視線が\\n俺を貫く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turned around in surprise, and Kaede's gaze, empty of all emotion, went right through me.",
+   "status": "done"
   },
   {
    "id": "sc129_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのまま部屋の中へ\\n踏み込んでくると、\\nクローゼットに\\n寄りかかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She stepped straight into the room and leaned back against the closet.",
+   "status": "done"
   },
   {
    "id": "sc129_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんで気付かなかったん\\nだろう。楓が家にいることは\\n知っていたんだから、\\nもう少し気を配るべき\\nだった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why hadn't I noticed? I knew Kaede was in the house. I should have been more careful...",
+   "status": "done"
   },
   {
    "id": "sc129_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞いてたのかね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Were you listening?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういうことです？\\n　何か企んでるなとは\\n　思ってました。だけど、\\n　真実ってなんですか？\\n　何を私に隠してるん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is the meaning of this? I thought that you two were plotting something. But what is this 'truth'? What are you hiding from me?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "平静を装っているのか、\\nいつもと変わらない口調で\\n尋ねるおじさん。\\nけれど楓は、その言葉を\\n聞こうともせずに、\\n一方的な質問を\\n投げかけてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe Mikio-san was only pretending to be calm, but he asked it in the same tone as always. Kaede, though, wouldn't even listen to him, and just threw her own questions at us.",
+   "status": "done"
   },
   {
    "id": "sc129_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私に知られたら\\n　マズイんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would it be a problem if I knew?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何を隠してるん\\n　ですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you hiding!?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど少し強めの口調に\\n反して、その言葉からは\\n迷いが感じ取れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her tone was a little forceful, but in spite of that, I could sense doubt in her words.",
+   "status": "done"
   },
   {
    "id": "sc129_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今まで自分が信じていた\\nものとの違いを感じ、\\nそれが壊れてしまうことを\\n恐れている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She could feel that something was different from what she'd always believed, and she was afraid that it was all about to break.",
+   "status": "done"
   },
   {
    "id": "sc129_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは俺が一番恐れていた\\nこと。楓は本当に何も悪く\\nないのに。俺が自分で勝手に\\n始めたことなのに。\\nそれなのに、楓が自分を\\n責めなくちゃいけなくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the thing I'd feared most. Kaede really hasn't done anything wrong. I'm the one who started this, all on my own. And yet Kaede is the one who'll end up having to blame herself.",
+   "status": "done"
   },
   {
    "id": "sc129_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんは俺の顔を見て、\\nそして決めたらしい。\\n楓へと向き直ると、\\nゆっくりと呼吸を一回。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san looked at my face, and he seemed to make up his mind. He turned to face Kaede and slowly took one breath.",
+   "status": "done"
   },
   {
    "id": "sc129_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが、全てを話すための\\n行為なのは明確だった。\\n何から話せばいいのか、\\n言葉を吟味している。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was clear that he did it so that he could tell her everything. He was weighing his words, wondering where to begin.",
+   "status": "done"
   },
   {
    "id": "sc129_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、そんなおじさんが\\n言葉を発するよりも早く、\\nその場で立ち上がった。\\n驚くおじさんに見向きも\\nせず、そのまま部屋を\\n出ようと扉に向かう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before Mikio-san could speak, I stood up. I didn't so much as glance at his surprised face, and headed for the door to leave the room.",
+   "status": "done"
   },
   {
    "id": "sc129_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして楓の横で\\n足を止めると、\\n冷たく言い放った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then I stopped beside Kaede and said it coldly.",
+   "status": "done"
   },
   {
    "id": "sc129_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺をなじりに\\n　来たのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Did you come here to rake me over the coals?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言葉に楓の顔が\\n小さく引きつる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those words, Kaede's face twitched, very slightly.",
+   "status": "done"
   },
   {
    "id": "sc129_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どんなに逃げようと\\n　思っても起こった事実は\\n　変わらないよ……だから\\n　俺が楓に許してもらえる\\n　ような方法もない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However much I want to run from it, what happened won't change... So there's no way for me to get you to forgive me, either, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、真実だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's the truth.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……悪いけど、\\n　俺は部屋に戻るよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Sorry, but I'm going back to my room.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これでいい。\\nこれがいい。\\nそのまま部屋へと戻ろうと\\nする俺を、けれど楓が\\n呼び止める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is fine. This is how I want it. I started back to my room, but Kaede stopped me.",
+   "status": "done"
   },
   {
    "id": "sc129_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待って下さい。\\n　未だに、そんなその場\\n　しのぎでどうにかなると\\n　思ってるんですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait. Do you still think that you can get by with an excuse like that!?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バカにしないで\\n　下さい！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do not take me for a fool!!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごまかすつもりも、\\n　バカにしてるつもりも\\n　ないよ。ただ、自分に\\n　腹が立ってるだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not trying to dodge anything, and I'm not taking you for a fool. I'm just angry at myself.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「三人もの大切な人を\\n　失うハメになった\\n　自分に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At myself, for ending up losing three people who mattered to me...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こうして、\\n一番守りたかった人を\\n守れてない自分に。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And for failing, like this, to protect the one person I wanted to protect the most.",
+   "status": "done"
   },
   {
    "id": "sc129_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それが真実だって\\n　いうことですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Are you telling me that that is the truth...?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That's right.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これ以上話していれば、\\n決定的な境界を踏み\\n越えてしまう。\\n俺は楓の言葉を振り切ると\\n扉へ一歩踏み出し……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I kept talking any longer, we'd step over a line that we could never cross back. I shook off Kaede's question, took a step toward the door...",
+   "status": "done"
   },
   {
    "id": "sc129_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、お前が今思っている\\n　ことは、きっと正しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, what you're thinking right now is most likely right.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどおじさんの言葉に、\\nそれを遮られた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Mikio-san's words stopped me.",
+   "status": "done"
   },
   {
    "id": "sc129_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさんっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mikio-san!!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どういうこと……\\n　ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you... mean...?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の声から熱が消えた。\\n冷たい雨に濡れた子供の\\nような震えが、その声から\\n伝わってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The heat went out of Kaede's voice. It was trembling now, like a child soaked in cold rain.",
+   "status": "done"
   },
   {
    "id": "sc129_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん達三人を\\n　私達が一気に失った\\n　あの事故だがな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That accident, the one that took your mother and the others, all three of them, from us at once...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん！\\n　本当にもう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mikio-san! Please, that's really...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは\\n　黙ってなさいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, be quiet!!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "滅多に怒鳴ることの\\nないおじさんの叱咤が、\\nどうにか抑えようとする\\n俺を拒絶する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san hardly ever raised his voice. His rebuke threw back my every attempt to hold this down.",
+   "status": "done"
   },
   {
    "id": "sc129_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの事故の原因に\\n　なったのは、\\n　稟くんじゃない。\\n　私達なんだよ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who caused that accident wasn't Rin-kun. It was us, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、\\n全てを話してしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And he told her everything.",
+   "status": "done"
   },
   {
    "id": "sc129_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私、達……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was... us...?\"",
+   "status": "done"
   },
   {
    "id": "sc129_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だめだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't.",
+   "status": "done"
   },
   {
    "id": "sc129_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの日お前は風邪を悪化\\n　させ、母さん達が出かけて\\n　から倒れてしまった。\\n　稟くんはそのことを、\\n　私に伝えてくれただけだ。\\n　むしろ一生懸命に、お前の\\n　看病をしてくれたよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your cold got worse that day, and you collapsed after your mother and the others had left. All Rin-kun did was come and tell me. If anything, he did everything he could to look after you.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それ以上は本当に、\\nだめだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No more. Please, don't say any more.",
+   "status": "done"
   },
   {
    "id": "sc129_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして、\\n　そんなお前の病気の\\n　ことを、私が伝えた。\\n　母さんにな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And I was the one who passed on the news that you were sick. To your mother...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が……知ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede is... going to know.",
+   "status": "done"
   },
   {
    "id": "sc129_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん、が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad, you...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心の中でどんなに願っても、\\nもう遅かった。\\n一度決壊してしまえば、\\n真実を告げる言葉はもう\\n止まらない。止められない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "However hard I wished in my heart, it was already too late. Once the dam had broken, the words that told the truth didn't stop. They couldn't be stopped.",
+   "status": "done"
   },
   {
    "id": "sc129_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん、無理して\\n　帰って来る必要はないと\\n　伝えた。だが母さんは\\n　お前が心配だった。\\n　だからこそ、鉢康達と共に\\n　大急ぎで引き返し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I told her there was no need to force herself to come home, of course. But your mother was worried about you. And so she turned back with Hachiyasu and his wife, in a great hurry...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの口から語られて\\nしまうその真実と、ただ\\n震える楓の姿を、俺は黙って\\n受け入れることしかもう\\n出来ない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The truth coming from Mikio-san's mouth, and Kaede, who could only tremble. There was nothing left for me to do but take it all in, in silence.",
+   "status": "done"
   },
   {
    "id": "sc129_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「母さんがハンドルを\\n　握って、あの事故を\\n　起こした…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your mother was at the wheel when she caused that accident...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、じゃあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... then...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああそうだ。\\n　お前が今思っている\\n　通りだ。私達なんだよ。\\n　私達三人が……\\n　稟君から……両親を\\n　奪ってしまったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. It's just as you're thinking now. It was us. The three of us... took Rin-kun's parents... away from him.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなの……\\n　だって……\\n　私、直接……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, that... But... I didn't directly...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「極度のお母さん子だった\\n　お前はお母さんの死を\\n　受け入れようとせず、\\n　すべてを拒絶した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You were so very attached to your mother that you wouldn't accept her death. You shut out everything.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「担当の先生は言って\\n　いたよ。お母さんの\\n　いないこの世界でも、\\n　娘さんが生きたいと思う\\n　理由が必要だって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The doctor in charge of you told us. He said you needed a reason to want to live, even in this world without your mother...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんはな、\\n　その理由を作って\\n　くれたんだ。\\n　稟くんを恨むことが、\\n　その理由になるようにと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you see, made that reason for you. So that hating him could be your reason to live.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0080",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最初にその話を稟くんから\\n　聞いたとき、私は目の前が\\n　真っ暗になったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When I first heard about it from Rin-kun, everything went dark before my eyes.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同じ話を聞いていながら\\n　私は何もしてやれな\\n　かったというのに……\\n　むしろ被害者である\\n　稟くんが……自分を\\n　犠牲に、私の娘を救って\\n　くれたんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd heard the very same words from the doctor, and I hadn't been able to do a thing for you... And Rin-kun, who if anything was the victim... sacrificed himself and saved my daughter...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この数年間……\\n　お前の恨みを、\\n　ただひたすらに受けて、\\n　耐えて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All these years... he's simply taken your hatred, and endured it...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当に……なんて\\n　情けない大人だろうなあ。\\n　稟くん、今まで\\n　すまなかったね。\\n　本当にありがとう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Truly... what a pathetic excuse for an adult I am. Rin-kun, I'm sorry for everything until now. Thank you. Truly.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すべてを言い終えて、\\nおじさんはゆっくりと息を\\n吐く。\\nソファーに深く背中を預け\\nながら、重荷をゆっくりと\\n下ろすように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When he had said it all, Mikio-san slowly let out his breath. He sank deep into the back of the sofa, as if he were slowly setting down a heavy load.",
+   "status": "done"
   },
   {
    "id": "sc129_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、楓は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede...",
+   "status": "done"
   },
   {
    "id": "sc129_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……これが\\n　真実なんですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So this is the truth...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、何かに必死に\\n耐えるように身体を\\n震わせながら、\\nその瞳から小さな涙を\\nこぼす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's body shook as if she were desperately bearing something, and small tears fell from her eyes.",
+   "status": "done"
   },
   {
    "id": "sc129_0089",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は何も言えなかった。\\n何を言っていいのかも\\n分からなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't say anything. I didn't even know what I should say.",
+   "status": "done"
   },
   {
    "id": "sc129_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目の前で震える大切な人に、\\n何も言ってやれる言葉が\\n思いつかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someone precious to me was trembling right in front of my eyes, and I couldn't think of a single word to give her.",
+   "status": "done"
   },
   {
    "id": "sc129_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私……わた……し……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I... I...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、自分を嘲るような\\n笑みの中、静かに流れる涙を\\n拭おうともしないで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede wore a smile that seemed to mock herself, and she didn't even try to wipe away the tears that ran quietly down her face...",
+   "status": "done"
   },
   {
    "id": "sc129_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも何か言葉を\\n紡ごうとして……だけど\\nその言葉を失って。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, she tried to say something... and lost the words.",
+   "status": "done"
   },
   {
    "id": "sc129_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、飛び出した。\\nその過去から逃げ出す\\nみたいに……まるで、\\n俺の前から消えようと\\nしてるみたいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then she ran. As if she were fleeing from that past... As if she were trying to vanish from my sight.",
+   "status": "done"
   },
   {
    "id": "sc129_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede!!\"",
+   "status": "done"
   },
   {
    "id": "sc129_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "咄嗟に名前を呼ぶものの\\n届かない。\\n俺はその背中を追って、\\nすかさず走り出そうとする\\nけれど、それを呼び止め\\nられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I called her name on instinct, but it didn't reach her. I was about to run straight after her when a voice stopped me.",
+   "status": "done"
   },
   {
    "id": "sc129_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0099",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この状況で何を、\\nと振り返った俺の前に、\\nおじさんは真剣な顔で\\n立っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What could he want at a time like this? I turned around, and there stood Mikio-san, his face grave.",
+   "status": "done"
   },
   {
    "id": "sc129_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして自分を嘲るように、\\nその気持ちを搾り出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And as if in scorn of himself, he forced out what he felt.",
+   "status": "done"
   },
   {
    "id": "sc129_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく、\\n　私は本当にダメな大人だ。\\n　あれだけ頼っておき\\n　ながら、また最後に君を\\n　頼ろうとしている……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief, I really am a hopeless adult. I've leaned on you this much already, and here at the end I'm about to lean on you again...\"",
+   "status": "done"
   },
   {
    "id": "sc129_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ああ、そうか、\\nと素直に思えた。\\nおじさんも俺と同じ\\nだったんだと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, I see. The thought came to me quite naturally. Mikio-san had been the same as me.",
+   "status": "done"
   },
   {
    "id": "sc129_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が楓を守ろうと\\nしていたように、\\nおじさんも楓を守っていた。\\n楓と俺の姿を見て、ずっと\\n心を痛めていた。ただ見守る\\nことしか出来ないと、\\n苦しんでいた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as I'd been trying to protect Kaede, so had Mikio-san. He'd watched Kaede and me, and his heart had ached the whole time. He'd suffered, because watching over us was all he could do...",
+   "status": "done"
   },
   {
    "id": "sc129_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし出来るのなら自分の\\n手で救いたいはずなのに、\\nそれも許されない。\\n誰よりもその幸せを願って\\nいるはずなのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He must have wanted to save her with his own hands, if only he could, and even that wasn't allowed him. When he must have wished for her happiness more than anyone.",
+   "status": "done"
   },
   {
    "id": "sc129_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今度こそ本当に、\\n　楓を救ってやって\\n　くれないかい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Will you save Kaede for me? Truly, this time.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこに、自分の娘に対する\\nどれだけの思いがこもって\\nいるんだろう。\\n何よりも重い、けれど優しい\\n笑みを浮かべて、おじさんは\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much feeling for his own daughter was in those words? Mikio-san said it with a smile that was heavier than anything, and yet gentle.",
+   "status": "done"
   },
   {
    "id": "sc129_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will.\"",
+   "status": "done"
   },
   {
    "id": "sc129_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おじさんの父親としての\\n思いのすべてを受けて、\\n俺は頷く。\\n楓を追って走り出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I nodded, taking on everything he felt as a father. And I ran after Kaede.",
+   "status": "done"
   },
   {
    "id": "sc129_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の心からの笑顔を\\nもう一度見たい、\\nその一心で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wanted to see Kaede smile from the heart once more. That was all I could think of.",
+   "status": "done"
   }
  ]
 }

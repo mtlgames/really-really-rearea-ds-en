@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"G-Good morning.\"",
+   "status": "done"
   },
   {
    "id": "sc043_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに、\\nでも間違いなく笑顔で\\n言ってくれた挨拶。\\n俺も気持ちのいい笑顔で、\\nそれに答える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She said it shyly, but she was definitely smiling. I gave her a nice big smile back.",
+   "status": "done"
   },
   {
    "id": "sc043_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning.\"",
+   "status": "done"
   },
   {
    "id": "sc043_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "仲良くなってから数日。\\n家が近かったのもあって、\\nボク達は一緒に学校へ\\n行くようになってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a few days after we'd become friends. We lived close to each other, too, so we'd started walking to school together.",
+   "status": "done"
   },
   {
    "id": "sc043_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっと照れくさそうに\\n笑う楓ちゃんは、\\nやっぱり可愛い。\\n一緒にいるだけで、\\nなんだか雲の上でも\\n歩いてるような気持ちに\\nなれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-chan was smiling a little bashfully, and she sure was cute. Just being with her made me feel like I was walking on clouds.",
+   "status": "done"
   },
   {
    "id": "sc043_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクは、学校に行くのが\\n少し楽しくなっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Going to school had gotten a little bit more fun for me.",
+   "status": "done"
   },
   {
    "id": "sc043_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　りんくん、\\n　いますか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... Is Rin-kun here...?\"",
+   "status": "done"
   },
   {
    "id": "sc043_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さいながらも\\n一生懸命に絞り出した声が\\n聞こえた。\\n振り返ってみると、\\n教室の扉に身体を半分隠す\\nようにして、楓ちゃんの\\n姿が見える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I heard a tiny voice that was trying its very hardest. When I turned around, I saw Kaede-chan, half hiding behind the classroom door.",
+   "status": "done"
   },
   {
    "id": "sc043_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "最近になって知ったけれど、\\n楓ちゃんは上級生の人達にも\\n可愛い子だって言われて\\n有名らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd only found out a little while ago, but it turns out Kaede-chan is famous. Even the older kids say she's cute.",
+   "status": "done"
   },
   {
    "id": "sc043_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、やっぱり人付き合いが\\n苦手で、男の子と話したりは\\n全然できないって言ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But she told me she's not good with people, and that she can't talk to boys at all.",
+   "status": "done"
   },
   {
    "id": "sc043_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな子が、突然他の\\nクラスにやって来てボクの\\n名前を呼べば驚かれる。\\nクラスの友達の不思議そうな\\n視線を受けながら、\\nボクは急いで楓ちゃんの\\n所へと行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So when a girl like that suddenly comes to another class and says my name, of course everybody's surprised. With my classmates giving me puzzled looks, I hurried over to Kaede-chan.",
+   "status": "done"
   },
   {
    "id": "sc043_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうしたの、楓ちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's up, Kaede-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc043_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、ね。\\n　りんくんに会って欲しい\\n　お友だちがいるん\\n　だけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, you know what? There's a friend I want you to meet, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc043_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、楓ちゃんは\\nその身体をちょこっと\\nずらす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then Kaede-chan moved over a teeny bit.",
+   "status": "done"
   },
   {
    "id": "sc043_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこには、やっぱり\\nすごく可愛い女の子がいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And there stood another girl who was super cute, too.",
+   "status": "done"
   },
   {
    "id": "sc043_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、始めまして。\\n　八重、桜です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, nice to meet you. I'm Sakura... Yae...\"",
+   "status": "done"
   },
   {
    "id": "sc043_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思い切り緊張した顔で、\\n女の子は自己紹介を\\nしてくれた。\\nだからボクも慌てて\\n自分を紹介した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl told me her name, looking as nervous as could be. So I hurried to tell her mine, too.",
+   "status": "done"
   },
   {
    "id": "sc043_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わたしの、\\n　一番のお友だちなの。\\n　りんくんにも、\\n　お友だちになって\\n　ほしかったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's my very best friend. And I wanted her to be your friend too, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc043_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これが、ボクと桜ちゃんとの\\n初めての出会い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was the very first time I met Sakura-chan.",
+   "status": "done"
   },
   {
    "id": "sc043_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからボクたちは\\n三人一緒にいることが\\n当たり前になって、\\n気が付けばいつも\\n三人だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From then on, it was only natural for the three of us to be together. Before we knew it, it was always the three of us.",
+   "status": "done"
   },
   {
    "id": "sc043_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "誰かがこの三人の中から\\nいなくなるなんて夢にも\\n思っていなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I never even dreamed that one day, one of the three of us might not be there anymore.",
+   "status": "done"
   },
   {
    "id": "sc043_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "三人で結婚しようね、\\nなんて本気で願って、\\n本気で言っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Let's get married, all three of us. We really wished for that, and we really meant it when we said it.",
+   "status": "done"
   },
   {
    "id": "sc043_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクにとって大切な思い出。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To me, it's a precious memory.",
+   "status": "done"
   },
   {
    "id": "sc043_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓ちゃんにとっても、\\n桜ちゃんにとっても\\n大切だって信じてる、\\nそんな思い出。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I believe it's precious to Kaede-chan and to Sakura-chan, too. That's the kind of memory it is.",
+   "status": "done"
   }
  ]
 }

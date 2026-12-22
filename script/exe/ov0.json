@@ -21,8 +21,8 @@
    "speaker": "",
    "box": "voice_prompt",
    "jp": "『誓います』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Chikaimasu\" (I swear it)",
+   "status": "done"
   },
   {
    "id": "voice_prompts_001",
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "voice_prompt",
    "jp": "『似合ってるよな制服』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Niatteru yo na, seifuku\" (That uniform suits you)",
+   "status": "done"
   },
   {
    "id": "voice_prompts_002",
@@ -45,8 +45,8 @@
    "speaker": "",
    "box": "voice_prompt",
    "jp": "『おーい楓』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooi, Kaede\" (Heeey, Kaede)",
+   "status": "done"
   },
   {
    "id": "voice_prompts_003",
@@ -57,8 +57,8 @@
    "speaker": "",
    "box": "voice_prompt",
    "jp": "『おーいプリムラさーん？』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ooi, Purimura-saan?\" (Heeey, Primula-saan?)",
+   "status": "done"
   },
   {
    "id": "voice_prompts_004",
@@ -69,8 +69,8 @@
    "speaker": "",
    "box": "voice_prompt",
    "jp": "なにぬねの\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Na ni nu ne no",
+   "status": "done"
   }
  ]
 }

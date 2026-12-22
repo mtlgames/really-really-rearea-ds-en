@@ -1,0 +1,50 @@
+# Pause menu, title menu, minigame menu, extras menu (pilot group)
+166.32+38	18,0,44,16	button;erase=row20@32	Save
+166.33+39	18,0,44,16	button;erase=row20@32	Load
+166.34+40	11,0,9,16	button;erase=cell32	\N
+166.34+40	60,0,9,16	button;erase=cell32	\N
+166.34+40	18,0,44,16	button;erase=row20@32	Options
+166.35+41	11,0,9,16	button;erase=cell32	\N
+166.35+41	60,0,9,16	button;erase=cell32	\N
+166.35+41	18,0,44,16	button;erase=row20@32	Keywords
+166.36+42	18,0,44,16	button;erase=row20@32	Title
+166.37+43	18,0,44,16	button;erase=row20@32	Close
+166.45-57	*	read_wave	Read aloud!
+153.8-18	*	title_wave;use=4	Story
+153.19-30	*	title_wave	Options
+153.31-40	*	title_wave	Extras
+153.41-52	*	title_wave	Minigames
+156.3	*	start	New Game
+156.4	*	start	Continue
+156.5+7	*	start	From the Prologue
+156.6+8	*	start	Main Story
+156.9	0,0,63,16	start;order=1+2+0;align=right	From Day
+156.9	64,0,16,16	start;align=left	2
+156.10	0,0,63,16	start;order=1+2+0;align=right	From Day
+156.10	64,0,16,16	start;align=left	3
+156.11	0,0,63,16	start;order=1+2+0;align=right	From Day
+156.11	64,0,16,16	start;align=left	4
+156.12	*	start;fill=FFBDC5;line=944A41	New Game
+156.13	*	start;fill=FFBDC5;line=944A41	Continue
+156.14+16	*	start;fill=FFBDC5;line=944A41	From the Prologue
+156.15+17	*	start;fill=FFBDC5;line=944A41	Main Story
+156.18	0,0,63,16	start;fill=FFBDC5;line=944A41;order=1+2+0;align=right	From Day
+156.18	64,0,16,16	start;fill=FFBDC5;line=944A41;align=left	2
+156.19	0,0,63,16	start;fill=FFBDC5;line=944A41;order=1+2+0;align=right	From Day
+156.19	64,0,16,16	start;fill=FFBDC5;line=944A41;align=left	3
+156.20	0,0,63,16	start;fill=FFBDC5;line=944A41;order=1+2+0;align=right	From Day
+156.20	64,0,16,16	start;fill=FFBDC5;line=944A41;align=left	4
+178.1+7	24,0,96,16	button;erase=row26@4	Spot the Difference
+178.2+8	24,0,96,16	button;erase=row26@4	Cooking
+178.3+9	18,0,10,16	button;erase=cell4	\N
+178.3+9	116,0,10,16	button;erase=cell4	\N
+178.3+9	24,0,96,16	button;erase=row26@4	ReaRea Mad Dash
+178.4+10	24,0,96,16	button;erase=row26@4	Puzzle
+178.5+11	24,0,96,16	button;erase=row26@4	Slots
+178.6+12	24,0,96,16	button;erase=row26@4	Prize Exchange
+314.1+5	24,0,96,16	button;erase=row26@3	CG Gallery
+314.2+6	18,0,10,16	button;erase=cell3	\N
+314.2+6	116,0,10,16	button;erase=cell3	\N
+314.2+6	24,0,96,16	button;erase=row26@3	Memory Gallery
+314.3+7	24,0,96,16	button;erase=row26@3	Profiles
+314.4+8	24,0,96,16	button;erase=row26@3	Prize List

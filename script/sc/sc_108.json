@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃーんっ、\\n　以下略っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chaaan! The rest is abridged!\"",
+   "status": "done"
   },
   {
    "id": "sc108_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「全略だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The whole thing is abridged.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様の……略……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But my great... abridged...\"",
+   "status": "done"
   },
   {
    "id": "sc108_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "朝の突発行事は終わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so our unscheduled morning event came to a close.",
+   "status": "done"
   },
   {
    "id": "sc108_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　相変わらず人が悪いね、\\n　稟は。最後まで人の楽しみ\\n　を邪魔してくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly. You're as mean as ever, Rin, spoiling a man's pleasures to the very last.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一度心行くまで拳で\\n　語り合う必要があるんじゃ\\n　ないかと思うんだが、\\n　お前はどう思う、樹」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm starting to think you and I need to sit down and talk things out with our fists, to our hearts' content. What do you say, Itsuki?\"",
+   "status": "done"
   },
   {
    "id": "sc108_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんとならば\\n　構わないよ。\\n　愛という名の心の痛みを\\n　拳に乗せて、そのまま\\n　俺様へと叩き込んで\\n　欲しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With Kaede-chan, I wouldn't mind in the least. Let her put all the heartache known as love into her fist, and drive it straight into yours truly.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか一学年の最後の\\n　思い出が、クラスメイトの\\n　撲殺になるとは思わな\\n　かったぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never thought my last memory of first year would be beating a classmate to death...\"",
+   "status": "done"
   },
   {
    "id": "sc108_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん、\\n　落ち着いて下さい。\\n　拳痛めちゃいますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun, please calm down. You'll hurt your fists.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく、\\n　飽きないわよねえ、\\n　二人は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly, don't you two ever get tired of this?\"",
+   "status": "done"
   },
   {
    "id": "sc108_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まんま呆れた顔をしながら、\\n麻弓が俺達の机へとやって\\nくる。そして俺の隣の机に\\n座ると、恥ずかしげもなく\\n足を組んだ。どうやら今日は\\n赤らしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi came over to our desks, looking every bit as exasperated as she sounded. She plunked herself down on the desk next to mine and crossed her legs as if she owned the place. Apparently it was a red-socks day.",
+   "status": "done"
   },
   {
    "id": "sc108_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よお」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「麻弓ちゃん、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Mayumi-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはー。\\n　ま、その漫才も、\\n　今日で見納めかと思うと\\n　ちょっぴり寂しいものは\\n　あるけどね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mornin'! Well, I guess I am a teeny bit sad to think today's the last time I'll see that comedy act of yours.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「早いですよね……\\n　この前、あの門をくぐった\\n　ばかりだったのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It went by so quickly, didn't it...? It feels like only the other day that we first walked through that gate...\"",
+   "status": "done"
   },
   {
    "id": "sc108_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は感慨深げに言うと、\\n窓に視線を向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede said this with deep feeling and turned her eyes to the window.",
+   "status": "done"
   },
   {
    "id": "sc108_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "位置的に見えるものじゃあ\\nないが、その方向には\\nこのバーベナの正門がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You can't actually see it from here, but in that direction stands the main gate of Verbena.",
+   "status": "done"
   },
   {
    "id": "sc108_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺様としては、楓ちゃんと\\n　これでお別れになるの\\n　かもと思うと、悲しみに\\n　溺れてしまいそうだよ。\\n　やはりどんな手を使って\\n　でも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As for yours truly, the thought that this may be farewell to Kaede-chan has me all but drowning in sorrow. Perhaps I really should use any means necessary to...\"",
+   "status": "done"
   },
   {
    "id": "sc108_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前のそれは\\n　全国紙の一面飾れる事件に\\n　発展しそうだからやめろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't. Your 'any means' sounds like it'd end up on the front page of every paper in the country.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まぁ、また一緒になる\\n　可能性もゼロじゃあないの\\n　ですよ。ここはまぁ問題児\\n　四人をなっちゃんに預ける\\n　べしという温情ある判断を\\n　学園に期待しましょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the chances of us being together again aren't zero, you know! Let's just hope the academy is merciful and decides that all four problem children should be left to Nacchan.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「問題児、ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Problem children...?\"",
+   "status": "done"
   },
   {
    "id": "sc108_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と楓をお前達と\\n　同列の問題児にされるのは\\n　さすがに凹むぞ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's pretty depressing to have Kaede and me lumped in with you two as problem children...\"",
+   "status": "done"
   },
   {
    "id": "sc108_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……そう見られても\\n　いいですから、また一緒に\\n　なれたらいいですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... I wouldn't mind being seen that way, if it meant we could all be together again.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の、本心からのそんな\\n言葉に、俺達は自然と笑って\\nいた。それは俺達全員が、\\n楓とまったく同じことを\\n思っていたからなのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede meant every word, and hearing it, the rest of us found ourselves smiling. Maybe because all of us were thinking exactly the same thing.",
+   "status": "done"
   },
   {
    "id": "sc108_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、今日でこの学年も\\n　終わりなわけだが、二年に\\n　なったからといって、\\n　特に大きく何が変わるわけ\\n　でもない。あえていうなら\\n　クラス編成くらいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, today brings this school year to an end. Becoming second years won't change anything much. If I had to name something, it'd be the class lists, and that's about it.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが、本人は変わらずとも\\n　周囲の見る目は劇的に\\n　変わる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But even if you stay the same, the way people look at you will change dramatically.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今までは一年だから、\\n　新入生だから仕方ないと\\n　思われていたことが、\\n　まったく通じなくなる\\n　からな。そのことを充分\\n　頭に入れておけ。\\n　特に緑葉」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Until now, people let things slide because you were first years, because you were new. That excuse will no longer work at all. Get that firmly into your heads. Especially you, Midoriba.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご安心下さい、先生。\\n　この緑葉樹は科学と同じで\\n　日進月歩。常に進化を\\n　続ける男ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rest assured, Sensei. Like science itself, Itsuki Midoriba advances day by day. I am a man in constant evolution.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「来学期からは、より\\n　進化し、パワーアップした\\n　この俺様をお見せいたしま\\n　しょうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"From next term on, I shall show you all an even more evolved, powered-up version of the great Itsuki!\"",
+   "status": "done"
   },
   {
    "id": "sc108_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いらん、むしろ退化しろ。\\n　出来れば古すぎてもう\\n　動きませんくらいにまで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't need it. In fact, kindly devolve. Preferably until you're so out of date that you no longer run.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "最後のホームルームは、\\nそんな心温まるお言葉で\\n幕を閉じた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And with those heartwarming words, our last homeroom drew to a close.",
+   "status": "done"
   },
   {
    "id": "sc108_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅女史と樹の漫才も\\nもはや恒例。クラスの名物で\\nもあり、楽しみでもあった。\\nそれもまた、\\nこれでおしまい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ms. Beni and Itsuki's comedy routine was a tradition by now. The class was famous for it, and we all looked forward to it. That, too, ended here.",
+   "status": "done"
   },
   {
    "id": "sc108_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クラスの友人達も、\\nいったいどれだけの奴らと\\n別れ、どれだけの奴らと\\n一緒になれることだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How many of our friends in this class would we be parted from, and how many would we be together with again?",
+   "status": "done"
   },
   {
    "id": "sc108_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「来年の今日も、\\n　やっぱり同じような思いを\\n　するんだろうな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet I'll feel exactly the same way a year from today.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、そんなことを\\n思いながらカバンを握る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that thought, I picked up my bag.",
+   "status": "done"
   },
   {
    "id": "sc108_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、行くか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, let's go.\"",
+   "status": "done"
   },
   {
    "id": "sc108_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一年間お世話になった\\n教室を最後に一度だけ\\n見回して、俺達はそこを\\n後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We looked around one last time at the classroom that had taken care of us for a year, and left it behind.",
+   "status": "done"
   }
  ]
 }

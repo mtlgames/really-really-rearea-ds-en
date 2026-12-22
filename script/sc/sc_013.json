@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー……ごめんっ。\\n　行きたいのは山々なんだ\\n　けど、お母さんに買い物\\n　頼まれちゃってるのよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh... Sorry! I'd love to go, I really would, but my mom asked me to do some shopping for her.\"",
+   "status": "done"
   },
   {
    "id": "sc013_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は少し考えたのち、\\n顔の前で両手を合わせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai thought about it for a moment, then put her hands together in front of her face.",
+   "status": "done"
   },
   {
    "id": "sc013_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんまり待たせるとさあ、\\n　心配して捜索願いとか\\n　出しかねないから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I keep her waiting too long, y'know, she might get worried and file a missing person report or something...\"",
+   "status": "done"
   },
   {
    "id": "sc013_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのう、いくらなんでも\\n　それはさすがに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, surely even she wouldn't go that far...\"",
+   "status": "done"
   },
   {
    "id": "sc013_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、過去三回ほど\\n　前例あったりするのよ、\\n　これが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the thing is, there's precedent. It's happened three times so far.\"",
+   "status": "done"
   },
   {
    "id": "sc013_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクとしましても、\\n　三度あることは四度ある\\n　などという新しい日本語を\\n　作りたくないのよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And personally, I'd rather not be the one to add a new proverb to the language, like 'third time's the charm, fourth time's the habit.'\"",
+   "status": "done"
   },
   {
    "id": "sc013_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困ったように笑う亜沙先輩。\\nなんというか、本人を\\n知っているだけに笑えない\\nものがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai gave a troubled smile. How should I put it... Since I know the person in question, I can't really laugh about it.",
+   "status": "done"
   },
   {
    "id": "sc013_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、みんな\\n　楽しんで来てね〜。\\n　ほら、カレハ行くわよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, have fun for me, everybody. Hey, Kareha, we're going!\"",
+   "status": "done"
   },
   {
    "id": "sc013_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪\\n　亜沙ちゃんったら、ああ、\\n　そんな稟さんに……っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪ Oh, Asa-chan, to think you would do that for Rin-san...!\"",
+   "status": "done"
   },
   {
    "id": "sc013_0009",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃ、\\n　そういうことでっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, that's how it is! Bye!\"",
+   "status": "done"
   },
   {
    "id": "sc013_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩はしゅたっ、\\nと手を上げると、\\nカレハ先輩を引きずり\\nながら逃げるように\\n去っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai snapped up a hand in farewell and left as if she were fleeing the scene, dragging Kareha-senpai along behind her.",
+   "status": "done"
   },
   {
    "id": "sc013_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "カレハ先輩……\\n相変わらずの、\\n恐るべき創造神……\\nもとい、妄想心。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha-senpai... As ever, a fearsome goddess of creation... Or rather, of fabrication.",
+   "status": "done"
   },
   {
    "id": "sc013_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しっかし亜沙先輩の\\n　お母さんかあ……謎は\\n　深まるばかりなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai's mother, though, huh... The mystery only gets deeper, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc013_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの亜沙先輩を生んだ\\n　お母様だっ！\\n　きっと絶世の美女に\\n　決まっているっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She is the mother who brought our Asa-senpai into this world! She is bound to be a peerless beauty!\"",
+   "status": "done"
   },
   {
    "id": "sc013_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「否定はしない。\\n　確かにまあ、\\n　その言葉には間違いなく\\n　肯定出来るが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I won't deny it. I mean, I can definitely say yes to that, but...\"",
+   "status": "done"
   },
   {
    "id": "sc013_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「美女、というよりは\\n　むしろ……ですよねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's not so much a beautiful woman as... Right?\"",
+   "status": "done"
   },
   {
    "id": "sc013_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困ったような笑顔を\\n浮かべる楓に、俺は両腕を\\n組んで頷いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede gave a troubled smile. I folded my arms and nodded.",
+   "status": "done"
   },
   {
    "id": "sc013_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どう考えてもあれは、\\n美女なんかじゃなく\\n『美少女』だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "However you look at it, that is no \"beautiful woman.\" That is a \"beautiful girl.\"",
+   "status": "done"
   },
   {
    "id": "sc013_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜麻さん、家族思いの\\n　優しい人ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ama-san is a kind person who cares very much about her family.\"",
+   "status": "done"
   },
   {
    "id": "sc013_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「家族思いっていうか……\\n　家族がすべてで、\\n　一番大切なものなんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"More than cares, I'd say... Her family is everything to her. It's what matters most.\"",
+   "status": "done"
   },
   {
    "id": "sc013_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "家族に対する子供じみた、\\nでも本心からの愛情ある\\n接し方。亜麻さんの姿を\\n思い出し、俺は苦笑する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The way she treats her family is childish, and yet full of heartfelt love. I pictured Ama-san and smiled wryly.",
+   "status": "done"
   },
   {
    "id": "sc013_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちが幼かった頃傍に\\nいてくれた母も、もし今\\n生きていたなら……\\n同じようにしてくれていた。\\nそんな人たちだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The mothers who were there beside us when we were little, if only they were alive today... they would have done the same for us. That's the kind of people they were.",
+   "status": "done"
   },
   {
    "id": "sc013_0024",
@@ -380,8 +380,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺は胸を満たす郷愁を\\n感じながら、木漏れ日通りへ\\n続く道を、みんなと一緒に\\n歩いていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a longing for those days filling my chest, I walked along with everyone down the road to Komorebi Street.",
+   "status": "done"
   }
  ]
 }

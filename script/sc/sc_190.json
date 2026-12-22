@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、みなさん、\\n　お疲れ様でした。\\n　思い出の方もかなり順調に\\n　入手出来ました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work, Rin-kun, everyone. We've been obtaining memories quite smoothly, too.\"",
+   "status": "done"
   },
   {
    "id": "sc190_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日もそろそろ日付が\\n　変わってしまう時間\\n　ですので、今のうちに\\n　まだ見ていない思い出を\\n　見て解放してしまいま\\n　しょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's almost time for the date to change again today, so while we have the chance, let's view the memories you haven't seen yet and release them.\"",
+   "status": "done"
   }
  ]
 }

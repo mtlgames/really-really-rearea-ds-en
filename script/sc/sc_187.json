@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます、\\n　みなさん。\\n　昨夜はよく\\n　眠れましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, everyone. Did you sleep well last night?\"",
+   "status": "done"
   },
   {
    "id": "sc187_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、稟くんを起こしに\\n　いけないことがストレス\\n　です……。\\n　このまま稟くんのお世話が\\n　出来なかったら私、\\n　きっとストレスで\\n　死んじゃいますね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For my part, not being able to go and wake Rin-kun up is causing me stress... If I go on being unable to look after Rin-kun like this, I'm sure the stress will be the death of me...\"",
+   "status": "done"
   },
   {
    "id": "sc187_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そこの紅葉さん。\\n　楓さんみたいなこと\\n　言いますね……あなた、\\n　紅葉さんでしょーが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, you there, Momiji-san. You sound an awful lot like a certain Kaede-san... You're supposed to be Momiji-san, remember?\"",
+   "status": "done"
   },
   {
    "id": "sc187_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい、そうです。\\n　そうでした。すみません。\\n　芙蓉紅葉、芙蓉紅葉を\\n　宜しくお願いしますっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, that's right. So I am. I'm sorry. Momiji Fuyou, this is Momiji Fuyou, humbly asking for your support!\"",
+   "status": "done"
   },
   {
    "id": "sc187_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まったく。\\n本当に自分のことになると、\\nどこか抜けるなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good grief. When it comes to herself, there's always something she lets slip.",
+   "status": "done"
   },
   {
    "id": "sc187_0005",
@@ -95,8 +95,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「そ、それじゃあ、新しい\\n　記憶世界の方へどうぞ。\\n　今日もよろしく\\n　お願いします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well then, please step this way to the new memory world. I look forward to working with you again today.\"",
+   "status": "done"
   }
  ]
 }

@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　読み込みに失敗しました",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to load.",
+   "status": "done"
   },
   {
    "id": "system_001",
@@ -45,8 +45,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　書き込みに失敗しました",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to save.",
+   "status": "done"
   },
   {
    "id": "system_002",
@@ -57,8 +57,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　電源を切って、カードを",
-   "en": "",
-   "status": "todo"
+   "en": "Turn off the power and",
+   "status": "done"
   },
   {
    "id": "system_003",
@@ -69,8 +69,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　差し込み直してください",
-   "en": "",
-   "status": "todo"
+   "en": "reinsert the Game Card.",
+   "status": "done"
   },
   {
    "id": "system_004",
@@ -81,8 +81,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　　　セーブデータに",
-   "en": "",
-   "status": "todo"
+   "en": "The save data",
+   "status": "done"
   },
   {
    "id": "system_005",
@@ -93,8 +93,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　　破損が見つかったため",
-   "en": "",
-   "status": "todo"
+   "en": "was damaged, so it was",
+   "status": "done"
   },
   {
    "id": "system_006",
@@ -105,8 +105,8 @@
    "speaker": "",
    "box": "system",
    "jp": "バックアップデータに置き換えました",
-   "en": "",
-   "status": "todo"
+   "en": "replaced with the backup.",
+   "status": "done"
   },
   {
    "id": "system_007",
@@ -117,8 +117,8 @@
    "speaker": "",
    "box": "system",
    "jp": "修復不可能な破損が見つかったため",
-   "en": "",
-   "status": "todo"
+   "en": "It was damaged beyond repair,",
+   "status": "done"
   },
   {
    "id": "system_008",
@@ -129,8 +129,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　セーブデータを削除しました",
-   "en": "",
-   "status": "todo"
+   "en": "so the save data was deleted.",
+   "status": "done"
   },
   {
    "id": "system_009",
@@ -141,8 +141,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　　　よろしいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "Is this OK?",
+   "status": "done"
   },
   {
    "id": "system_010",
@@ -153,8 +153,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　　セーブしています",
-   "en": "",
-   "status": "todo"
+   "en": "Saving.",
+   "status": "done"
   },
   {
    "id": "system_011",
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　　ロードしています",
-   "en": "",
-   "status": "todo"
+   "en": "Loading.",
+   "status": "done"
   },
   {
    "id": "system_012",
@@ -177,8 +177,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　　　電源を切らずに",
-   "en": "",
-   "status": "todo"
+   "en": "Do not turn off the power.",
+   "status": "done"
   },
   {
    "id": "system_013",
@@ -189,8 +189,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　そのままおまちください",
-   "en": "",
-   "status": "todo"
+   "en": "Please wait.",
+   "status": "done"
   },
   {
    "id": "system_014",
@@ -201,8 +201,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　セーブデータを初期化します",
-   "en": "",
-   "status": "todo"
+   "en": "The save data will be erased.",
+   "status": "done"
   },
   {
    "id": "system_015",
@@ -213,8 +213,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　　初期化しています",
-   "en": "",
-   "status": "todo"
+   "en": "Erasing.",
+   "status": "done"
   },
   {
    "id": "system_016",
@@ -225,8 +225,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　本当によろしいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "Are you really sure?",
+   "status": "done"
   },
   {
    "id": "system_017",
@@ -237,8 +237,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　消したデータは元に戻せません",
-   "en": "",
-   "status": "todo"
+   "en": "Erased data cannot be restored.",
+   "status": "done"
   },
   {
    "id": "system_018",
@@ -249,8 +249,8 @@
    "speaker": "",
    "box": "system_yesno",
    "jp": "　　　　はい　　　いいえ",
-   "en": "",
-   "status": "todo"
+   "en": "Yes No",
+   "status": "done"
   },
   {
    "id": "system_019",
@@ -261,8 +261,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　セーブしてもよろしいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "Do you want to save?",
+   "status": "done"
   },
   {
    "id": "system_020",
@@ -273,8 +273,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　ロードしてもよろしいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "Do you want to load?",
+   "status": "done"
   },
   {
    "id": "system_021",
@@ -285,8 +285,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　　タイトルに戻ります",
-   "en": "",
-   "status": "todo"
+   "en": "Return to the title screen?",
+   "status": "done"
   },
   {
    "id": "system_022",
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　セーブしてゲームを終了します",
-   "en": "",
-   "status": "todo"
+   "en": "Save and quit the game.",
+   "status": "done"
   },
   {
    "id": "system_023",
@@ -309,8 +309,8 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　これでよろしいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "Is this OK?",
+   "status": "done"
   },
   {
    "id": "system_024",
@@ -321,8 +321,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　　　名前を入力してください",
-   "en": "",
-   "status": "todo"
+   "en": "Please enter a name.",
+   "status": "done"
   },
   {
    "id": "system_025",
@@ -333,8 +333,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　名前を初期設定に戻しますか？",
-   "en": "",
-   "status": "todo"
+   "en": "Restore the default name?",
+   "status": "done"
   },
   {
    "id": "system_026",
@@ -345,8 +345,8 @@
    "speaker": "",
    "box": "system",
    "jp": "セーブデータに破損が見つかったため",
-   "en": "",
-   "status": "todo"
+   "en": "The save data was damaged.",
+   "status": "done"
   },
   {
    "id": "system_027",
@@ -357,8 +357,8 @@
    "speaker": "",
    "box": "system",
    "jp": "　セーブデータを修正しています",
-   "en": "",
-   "status": "todo"
+   "en": "Repairing the save data.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_000",
@@ -369,8 +369,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "バーベナ学園が世界に誇る問題\\n児。全世界、すべての女性の\\n味方を自称するその姿と\\n行動には頭が下がる。\\nこれで本気に頭がいいから、\\nまた始末に負えない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The problem child Verbena Academy proudly shows the world. Calls himself every woman's ally in every realm, and one can only bow to how he acts on it. Worse still, he's truly brilliant, so he's beyond help.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_001",
@@ -381,8 +381,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "胸の無さなら世界に誇れる、樹\\nに並ぶバーベナ学園の名物娘。\\n日々を楽しく生きることが信条\\nで、赤点と補習の常習犯。\\n課題提出率三割未満は伊達じゃ\\nないっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Verbena's other local legend besides Itsuki, with world-class charm. Her creed is to enjoy every day, and she's a regular at failing grades and extra lessons. Under 30% of homework handed in is no idle boast!",
+   "status": "done"
   },
   {
    "id": "profiles_bio_002",
@@ -393,8 +393,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "芙蓉家における家事全般は楓に\\nよって仕切られ、稟は手を出す\\nことすら許されない。稟は買い\\n物に行く約束を一つするにも多\\n大な努力を強いられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede runs every bit of the housework in the Fuyou home, and Rin isn't even allowed to lend a hand. Just getting her to promise that he can go shopping costs him a tremendous effort.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_003",
@@ -405,8 +405,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "世界史担当にして、稟や楓達の\\n二年連続担任。教師としての経\\n験は短く、バーベナ学園が教職\\nに就いて初めての赴任先。だが\\nその人心掌握力と胸のサイズは\\n尋常ではない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "World history teacher, and homeroom teacher to Rin, Kaede and co. two years running. She's new to the job: Verbena Academy is her first post. But her gift for winning hearts and her sheer presence are extraordinary.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_004",
@@ -417,8 +417,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "ショートカットが元気な笑顔に\\nよく似合うと評判の、先輩。運\\n動部から引く手数多の能力を有\\nしつつも、本人は料理部にて女\\nを研磨中。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "An upperclassman whose short hair is said to go perfectly with her cheerful smile. Every sports team is after her talents, but she's busy polishing her womanly skills in the Cooking Club.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_005",
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "光陽学園時代から続く芙蓉楓親\\n衛隊。それは存在をバーベナ学\\n園へと移してから、更なる凶悪\\nな進化を遂げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou's fan club, going strong since the Koyo Academy days. Since moving its base to Verbena Academy, it has evolved into something even more vicious.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_006",
@@ -441,8 +441,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "木漏れ日通り内にあるゲームセ\\nンター。そこの店長は大の猫好\\nきのようだ。他の動物嫌いなん\\nじゃないだろうか？　と思って\\nしまうくらいに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The arcade on Komorebi Street. Its manager seems to be a huge cat lover. So huge that you start to wonder if he hates every other animal.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_007",
@@ -453,8 +453,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "外見に騙されてはいけないっ！\\nこれでも彼女は○○歳っ！　一\\n児の母！　最も、どう見たとこ\\nろで姉妹にしか見えませんが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't be fooled by her looks! Believe it or not, she's ?? years old! And a mother of one! Then again, however you look at them, those two can only be sisters.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_008",
@@ -465,8 +465,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "光陽町より電車で三十分ほどの\\n場所にある私立学院。\\nプロの技術者を多数招いての実\\n践的な授業が特徴で、寮は無い\\nものの日本中から入学希望者の\\n集まるお嬢様学院。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A private academy about thirty minutes by train from Koyo Town. It's known for hands-on classes taught by many invited professionals. It has no dorm, yet young ladies from all over Japan hope to get in.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_009",
@@ -477,8 +477,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "プリムラのお気に入り。魔界か\\nら持ってきた虎玉と、稟からも\\nらった白玉・黒玉セット。プリ\\nムラは、まず大半がこのどちら\\nかと一緒にいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula's favorites: Toratama, brought from the Realm of Devils, and the set of Shiratama and Kurotama she got from Rin. Primula nearly always has one or the other with her.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_010",
@@ -489,8 +489,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "自分一人の分だけでいいものは\\nどうしても手を抜きがちの妥協\\nしがちになるわけでして……\\n得意だと胸を張るにはまだまだ\\n経験が足りません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When it's only for myself, you see, I always end up cutting corners and settling for less... I still don't have nearly enough experience to say with pride that I'm good at it.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_011",
@@ -501,8 +501,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "稟と楓、二人の過去。小さなや\\nせ我慢と、軽い気持ちの嘘から\\n始まったそれは、他に知る者の\\nいない悲しい現実。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The past that Rin and Kaede share. It began with a small show of bravery and a lie told lightly, and became a sad reality that no one else knows.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_012",
@@ -513,8 +513,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "完璧超人芙蓉楓。その完璧さは\\n他人への対応でも変わらない。\\n知ってる人知らない人問わずの\\n優しい対応は、時として相手を\\n勘違いさせてしまうので気をつ\\nけよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou, the perfect superhuman. She's just as perfect in how she treats others. She's kind to everyone, whether she knows them or not, which sometimes gives people the wrong idea, so watch out.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_013",
@@ -525,8 +525,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "見る者すべてを虜にする美貌の\\n持ち主。大人しく、慎み深い\\nその少女は、まさに貴族の女性\\nの象徴…と魔族の間で噂されて\\nいる。亜沙だけは知ってたよう\\nだが……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A beauty who captivates all who see her. Quiet and modest, she is the very symbol of a noble lady... or so the rumor goes among the devils. It seems only Asa knew about her, though...?",
+   "status": "done"
   },
   {
    "id": "profiles_bio_014",
@@ -537,8 +537,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "幹夫もいない、プリムラも\\nこの時はまだいない。今芙蓉家\\nに住むのは二人だけ。\\nずっと続く二人きりの時間は、\\n周囲の嫉妬をかうには充分過ぎ\\nるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio is away, and Primula isn't here yet either. For now, only two people live in the Fuyou house. All that time alone together is more than enough to earn the envy of everyone around them.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_015",
@@ -549,8 +549,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "機会は待つものではなく作るも\\nの。一緒に牛乳を買いに行った\\nことが今の状況を生んだように\\n向こうが行動を終える前にこち\\nらから飛び込むくらいの意思が\\n必要だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You don't wait for a chance, you make one. Going to buy milk together led to where things are now. In the same way, you need the will to jump in yourself before the other side has finished making its move.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_016",
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "稟と楓。二人の初めてのデート\\nは、稟の誘いで始まった。\\nただ一緒に歩くだけだったそれ\\nは、けれども二人にとって大切\\nな一歩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin and Kaede. Their first date began with an invitation from Rin. All they did was walk together, and yet, for the two of them, it was a precious step.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_017",
@@ -573,8 +573,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "芙蓉幹夫は親バカである。\\nだからこそ娘達との約束は、\\n何より大事と考えている。楓の\\n卒業式で写真をとる約束を放棄\\nすることはまずありえない。\\nうん、ありえない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio Fuyou is a doting father. That's exactly why he puts promises to his girls above all else. He would never break his promise to take photos at Kaede's graduation. Nope, never.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_018",
@@ -585,8 +585,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "もし逃げることもなく正面から\\n向かってきた気持ちなら、\\nしっかり答えを出そう。稟の\\n返事はＮＯだったが、\\n桜は逃げることなく答えを\\n聞いて受け入れてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If someone's feelings come at you head-on, without running away, give them a proper answer. Rin's answer was no, but Sakura listened to it without running away, and accepted it.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_019",
@@ -597,8 +597,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "現状で面識のある親達は溜息\\nつくような方ばかり。子供の\\nために他の何かを諦めるなんて\\n日常茶飯事。まだ会ったことの\\nない神王妃と魔王妃もやはり\\nそうなのかな？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The parents we've met so far all make you sigh. Giving up something else for their child is a daily event. Could the wives of the King of Gods and the King of Devils, still unmet, be just the same?",
+   "status": "done"
   },
   {
    "id": "profiles_bio_020",
@@ -609,8 +609,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "亜沙のレパートリーでも、特に\\n自信ありのもの。市販品より\\n格段に上だが、フライパン\\nなんかでは絶対に上手く作れま\\nせん。フライパンで作るエビチ\\nリなどと一緒にしないように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One of the dishes Asa is proudest of. It's leagues above anything sold in stores, but you'll never make it properly in a mere frying pan. Kindly don't lump it in with chili shrimp made in a frying pan.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_021",
@@ -621,8 +621,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "麻弓＝タイム主催、みんな揃っ\\nてクラス編成のことも忘れるく\\nらいに大騒ぎ♪　強制参加との\\nご命令です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hosted by Mayumi Thyme: everyone together, making such a racket that they forget all about the new class assignments♪ Attendance is mandatory, by order of the host.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_022",
@@ -633,8 +633,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "学園中で話題だったという、\\n文化祭での亜沙とカレハの姿。\\n見られなかったあなた、\\n残念です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa and Kareha at the school festival, looking so good that the whole academy was talking about it. To those of you who missed it: our condolences.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_023",
@@ -645,8 +645,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "夏の日。晴れ渡った夜空の下、\\n芙蓉家の庭でやった花火。\\nその日に結ばれた、大切な\\n約束……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A summer day. Fireworks in the Fuyous' garden, beneath a clear night sky. And the precious promise that was made that day...",
+   "status": "done"
   },
   {
    "id": "profiles_bio_024",
@@ -657,8 +657,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "いつの日か、たいせつな人の\\n名前を、大切なものに……。\\n一緒にいられない代わりに、\\nぬいぐるみにつけた名前は、\\n大切な男の子の名前……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someday, the name of someone precious, for something precious... They can't be together, so instead the plush toy was given a name: the name of a very dear boy...",
+   "status": "done"
   },
   {
    "id": "profiles_bio_025",
@@ -669,8 +669,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "本気で愛してるから出来ないこ\\nとがある。受け入れないと決め\\nたものがある。それが贖罪\\nなんだと言い聞かせて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are things you can't do precisely because you truly love someone. Things you've decided not to accept. All the while telling yourself that this is your atonement...",
+   "status": "done"
   },
   {
    "id": "profiles_bio_026",
@@ -681,8 +681,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "それを見せたい相手がいなけれ\\nば覚えることも出来ない。\\nだからまだ、そこまでの気持ち\\nを持っていない。お兄ちゃん\\nなんて呼ばれるなんてまだまだ\\n先の話……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You can't even learn it unless there's someone you want to show it to. So her feelings haven't come that far yet. Being called \"big brother\" is still a long, long way off...",
+   "status": "done"
   },
   {
    "id": "profiles_bio_027",
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "土見稟という名の人間の選んだ\\n相手、土見稟という名の人間か\\nらの告白を受け入れた少女、\\n芙蓉楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The one chosen by the person named Rin Tsuchimi. The girl who accepted the confession of the person named Rin Tsuchimi. Kaede Fuyou.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_028",
@@ -705,8 +705,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "芙蓉楓。土見稟が選んだ少女。\\n土見稟の隣に立つ少女。土見稟\\nと同じ思い出を持つ少女。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou. The girl Rin Tsuchimi chose. The girl who stands beside Rin Tsuchimi. The girl who shares the same memories as Rin Tsuchimi.",
+   "status": "done"
   },
   {
    "id": "profiles_bio_029",
@@ -717,8 +717,8 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "これ表示でアウト\\n",
-   "en": "",
-   "status": "todo",
+   "en": "If this shows up, we're in trouble",
+   "status": "done",
    "notes": "debug/unused (reads: if this displays, that is a bug)"
   },
   {
@@ -730,8 +730,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "春。桜の季節。\\n新しい場所での、新しい生活の\\n始まり。新しい友人との出会い\\nと、懐かしい人の再会と、隣に\\nいたはずの人との別れと共に、\\n新しい物語は始まりを迎える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Spring. The season of cherry blossoms. A new life begins in a new place. With new friends met, someone dear found again, and a parting from the one who should have been right there, a new story reaches its beginning.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_001",
@@ -742,8 +742,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "芙蓉楓親衛隊。光陽学園時代よ\\nり存在したその名前は、街の境\\n界をも越えて響き渡っていたと\\nいう。バーベナ学園という場所\\nを得て、その名は今、更なる高\\nみへと辿り着いた。\\n人呼んで『Ｋ３』！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou's fan club. It has existed since the Koyo Academy days, and they say its name rang out even beyond the borders of the town. Now that it has found a home in Verbena Academy, that name has climbed to still greater heights. People call it \"K3\"!",
+   "status": "done"
   },
   {
    "id": "chapters_desc_002",
@@ -754,8 +754,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "少女は一人だった。少女は一人\\nじゃなくなった。彼女のために\\n贈られた洋服と、そこに込めら\\nれた簡単な意味。少女は初めて\\nその言葉を音にして、少しだけ\\n成長した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl was alone. Then the girl was no longer alone. Clothes given to her as a present, and the simple meaning they held. The girl put that word into sound for the first time, and grew up, just a little.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_003",
@@ -766,8 +766,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "それはまだ、二人がすれ違って\\nしまっていた頃の光景。けれど\\nも、交わり始めた頃の光景。\\n互いに迷い、それでも違う道を\\n進もうとしていた二人。その先\\nにあるはずの真実はまだ遠い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A scene from the days when the two were still passing each other by. And yet, a scene from the days when their paths began to cross. Both of them were lost, and still they tried to walk separate roads. The truth that should lie ahead is still far away.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_004",
@@ -778,8 +778,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "道は交わった。交わったからこ\\nそ、より分かる。どれだけの人\\nが、どんな想いで自分を守ろう\\nとしてくれていたのか。だから\\n今、そんな大切な友人達へと報\\nいるために、笑顔を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The paths have crossed. And because they have, it's all the clearer how many people were trying to protect you, and how much they cared. So now, to repay those precious friends: a smile.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_005",
@@ -790,8 +790,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "それは、その夏の中でも\\n飛び切り暑い一日。少年は少女\\nに出会った。そして少女は少年\\nに出会った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was an exceptionally hot day, even for that summer. The boy met the girl. And the girl met the boy.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_006",
@@ -802,8 +802,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "あなたは神を信じますか？\\nあなたは悪魔を信じますか？\\nあなたは魔法を信じますか？\\n世界の常識が覆ったあの日から\\n十年。二人の少女の登場をキッ\\nカケに彼らの生活はガラリと変\\nわった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Do you believe in God? Do you believe in the devil? Do you believe in magic? Ten years have passed since the day that turned the world's common sense upside down. With the arrival of two girls, their lives changed completely.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_007",
@@ -814,8 +814,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "それは、一番深く心に刻まれた\\n夏休み。初めて出会ったその時\\nから抱いていた小さな想い。\\nその日少女は、その想いを解放\\nさせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the summer vacation etched most deeply in her heart. A small feeling she had carried since the moment they first met. That day, the girl set that feeling free.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_008",
@@ -826,8 +826,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "夏も終わりに近づいた休日。\\nフルキャストでお送りするドタ\\nバタコメディな一日。みなさん\\nは、こんな日常楽しいと思いま\\nすか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A day off, with summer nearly over. One slapstick comedy of a day, brought to you by the full cast. So, everyone, does an ordinary day like this look like fun to you?",
+   "status": "done"
   },
   {
    "id": "chapters_desc_009",
@@ -838,8 +838,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "キッカケは小さなもの。\\nけれど、そのキッカケがあった\\nから、彼は逃げられなかった。\\nそしてそのキッカケがあったか\\nら、彼女は逃げずにすんだ。\\nただ言葉だけで交わす、信頼だ\\nけで交わすものだからこそ、\\nそれは何より重い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What set it off was a small thing. But because of it, he couldn't run away. And because of it, she didn't have to run away. It's exchanged in words alone, in trust alone, and that is exactly why it weighs more than anything.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_010",
@@ -850,8 +850,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "初めて二人きりで歩く木漏れ日\\n通り。普段とはまるで違うその\\n光景に顔を赤らめる楓の前に、\\n突然その少女は現れた。突撃小\\n悪魔『時雨亜沙』登場！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Walking down Komorebi Street, just the two of them, for the first time. As Kaede blushes at a sight so unlike the usual one, a certain girl appears out of nowhere. Enter the charging little devil, \"Asa Shigure\"!",
+   "status": "done"
   },
   {
    "id": "chapters_desc_011",
@@ -862,8 +862,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "一人の少女が卒業した日、もう\\n一人の少女が、その場から退場\\nした。だからあとは一人だけ。\\n最後に残った少女に想いを伝え\\nて、そして……卒業。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On the day one girl graduated, another girl left the stage. So now there is only one. Tell the last remaining girl how you feel, and then... graduation.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_012",
@@ -874,8 +874,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "夏休み最終日。一部の人間に\\nとって、それは戦場。もう後の\\nない最後の防衛線。わずかに\\n残った希望にすべてをこめて、\\nいざ、決戦っ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The last day of summer vacation. For certain people, it is a battlefield. The final line of defense, with nowhere left to fall back to. Stake everything on the faint hope that remains, and now, to the decisive battle!",
+   "status": "done"
   },
   {
    "id": "chapters_desc_013",
@@ -886,8 +886,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "バーベナ学園文化祭。学生達が\\n最も弾ける年に一度のお祭り\\n騒ぎ。そのお祭り騒ぎの\\n向こう側、彼女の小さな幸せを\\nここに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The Verbena Academy school festival. The once-a-year uproar where the students really let loose. And on the far side of that uproar, here is her own small happiness.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_014",
@@ -898,8 +898,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "バーベナ学年一学年としての生\\n活の終わり。楽しく騒いだ一年\\n間のその先に、二学年としての\\n生活が始まる。騒がしくて愉快\\nで、少し辛くて、だけど\\n楽しく。そんな新しい生活\\nまで、あと少し。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The end of life as first years at Verbena Academy. Beyond a year of fun and uproar, life as second years begins. Noisy and delightful, a little painful, but still fun. Just a little longer until that new life.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_015",
@@ -910,8 +910,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "何よりも嬉しかったはずの\\n言葉。ずっと待っていたはずの\\n言葉。けれど受け入れてはいけ\\nない。受け入れない。愛してい\\nます。ですから……私を好きに\\nならないで下さい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Words that must have made her happier than anything. Words she must have been waiting for all along. But she must not accept them. She will not accept them. I love you. And so... please don't fall in love with me.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_016",
@@ -922,8 +922,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "その日、本当に小さなキッカケ\\nで、大きな何かが崩れてしまっ\\nた。それでも笑ってほしかった\\nから、笑っていてほしかったか\\nら。少年は、嘘をついた。\\n少女はそれを、\\n信じてしまった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day, the smallest of things made something very big fall apart. Even so, he wanted her to smile. He wanted her to go on smiling. So the boy told a lie. And the girl believed it...",
+   "status": "done"
   },
   {
    "id": "chapters_desc_017",
@@ -934,8 +934,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "少女は泣くしか出来ない。\\nただ謝るしか出来ない。だから\\n泣いた。だから謝った。\\nだけど、嬉しかった。\\n彼をもう、憎まないで\\nすんで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All the girl can do is cry. All she can do is apologize. So she cried. So she apologized. But she was happy. Because she no longer had to hate him...",
+   "status": "done"
   },
   {
    "id": "chapters_desc_018",
@@ -946,8 +946,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "一年前、お世話になった先輩と\\n別れて、そして今日、大切な\\n幼馴染と別れる。たくさんの\\n思い出を胸に、今最後の門を\\nくぐって……別れでなく、\\n再会の、挨拶を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A year ago, they parted from the senpai who had done so much for them, and today, they part from a dear childhood friend. With so many memories at heart, they pass through the last gate... with a greeting not of farewell, but of meeting again.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_019",
@@ -958,8 +958,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "昔は三人だった。そして今も、\\n三人でいる。三人だと思ってい\\nる。桜の花のように可憐で、\\nそして穏やかな少女。彼女が\\n渡してくれた想いのバトンを、\\nきっと最後まで忘れない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once, there were three of them. And even now, the three are together. At least, they believe they are three. A gentle girl, as lovely as a cherry blossom. The baton of feelings she passed on will surely never be forgotten, to the very end.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_020",
@@ -970,8 +970,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "お祝いしてあげたいと思う人、\\nいますか？普段頑張り過ぎてる\\nと思うくらいに頑張ってしまう\\n人だから、せめてもの\\n贈り物を。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is there someone you'd like to celebrate? Someone who tries so hard that you think they're trying too hard. So here, at the very least, is a present.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_021",
@@ -982,8 +982,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "うーみーがーすーきー！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looove the seeeaaa!!",
+   "status": "done"
   },
   {
    "id": "chapters_desc_022",
@@ -994,8 +994,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "その日、突然に現れた少女は大\\n切なものを持っていなかった。\\nだからそれを求めていた。芙蓉\\n家に増えた新しい家族。透明な\\nその寝顔は、どんな夢を見てい\\nるのだろう。\\n幸せな夢だとイイナ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl who suddenly appeared that day was missing something precious. And so she was looking for it. A new member of the Fuyou family. What kind of dream lies behind that clear, sleeping face? It'd be nice if it were a happy one.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_023",
@@ -1006,8 +1006,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "昔は友人だった。それが少し親\\n密になって、幼馴染になった。\\nだけど今、もっともっと親密に\\nなった。確かに縮まった二人の\\n距離。それが広がることは、\\nもうない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once, they were friends. Then they grew a little closer, and became childhood friends. But now, they've grown much, much closer. The distance between the two has truly shrunk. And it will never widen again.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_024",
@@ -1018,8 +1018,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "ずっと隣にいてくれた人。\\nずっと守り続けてきた人。\\nそして……ずっと一緒に\\nいる人。すべてを許して、\\nすべてを受け入れて、\\n一緒に笑っていく人。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someone who was always by your side. Someone you have always protected. And... someone to be together forever with. Someone to forgive everything, accept everything, and go on laughing with.",
+   "status": "done"
   },
   {
    "id": "chapters_desc_025",
@@ -1030,8 +1030,8 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "悲しい思い出があって。\\nだけど、だからこそ楽しい思い\\n出がたくさんあって。そんな思\\nい出の行き着く先。今この場所\\nで、彼女は確かに笑っているか\\nら。そんな思い出の向かう先。\\n明日知らない場所でも、きっと\\n彼女は笑っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There were sad memories. But because of them, there were also many happy ones. The place where those memories finally arrive. For here and now, she is truly smiling. The place those memories are headed. Tomorrow, somewhere unknown, she will surely be smiling too.",
+   "status": "done"
   }
  ]
 }

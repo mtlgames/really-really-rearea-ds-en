@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「早く帰らないと、\\n　風邪引いちゃうな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll catch a cold if we don't get home soon.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わたしたちは、\\n三人で木の下にいました。\\n雨やどりです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The three of us were under a tree. We were taking shelter from the rain.",
+   "status": "done"
   },
   {
    "id": "sc228_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨、どれくらいで\\n　やんでくれるかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder how long the rain's going to take to stop...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いきなり降って来た雨は、\\nぜんぜんやんでくれそうに\\nありません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The rain had come down all of a sudden, and it didn't look like it was going to stop for us at all.",
+   "status": "done"
   },
   {
    "id": "sc228_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんな、慌てて木の下に\\n隠れたけど、風も少し強く\\nなってきて、少し寒いです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd all run under the tree in a hurry, but the wind was getting a little stronger, too, and it was a little cold.",
+   "status": "done"
   },
   {
    "id": "sc228_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、このままここで\\n雨宿りをしていたら、\\n本当に風邪を引いちゃい\\nそうです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So if we kept taking shelter here like this, it felt like we'd really catch a cold.",
+   "status": "done"
   },
   {
    "id": "sc228_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明日は、お母さんと、\\nりんくんのお父さん、\\nりんくんのお母さんの三人\\nで、遠くに遊びに行く日。\\n風邪なんて引いたら、\\n邪魔をしちゃいます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Tomorrow was the day Mom and Rin-kun's dad and Rin-kun's mom, the three of them, were going on a trip somewhere far away. If I caught a cold, I'd get in their way.",
+   "status": "done"
   },
   {
    "id": "sc228_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「平気？　楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You okay, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。大丈夫。\\n　ちょっと寒くなっただけ\\n　だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. I'm fine. I just got a little bit cold.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「走って帰っちゃった\\n　ほうがいいかも。\\n　すぐお風呂入れば\\n　あったまるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe it'd be better to run home. You'll warm up if you get right in the bath.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからわたしは、\\n少しでも早く帰ることに\\nしました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I decided to go home, even just a little bit sooner.",
+   "status": "done"
   },
   {
    "id": "sc228_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "帰ってからのりんくんとの\\nお風呂だって楽しみです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was looking forward to playing with Rin-kun in our nice warm house, too.",
+   "status": "done"
   },
   {
    "id": "sc228_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　それじゃあ、バイバイ。\\n　りんくん、楓ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Bye-bye, then. Rin-kun, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　桜もまた来週。学校で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. See you next week, Sakura. At school.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バイバイ、桜ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Bye-bye, Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わたしたちは木の下で\\nお別れすると、雨の中を\\n走って帰りました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We said goodbye under the tree and ran home through the rain.",
+   "status": "done"
   },
   {
    "id": "sc228_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私の家は近くなので\\n平気です。\\n平気だって思ってました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My house was close by, so I'd be fine. I really thought I'd be fine.",
+   "status": "done"
   },
   {
    "id": "sc228_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、このことがあとで、\\nあんなに悲しいことになる\\nなんて……わたしは夢にも\\n思っていませんでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I never even dreamed... that because of this, something so sad would happen later on.",
+   "status": "done"
   },
   {
    "id": "sc228_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行って来ますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we're off!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　お土産い〜っぱい、\\n　お願いね。\\n　りんくんと、わたしと、\\n　お父さんの分っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay. Bring us lots and lots of souvenirs, all right? For Rin-kun, and me, and Dad!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふ〜ん……最初に\\n　稟くんの分からなのねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm... So Rin-kun's come first, do they?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……\\n　何かおかしかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Did I say something funny?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、全然。\\n　それじゃあ、稟くん。\\n　楓のこと、お願いね。\\n　出来ればこれから\\n　ず〜っと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, not at all. Well then, Rin-kun. Take care of Kaede for me, okay? If you can, from now on and for always.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんたちが遊びに行く\\n日の朝、わたしとりんくんと\\nお父さんも、お見送りに\\n出てきてました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On the morning of the day Mom and the others were going on their trip, Rin-kun and me and Dad all came out to see them off, too.",
+   "status": "done"
   },
   {
    "id": "sc228_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもお母さんの言ってた\\nこれからず〜っとって、\\nあの……わたしが、\\nりんくんのお嫁さんに\\nなるっていうことで\\nいいんだよね……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when Mom said \"from now on and for always,\" um... that means I'm going to be Rin-kun's bride, right...?",
+   "status": "done"
   },
   {
    "id": "sc228_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わ、わたしはとっても\\n嬉しかったんだけど……\\nりんくんはどう思ったん\\nだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I was really, really happy, but... I wonder what Rin-kun thought about it...",
+   "status": "done"
   },
   {
    "id": "sc228_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何回か、コッソリ見て\\nみたけど、りんくんは全然\\n気にしてないみたいでした。\\nちょっと残念です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I peeked at him a few times, but Rin-kun didn't seem to think anything of it at all. I was a little disappointed.",
+   "status": "done"
   },
   {
    "id": "sc228_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それからわたしたちは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then we...",
+   "status": "done"
   },
   {
    "id": "sc228_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明後日には戻りますから、\\n　幹夫くん、家のこと\\n　お願いしますねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll be back the day after tomorrow, so please look after the house, Mikio-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、任せておきなさい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　それじゃあ、\\n　いってらっしゃ〜い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Okay, have a nice triiip!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんたちを笑顔で\\n見送って、それから、\\nわたしがとっても楽しみに\\nしていたりんくんの\\nお泊り会が始まりました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We saw Mom and the others off with a smile, and then came the thing I'd been looking forward to so, so much: Rin-kun's sleepover.",
+   "status": "done"
   },
   {
    "id": "sc228_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんも、明後日までは\\n　うちで生活だな。\\n　いつも通り、なんの\\n　気遣いもいらないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So you'll be living with us until the day after tomorrow, Rin-kun. Same as always, there's no need to be shy.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　一緒にご飯食べて、\\n　一緒にお風呂入って、\\n　一緒のお布団で眠ろうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Let's eat together, and play together, and read picture books together until we fall asleep, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これが全部りんくんと\\n一緒に出来る。\\nわくわくして、昨日は\\nなかなか眠れませんでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could do all of that together with Rin-kun. I was so excited that I could hardly get to sleep last night.",
+   "status": "done"
   },
   {
    "id": "sc228_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時間はいっぱいあるもんね♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We've got lots and lots of time, after all♪",
+   "status": "done"
   },
   {
    "id": "sc228_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then...",
+   "status": "done"
   },
   {
    "id": "sc228_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。くしゅんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Achoo! Achoo!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんだろう……\\nなんか、頭が重い……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What is it...? My head kind of... feels heavy...",
+   "status": "done"
   },
   {
    "id": "sc228_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫？\\n　くしゃみ凄いよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you okay? You're sneezing an awful lot.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん、大丈夫、\\n　だと思うんだけど……\\n　ちょっと、はあ……\\n　寒いかも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, I think I'm okay, but... I'm a little... haah... cold, maybe...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "息をするのが……\\n苦しい……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's hard... to breathe...",
+   "status": "done"
   },
   {
    "id": "sc228_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "風景が……\\nグルグル回って……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everything's... spinning round and round...",
+   "status": "done"
   },
   {
    "id": "sc228_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれ？\\nりんくんが何か\\n言ってるけど……\\n何も聞こえないよ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Rin-kun's saying something, but... I can't hear anything...",
+   "status": "done"
   },
   {
    "id": "sc228_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おかしい……なあ。\\nこれから、りんくんと……\\n一緒に……一緒に……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's... funny. Now I was going to... with Rin-kun... together... together...",
+   "status": "done"
   },
   {
    "id": "sc228_0046",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お寺に、たくさんの\\n人が集まってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There were lots of people at the temple.",
+   "status": "done"
   },
   {
    "id": "sc228_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんの写真と、\\nりんくんのお父さん、\\nお母さんの写真があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was a photo of Mom, and photos of Rin-kun's dad and mom.",
+   "status": "done"
   },
   {
    "id": "sc228_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれ、おかしいよ？\\nお母さんどこにも\\nいないのに、なんで写真が\\n飾ってあるの？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, that's funny. Mom isn't anywhere, so why did they put her photo up?",
+   "status": "done"
   },
   {
    "id": "sc228_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ずっと捜してるのに、\\nお母さんどこにもいない。\\nお母さん、どこ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I've been looking for her this whole time, but Mom isn't anywhere. Mom, where are you?",
+   "status": "done"
   },
   {
    "id": "sc228_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、りんくん……\\n　お母さん、どこ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun... where's Mom?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "りんくんに聞いても、\\n困ったように笑うだけで\\n教えてくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even when I ask Rin-kun, he just smiles like he doesn't know what to do, and he won't tell me.",
+   "status": "done"
   },
   {
    "id": "sc228_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでだろう。\\nもしかしてりんくん、\\nどこにいるのか知っている\\nのにわざと隠してるのかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder why. Maybe Rin-kun knows where she is, and he's hiding it on purpose.",
+   "status": "done"
   },
   {
    "id": "sc228_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だったら、ちょっと\\nひどいよね。\\nわたし、こんなに一生懸命\\n捜してるのに。\\n隠してるなんてひどいよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If he is, that's kind of mean. I'm looking for her as hard as I can. It's mean to hide it.",
+   "status": "done"
   },
   {
    "id": "sc228_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もういいもん。\\nりんくんが隠すなら、\\nわたし一人で捜すだけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Fine, then. If Rin-kun's going to hide it, I'll just look for her all by myself.",
+   "status": "done"
   },
   {
    "id": "sc228_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……でも、りんくんそんな\\nひどい人じゃないよね。\\n……やっぱり、本当に\\n知らないのかなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...But Rin-kun isn't mean like that. ...So maybe he really doesn't know.",
+   "status": "done"
   },
   {
    "id": "sc228_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、りんくん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう一度聞こうとした\\nわたしを、なぜか\\nおとうさんが怒ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was going to ask him one more time, but for some reason, Dad was angry with me.",
+   "status": "done"
   },
   {
    "id": "sc228_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、そこまでにしなさい。\\n　稟くんだって必死にガマン\\n　してるんだ。お前も……\\n　受け入れなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, that's enough now. Rin-kun is trying as hard as he can to hold it in, too. You have to... accept it...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さん？\\nわたし、なにかやっちゃ\\nいけないことやった？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dad? Did I do something I wasn't supposed to?",
+   "status": "done"
   },
   {
    "id": "sc228_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまないね、稟くん……\\n　本当に……私は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Rin-kun... Truly... I...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクは全然平気だよ。\\n　ボクは、平気」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm totally okay. I'm okay.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなおとうさんと\\n話すりんくんは、\\nなんだか悲しそうだった。\\n今すぐにでも泣いちゃい\\nそうだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Rin-kun was talking to Dad like that, he looked kind of sad. He looked like he was going to cry any second.",
+   "status": "done"
   },
   {
    "id": "sc228_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やだ。そんなのやだ。\\nりんくんの泣いてるところ\\nなんて見たくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No. I don't want that. I don't want to see Rin-kun crying.",
+   "status": "done"
   },
   {
    "id": "sc228_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りんくん……？\\n　どうしたの、りんくん……\\n　悲しそう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...? What's wrong, Rin-kun...? You look sad...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、なんでもない。\\n　なんでもないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-uh, it's nothing. It's nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでだろう。\\nそう言って笑ってる\\nりんくんを見てたら、\\nさっき親戚の人が言ってた\\n言葉を突然思い出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wonder why. When I looked at Rin-kun smiling and saying that, I suddenly remembered what one of our relatives told me a little while ago.",
+   "status": "done"
   },
   {
    "id": "sc228_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきね、親戚の\\n　おじさんが、お母さんが\\n　死んだっていうの。\\n　ねえ、りんくん。\\n　お母さん、いつ帰って\\n　くるのかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, one of our relatives just told me Mom's dead. Hey, Rin-kun. When's Mom coming home...?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫だよ。\\n　少し待ってれば、\\n　きっと帰ってくるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's okay. Just wait a little while, and I'm sure she'll come home.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだよね……\\n　お母さんが死んじゃった\\n　なんて、嘘だよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, you're right... It's a lie that Mom's dead, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's true.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おとうさん？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dad?",
+   "status": "done"
   },
   {
    "id": "sc228_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おとうさん、\\n何言ってるの……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Dad, what are you saying...?",
+   "status": "done"
   },
   {
    "id": "sc228_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいかい、楓。\\n　お母さんは、死んだ。\\n　交通事故で、死んだんだ\\n　……もう、二度と帰っては\\n　こないんだっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen to me, Kaede. Your mother is dead. She died in a car accident... She is never... never coming home again.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お母さんが……\\nおとうさんが何を\\n言ってるのかわからない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mom is... I don't understand what Dad is saying.",
+   "status": "done"
   },
   {
    "id": "sc228_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "交通事故で、死んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Died in a car accident.",
+   "status": "done"
   },
   {
    "id": "sc228_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二度と帰ってこない。\\nお母さんが……\\n死んじゃった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Never coming home again. Mom's... dead.",
+   "status": "done"
   },
   {
    "id": "sc228_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あんなに優しかった\\nお母さんが。\\n大好きなお母さんが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My mom, who was so kind. My mom, who I love so much.",
+   "status": "done"
   },
   {
    "id": "sc228_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほんの少し前まで、\\n笑ってたんだよ……\\nそこに、いてくれたのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was smiling just a little while ago... She was right there with me.",
+   "status": "done"
   },
   {
    "id": "sc228_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "風邪をひいたらいつでも、\\n優しい手をおでこに乗せて\\nくれたのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whenever I caught a cold, she'd always put her gentle hand on my forehead.",
+   "status": "done"
   },
   {
    "id": "sc228_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かなしいときは、\\nいつも抱きしめてくれたのに\\n……なのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Whenever I was sad, she'd always hug me tight... But now...",
+   "status": "done"
   },
   {
    "id": "sc228_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう……どこにもいない。\\nこのおうちに、\\n帰って来てくれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She isn't... anywhere anymore. She won't come home to this house.",
+   "status": "done"
   },
   {
    "id": "sc228_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうして……？\\nいや……そんなの\\nいやだよ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why...? No... I don't want that...",
+   "status": "done"
   },
   {
    "id": "sc228_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嘘……だよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's a lie... right?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "涙が、止まらない。\\nだって……そんな……\\nそんなの……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The tears won't stop. Because... that's... that's just...",
+   "status": "done"
   },
   {
    "id": "sc228_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん……\\n　死んじゃった……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom's... dead...?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓！\\n　おい、楓っ！\\n　起きないかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede! Hey, Kaede! Come on, wake up!\"",
+   "status": "done"
   },
   {
    "id": "sc228_0091",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん。\\n　ほらね、今日は\\n　お花持ってきたの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan. Look, see? I brought you flowers today.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お花って、見ている\\n　だけでも綺麗だし、\\n　匂いだって\\n　楽しめるんだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Flowers are pretty just to look at, and you can enjoy how they smell, too, right?\"",
+   "status": "done"
   },
   {
    "id": "sc228_0094",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、\\n　楓、ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Kaede... chan...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0097",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、起きて。\\n　起きてよ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, wake up. Wake up, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓に……言っておかないと\\n　いけないことがあるんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede... there's something I have to tell you.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「紅葉おばさんの乗った車の\\n　事故は、本当は帰って\\n　こなくていいときに、\\n　無理に帰ろうとしたから\\n　起きたんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The accident with the car Momiji-san was in... it happened because they tried to hurry home when they didn't really have to...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしあの時、\\n　おばさんたちが帰ろうと\\n　してなければ、あの事故は\\n　起きなかったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If they hadn't been trying to come home then, there wouldn't have been any accident.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時、紅葉おばさんを\\n　呼び寄せたのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The one who called Momiji-san back that day...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクなんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...was me...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクが……\\n　紅葉おばさんを……\\n　殺しちゃったんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm the one... who... killed Momiji-san...\"",
+   "status": "done"
   },
   {
    "id": "sc228_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……ころした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Killed.",
+   "status": "done"
   },
   {
    "id": "sc228_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "りんくんが、\\nおかあさんを、\\nころした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun killed Mom.",
+   "status": "done"
   },
   {
    "id": "sc228_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……このひとが、\\nおかあさんを。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...This person... my mom...",
+   "status": "done"
   },
   {
    "id": "sc228_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このひとが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This person did.",
+   "status": "done"
   },
   {
    "id": "sc228_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんね、お父さん。\\n　心配させちゃって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, Dad. I made you worry.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくだ。\\n　子供が父親を心配させよう\\n　なんて、百年早いぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You certainly did. You're a hundred years too young to go making your father worry.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも本当によかったよ。\\n　楓ちゃんが話せるように\\n　なって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I'm so glad you can talk again, Kaede-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。わたしも、\\n　また桜ちゃんと話せて\\n　凄く嬉しい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'm super happy I get to talk to you again too, Sakura-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc228_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "許さない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I won't forgive him.",
+   "status": "done"
   },
   {
    "id": "sc228_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私からお母さんを\\n奪ってしまった、\\nあのひとを。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That person, who took my mom away from me.",
+   "status": "done"
   },
   {
    "id": "sc228_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……許さない。\\nあのひとを、絶対に。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I won't forgive him. That person. Never.",
+   "status": "done"
   },
   {
    "id": "sc228_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんを殺した……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He killed my mom...\"",
+   "status": "done"
   }
  ]
 }

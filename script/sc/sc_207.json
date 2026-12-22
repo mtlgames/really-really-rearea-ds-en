@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっか……\\n　これが稟ちゃんと楓の\\n　始まりなんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... So this is how it all began for Rin-chan and Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずるいよね。\\n　私を入れて\\n　くれないなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not fair, is it? Leaving me out like that.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カエちゃんも、\\n　私たちとおんなじ\\n　なんだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So Kae-chan's just the same as us.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　幼い頃のきっかけを、\\n　ずっと胸に抱いて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. She has carried something that began in her childhood, close to her heart, all this time...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくもって、\\n　強い絆よね。\\n　でもこれだとさすがに\\n　中には入れないんじゃ\\n　ない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's one strong bond, no two ways about it. But with a thing like this, I guess there's no squeezing in between them, is there?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「甘いね麻弓。過去は確かに\\n　大切さ。今までの自分を\\n　形成する要素として。\\n　けれど人にとって大切なの\\n　は、やはり未来！\\n　そのためには過去をも捨て\\n　る勇気が必要なんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How naive, Mayumi. The past is important, certainly, as an element that made us who we are. But what truly matters to a person is, of course, the future! And for its sake, one needs the courage to cast away even the past.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ樹との\\n　過去がいらない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would rather not have a past with Itsuki.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうあっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Gwaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc207_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……確かにまあ、\\n　俺と楓の本当の意味の\\n　始まりかもな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, it's true. Maybe that was the real beginning for me and Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　もしこの約束が\\n　無かったら、\\n　きっと私は今いません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. If it hadn't been for this promise, I'm sure I wouldn't be here now.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーい、私って……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh, hello? Did you just say 'I'...?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、いいんです。\\n　私の役目はこれで\\n　終わりますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, but it's all right. My role ends here, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「終わる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ends?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが今持っている、\\n　すべてのキーワードを\\n　消去しました。\\n　持っていても\\n　最後の記憶世界では\\n　役に立ちませんから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have erased every keyword that you are holding now, Rin-kun. Even if you had them, they would be of no use in the last memory world.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最後って……まさか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The last... You don't mean...!?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　新しい世界への扉が\\n　出現しました。\\n　間違いなく\\n　最後の記憶です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. The door to a new world has appeared. It is the last memory, without a doubt.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そして、\\n　中に入れるのは\\n　稟くんだけです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And the only one who can go inside is you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですが、あの扉の\\n　鍵を開けるのは、\\n　芙蓉楓の意思だけです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"However, the only thing that can unlock that door is the will of Kaede Fuyou.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、私は\\n　『芙蓉楓』に戻ります。\\n　戻って、稟くんを\\n　待っています」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I will go back to being 'Kaede Fuyou.' I will go back, and I will be waiting for you, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってるって、まだ\\n　解放出来るとも決まった\\n　わけじゃないだろ。\\n　今までのキーワードも\\n　もうないのに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Waiting...? But we don't even know for sure that I can set it free. All the keywords I had are gone, too...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫です。\\n　稟くんなら、きっと\\n　私を助けてくれるから。\\n　信じてるとか、信じて\\n　ないとかじゃなくて、\\n　絶対だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's all right. I know you will save me, Rin-kun. It isn't about believing or not believing. It's a certainty.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだまだダメですね、\\n　私……。\\n　もっともっと頑張って、\\n　もっともっと稟くんを\\n　好きにならなくちゃ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I still have such a long way to go, don't I...? I have to try much, much harder, and come to love you much, much more, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「実は知っていました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To tell you the truth, I knew.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんなに稟くんを\\n　恨んで、恨んで、\\n　恨み続けていた私を、\\n　それでも心配して見守って\\n　くれていたこと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I resented you, and resented you, and went on resenting you, Rin-kun. And even so, you worried about me and watched over me.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつ挫けてしまうかも\\n　分からない私を見つめて、\\n　必要になる度に自分を\\n　悪人に見せてくれていた\\n　こと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You kept your eyes on me, never knowing when I might break, and every time I needed it, you made yourself look like the villain.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、きっと同じです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why I'm sure they are the same.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が見ていた思い出は\\n　稟くんの思い出。\\n　稟くんの見ていた\\n　思い出は、私の思い出。\\n　絶対に、同じです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The memories I was seeing are your memories, Rin-kun. The memories you were seeing are my memories. They are the same. That's a certainty.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの中にいる私は、\\n　絶対に本当の私\\n　そのものですから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because the me who lives inside you, Rin-kun, is the real me, exactly as I am. That's a certainty, too...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待っていますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll be waiting for you.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シアちゃん、リンちゃん、\\n　亜沙先輩、リムちゃん、\\n　麻弓ちゃん、樹くん、\\n　桜ちゃん。\\n　本当にありがとう\\n　ございました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sia-chan, Lin-chan, Asa-senpai, Rim-chan, Mayumi-chan, Itsuki-kun, Sakura-chan. Thank you all so very much.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「色々と嫌な記憶を見せ\\n　ちゃってごめんなさい。\\n　でも、これが私ですから。\\n　芙蓉楓ですから。\\n　ですから、もしまだ友達で\\n　いてくれるなら……\\n　待っていて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry for showing you so many unpleasant memories. But this is who I am. This is Kaede Fuyou. So, if you are still willing to be my friends... please wait for me.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、そんな楓を\\nいきなり抱き締めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without any warning, I threw my arms around Kaede and held her.",
+   "status": "done"
   },
   {
    "id": "sc207_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、俺からも\\n　お礼を言わなくちゃな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then I've got to say thank you, too.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとう、\\n　生きていてくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you. For being alive.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの時、\\n　大切な人達を失って、\\n　俺の周りにいる人が\\n　一気にいなくなって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Back then, I lost the people who mattered to me. All at once, everyone around me was gone.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺は、\\n　失いたくなかったんだ。\\n　俺の大好きだった、\\n　あの女の子を」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I didn't want to lose her, too. That girl I loved so much.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、ありがとう。\\n　生きていてくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, thank you. For being alive.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそんな俺を、\\n楓が強く抱き締め\\n返してくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede put her arms around me and held me tightly in return.",
+   "status": "done"
   },
   {
    "id": "sc207_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがとうございました、\\n　稟くん……あの時……\\n　私を救ってくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you so much, Rin-kun... For saving me... back then.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すべて無くなっても\\n　構わない。\\n　そんなバカな考えに\\n　捕われてしまっていた\\n　私に、素敵な生きがいを\\n　与えてくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was trapped by a foolish idea, that I wouldn't care if I lost everything. And you gave me such a wonderful reason to live.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見稟くんっていう\\n　男の子を与えてくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For giving me a boy called Rin Tsuchimi-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私の、すべてを\\n　許してくれて……\\n　受け入れてくれて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For forgiving me, for everything... and accepting me...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、これからも\\n　私の意思で、\\n　お世話をします」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will go on looking after you, of my own free will.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが私にとって、\\n　本当に幸せなことだから。\\n　稟くんが私にくれた、\\n　幸せですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because that is what truly makes me happy. It's the happiness that you gave me, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう少しだけ\\n　待っててくれ。\\n　必ず元に戻して、\\n　また会うから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait for me just a little longer. I'll put you back the way you were, no matter what, and we'll meet again.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、\\n　楽しみに待ってます。\\n　待ってますから、\\n　その時には……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I'm looking forward to it. I'll be waiting, so when that time comes...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぎゅって、\\n　抱きしめて下さいね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please hold me tight, all right...?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、と。\\n　それじゃあ俺様達は\\n　戻るとしようか。\\n　あとは任せたよ、稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, then. The great Itsuki and company shall be heading back. We leave the rest to you, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……お、おい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? H-Hey, wait.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうね。\\n　ここはほら、王子様の\\n　出番ってことなのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right. You see, this is where the prince makes his entrance, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc207_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、頑張ってね。\\n　ここで手放したりしたら\\n　だめだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do your best, Rin-kun. You can't let go of her now, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc207_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまと楓さん。\\n　お二人一緒に戻ってくる\\n　のをお待ちしています」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama and Kaede-san. I shall be waiting for the two of you to come back together.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「王子様は、\\n　お姫様の期待に\\n　しっかり応えるように。\\n　またあとで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A prince has gotta live up to his princess's expectations, so do it right. See you later.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私もね、\\n　心配していません。\\n　楓ちゃんが言ってた通り、\\n　絶対だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm not worried, either. It's just like Kaede-chan said. It's a certainty.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Will be waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まったく。\\n　好き勝手言ってくれる\\n　なあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Good grief. They sure say whatever they like...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな絶対とか\\n　言われたら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When they go and call it a certainty like that...\"",
+   "status": "done"
   },
   {
    "id": "sc207_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「応えたくなるよな、\\n　やっぱり。男だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It makes me want to live up to it. I'm a guy, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc207_0063",
@@ -965,8 +965,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　最後の記憶世界、\\n　行ってみるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, then. Off to the last memory world.\"",
+   "status": "done"
   }
  ]
 }

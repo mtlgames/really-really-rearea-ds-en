@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、幹夫遅い」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, Mikio. Slow.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、お父さん、\\n　こっちです。\\n　早く来ないと、\\n　お弁当食べちゃいますよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, Dad, over here. If you don't hurry, we'll eat all of the lunch.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さんの分だけ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Only your share, Dad♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おいおい、\\n　それはないだろう楓。\\n　リムちゃん、\\n　何か言ってやってくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-Now, now, that's not fair, Kaede! Rim-chan, say something to her for me!\"",
+   "status": "done"
   },
   {
    "id": "sc211_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「幹夫の分、山分け」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Will split Mikio's share.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リ、リムちゃんもか〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-Not you too, Rim-chan! Awww...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、食われるのが\\n　嫌なら早く来いっていう\\n　ことですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, what they mean is, if you don't want it eaten, you'd better hurry up.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今行くから、\\n　落とさないようしっかり\\n　持ってろよ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm coming, so hold on to it tight and don't drop it, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "戻ってきた穏やかな日々。\\n家族でピクニックに行く……\\nなんてことも、今の俺たち\\nには休みの日の選択肢の\\nひとつだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our peaceful days had come back to us. Even something like going on a picnic as a family is one of our options for a day off now.",
+   "status": "done"
   },
   {
    "id": "sc211_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラも、\\n楓も笑っている。\\nシアたちも相変わらずで……\\n賑やかな日々は変わらずに\\n続いている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula's smiling, and so is Kaede. Sia and the others are the same as ever... and our lively days go on without a change.",
+   "status": "done"
   },
   {
    "id": "sc211_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "──時々、思うことがある。\\n俺はどれだけ出会いに\\n恵まれ、周りの人に恵まれて\\nいるのかって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "—Sometimes, I think about it. About how blessed I am in the people I've met, and in the people around me.",
+   "status": "done"
   },
   {
    "id": "sc211_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを心から確認したのは\\n……今年のバーベナ学園\\n文化祭、当日のことだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the time I felt that from the bottom of my heart... was the day of this year's Verbena Academy culture festival.",
+   "status": "done"
   },
   {
    "id": "sc211_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今年のうちのクラスの\\n出し物は、やはりクラス\\n総出でのコスプレ衣装の\\n貸し出しだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our class's attraction this year was, once again, a costume rental shop, with the whole class pitching in.",
+   "status": "done"
   },
   {
    "id": "sc211_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "皆が思い思いの仮装を\\nしてお客さんたちに\\nコスプレを勧める中、\\n俺に用意された衣装は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone was dressed up however they pleased, talking the customers into trying on costumes. And the costume they had ready for me was...",
+   "status": "done"
   },
   {
    "id": "sc211_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さま、首元は\\n　苦しくありませんか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-sama, is it not too tight around your neck?\"",
+   "status": "done"
   },
   {
    "id": "sc211_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、違うよリンちゃん。\\n　ネクタイはね、\\n　まずこっちを上にして\\n　重ねて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, that's not how you do it, Lin-chan. With a tie, first you put this side on top, like this, and then...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんで\\n　白いタキシードなんだ？\\n　コスプレとはちょっと\\n　違うと思うんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Why a white tuxedo? I think that's a little different from dressing up in a costume.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「皆で考えてたの、\\n　楓が元気になったお祝いは\\n　何にしようかって。\\n　それで満場一致で\\n　決まったわけ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We were all thinking about it, y'know. What we could do to celebrate Kaede getting better. And the vote was unanimous♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「Ｋ３が黙っちゃいない\\n　気はするけどね……\\n　楓ちゃんの幸せを考えて、\\n　放っておいてくれると\\n　いいんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have a feeling that K3 won't take this lying down, though... I do hope they'll think of Kaede-chan's happiness and leave you two be.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのあたりは、\\n　私もちょっと心配です。\\n　前の学校では結構\\n　過激だったので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm a little worried about that, too. They were pretty extreme at our old school...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "文化祭に招待した桜も、\\nみんなに混じって\\n俺の着付けをしている。\\n手際がいいんだよな、\\nまた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura, whom we'd invited to the culture festival, was right in there with the others, helping me dress. She's very good at it, too...",
+   "status": "done"
   },
   {
    "id": "sc211_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……私がいるから、\\n　大丈夫。\\n　邪魔する人はみんな\\n　吹き飛ばす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I am here, so it's fine. Will blow away everyone who gets in the way.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、リムちゃん……\\n　その力は平和利用する\\n　方向でお願いしたいの\\n　ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rim-chan... I'd like to ask you to use that power for peaceful purposes, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままぁ……稟さん、\\n　とっても凛々しいです\\n　わ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my... You look ever so gallant, Rin-san♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれよと言う間に俺は\\nピシッと白いタキシードを\\n着せられてしまった。\\nみんなやたら嬉しそうなのは\\nなぜなんだ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew what was happening, they had me decked out in a crisp white tuxedo. Why does everybody look so happy about it...?",
+   "status": "done"
   },
   {
    "id": "sc211_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃ、行こうか稟くん。\\n　花嫁さんが待ってる\\n　から♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, let's go, Rin-kun! Your bride's waiting for you♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「花嫁って……どこに\\n　連れてくつもりだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My bride...? Where are you planning to take me?\"",
+   "status": "done"
   },
   {
    "id": "sc211_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは着いてからの\\n　お楽しみなのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'll just have to look forward to it until we get there, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんなに寄ってたかって\\n引っ張られ、周囲の視線を\\n集めながら廊下を抜け、\\n階段を上がっていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With everybody ganging up on me and pulling me along, I went down the hall and up the stairs, drawing stares from all around.",
+   "status": "done"
   },
   {
    "id": "sc211_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "行く先は……屋上。\\n今日は秋晴れで涼しく、\\nさぞ気持ちいい場所には\\n違いないけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our destination was... the roof. It was a cool, clear autumn day, so it was sure to be a pleasant place to be, but...",
+   "status": "done"
   },
   {
    "id": "sc211_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺を待っていたのは……\\nいつもの屋上には\\nそぐわない。\\nけれど本当に綺麗な、\\n純白の衣装を着た花嫁の姿。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What was waiting for me there... was a sight that didn't belong on our usual roof at all. A truly beautiful bride, dressed in pure white.",
+   "status": "done"
   },
   {
    "id": "sc211_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "──楓。\\nその姿に見とれている俺を、\\nみんなが楽しそうに\\n見つめていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "—Kaede. I stood there spellbound, and everybody watched me with delighted looks on their faces.",
+   "status": "done"
   },
   {
    "id": "sc211_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "文化祭でコスプレ衣装を\\nやるからって……ついでで\\n用意できるものじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sure, we were doing costumes for the culture festival... but that wasn't something you could throw together on the side.",
+   "status": "done"
   },
   {
    "id": "sc211_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺に内緒にしたままで……\\n今日という日のために、\\nずっと準備していてくれ\\nたんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They'd kept it a secret from me... and all this time, they'd been getting ready for this day.",
+   "status": "done"
   },
   {
    "id": "sc211_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……知ってたのか？\\n　楓は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Did you know about this, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc211_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ俺の方に振り返らない、\\n楓の背中に向けて尋ねる。\\n楓が少し肩を揺らして、\\n笑う気配がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I asked it to Kaede's back, since she still hadn't turned around to face me. Her shoulders shook a little, and I could tell that she was smiling.",
+   "status": "done"
   },
   {
    "id": "sc211_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ……今日まで、\\n　ずっと内緒で。\\n　私も、信じられない\\n　気持ちでいっぱいで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... They kept it a secret the whole time, right up until today. I can hardly believe it myself...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆっくりとこちらを見て、\\nはにかむ楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede slowly turned to me with a bashful smile.",
+   "status": "done"
   },
   {
    "id": "sc211_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……綺麗だ。\\nそれ以外の言葉を失った\\n俺のほうに、\\n楓はしずしずと\\n歩み寄ってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...She's beautiful. Every other word had left me, and Kaede came walking toward me with quiet, graceful steps.",
+   "status": "done"
   },
   {
    "id": "sc211_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カエちゃん、\\n　ほんとに綺麗……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kae-chan, you're so beautiful...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お綺麗です、楓さん。\\n　お母様もきっと喜んで\\n　いらっしゃいます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You are lovely, Kaede-san. I am certain that your mother is overjoyed as well.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんなで頑張った\\n　甲斐があったわね……\\n　稟ちゃん、\\n　見とれちゃってるし♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All our hard work paid off, huh... Look at Rin-chan, he can't take his eyes off her♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ……\\n　お似合いの\\n　お二人ですわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my... What a well-matched couple you make♪\"",
+   "status": "done"
   },
   {
    "id": "sc211_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「綺麗だよ、楓ちゃん。\\n　あはは……\\n　涙が出てきちゃった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're beautiful, Kaede-chan. Ahaha... I'm starting to cry.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それぞれに贈られる\\n祝福の言葉。\\nそれを聞きながら、\\n楓は目元ににじんだ\\n涙を抑えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Each of them had words of blessing for her. As Kaede listened, she wiped away the tears that had welled up in her eyes.",
+   "status": "done"
   },
   {
    "id": "sc211_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc211_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「初めは何かと\\n　思ったけどな。\\n　こんなに嬉しいことが\\n　待ってるとは\\n　思わなかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wondered what was going on at first. I never dreamed something this wonderful was waiting for me.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「学園祭で結婚式の\\n　予行演習なんてね……\\n　おまけに花嫁は前年度の\\n　ミス・バーベナ。\\n　今年も連覇間違いなし\\n　かな？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A wedding rehearsal at the school festival, of all things... And the bride is last year's Miss Verbena, no less. I suppose she's certain to take the title again this year?\"",
+   "status": "done"
   },
   {
    "id": "sc211_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お兄ちゃん、\\n　楓お姉ちゃんを\\n　エスコートしてあげて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Big brother, please escort Big Sister Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラに言われて、\\n俺は楓の手を引く。\\nそして屋上のフェンス際で、\\n教会の司祭のような\\nコスプレで待つ麻弓の方へと\\n歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Primula's words, I took Kaede by the hand. Then we walked toward the fence at the edge of the roof, where Mayumi was waiting, dressed up as a church priest.",
+   "status": "done"
   },
   {
    "id": "sc211_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一歩ずつ、一歩ずつ。\\n学園祭の賑わいを\\n賛美歌にして……\\n祝福を受けるために、\\n歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One step at a time, one step at a time. With the bustle of the school festival for a hymn... we walked on to receive our blessing.",
+   "status": "done"
   },
   {
    "id": "sc211_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー……では。\\n　不肖わたくし麻弓＝タイム\\n　が、ふたりの誓いを確かめ\\n　させてもらうのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahem... Now, then. I, Mayumi Thyme, unworthy though I am, will hear the vows of these two, yes indeed.\"",
+   "status": "done"
   },
   {
    "id": "sc211_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「汝、土見稟は……\\n　病めるときも健やかなる\\n　ときも、芙蓉楓を愛する\\n　ことを誓いますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you, Rin Tsuchimi... vow to love Kaede Fuyou, in sickness and in health?\"",
+   "status": "done"
   },
   {
    "id": "sc211_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんなが俺の言葉を\\n待ってる。\\n楓も隣で、緊張しながら……\\nけれどまっすぐに、\\n俺の横顔を見つめている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone was waiting for my words. Kaede was beside me, nervous... but gazing straight at my face.",
+   "status": "done"
   },
   {
    "id": "sc211_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の誓いはただひとつ。\\n今こそそれを、\\nこの秋空の下で\\n言葉にしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There is only one vow for me to make. Now's the time to put it into words, under this autumn sky.",
+   "status": "done"
   },
   {
    "id": "sc211_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "は、恥かしい……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Th-This is embarrassing...",
+   "status": "done"
   },
   {
    "id": "sc211_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、恥かしいなんて\\n言ってる場合じゃない\\nはずだろ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, this is no time to be saying I'm embarrassed, is it?",
+   "status": "done"
   },
   {
    "id": "sc211_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "男を見せるんだ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, be a man!",
+   "status": "done"
   },
   {
    "id": "sc211_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も……私も、誓います。\\n　稟くんを一生ずっと、\\n　愛し続けます！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And I... I make the same vow. I will go on loving you for the rest of my life, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc211_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幼いころに交わした約束。\\nそこから始まったふたりで\\n歩く道は、今も、この先も\\n変わらずに続いてゆく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A promise we made when we were little. The road the two of us have walked together started there, and it goes on unchanged, now and from here on out.",
+   "status": "done"
   },
   {
    "id": "sc211_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺が楓を愛していて、\\n楓が俺を愛してくれて。\\nそれを皆が祝福してくれて\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love Kaede, and Kaede loves me. And everyone gives us their blessing...",
+   "status": "done"
   },
   {
    "id": "sc211_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "賑やかな日々の中で、\\n優しく流れてゆく時間の\\n中で。\\nいつまでも一緒に\\nいられると、\\n無邪気に言える今この瞬間を\\n……そして。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In our lively days, in the gentle flow of time, there is this moment right now, when we can say like innocent children that we'll always be together... And then.",
+   "status": "done"
   },
   {
    "id": "sc211_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "約束が永遠に変わった\\nこの季節を、忘れない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never forget this season, when our promise became forever.",
+   "status": "done"
   }
  ]
 }

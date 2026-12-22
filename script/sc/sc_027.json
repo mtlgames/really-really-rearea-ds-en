@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはようございます、\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつも通りに爽やかな朝を\\n演出してくれる楓の笑顔。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's smile, setting the scene for a fresh and pleasant morning, same as ever.",
+   "status": "done"
   },
   {
    "id": "sc027_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな朝を毎日迎えている\\nというだけで、確かに\\n恵まれているんだろうなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just getting to wake up to this every day means I really am a lucky man.",
+   "status": "done"
   },
   {
    "id": "sc027_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはよう、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Morning, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを考えながら\\n体を起こしたところで、\\n視界にもう一人の姿が入る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sat up with that thought in my head, and a second figure came into view.",
+   "status": "done"
   },
   {
    "id": "sc027_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ？\\n　珍しいな、一緒に\\n　起こしにくるなんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula? That's rare, you coming along to wake me up...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小柄なツインテールの少女。\\n目が合った瞬間、その顔が\\n一瞬ながらも赤く染まった\\nように見えたのは、\\nやっぱり昨夜のことのせい\\nだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A petite girl in pigtails. The moment our eyes met, her face seemed to turn red, if only for an instant. Was that because of last night, after all?",
+   "status": "done"
   },
   {
    "id": "sc027_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いやその……\\nまあ、プリムラも普通に\\n望んでくれたことな\\nわけだし……まあ、\\nいつも通りに接する方向で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I mean, uh... well, it was just a lap pillow and a bedtime, and Primula was the one who asked... So, let's go with acting the same as always.",
+   "status": "done"
   },
   {
    "id": "sc027_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんが一緒に\\n　行きたいって言うので。\\n　火はちゃんと消してきて\\n　ますから大丈夫ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan said she wanted to come with me. I made sure to turn off the stove first, so there's no need to worry.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0010",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……おはよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Good morning.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはそれだけ言うと、\\n逃げるように部屋から出て\\n行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was all Primula said before she fled from the room.",
+   "status": "done"
   },
   {
    "id": "sc027_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おい、プリムラ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Primula?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、そ、それじゃあ、\\n　着替え置いておきますので\\n　早く下りてきて下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, w-well then, I'll leave your change of clothes here, so please come down soon, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、それを追うように\\nして部屋を出て行く楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede left the room, chasing after her.",
+   "status": "done"
   },
   {
    "id": "sc027_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあなんていうか……\\n　照れくさいよなあ。\\n　けどあそこまで照れなく\\n　ても……やっぱり、\\n　プリムラも年頃って\\n　ことか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, how do I put it... it is kind of embarrassing. But does she have to be that shy about it...? I guess Primula's reached that age, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぢ〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Staaare...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……えーっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Uhhh...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　どうかしたんですか？\\n　さっきからずっと稟くんの\\n　こと見てますけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan, is something the matter? You've been looking at Rin-kun this whole time.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんでもない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぢ〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Staaare...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……稟くん、\\n　リムちゃんとケンカでも\\n　したんですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Rin-kun, did you and Rim-chan have a fight, by any chance...?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どきっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Gulp!!",
+   "status": "done"
   },
   {
    "id": "sc027_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、特にケンカだとか\\n　仲の悪くなるようなことは\\n　何もしてないんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, we didn't fight, and I haven't done anything that would put us on bad terms...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう、ですか？\\n　それならいいんですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that so? Then it's all right, but...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はまだどこか怪訝そうに\\n首を傾げると、\\nそのまま自分の食事へと\\n戻っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede tilted her head, still looking a little doubtful, and went back to her own breakfast.",
+   "status": "done"
   },
   {
    "id": "sc027_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日は……なんというか、\\n膝枕をしてただけなんだ\\nけど……改めて言うのも\\n恥かしいものがあるな。\\nしかし楓も中々鋭い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Last night... well, all I did was get a lap pillow... but it's embarrassing to have to spell it out. Still, Kaede is pretty sharp.",
+   "status": "done"
   },
   {
    "id": "sc027_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ\\n　行ってきますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we'll be on our way.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「留守番頼むな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look after the house for us, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟、行くの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin, going...?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それはまあ、\\n　学生だしな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, yeah, I'm a student...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……行ってらっしゃい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Have a good day.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは残念そうに\\n言うと、そのまま黙って\\n俺たちを見送った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula sounded disappointed, but she saw us off without another word.",
+   "status": "done"
   },
   {
    "id": "sc027_0036",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "学園から帰って来たと同時、\\n廊下の奥からプリムラが\\n走ってくる。\\nそのまま俺の目の前で\\n急停止すると、黙って\\n見上げながら袖を掴んだ。\\nそしてグイグイと引っ張る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I got home from school, Primula came running from the far end of the hall. She screeched to a stop right in front of me, looked up in silence, and grabbed my sleeve. Then came the tugging.",
+   "status": "done"
   },
   {
    "id": "sc027_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待ったプリムラ。\\n　せめて着替えさせてくれ。\\n　遊ぶのはその後な！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, Primula. At least let me get changed. We'll play after that, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う〜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不服度満点の瞳で\\n睨みながら、プリムラは\\n渋々とその手を離した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Glaring at me with eyes full of protest, Primula reluctantly let go.",
+   "status": "done"
   },
   {
    "id": "sc027_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そう怒るな……\\n　すぐに降りてくるからさ、\\n　リビングで待っててくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Don't be so mad... I'll be right back down, so wait for me in the living room.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……待ってる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言うが早いか、プリムラは\\nトテテテとリビングへ駆けて\\nいく。そして、中へと飛び込\\nんでいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No sooner had she said it than Primula went pattering off to the living room and dived inside.",
+   "status": "done"
   },
   {
    "id": "sc027_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、自分の気持ちに\\n　素直なのはいいことだ。\\n　うんうん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, being honest about your feelings is a good thing. Yep, yep.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0048",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "リビングの扉を開けたと\\n同時、プリムラが\\nソファーからピョコンと\\n立ち上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I opened the living room door, Primula popped up from the sofa.",
+   "status": "done"
   },
   {
    "id": "sc027_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すかさず俺のもとへと駆け\\n寄ると、腕を掴み、部屋の\\n奥へと引っ張っていく。\\nそのまま強引にソファーへと\\n座らせると、その隣へ\\nちょこんと腰を下ろした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She rushed straight over, grabbed my arm, and pulled me into the room. Then she sat me down on the sofa by force and plopped herself down next to me.",
+   "status": "done"
   },
   {
    "id": "sc027_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして寄り添うように\\nピッタリと、\\n身体をくっつけてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And she snuggled right up against my side, like a kitten claiming its spot.",
+   "status": "done"
   },
   {
    "id": "sc027_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、おいプリムラ？\\n　ちょっと窮屈じゃ\\n　ないか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Primula? Isn't this a little cramped...?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……全然。もっと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Not at all. More.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、よりベッタリと\\n身体をくっつけるプリムラ。\\nまあ、これはこれで可愛いん\\nだけども。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Primula stuck to me tighter still. Well, she's cute this way too, I'll give her that.",
+   "status": "done"
   },
   {
    "id": "sc027_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、すっかり\\n　稟くんに懐いちゃい\\n　ましたね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan has gotten so attached to you, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc027_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クスクスと笑いながら、\\nお盆を手にした楓が\\n部屋へと入ってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede came into the room with a tray in her hands, giggling.",
+   "status": "done"
   },
   {
    "id": "sc027_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、可愛い妹に\\n　くっつかれて嫌な気は\\n　しないけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I can't say I mind having a cute little sister cling to me.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、顔で分かります。\\n　稟くん、凄く\\n　嬉しそうですよ。\\n　はい、飲み物どーぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I can tell by your face. You look very happy, Rin-kun. Here you are, something to drink.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪いな、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ。稟くんに\\n　喜んでもらえるなら、\\n　私も幸せですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all. If it makes you happy, Rin-kun, then I'm happy too.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お盆の上から\\nよく冷えているグラスと\\nケーキを置きながら、\\n楓はニッコリ笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede smiled brightly as she set out chilled glasses and cake from the tray.",
+   "status": "done"
   },
   {
    "id": "sc027_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、リムちゃん。\\n　今日はレアチーズケーキに\\n　してみました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here you are, Rim-chan. I tried making no-bake cheesecake today.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "続いて、今度はプリムラの\\n方へ配る楓。\\nそんな楓の姿をプリムラは\\n真剣な表情で見やると、\\n不意に尋ねた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Next Kaede served Primula, who watched her with a very serious look and then, out of nowhere, asked a question.",
+   "status": "done"
   },
   {
    "id": "sc027_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓は、稟のこと好き？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, do you love Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その質問の内容に、\\n思わずグラスを\\n倒しかける楓だが、\\nどうにか支えて\\nテーブルの中央に置く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The question nearly made Kaede knock over a glass, but she somehow caught it and set it down in the middle of the table.",
+   "status": "done"
   },
   {
    "id": "sc027_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうしたんですか？\\n　急にそんな質問」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What's the matter? Asking something like that all of a sudden...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓は、好き？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, love him?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私はあの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I, um...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を真っ赤にしながら、\\n俺をチラリと見る楓。\\nこういう態度を\\n見せられると、\\n分かっていてもこっちが\\n恥ずかしくなる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede stole a glance at me, her face bright red. When she acts like that, I get embarrassed too, even though I already know the answer.",
+   "status": "done"
   },
   {
    "id": "sc027_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はわざと顔をそらした\\nままグラスを口元へ運ぶと、\\n黙って楓の答えを聞く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I deliberately kept my face turned away, brought my glass to my lips, and listened in silence for Kaede's answer.",
+   "status": "done"
   },
   {
    "id": "sc027_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は朱色の頬をそのままに、\\nけれども眩しいばかりの\\n笑顔を見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her cheeks were still crimson, but the smile Kaede showed us was nothing short of dazzling.",
+   "status": "done"
   },
   {
    "id": "sc027_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと、リムちゃんと\\n　一緒ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sure it's the same as you, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私と……おんなじ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Same... as me?\"",
+   "status": "done"
   },
   {
    "id": "sc027_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは、黙って楓の\\n笑顔を見つめ続ける。\\nそれに対して、\\n言うべきことは言ったと\\nばかりに、やはり黙って\\n微笑み続ける楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula went on gazing at Kaede's smile without a word. And Kaede, as if she had said all that needed saying, just went on smiling in silence too.",
+   "status": "done"
   },
   {
    "id": "sc027_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、ゆっくりと\\nプリムラの口が開く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then, slowly, Primula opened her mouth.",
+   "status": "done"
   },
   {
    "id": "sc027_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「好きっていう意味……\\n　よく分からない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What love means... I don't really know...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど……多分……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... probably...\"",
+   "status": "done"
   },
   {
    "id": "sc027_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓と……おんなじ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Same... as Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc027_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その表情も、楓と同じ。\\n人間の感情の中で\\n最も暖かいものを表す、\\n優しい微笑み。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her expression was the same as Kaede's, too. A gentle smile, the kind that shows the warmest of all human feelings.",
+   "status": "done"
   },
   {
    "id": "sc027_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "好きという気持ちにも\\n色々ある。\\n家族として、友達として……\\n異性として。\\n本当に、いろいろだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There are many kinds of love. For family, for friends... for that one special person. There really are all sorts.",
+   "status": "done"
   },
   {
    "id": "sc027_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラの中に芽生えた\\nそれが、いったい\\nどの『好き』なのかは\\n分からないけれど、\\nたとえどれであっても\\n素直に嬉しかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't tell which kind of \"love\" had sprouted inside Primula, but whichever it was, it made me happy, plain and simple.",
+   "status": "done"
   }
  ]
 }

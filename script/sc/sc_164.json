@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーーーーーーーーーー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaaaaaaaaaaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う〜〜〜〜〜〜〜〜〜〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuuuuuuuuuugh...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーーーーーーーー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc164_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「落ち着いたらどうだい、\\n　稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do try to calm down, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……お前、ここぞと\\n　ばかしに思い切りやった\\n　だろう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You saw your chance and hit me as hard as you possibly could, didn't you...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ残念ながら、\\n　アンケート参加者満場一致\\n　で『うるさい』という\\n　結論に達したんでね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'm afraid the participants in our survey came to a unanimous conclusion, you see. 'Shut him up.'\"",
+   "status": "done"
   },
   {
    "id": "sc164_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、視線で教室内を\\nぐるりと見回す樹。\\n現実に気付いてしまうと\\n怖いことになりそうだから、\\nその視線を追うのは\\nやめておこう。\\nなんか殺気凄いし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Itsuki let his gaze travel all around the classroom. I decided not to follow it. I had a feeling that things would get scary once I noticed reality. The bloodlust in here was already pretty amazing.",
+   "status": "done"
   },
   {
    "id": "sc164_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だってさあ、\\n　心配じゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, but come on, aren't you worried?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんといっても人付き合いに\\n関しては不器用な子だ。\\nしかも俺達は、プリムラが\\n魔界にいた頃の生活を\\nよく知らない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We're talking about a girl who's hopelessly clumsy when it comes to dealing with people. And on top of that, we barely know a thing about the life Primula led in the Realm of Devils.",
+   "status": "done"
   },
   {
    "id": "sc164_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これで不安になるなという\\nほうが無理だろう！\\n無理だとは思わないか！？\\n俺は思う！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Telling me not to be anxious is asking the impossible! Don't you think it's impossible!? I sure do!!",
+   "status": "done"
   },
   {
    "id": "sc164_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まさか研究所の方で\\n　いじめられてるとかしない\\n　だろうなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They wouldn't be picking on her at that laboratory, would they...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんですよね……\\n　リムちゃん、ご飯とか\\n　残さず食べられてるで\\n　しょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've been wondering that too... Do you think Rim-chan is managing to finish her meals...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夜、寂しがって\\n　眠れないとか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What if she's so lonely at night that she can't sleep...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、心配です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'm worried...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「心配だよなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's worrying, all right...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一人、部屋の隅っこで\\n両足を抱えてうずくまって\\nいるプリムラ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I pictured Primula huddled up in the corner of a room, all alone, hugging her knees...",
+   "status": "done"
   },
   {
    "id": "sc164_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほ、本当に大丈夫\\nなんだろうか！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-Is she really going to be okay!?",
+   "status": "done"
   },
   {
    "id": "sc164_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、すっかりまあ\\n　パパママモードに\\n　入っちゃって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, just look at them. They've gone into full Mommy and Daddy mode...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんもカエちゃんも、\\n　絶対親バカだよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun and Kae-chan are both totally going to be doting parents, huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんも\\n　苦労しそうです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I fear that Rim-chan is going to have her share of hardship as well.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haah...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人とも、\\n　滲み出てるねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The voice of experience is positively oozing out of you two.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが検査のために\\n魔界へと戻った翌日。\\nプリムラがあまり人付き\\n合いが上手くないことを\\n知った今となっては、\\nもう心配という言葉しか\\n出てこない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was the day after Primula had gone back to the Realm of Devils for her tests. Now that we knew how bad Primula was at dealing with people, \"worried\" was the only word we had left.",
+   "status": "done"
   },
   {
    "id": "sc164_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昨日と今日の二日だけで、\\n俺と楓は最低三桁は言ってる\\nことだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Between yesterday and today, Kaede and I must have said it a hundred times at the very least.",
+   "status": "done"
   },
   {
    "id": "sc164_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、心配だ……\\n　大丈夫かな、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, I'm so worried... I wonder if Primula's all right.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0025",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "放課後になったはいいものの\\nどうにも帰る気がない……。\\nやっぱり、プリムラがいない\\nことを再確認してしまうから\\nなのか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "School was over, which was all well and good, but I just didn't feel like going home... Maybe because it would only remind me all over again that Primula wasn't there...",
+   "status": "done"
   },
   {
    "id": "sc164_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かといって、教室でじっと\\nしてるわけにもいかない。\\n俺は何をするでもなく、\\nただブラブラと校内を歩く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That said, I couldn't very well sit around in the classroom, either. With nothing in particular to do, I simply wandered around the school.",
+   "status": "done"
   },
   {
    "id": "sc164_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さて本当にどうしよう。\\nそんなことを考え始めた\\nところで、前方から歩いて\\nくる見覚えのありすぎる\\n人物に気が付いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So what am I really going to do? I'd just started asking myself that when I noticed an all-too-familiar figure walking toward me.",
+   "status": "done"
   },
   {
    "id": "sc164_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっほーい、稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yoo-hoo, Rin-chan!\"",
+   "status": "done"
   },
   {
    "id": "sc164_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ああ、亜沙先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Oh, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっとお……\\n　随分元気ないわね。\\n　どしたの、稟ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... You're not looking too perky. What's up, Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう見えますか？\\n　いや、別にそんなつもりは\\n　まったくないんですけど。\\n　はあぁぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is that how I look? No, I certainly don't mean to. Haaaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで元気に見ろって\\n　いうのは、全国の\\n　眼科医師への挑戦よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you want people to see that as perky, you're picking a fight with every eye doctor in the country.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すっごい冷たい目\\nされました。\\nため息ついて「元気だ」は、\\nさすがに通らないか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She gave me an incredibly cold look. I guess you can't heave a sigh and get away with \"I'm fine\" after all.",
+   "status": "done"
   },
   {
    "id": "sc164_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんならお話聞いたげる\\n　から、お姉さんに言って\\n　みなさい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tell you what, I'll hear you out. C'mon, tell your big sis all about it.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ははーん。\\n　なるほどねえ、\\n　リムちゃんかあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah-haaa. I get it, so it's Rim-chan, huh?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、稟ちゃんにとっても\\n　楓にとっても、どっちも\\n　初めての妹みたいなもの\\n　だもんね。\\n　ボクも兄弟いるわけじゃ\\n　ないけど、なんとなく\\n　気持ちは分かるかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, for you and for Kaede, Rin-chan, she's like the first little sister either of you ever had. I don't have any brothers or sisters myself, but I think I kinda know how you feel.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、亜沙先輩」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なに、稟ちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What is it, Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで俺が亜沙先輩の\\n　髪をこうして梳いて\\n　るんですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why exactly am I brushing your hair like this, Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だってただ話を\\n　するだけっていうのも\\n　なんじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, it'd be kinda boring to just sit here and talk, wouldn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「髪は女の命です。\\n　その命をこうして触らせる\\n　なんて、稟ちゃん信用され\\n　てる♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A girl's hair is her life. And here I am, letting you handle that life. That's how much I trust you, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc164_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「言っときますけど、\\n　俺ブラシなんて上手くも\\n　なんともないですからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm warning you, I'm not the least bit good at brushing hair, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいのいいの。\\n　こういうのは技術じゃ\\n　なくて、誰にやって\\n　もらったのか、が\\n　大事なんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's fine, it's fine. With this kinda thing, it's not about skill. What matters is who's doing it for you.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "女性の髪だけに、\\n扱いには気をつけないと……\\nと思いつつ、できるだけ\\n丁寧に髪を梳く。\\nこれでいいのかな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This was a woman's hair, so I'd better handle it with care... With that in mind, I brushed it as gently as I could. Is this how you do it...?",
+   "status": "done"
   },
   {
    "id": "sc164_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもま、話は戻すけど、\\n　リムちゃんの境遇が大変\\n　だったっていうのは分かる\\n　けどそこで心配しすぎたら\\n　神王様や魔王様と同じに\\n　なっちゃうわよ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, getting back to what we were saying, I get that Rim-chan's had a tough time of it. But worry too much, and you'll turn out just like the King of Gods and the King of Devils, y'know?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Urk...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、\\n思い切り説得力あるな……\\nあれと同じになるかと\\n思うと、心の底から自分を\\n恥じたくなってきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How shall I put it? That was extremely persuasive... The thought of turning into one of those made me ashamed of myself from the bottom of my heart.",
+   "status": "done"
   },
   {
    "id": "sc164_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そもそも、ボクたち\\n　だって親バカなみなさんの\\n　姿を目の前で見てきた\\n　わけで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C'mon, it's not like we haven't seen plenty of doting parents in action with our own eyes.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんと楓、\\n　リムちゃんに\\n　そう思われたい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You and Kaede want Rim-chan to think of you like that, Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神王・魔王のおじさんも\\n狂っているが、幹夫おじさん\\nや亜麻さんだって、分類して\\nみればやっぱり親バカに\\nなるわけで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The King of Gods and the King of Devils are out of their minds, sure, but if you had to classify Mikio-san and Ama-san, they'd end up under \"doting parents\" too.",
+   "status": "done"
   },
   {
    "id": "sc164_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少しくらいは色々と\\n　大変な思い経験させて\\n　あげないと、将来苦しむ\\n　のはリムちゃんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you don't let her go through a few rough patches now, it's Rim-chan who's gonna suffer for it later on.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そ、そういう言い方を\\nされるとまったくもって\\n言い返せない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "P-Put it that way, and there's not a single thing I can say in reply.",
+   "status": "done"
   },
   {
    "id": "sc164_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、聞いた限りじゃ\\n　神王様や魔王様にとっても\\n　大切な位置にいるわけ\\n　じゃない。大丈夫よ。\\n　あの二人、ああ見えて\\n　結構切れ者だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides, from what I hear, she's really important to the King of Gods and the King of Devils, too. It'll be fine. Those two are pretty sharp, even if they don't look it.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリと笑って言い切る\\n亜沙先輩。確かにまあ、\\nすべてにおいてその通りで、\\nまったく言い返せない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai declared it with a big smile. And, well, she was right on every single count, so I had no comeback at all.",
+   "status": "done"
   },
   {
    "id": "sc164_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こういうときは、\\nやっぱりこの先輩は\\n頼りになるなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At times like this, you really can count on her...",
+   "status": "done"
   },
   {
    "id": "sc164_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも稟ちゃん……\\n　ブラシ、結構\\n　上手じゃない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But y'know, Rin-chan... you're actually pretty good with a brush, aren't you?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と思った瞬間、やたらと\\n甘い声で会話をそらされ\\nました。まあ、こういう\\n要素をふんだんにもってる\\n人ですけどね、やっぱり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No sooner had I thought so than she changed the subject, sounding like a cat that's found a patch of sunshine. Well, she always did have plenty of that side to her, too.",
+   "status": "done"
   },
   {
    "id": "sc164_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですか？ただ\\n　絡まないよう気をつけてる\\n　だけですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You think so? I'm just being careful not to let it tangle...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その気遣いのせいかしら。\\n　ん……稟ちゃんのブラシ、\\n　ちょっと危険……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe that's why, 'cause you're so careful. Mm... Your brushing's kinda dangerous, Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボク……気持ちよく……\\n　なってきちゃった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm... getting... sooo sleepy...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……本当ですか？\\n　俺、才能あるんです\\n　かね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Really? Maybe I've got a talent for this.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩はうっとりとした\\n表情で……気持ちいいという\\nのは嘘じゃないらしい。\\n眠たげにも見えるし、\\n相当なものなのだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai had a dreamy look on her face... It seemed she really was enjoying it. She looked ready to nod off at any moment, so I must have been doing something right.",
+   "status": "done"
   },
   {
    "id": "sc164_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん……もっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan... Don't stop brushing...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。でも先輩の髪、\\n　元からサラサラですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'am. But your hair's silky smooth to begin with, Senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ブラシに集中して、\\n気付かないようにするが……\\n先輩の声色がちょっと\\n色っぽくなっている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I concentrated on the brush and tried not to notice... but Senpai had all but started purring.",
+   "status": "done"
   },
   {
    "id": "sc164_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "平均を軽く凌駕する容姿の\\n先輩が、心地よさそうに目を\\n細めている。その表情を\\n見ているだけで、妙に速く\\nなる心臓の鼓動。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's a good deal prettier than average, and there she was with her eyes half closed in contentment. Just seeing that look on her face made my heart beat strangely fast.",
+   "status": "done"
   },
   {
    "id": "sc164_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "女性として先輩を意識する。\\nそのふっくらとした唇が\\nやたらと目に付く。\\n触れてみたいという甘い\\n衝動が頭をもたげてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was suddenly very aware that she was a girl. I kept noticing how long her eyelashes were. A sweet sort of urge to tell her how pretty she was began to rear its head.",
+   "status": "done"
   },
   {
    "id": "sc164_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙……先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa... senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自然と名前を呼んで、\\n俺は先輩の澄んだ瞳を\\n見つめていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her name came out all by itself, and I found myself gazing into her clear eyes.",
+   "status": "done"
   },
   {
    "id": "sc164_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "彼女は俺に返事を返さず、\\nそのまま身を任せている。\\nそれがまるで、構わない、\\nと言っているような\\n気がして……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She didn't answer. She just stayed right there, holding my gaze. It felt almost as if she were telling me to go ahead and say it...",
+   "status": "done"
   },
   {
    "id": "sc164_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "びくうっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Eeep!!",
+   "status": "done"
   },
   {
    "id": "sc164_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、こちらに稟くん\\n　いらしてません……か？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, would Rin-kun happen to be in... here?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いらしてます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...He is here.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ブラシてます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Doing hair.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0078",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、分かっては\\n　いたんだよな、もちろん。\\n　だけどそれでも不安ばかり\\n　が湧いてくるんだよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, I did know that, of course. But even so, the worries just keep bubbling up, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、世に言う親バカ\\n　なみなさんの気持ちが、\\n　ほんと、嫌と言うほど\\n　分かりました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, now I truly understand how all those so-called doting parents feel. Painfully well.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もはや俺達二人以外に姿の\\n見えなくなった教室で、\\n反省することしきり。\\n亜沙先輩の言葉が実に\\n心に染み入りました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We were the only two left in the classroom by now, and I was doing some serious soul-searching. Asa-senpai's words had really sunk in.",
+   "status": "done"
   },
   {
    "id": "sc164_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……で、\\n　まだ疑問に思ってる？\\n　さっきの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So, are you still wondering? About what you saw back there?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "機嫌を伺うようにそっと\\n視線を送れば、そこには\\n真っ赤になった楓さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stole a glance at her to see what kind of mood she was in, and there was Kaede-san, bright red.",
+   "status": "done"
   },
   {
    "id": "sc164_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、そんなこと……\\n　やってたのも、ただ髪を\\n　梳いてただけですし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, not at all... You were only brushing her hair, after all...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、まだ腑に落ちない\\nって顔してるなあ。\\nそりゃまあ、わざわざ放課後\\nの教室で、男女があんなこと\\nしてれば疑問符も浮かぶと\\nいうものだろうけれど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yep, that's the face of somebody who still isn't quite convinced. Well, I suppose anybody would have questions if they caught a boy and a girl doing that in a classroom after school.",
+   "status": "done"
   },
   {
    "id": "sc164_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……実際に、ちょっと危険な\\n雰囲気に入っちゃってたし\\nなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...And to be honest, the mood really had been getting a little risky...",
+   "status": "done"
   },
   {
    "id": "sc164_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな罪悪感に\\nうちひしがられていると、\\n楓は羨ましそうな声で俺に\\n尋ねてきた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was being crushed by my own guilt when Kaede spoke to me, sounding envious.",
+   "status": "done"
   },
   {
    "id": "sc164_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……亜沙先輩の\\n　髪って綺麗ですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... Asa-senpai's hair is beautiful, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かに。\\n　楓の髪みたいだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It sure is. It's like yours, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ごく普通に、今思ったままを\\n言ってただけだった。\\nけれど、楓にはかなり意外な\\n言葉だったらしい。\\n瞬時に真っ赤になった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd only said what I was thinking, as if it were the most ordinary thing in the world. But to Kaede it was apparently quite a surprise. She turned bright red in an instant.",
+   "status": "done"
   },
   {
    "id": "sc164_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私の髪なんて、\\n　亜沙先輩と比べたら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-My hair is nothing, compared to Asa-senpai's...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……あれくらい\\n　長いほうが好みですよね。\\n　女の子らしいですし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... you like it better when it's long like that, don't you? It's more girlish, too...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も……\\n　伸ばそうかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe I should... grow mine out too...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこか暗い口調で\\n言いながら、自分の髪の\\n先端を指に絡ませる楓。\\n別に、そんな気にすること\\nでもないだろうに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was something gloomy in her voice as Kaede wound the ends of her hair around her finger. It's really nothing to worry about that much.",
+   "status": "done"
   },
   {
    "id": "sc164_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、確かに長い髪は\\n好みだし、女の子らしくも\\n見えるけれど……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, it's true that I like long hair, and it does look girlish, but...",
+   "status": "done"
   },
   {
    "id": "sc164_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、楓は今くらいでも\\n　全然似合ってると思うぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I think it suits you perfectly the way it is now, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は充分以上に女の子らしい\\nし、今の髪も似合ってる。\\nそれを無理に変えさせようっ\\nていうつもりは特にない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's more than girlish enough, and her hair looks good on her now. I have no particular desire to make her change it.",
+   "status": "done"
   },
   {
    "id": "sc164_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうでしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Do you think so...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。\\n　ちょっと触っていいか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. Mind if I touch it for a second?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... N-No, go ahead...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "肩にかかるくらいの長さの\\n楓の髪。\\n俺は、指で梳くみたいに\\nその髪へと手を入れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's hair was just long enough to reach her shoulders. I slipped my fingers into it as if they were a comb.",
+   "status": "done"
   },
   {
    "id": "sc164_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少しの引っかかりもなく、\\nサラサラと流れる細い髪。\\nさっきまで梳いていた亜沙\\n先輩のものと比べたって、\\n少しの遜色もない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The fine strands flowed smoothly through them without catching even once. It was every bit as lovely as Asa-senpai's hair, which I'd been brushing just a while ago.",
+   "status": "done"
   },
   {
    "id": "sc164_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、シャンプーのもの\\nだろうか。ほのかな柑橘系の\\n香りが漂ってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And was that her shampoo? A faint scent of citrus drifted my way.",
+   "status": "done"
   },
   {
    "id": "sc164_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……ど、ど、\\n　どうでしょう……か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... H-H-How... is it...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明らかに緊張しきった声に、\\n自然と頬が緩んでしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounded so obviously nervous that I couldn't help but smile.",
+   "status": "done"
   },
   {
    "id": "sc164_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。やっぱり綺麗だな、\\n　楓の髪も。だからさ、\\n　このままで充分だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep. Your hair's beautiful too, Kaede, just like I thought. So it's plenty good the way it is.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして本心からの言葉を、\\n俺は思ったままに楓に\\n告げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They were words straight from my heart, and I told Kaede exactly what I felt.",
+   "status": "done"
   },
   {
    "id": "sc164_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……は、はい。\\n　稟くんが、そう言って\\n　くれるんでしたら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... Y-Yes. If you say so, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "赤らんだ顔を俯かせながら、\\n恥ずかしそうに言う楓。\\nこういう仕草を出来る子が\\n女の子らしくなかったら\\n誰が女の子らしいん\\nだろうな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede hung her head, blushing, and said it bashfully. If a girl who can act like this isn't girlish, then I'd like to know who is.",
+   "status": "done"
   },
   {
    "id": "sc164_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さてと、\\n　それじゃ行こうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, shall we go?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このままここにいた\\nところで、何かやることが\\nあるわけでもなし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It wasn't as if there was anything for us to do if we stayed here.",
+   "status": "done"
   },
   {
    "id": "sc164_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどもそんな俺の発言に、\\n楓はすこぶる残念そうな\\n顔を見せた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those words, however, Kaede looked terribly disappointed.",
+   "status": "done"
   },
   {
    "id": "sc164_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……あ、その……\\n　だけどあの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Ah, um... But, well...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……どうかしたか？\\n　楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Is something wrong, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ……\\n　そ、それだと……もう\\n　終わっちゃいますよね、\\n　私の髪……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No... It's just... th-that would mean... we're already done with my hair...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なるほど。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I see.",
+   "status": "done"
   },
   {
    "id": "sc164_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうだな。\\n　それも勿体無いか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah. That would be kind of a waste.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし。\\n　出血大サービスだ。\\n　楓の髪も梳いてやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All riiight. Today only, a special offer at a crazy low price! I'll brush your hair too, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "朱色に染まりながらも、\\nちょっと嬉しそうな楓の声。\\nいや、別に期待されるような\\nものでもないぞ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede turned scarlet, but she sounded a little happy. Look, it's really not something to get your hopes up over.",
+   "status": "done"
   },
   {
    "id": "sc164_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、本当ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Really...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その代わり、\\n　あまり上手いわけじゃ\\n　ないからな、俺は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In return, just remember that I'm not very good at it, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、大丈夫ですっ、\\n　全然へっちゃらですっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's fine! I don't mind the least little bit!\"",
+   "status": "done"
   },
   {
    "id": "sc164_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まったく不安のふの字すら\\n見せない楓に俺の方が\\n怯えつつ、俺はブラシを手に\\n取った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede didn't show the faintest trace of worry, which made me the scared one. I picked up the brush.",
+   "status": "done"
   },
   {
    "id": "sc164_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……これで万が一まずい\\nことやっちゃったら、\\nＫ３の連中黙ってない\\nだろうなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...If by some chance I mess this up, the guys from K3 are not going to take it lying down...",
+   "status": "done"
   },
   {
    "id": "sc164_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺は顔を引きつらせつつも\\n懸命に笑顔を作り、\\n楓の髪にブラシを入れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My face was twitching, but I forced it into a smile as best I could and put the brush to Kaede's hair.",
+   "status": "done"
   },
   {
    "id": "sc164_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえずだ、\\n　俺は本気の本当で無実だ。\\n　話を聞いてもらう代価\\n　みたいな形で髪を梳いてた\\n　だけだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"First of all, I am truly, seriously innocent. She listened to my troubles, and I brushed her hair as a sort of payment. That's all it was.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今まで女の子の\\n　髪ってあまり意識して\\n　なかったけど、こうして\\n　触れて見ると凄いな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never paid much attention to girls' hair before, but now that I'm touching it like this, it's amazing.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "柔らかくって、滑らかで、\\nこうして触れてるだけで\\nやたらと気持ちがいい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was soft and smooth, and just running my fingers through it was awfully pleasant.",
+   "status": "done"
   },
   {
    "id": "sc164_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というか、楓や亜沙先輩が\\n　特別なのか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Or maybe it's just that you and Asa-senpai are special, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんな。\\n　私の髪なんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's not true. My hair is nothing...\"",
+   "status": "done"
   },
   {
    "id": "sc164_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「髪なんて……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your hair is nothing...?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああっ。\\n　ま、毎日それなりには\\n　気を遣ってるんです。\\n　やっぱり、髪って大事\\n　ですからっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Aah! I-I do take reasonably good care of it every day. Hair is important, after all!\"",
+   "status": "done"
   },
   {
    "id": "sc164_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "謙遜する楓から、\\n正直な言葉を引き出す。\\n俺は楽しくなって、\\n楓に気分よく笑いかけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd gotten an honest answer out of modest Kaede. I was starting to enjoy myself, and I gave her a cheerful grin.",
+   "status": "done"
   },
   {
    "id": "sc164_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃあ……その大事に\\n　してる髪。俺の手で\\n　整えてもいいか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then... that hair you take such good care of. May I do the honors and brush it for you?\"",
+   "status": "done"
   },
   {
    "id": "sc164_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、さっき亜沙先輩が\\n忘れていったブラシを\\n手に取る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I picked up the brush that Asa-senpai had left behind.",
+   "status": "done"
   },
   {
    "id": "sc164_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お願い、します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Please... do.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お願いされます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then please I shall.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺は答えて、楓の綺麗な\\n髪をひと房手に取ると、\\nそっとブラシを入れ始めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that answer, I took a lock of Kaede's beautiful hair in my hand and softly began to brush it.",
+   "status": "done"
   },
   {
    "id": "sc164_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩の髪かぁ……\\n　いや、長いのも本気で\\n　似合ってるし、好みだと\\n　いうのは間違いないけ\\n　どさ、でも、俺の知ってる\\n　亜沙先輩は、やっぱり\\n　ショートなんだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai's hair, huh...? I mean, the long hair looks seriously great on her, and there's no question that I like it. But the Asa-senpai I know has short hair, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「機会があったら、\\n　少し伸ばしてもいいんじゃ\\n　ないかって勧めてみるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe I'll suggest it to her if I get the chance. That she could try growing it out a little.\"",
+   "status": "done"
   },
   {
    "id": "sc164_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、楓の不安も\\n　一つ消えるだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that should take care of one more of Kaede's worries.\"",
+   "status": "done"
   }
  ]
 }

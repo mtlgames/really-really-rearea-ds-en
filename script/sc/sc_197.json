@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん、ちょっと\\n　こっち来なさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tsuchimi-kun, come over here for a second...\"",
+   "status": "done"
   },
   {
    "id": "sc197_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes, ma'am...\"",
+   "status": "done"
   },
   {
    "id": "sc197_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきのアレはどういう\\n　ことかしら……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would you care to explain what that was all about just now...?\"",
+   "status": "done"
   },
   {
    "id": "sc197_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、楓の妄想としか\\n　答えようがないところ\\n　なんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the only answer I can give you is that it's Kaede's wild imagination...\"",
+   "status": "done"
   },
   {
    "id": "sc197_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううー……土見くんと\\n　キスとか、どうして\\n　そういうことになっちゃう\\n　のよ……は、恥かしい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuugh... Me, kissing Tsuchimi-kun, of all people. How on earth does it end up like that...? I-It's so embarrassing.\"",
+   "status": "done"
   },
   {
    "id": "sc197_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まぁ、あくまで記憶世界の\\n　出来事で、夢みたいなもの\\n　だから……ほら、夢という\\n　ことに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it only happened in the memory world, so it's basically a dream... See? Let's just call it a dream...\"",
+   "status": "done"
   },
   {
    "id": "sc197_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うー、それはそれで、また\\n　なんか残念というか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu, but then that's kind of, I don't know, a shame in its own way...\"",
+   "status": "done"
   },
   {
    "id": "sc197_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come again?\"",
+   "status": "done"
   },
   {
    "id": "sc197_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、いえ、なんでもない\\n　なんでもなーい。\\n　こっちのことー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, no, it's nothing, nothing at aaall. Just talking to myseeelf.\"",
+   "status": "done"
   },
   {
    "id": "sc197_0009",
@@ -155,8 +155,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「と、とにかく、\\n　他言無用だからねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, you are not to breathe a word of this to anyone, got it!?\"",
+   "status": "done"
   }
  ]
 }

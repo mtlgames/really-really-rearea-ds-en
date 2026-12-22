@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、桜のやつは\\n　もう来てるのか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, let's see if Sakura's here yet...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それなりに目立つ容貌の\\n持ち主なだけに、本気で\\n捜せば見つけるのはそれほど\\n難しくない。\\n公園内をゆっくりと歩き\\nながらざっと見回し、\\n俺はその姿を確認した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's got the kind of looks that stand out, so if you seriously go looking for her, she's not that hard to find. I strolled through the park, had a quick look around, and spotted her.",
+   "status": "done"
   },
   {
    "id": "sc113_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "茂みの少し奥にある木の脇に\\n立ちながら、ジッとその木を\\n見上げている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She was standing beside a tree just behind the bushes, staring up into it.",
+   "status": "done"
   },
   {
    "id": "sc113_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜。悪い、待たせたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura. Sorry, did I keep you waiting?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、稟くん。\\n　ううん、全然平気だよ。\\n　このコ見てたし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun. No, not at all. I was watching this little one.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このコ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Little one?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じように見上げてみれば、\\nすぐ上にある木の枝で、\\n一匹の子猫が眠っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up too, and there, on a branch right above us, a kitten was fast asleep.",
+   "status": "done"
   },
   {
    "id": "sc113_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんなところで\\n　寝てるとは、随分と\\n　将来有望だな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Napping in a place like this? That cat's got a bright future ahead of it.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、ほんとだよ。\\n　降りれなくなっちゃった\\n　のに、こうして眠って\\n　いられるんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It really does. It can't get down anymore, and it can still sleep like that.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Come again?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さっきまでね、\\n　ここで一生懸命降りようと\\n　してたの。\\n　でも、やっぱり無理で、\\n　ついに諦めちゃった\\n　みたい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was trying so hard to climb down until just a little while ago. But it couldn't do it after all, and I think it finally gave up.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「降ろしてあげようとも\\n　したんだけど、私の背じゃ\\n　ちょっと足りなくて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I tried to get it down myself, but I'm just not quite tall enough.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほどな。\\n　俺でも少し厳しいか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. Might be a bit of a stretch even for me.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手を伸ばし、ギリギリまで\\n背伸びもしてみるものの、\\nやはり届かない。\\nとはいえ、登っていくには\\n少し細すぎる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I reached up and stood on the very tips of my toes, but sure enough, I couldn't get to it. And the tree was a little too thin to climb.",
+   "status": "done"
   },
   {
    "id": "sc113_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけなので、\\n　ちょっと考えて\\n　みました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And so, I've given the matter some thought♪\"",
+   "status": "done"
   },
   {
    "id": "sc113_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一人でダメなら二人の力。\\n　ここはやっぱりね、\\n　合体しかないと思うんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What one can't do alone, two can do together. I really think the only answer here is to combine.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、なんか嫌な\\n予感…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Uh-oh, I've got a bad feeling about this...",
+   "status": "done"
   },
   {
    "id": "sc113_0017",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃん♪\\n　名づけて\\n　稟くん号桜換装型っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ta-daaa♪ I hereby name it the Rin-kun Unit, Sakura Equipment Type!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、これ普通に\\n　肩車だし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, this is just an ordinary shoulder ride.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり二人の\\n　共同作業だよ。\\n　雰囲気欲しいじゃない。\\n　それとも……もしかして、\\n　私重い……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it's a joint operation. You have to set the mood. Or... could it be that I'm heavy...?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、この程度なら全然」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, this is nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "むしろ、俺の頭をガッチリ\\n挟み込んでいる太ももの\\n感触が危険です。\\nこれでも俺だって男の子\\nなんだけどなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If anything, the dangerous part was the iron grip she had on my hair. I may be young, but I'd still like to hang on to it.",
+   "status": "done"
   },
   {
    "id": "sc113_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、早いとこ\\n　救出しちゃおう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, let's hurry up and get it rescued.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、かしこまり\\n　ました♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, sir, right away♪\"",
+   "status": "done"
   },
   {
    "id": "sc113_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この感触は勿体無い\\nけれど……ずっとこうして\\nいても、鼻から赤いものが\\nこぼれ落ちそうだからな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Part of me wanted to hang in there for the cat's sake... but if we kept going like this for long, I'd be going home bald.",
+   "status": "done"
   },
   {
    "id": "sc113_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねっこちゃん、\\n　ねっこちゃんこっち\\n　おいで〜♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, kitty, kitty, come to me, little kitty♪\"",
+   "status": "done"
   },
   {
    "id": "sc113_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "気楽に鼻歌など歌いつつ、\\n桜は枝へと手を伸ばす。\\n豪気にも安らかに眠っている\\n子猫。\\nその頭へと手を伸ばし……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Humming a carefree tune, Sakura reached for the branch. The kitten slept on in peace, without a fear in the world. Her hand stretched out toward its head, and...",
+   "status": "done"
   },
   {
    "id": "sc113_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟く〜ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kuuun...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　どうした」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? What is it?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逃げられました〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It got awaaay...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今にも泣きそうな\\n声を出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She sounded like she was about to cry.",
+   "status": "done"
   },
   {
    "id": "sc113_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あのぉ……あそこまで\\n　ガッチリ眠っていた猫に\\n　逃げられるっていうのは\\n　いったい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... How exactly does a cat that was sleeping that soundly get away from you...?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、まさかという思いを\\nこめて上を見る。ついさっき\\nまで猫がいたはずの枝には\\n綺麗に何もなく、その隣の\\n木。丁度俺の背中側の木の\\n枝へと移っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up, thinking it couldn't be true. The branch where the cat had been a moment ago was completely bare. It had moved to the next tree over, onto a branch right behind my back.",
+   "status": "done"
   },
   {
    "id": "sc113_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だが、そっちにもやはり\\n降りられそうな枝はない。\\n状況的にはまったく\\n改善されていなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But there was no way down for it from there, either. The situation hadn't improved one bit.",
+   "status": "done"
   },
   {
    "id": "sc113_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とはいえ、このまま\\n１８０度後ろを向けば\\nいいだけで、まったく\\n問題はない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then again, all I had to do was turn around 180 degrees, so it was no problem at all.",
+   "status": "done"
   },
   {
    "id": "sc113_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、ちょっと\\n　そのままでいてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, stay just like that for a second, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろを向こうとした俺を\\n制して、桜の身体が僅かに\\n浮いた。どうやら枝に\\n掴まって浮かせたらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She stopped me just as I was about to turn, and I felt Sakura rise up a little. She must have grabbed a branch and lifted herself.",
+   "status": "done"
   },
   {
    "id": "sc113_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "って、まさか！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, she can't mean to...!",
+   "status": "done"
   },
   {
    "id": "sc113_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、桜！？\\n　ちょっと待っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sakura!? Hold on a sec!!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉を聞くより早く、\\n桜はそのまま、強引に\\nグルンと１８０度身体を\\n回す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I could get the words out, Sakura swung herself around a full 180 degrees by sheer force. The school bag on her shoulder swung around with her, and came down over my head like a bucket.",
+   "status": "done"
   },
   {
    "id": "sc113_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで大丈夫。\\n　再チャレンジできます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There, that should do it. Ready to try again.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "猫しか見ていない桜に\\n今の状況を把握しろという\\nのは無理な話なので\\nしょうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is it too much to ask that Sakura, who has eyes for nothing but the cat, should grasp the current situation?",
+   "status": "done"
   },
   {
    "id": "sc113_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この向きはまずい……\\nいろいろとまずい。俺の鼻も\\nそろそろ限界寸前だ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This was bad... bad in all sorts of ways. There was an open notebook in here, an inch from my nose. It was full of poems, about plush toys, with little hearts on them. I was very close to losing it...",
+   "status": "done"
   },
   {
    "id": "sc113_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "肩車をするときの、\\n上の人の方向には気を\\nつけよう。後の祭りだが、\\n心の中で反省しておくことに\\nした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When giving someone a shoulder ride, always mind which way the person on top is facing. It was too late now, but I made a note of it for next time.",
+   "status": "done"
   },
   {
    "id": "sc113_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はーい、いい子だから\\n　ちょっとだけ我慢してね。\\n　すぐに降ろしてあげる\\n　から……て、こら。\\n　下がらないの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There, there, be a good kitty and hold still just a little longer. I'll get you down in no time... Hey, you. No backing away.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "く、苦しい……\\n辛うじて息はできるけど、\\nかなりやばい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "C-Can't... take it... I could just barely breathe in there, but holding in the laughter was killing me.",
+   "status": "done"
   },
   {
    "id": "sc113_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔が自然と赤くなり、\\n熱を持つ。けれども、\\n目を閉じるわけにも\\nいかない。バランスが\\n狂ったら倒れてしまい\\nそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could feel my face turning red and hot. I couldn't even shake my head to get the bag off, either. If I lost my balance, we'd both go down.",
+   "status": "done"
   },
   {
    "id": "sc113_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜……早く気付いてくれ。\\nお前がふとももで挟んでる\\n幼馴染は、もはや気絶する\\n一歩手前だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura... please notice soon. The childhood friend wearing your bag on his head is one step away from passing out.",
+   "status": "done"
   },
   {
    "id": "sc113_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よしっ、子猫げっとー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yesss, kitten acquired♪\"",
+   "status": "done"
   },
   {
    "id": "sc113_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは、天国のフリをした\\n地獄の終焉。解放の鐘の\\n音が、俺の頭上で響き\\n渡った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so ended a hell disguised as a poetry reading. The bells of freedom rang out above my head.",
+   "status": "done"
   },
   {
    "id": "sc113_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらほら、稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, look, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして思わず\\n安堵の息が漏れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A sigh of relief slipped out of me, and echoed all around the inside of the bag.",
+   "status": "done"
   },
   {
    "id": "sc113_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひゃうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hyauu!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜の身体が、ビクン、\\nと大きく震えた。\\nそのショックで手を離して\\nしまったのか、助けた\\nばかりの子猫は地面へと\\n飛び降り、そのまま走って\\n逃げていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura jumped with a great big start. The shock must have made her let go, because the kitten she'd only just rescued leaped to the ground and ran away.",
+   "status": "done"
   },
   {
    "id": "sc113_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟、くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin... kun...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0058",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、わわわ私、\\n　もしかしてずっと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-H-H-Have you been reading that this whole time...?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0060",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃああああああっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeeeeeeeek!!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今更気付いたのか……\\nしかし桜が暴れたので、\\nちょっと息をするのが\\n楽になった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "NOW she notices...? Still, Sakura's thrashing around let in some air, so it got a little easier to breathe.",
+   "status": "done"
   },
   {
    "id": "sc113_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やだ……稟くん、\\n　息しちゃだめっ！\\n　止めててっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-Nooo... Rin-kun, you mustn't read it! Close your eyes!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、分かった！\\n　分かってるから\\n　暴れるな……\\n　た、倒れるっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay! I get it, so stop thrashing... W-We're gonna fall!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふええええええんっ。\\n　わ、私、なんでこんなっ。\\n　は、恥ずかしすぎてぇっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Waaaaaah! Wh-Why did I ever write that!? It's t-too embarrassing!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だからダメだってば！\\n　息しないでっ、したら\\n　死んじゃうっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I told you, don't! Don't read it! If you read it, I'll die!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ひ、人聞きの悪い！\\n　息しなくちゃ俺が\\n　死ぬって！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Don't make it sound like I'm the villain here! I'm stuck under this bag—if I let go to pull it off, we fall, and I'm the one who'll die!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが呼吸したら、\\n　私が恥ずかしさで\\n　死んじゃうよっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you read even one more line, Rin-kun, I'll die of embarrassment!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、いいから\\n　早く手を放してくれって！\\n　このままじゃ\\n　どうにもならないん\\n　だってーーーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Look, just hurry up and let go of the bag! We're not getting anywhere like thiiiiis!!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0070",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……\\n　恥ずかしかったです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu... That was so embarrassing...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "出来ればそれとまったく\\n同じ言葉を返したいところ\\nだが、さすがに女の子に\\nそれはなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd have liked to say the exact same thing right back to her, but you can't really do that to a girl...",
+   "status": "done"
   },
   {
    "id": "sc113_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと、その……\\n　紛れも無い、ちょっとした\\n　事故だったんだけど……\\n　ごめん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, well... It was a genuine, honest little accident, but... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、ううん……\\n　私のせい、だから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No... It was my fault, so...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、あのね、\\n　稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, you know, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょ、ちょっと\\n　心の整理が……\\n　恥ずかしくて、\\n　顔が見れないです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I n-need a little time to pull myself together... I'm too embarrassed to look you in the face.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「す、すぐ戻って\\n　来るからっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I'll be right back!!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は真っ赤になって言うと、\\n俺の答えも待たずにそのまま\\n家の方角へと全速力で\\n走っていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Bright red, Sakura didn't even wait for my answer. She took off toward her house at full speed.",
+   "status": "done"
   },
   {
    "id": "sc113_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一服すると\\n　落ち着くのかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Does a cup of tea help with that sort of thing, I wonder?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "とりあえずそういうことで\\n納得しておく。\\nいや、嬉しはずかしい\\nアクシデントだったなあ……\\n心のメモリーに永久保存だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I decided to leave it at that for now. Still, as embarrassing accidents go, that was a pretty happy one... Those poems are getting saved in my heart's memory forever.",
+   "status": "done"
   },
   {
    "id": "sc113_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、稟くん。\\n　よかった、姿が見えない\\n　から、先に行っちゃった\\n　のかと思ったんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun. Thank goodness. I didn't see you anywhere, so I thought you might have gone on ahead.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い、少しブラリと\\n　してたんだ。\\n　桜の方はもういいのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, I was just wandering around a bit. Are you all right now, Sakura?\"",
+   "status": "done"
   },
   {
    "id": "sc113_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あははは。\\n　いきなりご迷惑おかけ\\n　しました。\\n　もう大丈夫だから行こ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, ahahaha. I'm sorry for all that trouble. I'm fine now, so let's go.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "照れ笑いでごまかしながら、\\n慌てて俺の手を取る桜。\\nそして、元気に引っ張って\\nいく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Covering up with a bashful laugh, Sakura hastily took my hand. Then off she went, pulling me along full of energy.",
+   "status": "done"
   },
   {
    "id": "sc113_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、待て桜。\\n　そんなに走らなくても……\\n　というか、\\n　お前のスタミナに\\n　合わされたら俺が死ぬっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Wait, Sakura. We don't have to run that fast... I mean, if I have to keep up with your stamina, I'll die!\"",
+   "status": "done"
   },
   {
    "id": "sc113_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもほら、\\n　みんな待ってるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But look, everyone's waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc113_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少したりとて怯まない\\n笑顔で発せられた\\nその言葉は、少しも速度を\\n緩める気がないという\\n宣言だった……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She said it with a smile that didn't waver in the least. It was a declaration that she had no intention of slowing down, not even a little...",
+   "status": "done"
   },
   {
    "id": "sc113_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すいません……\\n　ほんと……勘弁……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... Really... Have mercy...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あははは……\\n　ごめんね、走ってたら\\n　ノッてきちゃって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, ahahaha... Sorry, once I started running, I kind of got into it...\"",
+   "status": "done"
   },
   {
    "id": "sc113_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "どこから湧いてるんだ……\\nこのスタミナは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Where does it come from... all this stamina...?",
+   "status": "done"
   },
   {
    "id": "sc113_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "桜はまだ戻ってない、か。\\nもう少し待ってみるかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's not back yet, huh. Maybe I'll wait a little longer.",
+   "status": "done"
   }
  ]
 }

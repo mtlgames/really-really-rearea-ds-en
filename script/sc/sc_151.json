@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？\\n　どうかしましたか\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes? Is something the matter, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当はさ、喜んでもらえ\\n　そうなものを俺が選んで\\n　渡すべきなんだっていう\\n　のは分かってるんだけど\\n　……ゴメン。\\n　何を贈ったらいいのか\\n　全然思いつかなくてさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I know I really should've picked out something you'd like and handed it to you, but... sorry. I couldn't come up with a single idea for what to give you.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、情けないけども\\n　素直に聞くことにした。\\n　楓、今何がほしい？\\n　プレゼント」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So, pathetic as it is, I decided to just come out and ask. Kaede, what do you want right now? For a present.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の質問に返ってきた\\nのは、実に予想通りの\\n模範解答だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What came back in answer to my question was the model response, exactly as I'd expected.",
+   "status": "done"
   },
   {
    "id": "sc151_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな、プレゼントなんて\\n　気にしないで下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no, please don't worry about a present.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は今、幸せですから。\\n　稟くんが、こんなに近くに\\n　いてくれて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm happy right now. You're so close beside me, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですから、\\n　それだけで充分です。\\n　稟くんがいてくれる。\\n　それだけで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So that alone is plenty. Having you here, Rin-kun. Just that.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こういう返答がくるだろう\\nことは当然分かっていた。\\nでも、こう返してくれるよう\\nな子だからこそ、やっぱり\\n何かをしてやりたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, I'd known this was the kind of answer I'd get. But it's exactly because she's a girl who would answer like that that I want to do something for her.",
+   "status": "done"
   },
   {
    "id": "sc151_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だけどさ。\\n　俺が贈りたいんだよ。\\n　日頃の感謝もこめて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, but look, I want to give you something. As thanks for everything you do.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんな。\\n　感謝してるのはむしろ\\n　私の方なんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, no. If anything, I'm the one who should be thanking you.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、もうっ。\\n　本当、進展しないわよ\\n　ねえ、二人とも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaargh, come on! You two really never make any progress, do you?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai!?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いい、楓っ。\\n　普段ならともかく、\\n　今日みたいな日くらい、\\n　素直になっていいん\\n　だからね。\\n　たとえばこんな風にっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Listen, Kaede! Other days are one thing, but on a day like today, you're allowed to be honest with yourself. Like this, for example!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hup!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな掛け声と共に\\n伸びた亜沙先輩の手が……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that battle cry, Asa-senpai's arms shot out...",
+   "status": "done"
   },
   {
    "id": "sc151_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わぷっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmph!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の頭を強引に、\\nその豊かな胸の中へと\\n埋めさせた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...and forcibly swallowed me up, head and all, in a bone-crushing hug.",
+   "status": "done"
   },
   {
    "id": "sc151_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、ああっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, aaah!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どお、稟ちゃん嬉しい？\\n　ちなみにボクは嬉し\\n　かったりするんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How's that, Rin-chan, are you happy? I'm pretty happy myself, by the way.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んむ、むっ、\\n　んう〜〜〜〜〜〜〜！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmph, mm, mmmmmmmmph!!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を完全に包み込んだ、\\nその柔らかくて温かくて\\n押し返してくる圧力。\\n正直、間違いなく気持ち\\nいいし、表現するなら天国\\n以外の言葉を俺は知らない\\n状況なのですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My face had been completely wrapped up in the fluffy sleeves of her sweater, and the pressure was only getting stronger. If I had to name the place I'm headed for, I know of no word but \"heaven\"...",
+   "status": "done"
   },
   {
    "id": "sc151_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どお、稟ちゃん？\\n　柔らかい？\\n　これでも、結構おっきい\\n　方じゃないかなあって\\n　思ってるんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How's that, Rin-chan? Too strong? I like to think I've got a pretty mighty grip, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ずっとこうしていたいなって\\n欲望が首をもたげてくるくら\\nい幸せを感じられてしまう\\n状況なのですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a situation in which all the happiest moments of my life came floating up before my eyes, one after another...",
+   "status": "done"
   },
   {
    "id": "sc151_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩！？\\n　り、稟くんが死んじゃい\\n　ますっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai!? R-Rin-kun is going to die!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫、大丈夫。\\n　うわっ、稟ちゃんの\\n　息あったかーい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He's fine, he's fine. Whoa, Rin-chan, you're so waaarm...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩っ。\\n　さすがにそういう\\n　イタズラは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai! I really think that kind of prank is a bit...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別にイタズラ、って\\n　いうわけじゃないのよ。\\n　ボクが、稟ちゃんに\\n　こうしたかった。\\n　それで稟ちゃんに感じて\\n　欲しかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not a prank, exactly. I wanted to do this to Rin-chan. And I wanted Rin-chan to know how it feels.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうやって稟ちゃん\\n　抱いてると、ボクも安心\\n　出来るんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"'Cause when I'm hugging you like this, Rin-chan, it puts me at ease too.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それにほら、稟ちゃん、\\n　ボクの心臓の音、\\n　聞こえるよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And hey, Rin-chan, you can hear my heart beating, can't you...?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、ボク自身が\\n　びっくり……ボクの\\n　心臓の鼓動、\\n　凄く速くなってる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, I'm surprised at myself... My heart's going really, really fast...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうしよう。\\n　これ、ボク幸せ\\n　すぎるかも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What do I do? I think I might be too happy.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん、今だけは\\n　思う存分ボクの胸、\\n　堪能していいんだからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just for now, Rin-chan, you can have as much of this hug as you like, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　稟ちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Rin-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おーい稟ちゃーん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hellooo, Rin-chaaan...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩……稟くん、\\n　さっきから動いて\\n　ません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai... Rin-kun hasn't moved for quite some time...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come again?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っぷはあっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Bwaaah!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "解放された瞬間、\\n俺はエデンの果実より美味に\\n感じる空気をむさぼるように\\n吸い込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The moment I was released, I greedily gulped down air that tasted sweeter than the fruit of Eden.",
+   "status": "done"
   },
   {
    "id": "sc151_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、死ぬかと\\n　思いました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I thought I was going to die...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　気持ちよくなかった？\\n　男の子はああいうのに\\n　憧れてるって聞いてたん\\n　だけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Didn't it feel nice? I'd heard that boys dream about hugs like that.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、今引き剥がして\\n　いいのか本気で迷ったん\\n　ですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's exactly why I honestly couldn't decide whether I ought to fight my way out...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ワナだ。\\nあれはとにかくワナだ。\\nもし今のワナを何らかの形で\\n実戦投入出来るのなら、\\nその時点で男子兵の\\n三分の二は使い物にならなく\\nなるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's a trap. That thing is most definitely a trap. If that trap could somehow be deployed in actual combat, two thirds of all male soldiers would be rendered useless on the spot.",
+   "status": "done"
   },
   {
    "id": "sc151_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なお、残り三分の一には\\n逆に小さな胸で掌握可能と\\n思われます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The remaining third, I suspect, could be brought under control with a small, gentle hug instead.",
+   "status": "done"
   },
   {
    "id": "sc151_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っていう感じに\\n　やればいいのよ。\\n　分かった、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that's how you do it. Got it, Kaede?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あんた、えらく簡単に\\n　言いますね。\\n　よりにもよって楓に」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You make it sound awfully easy. And you're saying it to Kaede, of all people.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "純粋無垢な楓の心を\\n間違った方向にこれ以上\\n汚さないで下さい。\\n特に俺達、同じ屋根の下に\\n住んでるんですから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kindly stop putting strange ideas into Kaede's head. Especially when the two of us live under the same roof.",
+   "status": "done"
   },
   {
    "id": "sc151_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓だってね、これくらい\\n　甘えても全然いいの。\\n　むしろ楓なら、絶対\\n　稟ちゃん嫌がらないから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, it's totally fine for you to be this affectionate with him too. In fact, if it's you, Rin-chan would absolutely never mind.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に今日みたいな\\n　特別な日はね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Especially on a special day like today.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I see...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でもあの、その……\\n　私、亜沙先輩ほど……\\n　ありませんから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, um, well... I'm not... as strong as you are, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしそうに言って、\\n自分の胸を見る楓。\\nいやまあ、亜沙先輩と\\n比べればそうかもしれない\\nけれど、実際そこまで\\n小さいわけでも……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked down at her own arms, embarrassed. Well, maybe not compared to Asa-senpai, but she isn't actually all that weak either...",
+   "status": "done"
   },
   {
    "id": "sc151_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それにして\\n　ほしいことなら別に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-And besides, if it's about something I'd like him to do, that's a different...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、あるんじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See? So there is something!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ一応言って\\n　おくと、ボクだって\\n　誰にでもするわけじゃ\\n　ないわよ。\\n　稟ちゃんだから、の特別\\n　サービス込みになって\\n　おります♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But just so you know, I don't do that to just anybody. That came with the special service I reserve for you, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc151_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「殺人未遂のあたりですか？\\n　そのサービス部分は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would that be the attempted murder part? The special service?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「天国行けたでしょ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You got to go to heaven, didn't you?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何も言い返せない\\n自分としては反撃を諦める\\n他ありません。\\n俺は立ち上がると\\n逃げるように場所を変える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Having no comeback whatsoever, I have no choice but to abandon my counterattack. I stood up and changed seats as though fleeing the scene.",
+   "status": "done"
   },
   {
    "id": "sc151_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、楓には楓の気持ちが\\n　あるんだろうけど、\\n　少しくらいは甘えて\\n　きなさい。稟ちゃーん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Kaede, I'm sure you've got feelings of your own about it, but don't be shy about leaning on him a little. Rin-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、笑顔で俺を手招きする\\n亜沙先輩の意図を悟り、\\n俺はそのまま楓の隣に座り\\n直した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when Asa-senpai beckoned me over with a smile, I realized what she was up to, and I sat right back down next to Kaede.",
+   "status": "done"
   },
   {
    "id": "sc151_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺に出来ることでなら\\n　なんでもいいから、\\n　遠慮せずに言ってくれよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's something I can do, anything's fine. So don't hold back, just tell me.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は笑いかける俺に\\n真っ赤になって俯くと、\\n上目遣いで見上げてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I smiled at her, Kaede turned bright red and looked down, then peeked up at me through her lashes.",
+   "status": "done"
   },
   {
    "id": "sc151_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「かーえでー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaaaede♪\"",
+   "status": "done"
   },
   {
    "id": "sc151_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、完全なる不意打ちで\\n背後から抱きついてきた\\nその影に、楓は思わず声を\\n上げる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But then a shadow threw its arms around her from behind, a perfect surprise attack, and Kaede cried out before she could stop herself.",
+   "status": "done"
   },
   {
    "id": "sc151_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、麻弓ちゃん。\\n　ビックリさせないで\\n　下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mayumi-chan. Please don't startle me like that.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんごめん、\\n　あまりに二人の世界\\n　だったもんで。\\n　というわけで、はい、\\n　プレゼント、と\\n　プラスアルファね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, sorry, you two were just so off in your own little world. So with that said, here's your present, plus a little something extra!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓は言いながら、\\n大き目の箱を一つと、\\n一通の封筒を楓へと\\n差し出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With those words, Mayumi held out a fairly large box and an envelope to Kaede.",
+   "status": "done"
   },
   {
    "id": "sc151_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ありがとう\\n　ございます。\\n　でも、プラスアルファ\\n　って……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Thank you very much. But what do you mean, something extra...?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "麻弓に促されるまま、\\n楓はその封筒をそっと\\n開けた。そして中から\\n一枚の写真を……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Mayumi's urging, Kaede gently opened the envelope. And from inside it, she drew a single photograph...",
+   "status": "done"
   },
   {
    "id": "sc151_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあああぁっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeeeeeeek!!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「超秘蔵っ！\\n　土見くんっ、\\n　上半身裸の生写真っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"From my super-secret stash! A genuine photo of Tsuchimi-kun! Fast asleep in cat ears!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、でもその、\\n　こ、こんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, but, well, s-something like this is...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、一生懸命見ない\\n　ようにしてるんだろうけど\\n　……視線が外せてないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan, I can see you're trying your very best not to look... but you can't tear your eyes away.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、いえ、\\n　そ、そんなこと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, no, th-that's not...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、どこでこういうもん\\n　入手してくるんだ、\\n　いったい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Where on earth do you get your hands on this kind of thing...?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに呆れて奪い取る\\n気にもならない。\\n別に、上半身くらいは\\n脱いでても、そんな珍しい\\nことでもないし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was too dumbfounded to even bother snatching it away. It's not as if having something stuck on my head while I'm asleep is all that rare, anyway.",
+   "status": "done"
   },
   {
    "id": "sc151_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「乙女の秘密なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's a maiden's secret, you know♪\"",
+   "status": "done"
   },
   {
    "id": "sc151_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とは思うものの、秘密で\\n済ませていいルートなのか？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Still, is this really the kind of supply route you can get away with calling a secret?",
+   "status": "done"
   },
   {
    "id": "sc151_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、稟くん……\\n　結構胸の筋肉あるん\\n　ですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But, Rin-kun... cat ears really do suit you, don't they...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見とれてる……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's entranced...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なかなか恥かしいな……\\n男といえど、ひと肌脱いで\\nみんなの視線を浴びると\\nいうのは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is pretty embarrassing... Even for a guy, being caught napping and having everyone stare at you.",
+   "status": "done"
   },
   {
    "id": "sc151_0083",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「兵どもが夢の跡、か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All that remains of warriors' dreams, huh.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "死屍累々。\\n気付けばみんなが、\\n床に寝転がって寝息を\\n立てていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Corpses, piled high. Before I knew it, everyone was sprawled on the floor, breathing softly in their sleep.",
+   "status": "done"
   },
   {
    "id": "sc151_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーあー、\\n　みんなだらしない。\\n　亜沙先輩、はしたない\\n　格好ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, boy. What a sloppy bunch. Asa-senpai, that is no way for a lady to sleep.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜もやばいぞ、\\n　角度によっては……\\n　寝返りを打つんじゃ\\n　ないぞ、今は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're in danger too, Sakura. There's a plate of cake right beside you... Don't you roll over. Not now.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ先輩は\\n　さすがだな。\\n　こんな状況でも\\n　綺麗な寝相だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's Kareha-senpai for you. Even in a situation like this, she sleeps beautifully.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "頭の痛い状況に溜息を\\nつきつつ、俺はみんなに\\n毛布をかけて回る。\\nテーブルの上の惨状は、\\n楓が手際よく片付けていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sighing at this headache of a scene, I went around putting blankets over everyone. Kaede was briskly cleaning up the disaster on top of the table.",
+   "status": "done"
   },
   {
    "id": "sc151_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やがて返事が無いまるで\\n屍のようなみんなを残し、\\nリビングも元の静けさを\\n取り戻す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before long, the living room was its old quiet self again, except for our friends, who gave no response and seemed to be just corpses.",
+   "status": "done"
   },
   {
    "id": "sc151_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は、空いている\\nソファーに並んで座ると、\\nようやく一息ついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We sat down side by side on the empty sofa and finally caught our breath.",
+   "status": "done"
   },
   {
    "id": "sc151_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、大丈夫ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you all right, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういう楓こそ、\\n　今日は働きっぱなしだろ？\\n　本当は一番のんびりしてて\\n　いい人間が」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I should be asking you that, Kaede. You've been working all day, haven't you? When you're the one person who should've been taking it easy.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心配そうに顔を覗き込んで\\nくる楓に、俺は小さく笑い\\nかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede peered into my face, looking worried, and I gave her a small smile.",
+   "status": "done"
   },
   {
    "id": "sc151_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は、今日の体育、\\n　見学でしたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I sat out PE today, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてそんな俺に、\\n楓も幸せそうに微笑み返して\\nくれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede smiled back at me, looking happy.",
+   "status": "done"
   },
   {
    "id": "sc151_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、誰かに仕事\\n　押し付けてのんびりしてる\\n　楓っていうのも想像\\n　出来ないけどな。\\n　本当に、いつもご苦労様」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I can't exactly picture you pushing your work on somebody else and lazing around, Kaede. Really, thank you for everything you always do.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ。普段の家事も\\n　好きですけど、私にとって\\n　稟くんのお世話をさせて\\n　もらうことは、本当に\\n　生きがいなんです。\\n　だから、気にしないで\\n　下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not at all. I like doing the everyday housework too, but being allowed to look after you, Rin-kun, is truly what I live for. So please don't worry about it.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ、私がお礼を\\n　言わなくちゃいけない\\n　くらいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anything, I'm the one who ought to be saying thank you.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんでこんな笑い方が出来\\nるんだろう、と聞きたく\\nなってしまうような顔で\\n笑う楓。俺はその顔で見つめ\\nられることが恥ずかしく、\\nテーブルの上にあるビンへと\\n手を伸ばす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede smiled with a face that made me want to ask how anyone could smile like that. Embarrassed at being looked at that way, I reached for a bottle on the table.",
+   "status": "done"
   },
   {
    "id": "sc151_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とにかく何かをして\\nごまかそう。俺はそのビンの\\nフタを開けると、グイっと\\n一気に喉へと流し込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had to do something, anything, to cover it up. I opened the bottle and poured the contents down my throat in one go.",
+   "status": "done"
   },
   {
    "id": "sc151_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ひっく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Hic.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん？\\n　どうかしましたか\\n　稟くん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun? What's the matter, Rin-kun!?\"",
+   "status": "done"
   },
   {
    "id": "sc151_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、やられた……\\n　甘酒だ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, man, it got me... This is amazake...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はそこまで酒に\\n強いわけじゃない……\\nむしろ弱い。\\n甘酒や、洋酒入りのケーキで\\n酔うほどからきしだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I can't hold my liquor all that well... In fact, I'm terrible at it. So hopeless that sweet amazake or a cake with a drop of liqueur in it is enough to get me drunk.",
+   "status": "done"
   },
   {
    "id": "sc151_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうこうしてるうちにも\\n酔いはもう回ってきている\\nみたいだ。\\n視界がなんだか妙に狭い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And in the meantime, it already seemed to be going to my head. My field of vision felt oddly narrow.",
+   "status": "done"
   },
   {
    "id": "sc151_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔がやたらと熱く感じ、\\n頭の中も、どこかの\\nクッションの上でも歩いて\\nいるような感じでフワフワ\\nしていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My face was burning, and the inside of my head was all light and floaty, as if I were walking on top of a cushion somewhere.",
+   "status": "done"
   },
   {
    "id": "sc151_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ミネラルウォーターは……\\n　ああ、まだ残ってたか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mineral water... Oh, there's still some left.\"",
+   "status": "done"
   },
   {
    "id": "sc151_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "テーブルの向こう側に\\n見えるミニペットボトル。\\n俺はそれを取ろうと\\n立ち上がり……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could see a small plastic bottle on the far side of the table. I stood up to get it, and...",
+   "status": "done"
   },
   {
    "id": "sc151_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　水だったら私が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, if it's water you want, I'll...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じく突然に立ち上がろうと\\nした楓に、思い切り足を\\n引っかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...my foot caught squarely on Kaede, who had suddenly tried to stand up as well.",
+   "status": "done"
   },
   {
    "id": "sc151_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うおっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eek!\"",
+   "status": "done"
   },
   {
    "id": "sc151_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目の前に、楓がいる。\\nまるで俺に押し倒されてる\\nみたいな状態で楓がいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede is right in front of me. It looks just as if I'd pushed her over.",
+   "status": "done"
   },
   {
    "id": "sc151_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... -kun...\"",
+   "status": "done"
   },
   {
    "id": "sc151_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "戸惑うような楓の声。\\nそれでも俺を押しのけよう\\nとはせず、じっと見てくれて\\nいる……か、可愛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede sounds bewildered. And yet she doesn't try to push me away. She just gazes at me... S-She's so cute.",
+   "status": "done"
   },
   {
    "id": "sc151_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思考回路がマヒしている。\\nマズイ、とは思うものの、\\n身体がまったくそれに\\n追いつかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My thought circuits are paralyzed. This is bad, I tell myself, but my body can't catch up with the thought at all.",
+   "status": "done"
   }
  ]
 }

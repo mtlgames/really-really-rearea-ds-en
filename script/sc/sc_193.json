@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "予想していた通り、\\nプリムラはもうベッドに\\n入ってすうすうと寝息を\\n立てていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as I expected, Primula was already in bed, breathing softly in her sleep.",
+   "status": "done"
   },
   {
    "id": "sc193_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は用意したケーキを\\n脇に置いて、ベッドの傍らに\\n膝をついてその寝顔を\\n見つめる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I set the cake I'd brought to one side, knelt down by the bed, and looked at her sleeping face.",
+   "status": "done"
   },
   {
    "id": "sc193_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……美少女にも\\n　ほどがあるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...There ought to be a limit to how adorable one kid can be.\"",
+   "status": "done"
   },
   {
    "id": "sc193_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……んん……\\n　チーズケーキ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm... mmm... Cheesecake...\"",
+   "status": "done"
   },
   {
    "id": "sc193_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いい匂いがするから、\\n夢を見ているんだろう。\\n微笑ましくて、\\n俺はプリムラの頬にかかる\\n髪をそっと除けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She must be dreaming because of the nice smell. It made me smile, and I gently brushed the hair from Primula's cheek.",
+   "status": "done"
   },
   {
    "id": "sc193_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが楓のことで\\n幼い胸を痛めているんだと\\nしたら……魔法を使うことを\\n怖がってしまうだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If Primula's little heart is aching over what happened to Kaede... she'll probably end up being scared to use magic.",
+   "status": "done"
   },
   {
    "id": "sc193_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのためにも……そして、\\n俺たちがもう一度三人で\\n暮らしていくために。\\n絶対に、楓を起こさなきゃ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For that reason, too... and so that the three of us can live together again. I have to wake Kaede up, no matter what.",
+   "status": "done"
   },
   {
    "id": "sc193_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「がんばろうな……\\n　プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's do our best... Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc193_0008",
@@ -140,8 +140,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺はプリムラの頭を撫でて、\\n部屋を後にした。\\nケーキは冷蔵庫に入れて、\\n明日一緒に食べることに\\nしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I patted Primula's head and left the room. I'll put the cake in the fridge, and we can eat it together tomorrow.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、かんぱーい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right then, cheeeers!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩の号令と共に、\\nグラスを鳴らす。\\nそして俺とおじさんは、\\nさっそく料理皿へと\\n飛びついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Asa-senpai's command, we clinked our glasses. And Mikio-san and I pounced on the food at once.",
+   "status": "done"
   },
   {
    "id": "sc136_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……亜沙先輩、ひょっと\\n　してまた腕上げました？\\n　このエビチリ、\\n　前食べたのよりかなり\\n　美味いんですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Asa-senpai, have you gotten even better? These chili shrimp are way tastier than the ones I had before.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ボクも同じ場所には\\n　いないわけよ……と\\n　言いたいところだけど、\\n　多分エビの違いじゃ\\n　ないかしら。今日は\\n　ちょっと奮発してるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you know, I never stand still... is what I'd love to say, but it's probably the shrimp. I splurged a little today.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、この味は\\n　それだけじゃないですよ、\\n　絶対」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But this flavor can't be down to that alone. Absolutely not.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーちゃんの\\n　お料理は最高だもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aa-chan's cooking is the best there iiis.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや確かに素晴らしいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, it is indeed magnificent!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふっふっふっふ。\\n　ですが、うちの楓も\\n　負けてはいませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heh heh heh heh. However, our Kaede is by no means outdone!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、ガツガツ\\n　食いながら言っても、\\n　まったく説得力ない\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's not remotely convincing while you're wolfing it down, sir.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かに全般的に言うならば\\n　間違いなく亜沙ちゃんの\\n　ほうが上でしょう。\\n　だがしかーしっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To be sure, taken all in all, Asa-chan is without a doubt the better cook. Howeverrr!!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とある局所的には\\n　間違いなく世界一！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In one particular, highly localized area, Kaede is without a doubt the best in the world!!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんといっても、\\n　世界でただ一人のための\\n　味付けですからなっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For hers is a flavor made for just one person in all the world!!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お父さん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Dad...\"",
+   "status": "done"
   },
   {
    "id": "sc136_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "胸を張ったおじさんの\\n一言に、楓は真っ赤になって\\n俯いてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-san had puffed out his chest as he said it. Kaede turned bright red and hung her head.",
+   "status": "done"
   },
   {
    "id": "sc136_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんですよねえ。\\n　それだけはボクも絶対に\\n　勝てない。楓、味付けの\\n　すべてを稟ちゃん好みに\\n　合わせようと研究してた\\n　もんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, that's true. That's the one thing I could never beat her at. You did all that research, didn't you, Kaede? So every last bit of seasoning would be just how Rin-chan likes it.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai, that's...\"",
+   "status": "done"
   },
   {
    "id": "sc136_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーん。\\n　かえちゃんいいなあ。\\n　ボクたちもりっちゃんの\\n　ためのご飯作って\\n　あげたいなー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Awww. Kae-chan, you're so luckyyy. We wanna make meals for Ricchan, tooo.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと、みなさん。\\n　その話題はあの……楓、\\n　沸騰してるんで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uhh, everybody? About this topic, um... Kaede's coming to a boil here.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はううううう…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauuuuuu......\"",
+   "status": "done"
   },
   {
    "id": "sc136_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あらら、\\n　楓ちゃん爆発寸前？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh-oh. Is little Kaede-chan about to blow?\"",
+   "status": "done"
   },
   {
    "id": "sc136_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、食べてほしい人が\\n　いて、食べてくれる人が\\n　いる。それが羨ましいのは\\n　本当よ。料理は、食べて\\n　もらってなんぼだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But there's somebody you want to feed, and he's there to eat it. I really do envy you that. Cooking's worth nothing till somebody eats it, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーちゃんも、\\n　早くそういう人\\n　見つけないとね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You'd better hurry up and find somebody like that, too, Aa-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc136_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あははははぁ……\\n　ボ、ボクはほら、ねえ。\\n　そういうのに興味のある\\n　お年頃じゃないしい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahahahaha... M-Me? Well, y'know, I mean... I'm not really at the age where you get interested in that stuff yet...\"",
+   "status": "done"
   },
   {
    "id": "sc136_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓より年上なわけですが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're older than Kaede, though.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「言うなー！\\n　お願いだからそれを\\n　言うなーっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't say iiit! I'm begging you, don't say iiit!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやあ、もし宜しければ\\n　この私なんていかがです\\n　かな。幼な妻、実にロマン\\n　溢れる言葉だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well now, if it's someone to eat it that you need, might I humbly put myself forward? 'Unlimited second helpings'... Ah, truly a phrase brimming with romance!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん、\\n　明日から当分晩御飯の\\n　お替わり禁止ですからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad, starting tomorrow, you are not allowed any second helpings at dinner for quite some time.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああああ、楓、\\n　それだけは、それだけは\\n　勘弁してくれっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaaah, Kaede, not that! Have mercy, anything but that!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑顔って、時折どんな\\n顔より怖いよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sometimes a smile is scarier than any other face there is.",
+   "status": "done"
   },
   {
    "id": "sc136_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも大丈夫、\\n　あーちゃんなら♪\\n　どんな旦那さま連れて\\n　きても、あーちゃんが\\n　選んだ人なら大歓迎\\n　だからね、ボクたち」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it'll be fiiine, Aa-chan♪ Whatever kind of husband you bring home, if he's the one you chose, we'll welcome him with open arms!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーん、早く孫が抱きたい\\n　なあ。あーちゃんの子供\\n　だったらぁ、絶対に絶対、\\n　ぜーったいに可愛いもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Awww, I wanna hold my grandchild already! If it's Aa-chan's baby, it's sure to be, absolutely, abso-luuutely sure to be cute!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、まったく同感\\n　ですな。私も早く孫が\\n　抱きたくて抱きたくて。\\n　なんといっても、母親が\\n　楓な時点で勝利を約束\\n　されていますし。\\n　わっはっは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I couldn't agree more! I, too, simply cannot wait to hold a grandchild. With Kaede for a mother, victory is already assured. Wah-hah-hah!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんというか、\\n　父親側の遺伝子まるで\\n　無視なんだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So the father's genes don't count for anything, I take it.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく……\\n　どうしてこう、\\n　ボクたちの周りって\\n　親バカばかりなの\\n　かしらねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief... Why is it that everybody around us is such a hopelessly doting parent?\"",
+   "status": "done"
   },
   {
    "id": "sc136_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、幸せですから。\\n　それだけ愛されて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it makes me happy. To be loved that much.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓はですなあ、\\n　小学校の頃からなんでも\\n　ソツなくこなして、\\n　絵画コンクールでは入賞の\\n　常連だったくらいですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, our Kaede, you see, has done everything flawlessly ever since elementary school! Why, she was a regular among the prizewinners at the art contests!\"",
+   "status": "done"
   },
   {
    "id": "sc136_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーちゃんは子供の\\n　頃から元気で、運動が\\n　得意でぇ、光陽学園の\\n　一年生の時に野球クラブの\\n　キャプテンを三振にして\\n　以来、クラブ荒らしで連戦\\n　連勝だったんですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aa-chan's been full of energy and good at sports ever since she was liiittle! In her first year at Koyo Academy she struck out the captain of the baseball club, and after that she challenged club after club and never lost ooonce♪\"",
+   "status": "done"
   },
   {
    "id": "sc136_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そんなこと\\n　してたんですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You did that?\"",
+   "status": "done"
   },
   {
    "id": "sc136_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「噂には聞いたこと\\n　ありましたけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I had heard the rumors, but...\"",
+   "status": "done"
   },
   {
    "id": "sc136_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはははぁ……\\n　ま、まあ、若気の至りって\\n　やつじゃないかなー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahahaha... W-Well, y'know, call it the folly of youth or something...\"",
+   "status": "done"
   },
   {
    "id": "sc136_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "始まりだした親バカ二名に\\nよる娘の自慢合戦。別名、\\n娘の嫌な思い出さらし。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so began the bragging battle of two doting parents over their daughters. Also known as the public airing of their daughters' most embarrassing memories.",
+   "status": "done"
   },
   {
    "id": "sc136_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必死になって止める二人の\\n娘をサラリとかわし、二人の\\n親バカが戦い続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The two daughters tried desperately to stop them, but the two doting parents smoothly dodged them and fought on.",
+   "status": "done"
   },
   {
    "id": "sc136_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ある意味そこは、阿鼻叫喚の\\n渦と化していた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In a sense, the place had become a maelstrom of agonized screams...",
+   "status": "done"
   },
   {
    "id": "sc136_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、それだけ仲が\\n　いいってことだしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it just goes to show how well they all get along.\"",
+   "status": "done"
   },
   {
    "id": "sc136_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "光陽学園生徒としての\\n最終日。この日を笑顔で\\n終わらせられたことが、\\n今はとにかく嬉しかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was my last day as a student of Koyo Academy. For now, I was simply happy that I could end the day with a smile.",
+   "status": "done"
   },
   {
    "id": "sc136_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一月も経たないうちに、\\n今度はバーベナ学園生徒と\\nしての生活が始まる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In less than a month, my life as a student of Verbena Academy would begin.",
+   "status": "done"
   },
   {
    "id": "sc136_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その生活も、こんな風に\\n笑顔になれたら……\\n素敵だと思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I could smile like this in that life, too... I think that would be wonderful.",
+   "status": "done"
   }
  ]
 }

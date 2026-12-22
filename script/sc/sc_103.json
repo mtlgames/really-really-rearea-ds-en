@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟ちゃん……\\n　どうするつもり？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-chan... What are you going to do?\"",
+   "status": "done"
   },
   {
    "id": "sc103_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで女神を敬う信徒か\\n何かのように、俺は膝を\\nついて亜沙先輩を見上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Like a believer worshipping a goddess, I got down on one knee and looked up at Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc103_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "メイド服のひらひらした\\nスカートから覗く脚が、\\nとてもきれいで……\\n俺は魅入られたように、\\n視線をそらすことが\\nできない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the evening light shining through her frills and her cat ears, she was so pretty... I couldn't look away. It was as if I were under a spell.",
+   "status": "done"
   },
   {
    "id": "sc103_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩はどうしてそんなに\\n　きれいなんですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Senpai, why are you so pretty...?\"",
+   "status": "done"
   },
   {
    "id": "sc103_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなこと\\n　言われても……ボクは、\\n　生まれつきこういう感じ\\n　だから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I dunno what to say to that... I've just always been like this, ever since I was born...\"",
+   "status": "done"
   },
   {
    "id": "sc103_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困ったように、\\n戸惑うように。\\n少女みたいにあどけない瞳が\\n揺れて、俺を見つめている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She seemed troubled, and a little lost. Her eyes, as innocent as a little girl's, wavered as they looked at me.",
+   "status": "done"
   },
   {
    "id": "sc103_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の憧れや、好意や……\\nそういったものを、\\nどうすれば伝えられる\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much I admired her, how much I liked her... How could I ever get all of that across?",
+   "status": "done"
   },
   {
    "id": "sc103_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かんたんに触れること\\nさえできないほどに先輩が\\n大切で。\\nけれど触れたいという\\n気持ちがあふれてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Senpai was so precious to me that I couldn't even take her hand lightly. And still, the wish to take it kept welling up.",
+   "status": "done"
   },
   {
    "id": "sc103_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc103_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟ちゃんっ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc103_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夕焼けを背にする女神。\\n光が浮かび上がらせる彫刻の\\nようなひざに、俺はそっと\\n口づけをした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A goddess with the sunset at her back. I took her hand, which stood out in the light like a sculpture's, and gently kissed the back of it.",
+   "status": "done"
   },
   {
    "id": "sc103_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……恥かしいよ、\\n　稟ちゃん……\\n　そんなふうに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That's embarrassing, Rin-chan... Doing it like that...\"",
+   "status": "done"
   },
   {
    "id": "sc103_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません。\\n　でも、自然とこうしたい\\n　気持ちになって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. But it just felt like the natural thing to do...\"",
+   "status": "done"
   },
   {
    "id": "sc103_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こういう触れかたしか、\\n　思いつかなくて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was the only way I could think of.\"",
+   "status": "done"
   },
   {
    "id": "sc103_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "頭の中を整理できない。\\n先輩がとても綺麗に\\n見えて……だから、\\n普通に触れることが\\nできなくて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't get my thoughts in order. Senpai looked so very pretty to me... and so I couldn't just act the way I normally would.",
+   "status": "done"
   },
   {
    "id": "sc103_0015",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "混乱している俺を、\\nいつしか先輩の熱を帯びた\\n瞳がとらえていた。\\n俺は心ごと掴まれた\\nみたいで、動くことも\\nできない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Before I knew it, senpai's shining eyes had caught me in my confusion. It was as if she'd taken hold of my very heart, and I couldn't move.",
+   "status": "done"
   },
   {
    "id": "sc103_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんが……\\n　キスしていい場所は。\\n　もっとほかにもある\\n　でしょ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you're gonna kiss me, Rin-chan... there's a more normal way to do it, isn't there?\"",
+   "status": "done"
   },
   {
    "id": "sc103_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうでしたね、先輩」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You're right, senpai. There is.\"",
+   "status": "done"
   },
   {
    "id": "sc103_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "女神の許しが出た。\\nあまりの綺麗さにまともな\\n思考のできていなかった\\n俺は、自分でも驚くほどに\\n冷静さを取り戻す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The goddess had granted her permission. I'd been so dazzled that I couldn't think straight, but now I calmed down so completely that it surprised even me.",
+   "status": "done"
   },
   {
    "id": "sc103_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は立ち上がり、\\n先輩の方を見つめて……\\n目を閉じながら顔を\\n近づけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I stood up, looked at senpai... then closed my eyes and leaned in.",
+   "status": "done"
   },
   {
    "id": "sc103_0021",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言葉のいらない時間。\\nどうして人間がキスを\\nするのか……それは、\\n言葉にならないことを\\n伝えたいからだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A time when no words were needed. Why do people kiss...? It's because they want to say the things that can't be put into words.",
+   "status": "done"
   },
   {
    "id": "sc103_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなことを確かめる\\nように、俺は夕陽に染まる\\n生徒指導室で、いつまでも\\n先輩を抱きしめていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if to make sure of that, I went on holding senpai in a hug, there in the student guidance room, in the glow of the setting sun.",
+   "status": "done"
   }
  ]
 }

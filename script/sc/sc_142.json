@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ。街中にある割に、\\n　結構広いんだね。\\n　ストレリチアと同じくらい\\n　あるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow. It's pretty big, considering it's right in the middle of town. It's about the same size as Strelitzia.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、三世界の今後を担う\\n　とかいう大層な名目で、\\n　思い切り国家予算つぎ\\n　込んだみたいだからなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it seems they poured a huge pile of the national budget into it, all in the grand name of shouldering the future of the three realms.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ストレリチアも私立だし、\\n　それなりに裕福な学園\\n　だけど、さすがに国家相手\\n　じゃお財布違うよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Strelitzia is private, and a fairly well-off school as schools go, but a whole nation has a rather different wallet, doesn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc142_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかげで、思う存分\\n　その恩恵に預かってます。\\n　でも昼の学食だけは使った\\n　ことないな。もっと\\n　美味いもの食ってるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And I'm reaping the benefits to my heart's content. The one thing I've never used is the cafeteria at lunchtime, though. I've got something better to eat.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愛妻弁当だね♪\\n　やっぱり、ご飯に\\n　ハートマークとか\\n　描いてあるの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your loving wife's homemade lunches, right♪ Does she really draw heart marks on the rice and things like that?\"",
+   "status": "done"
   },
   {
    "id": "sc142_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「クラスメイトに\\n　仕組まれやりかけたが、\\n　あやうく死守した」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our classmates put her up to it, and she nearly did, but I held the line. Barely.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もしそんな弁当を学園内で\\n　開いたら、俺のあだ名は\\n　『ハートマーク』に\\n　決まってしまう。刑事\\n　ドラマなら殉職確定だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I ever opened a lunch like that at school, my nickname would be 'Heart Mark' forever. And in a police drama, a guy with a nickname like that is guaranteed to die in the line of duty.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「骨は拾ってここの\\n　どこかに埋めてあげるね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll gather up your bones and bury them somewhere around here for you, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc142_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……せめて土見家の\\n　墓の下にしてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...At least put me in the Tsuchimi family grave, please.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこがいいかと本気で\\n物色し始める桜を慌てて\\n止める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura had started looking around in earnest for a good spot. I hurriedly stopped her.",
+   "status": "done"
   },
   {
    "id": "sc142_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そんなことよりも\\n　次行くぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never mind that, let's get to the next place.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これはまあ、一刻も\\n早く引き離すべきだろう。\\n俺は桜の身体を強引に、\\n校庭から引っ張り出して\\nいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Clearly, the thing to do was to get her away from here as soon as humanly possible. I grabbed hold of Sakura and dragged her out of the schoolyard by force.",
+   "status": "done"
   },
   {
    "id": "sc142_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……そこ、胸……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... That's my foot you're standing on...\"",
+   "status": "done"
   },
   {
    "id": "sc142_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………ごめん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"......Sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc142_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……やっぱり結構あります\\nよね、桜さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...And you're bearing it with a smile. That's really quite something, Sakura-san.",
+   "status": "done"
   },
   {
    "id": "sc142_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バーベナって、\\n　休日の部活動はないの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Doesn't Verbena have club activities on days off?\"",
+   "status": "done"
   },
   {
    "id": "sc142_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "誰もいない校庭を眺めながら\\n桜が尋ねてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura asked me that as she gazed at the empty schoolyard.",
+   "status": "done"
   },
   {
    "id": "sc142_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やってるところもあるぞ。\\n　でもまあ、今日はもう\\n　やめて帰ったみたいだな。\\n　ラッキーだった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Some of the clubs do. But it looks like they've already finished up and gone home for today. We got lucky.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんと楓ちゃんは、\\n　何か部活入ってないの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aren't you and Kaede-chan in any clubs, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc142_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺は……特に\\n　やりたいものとか\\n　見つかってないからなあ。\\n　楓に至っては、\\n　俺の世話のが大事だって\\n　料理部すら入らないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Me, well... I haven't really found anything I want to do. As for Kaede, she won't even join the Cooking Club, because she says looking after me is more important.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、バーベナはまだまだ\\n　新設校だからな。\\n　部活動もそれほど盛んとは\\n　いえないのは確かだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Verbena's still a very new school, after all. It's true that you couldn't call its club scene all that lively.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうなんだ。\\n　稟くんが走ってる姿とか、\\n　ちょっと期待しちゃって\\n　たんだけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see. I was kind of hoping I'd get to see you out here running, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ご期待に添えず\\n　申し訳ない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My apologies for failing to meet your expectations.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ、やりたいものが\\n　ないんじゃ仕方ないよね。\\n　うん、次いこ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if there's nothing you want to do, then it can't be helped. Okay, on to the next one.\"",
+   "status": "done"
   },
   {
    "id": "sc142_0024",
@@ -380,8 +380,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　　・\\n　　　　　　・\\n　　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc142_0025",
@@ -395,8 +395,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　　・\\n　　　　　　・\\n　　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

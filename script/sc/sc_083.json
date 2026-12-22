@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだそれなりに他の\\n　学生達も残ってるし、\\n　紛れるならこの辺だと\\n　思うんだよなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are still a fair number of students around, so if she wanted to blend in, I'd think it would be somewhere around here...\"",
+   "status": "done"
   },
   {
    "id": "sc083_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "教室の中に隠れている\\n可能性も否定出来ない。\\n俺は桜の姿を慎重に捜しつつ\\n歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't rule out that she was hiding in one of the classrooms, either. I walked along, keeping a careful eye out for Sakura.",
+   "status": "done"
   },
   {
    "id": "sc083_0002",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……やっぱりいない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...No, she's not here...",
+   "status": "done"
   },
   {
    "id": "sc083_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう帰ったりは……\\n　してないとも言い切れない\\n　よなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She couldn't have gone home already... though I can't say for sure that she hasn't...\"",
+   "status": "done"
   },
   {
    "id": "sc083_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他の場所も見てみるか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Guess I'll try looking somewhere else.",
+   "status": "done"
   },
   {
    "id": "sc083_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう一度見回してみたけど、\\nやっぱりいないな、桜……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took one more look around, but no, Sakura's not here...",
+   "status": "done"
   },
   {
    "id": "sc083_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仕方ないな、\\n　もう少し他を……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh well. I'll just go and try some other...\"",
+   "status": "done"
   },
   {
    "id": "sc083_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓さんを\\n　お探しかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Looking for Kaede-san, are we?\"",
+   "status": "done"
   },
   {
    "id": "sc083_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……当たりたかったん\\n　だけどなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...places, is what I wanted to do...\"",
+   "status": "done"
   },
   {
    "id": "sc083_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓さんならこの近所に\\n　はおらんよ。なあに、\\n　この俺が言うんだから\\n　間違いない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-san's nowhere around here. Heh, you can take it from me. I'm never wrong about these things.\"",
+   "status": "done"
   },
   {
    "id": "sc083_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、俺が捜してるのは\\n　桜……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, the one I'm looking for is Sakura...\"",
+   "status": "done"
   },
   {
    "id": "sc083_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「最近、いやここ半年っ、\\n　妙に楓さんと仲がいいじゃ\\n　ないか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lately... no, for this past half year! You've been getting awfully friendly with Kaede-san, haven't you...?\"",
+   "status": "done"
   },
   {
    "id": "sc083_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なあ、\\n　いいかげんこのパターン\\n　飽きないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, aren't you guys getting sick of this routine by now?\"",
+   "status": "done"
   },
   {
    "id": "sc083_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「飽きん！\\n　悔しいから少しばかり\\n　殴らせろ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Never! We're jealous, so let us punch you a little!!\"",
+   "status": "done"
   },
   {
    "id": "sc083_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言い放ち、\\n追いかけてくる親衛隊。\\nこれで黙って殴らせてやる\\nほどこっちもバカじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that declaration, the fan club came after me. I'm not dumb enough to just stand there and let them hit me.",
+   "status": "done"
   },
   {
    "id": "sc083_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はダッシュでその場を\\n逃げ出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I made a dash for it and got out of there.",
+   "status": "done"
   }
  ]
 }

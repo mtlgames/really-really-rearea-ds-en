@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「新しい記憶世界への扉が\\n　出現したみたいですね。\\n　しかもこれは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It seems the door to a new memory world has appeared. And what's more, this one is...\"",
+   "status": "done"
   },
   {
    "id": "sc205_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだ、\\n　特別な記憶なのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What, is it some special memory?\"",
+   "status": "done"
   },
   {
    "id": "sc205_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「以前、途中でロックを\\n　されていて消えてしまった\\n　記憶世界みたいです。\\n　どうやら解除された\\n　みたいですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It seems to be the memory world from before, the one that was locked partway through and disappeared. It looks as though the lock has been released.\"",
+   "status": "done"
   },
   {
    "id": "sc205_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、今なら？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then, if we tried now...?\"",
+   "status": "done"
   },
   {
    "id": "sc205_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。入れるはずです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. We should be able to go in.\"",
+   "status": "done"
   },
   {
    "id": "sc205_0005",
@@ -95,8 +95,8 @@
    "term": "fffd",
    "box": "dialogue",
    "jp": "「よーし、このチャンスを\\n　逃さず行こうかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right! Let's not waste this chance. Here we go!\"",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー来た来たー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, they're here, they're here!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "前方で大きく手を振る\\nシアの姿が見える。\\n予想通りというか、\\n残念ながらというか、\\nどうやら他のみんなは\\n全員揃っているようだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Up ahead, I could see Sia waving her arms wide. As expected, or maybe I should say unfortunately, it looked as though everybody else was already there.",
+   "status": "done"
   },
   {
    "id": "sc064_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅いぞー、稟ちゃーん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're laaate, Rin-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お二人とも、\\n　お待ちしてました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We have been waiting for you both.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さん、おはよう\\n　ございますわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning to you, Rin-san.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おにーさん、\\n　ちょっぴり遅刻です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're just a teeny bit late, Rin-oniisan.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、おっきい遅刻」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, big late.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、賛成多数に\\n　より本日大幅遅刻の\\n　土見くんは、会費二倍と\\n　相成りましたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And therefore, by majority vote, Tsuchimi-kun, who is massively late today, will be paying double the fee!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待たない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ、ちょっと待てっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, wait a minute there!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0010",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹……せめて俺のセリフ\\n　くらい聞いてからにして\\n　くれないか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki... Could you at least let me say my line before you answer it...?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何を言いたいかは\\n　予想出来たからね。\\n　却下させてもらったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I could predict what you were going to say, you see. So I took the liberty of rejecting it.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……少なくとも、俺は\\n　賛成多数な意見を聞いて\\n　いないんだが……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...For one thing, I haven't actually heard this majority opinion...?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、各自どーぞっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, go ahead, one at a time!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは……\\n　ごめんね、稟くん……\\n　今月お小遣いちょーっぴり\\n　厳しいのっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, ahaha... Sorry, Rin-kun... My allowance is juuust a little tight this month!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さまと一緒にいられる\\n　時間が少しだけ減って\\n　しまいましたから……\\n　あの……\\n　やきもちです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The time I could have spent together with you has become just a little shorter, Rin-sama, and so... um... I am jealous...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅刻はダメ。\\n　約束は約束」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Late is bad. A promise is a promise.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自慢じゃあないけれど、\\n　この時雨亜沙っ！\\n　ここでＮＯと言えるほどに\\n　裕福な生活は送って\\n　おりませーんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's nothing to brag about, but I, Asa Shigure! Do not live a life of such luxury that I could say NO at a time like thiiis!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、それほんと\\n自慢じゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, that really is nothing to brag about.",
+   "status": "done"
   },
   {
    "id": "sc064_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ♪\\n　亜沙ちゃんがお望みの\\n　ままに、ですわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My♪ Whatever Asa-chan desires, of course♪\"",
+   "status": "done"
   },
   {
    "id": "sc064_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのあの……\\n　おにーさん、\\n　ごめんなさーいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, um... Rin-oniisan, I'm sorryyy!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今月、新しいお洋服\\n　買っちゃったんですーっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I went and bought new clothes this monthhh!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、私たちは当然\\n　賛成なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, and we're in favor too, naturally, so there♪\"",
+   "status": "done"
   },
   {
    "id": "sc064_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「以上、賛成多数な\\n　意見だけれど異議は\\n　あるかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That concludes the majority opinion. Any objections?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓以外\\n　全員ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...So it's everybody except Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ああ、数の暴力。\\nなんて分かりやすいんだ、\\n民主主義。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, the tyranny of numbers. Democracy, how very easy to understand you are.",
+   "status": "done"
   },
   {
    "id": "sc064_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、稟くん。\\n　私も半分出しますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Rin-kun. I'll pay half of it too.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、それだけは無し。\\n　さすがにそこまで\\n　かっこ悪いことは出来ん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, anything but that. Even I can't do something that uncool.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあいっそ\\n　全額……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then how about you just pay for all of us...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「後輩にたかる先輩の姿と\\n　いうのも充分かっこ悪いん\\n　ですけどねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A senpai sponging off her underclassman is a pretty uncool sight too, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「年上を敬う男の子の\\n　姿って充分かっこいいから\\n　安心よね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But a boy who respects his elders is a pretty cool sight, so no worries there♪\"",
+   "status": "done"
   },
   {
    "id": "sc064_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「優しさは時として\\n　強さになりますものね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kindness does at times become strength, does it not♪\"",
+   "status": "done"
   },
   {
    "id": "sc064_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おにーさん、\\n　かっこいいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're so cool, Rin-oniisan!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、変ですから。\\n　その活用何か変です\\n　からっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, that's wrong. There is something wrong with that logic!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "かくて、まずは\\n俺いじめから始まった、\\n夏の休日ピクニック。\\nそれがどんな地獄絵図だった\\nかは言うまでも無い……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so our summer holiday picnic began, first of all, with everyone picking on me. Needless to say, what followed was a vision of hell...",
+   "status": "done"
   },
   {
    "id": "sc064_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、あったかいー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, waaarm...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "地獄絵図……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A vision of hell...",
+   "status": "done"
   },
   {
    "id": "sc064_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラさん、\\n　いつもと様子が……\\n　眠たいんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Primula-san, you're not quite your usual self... Are you sleepy?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺にギュっと抱きつき、\\n幸せそうに笑うプリムラ。\\nそのまま、頬を俺の胸へと\\n擦り付ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula hugged me tight and smiled happily. Then she rubbed her cheek against my chest like a kitten.",
+   "status": "done"
   },
   {
    "id": "sc064_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああー、リムちゃーん。\\n　あたしも、あたしも\\n　あたしも混ぜて下さいー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aah, Rim-chaaan! Me too, let me join in, me too, me too!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめ。稟は私の」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. Rin is mine.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc064_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめですよ……\\n　稟くんの意思を\\n　尊重しないと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You mustn't... We have to respect Rin-kun's wishes...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうやら一瞬で目も\\n覚めたらしい。\\nプリムラは慌てて俺の上から\\n飛び降りた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She seemed to have woken up in an instant. Primula hurriedly jumped off me.",
+   "status": "done"
   },
   {
    "id": "sc064_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リ、リムちゃんが\\n　自分からっ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rim-chan let go all by herself!?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カ、カエちゃん、\\n　こわひ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"K-Kae-chan, you're thcary...\"",
+   "status": "done"
   },
   {
    "id": "sc064_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「わ、私たちの知らない\\n　楓さんがいますっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-There is a Kaede-san here whom we do not know!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あの、\\n　どうかしましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Um, is something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc064_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いいいいいえ、\\n　なんでもないのですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-N-N-N-No, it's nothing at all!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、ははははい、\\n　なんでもありませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Y-Y-Yes, it is nothing at all!\"",
+   "status": "done"
   },
   {
    "id": "sc064_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、こんな感じで\\n地獄絵図でした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, that's the sort of vision of hell it was.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手の中で、小さく花火が\\n咲いていました。\\nパチパチと音を立てながら、\\nいくつもの光を爆ぜさせて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In my hand, a tiny firework was blooming. Crackling softly, it sent out burst after burst of light.",
+   "status": "done"
   },
   {
    "id": "sc236_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "きっと稟くんはもう\\n覚えていないでしょう。\\nあの時にかわした約束\\nなんて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sure Rin-kun doesn't remember anymore. Not the promise we made back then.",
+   "status": "done"
   },
   {
    "id": "sc236_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "覚えてくれているはずが\\nないでしょう。\\nあんな過去を過ぎて、\\n覚えていたいなんて思える\\nはずがありません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He couldn't possibly remember it. After living through a past like that, he couldn't possibly want to remember it.",
+   "status": "done"
   },
   {
    "id": "sc236_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの約束をかわしたとき\\nから、もうどれくらいの\\n時間が経ってしまったん\\nだろう……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much time has gone by since we made that promise, I wonder...?",
+   "status": "done"
   },
   {
    "id": "sc236_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思い出したいと思うのに、\\nだけど思い出せません。\\nそれを思い出すためには、\\n記憶の中だけでも、\\nあの時代を過ぎないと\\nいけないから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I want to remember, and yet I can't. Because to remember it, I would have to pass through those years again, if only in my memories...",
+   "status": "done"
   },
   {
    "id": "sc236_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……だけど、\\n稟くんは覚えていてくれた\\n……覚えていてくれました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But... but Rin-kun remembered... He had remembered it.",
+   "status": "done"
   },
   {
    "id": "sc236_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私にとって、あの約束は\\n　……最後の繋がり……\\n　でした……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To me, that promise was... the last thing... that connected us...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分が本当に許せなくて\\n　……稟くんの傍にいては\\n　いけないって思って……\\n　何度も……何度も諦めよう\\n　と思いました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I truly couldn't forgive myself... I thought that I mustn't be by your side, Rin-kun... Over and over... over and over, I tried to give up...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、あの約束が\\n　あったから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But because we had that promise...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「約束を守らなきゃ\\n　いけないからって\\n　自分を騙して……\\n　私は稟くんの傍に\\n　いたんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I fooled myself, saying that I had to keep our promise... and I stayed by your side, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの傍にいられる\\n　ための……最後の繋がり\\n　だったんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It was the last connection I had... that let me be by your side, Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "約束は守らなければ\\nいけない。そうだ、\\n私は約束を守らないと\\nいけないんだ。\\nあれだけのことをして、\\nその上で約束まで破る\\nわけにはいかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Promises must be kept. That's right, I have to keep our promise. After everything I've done, I can't go and break our promise on top of it.",
+   "status": "done"
   },
   {
    "id": "sc236_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから私は、稟くんの\\n傍にいないといけないんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so I have to stay by Rin-kun's side.",
+   "status": "done"
   },
   {
    "id": "sc236_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それがただの言い訳だって\\n分かっていながら、それでも\\n私は自分に言い続けて\\nきました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew that it was nothing but an excuse, and still I went on telling myself so.",
+   "status": "done"
   },
   {
    "id": "sc236_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんの傍に、いるために。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So that I could be by Rin-kun's side.",
+   "status": "done"
   },
   {
    "id": "sc236_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は稟くんが好きです。\\n　だから、稟くんのお世話を\\n　したかった。し続けて\\n　きました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I love you, Rin-kun. That's why I wanted to look after you, Rin-kun. That's why I've always done it.\"",
+   "status": "done"
   },
   {
    "id": "sc236_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、気付いて\\n　しまったんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But then I realized something...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんへの想いは本物\\n　なのに、でもその裏で、\\n　違う考えを持つ自分が\\n　いたんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My feelings for you are real, Rin-kun, and yet, behind them, there was another me who was thinking something different.\"",
+   "status": "done"
   },
   {
    "id": "sc236_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんを愛して、そして\\n　稟くんに愛してもらえれば\\n　それが自分への許しになる\\n　んじゃないかって、そう\\n　思ってる自分が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who thought that if I loved you, Rin-kun, and if you would love me back, Rin-kun, then perhaps that would mean I was forgiven...\"",
+   "status": "done"
   },
   {
    "id": "sc236_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんのことが好きだから、\\nこの気持ちだけは決して\\n汚したくなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I love Rin-kun, and so this feeling was the one thing I never wanted to tarnish.",
+   "status": "done"
   },
   {
    "id": "sc236_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私自身の過ちなんかを\\n原因に、この気持ちを\\n語りたくなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't want to speak of this feeling as if it had come from my own mistakes.",
+   "status": "done"
   },
   {
    "id": "sc236_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たとえあの事件がなかったと\\nしても、私はきっと稟くんを\\n好きでいた。\\n稟くんのお世話をしていた。\\nううん。むしろ今よりも\\nずっとずっと前から。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even if that accident had never happened, I'm sure I would have loved Rin-kun. I would have been looking after Rin-kun. No, I would have started long, long before I did.",
+   "status": "done"
   },
   {
    "id": "sc236_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんへの想いを……\\n　稟くんの想いを！\\n　私自身への、許しを\\n　得るための道具みたいに\\n　している自分が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who was treating my feelings for you, Rin-kun... and your feelings for me, Rin-kun! As if they were just tools to win forgiveness for myself!\"",
+   "status": "done"
   },
   {
    "id": "sc236_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんに愛されることで、\\n　自分を許してもらおうと\\n　している私が！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A me who was trying to be forgiven by having you love me, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc236_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、\\n　私は許せなかった……！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And that is what I couldn't forgive...!\"",
+   "status": "done"
   },
   {
    "id": "sc236_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それを、その気持ちを……\\n自分を犠牲にしてまで\\n私を救ってくれた、そんな\\n優しい人への気持ちを、\\n私の馬鹿な勘違いなんかで\\n汚させたりしない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That feeling, my feeling for someone so kind that he sacrificed himself to save me... I won't let it be tarnished by some foolish misunderstanding of mine.",
+   "status": "done"
   },
   {
    "id": "sc236_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが、好きでした。\\n稟くんが、好きです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I loved Rin-kun. I love Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc236_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、\\nそんな私が許せません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And that's why I can't forgive myself.",
+   "status": "done"
   },
   {
    "id": "sc236_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その気持ちを……\\n汚してしまった自分が……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The me who... tarnished that feeling...",
+   "status": "done"
   },
   {
    "id": "sc236_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分を許してほしいから。\\nそんな気持ちで求める\\n愛情なら、私は届いて\\nほしくない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I want to be forgiven. If that is why I long for his love, then I don't want it to reach me.",
+   "status": "done"
   },
   {
    "id": "sc236_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな偽りの愛情で、\\n稟くんの優しさを汚したく\\nない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't want to tarnish Rin-kun's kindness with such a false love.",
+   "status": "done"
   },
   {
    "id": "sc236_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は、愛されてはいけない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I must not be loved.",
+   "status": "done"
   },
   {
    "id": "sc236_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私が許されることは、\\nただひたすらに稟くんを\\n愛し続けることだけ。\\n決して愛されることなく、\\n永遠に一方通行の想いを\\n胸に抱き続けることだけ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The only thing I'm allowed to do is go on loving Rin-kun with all my heart. Never to be loved in return, only to go on holding this one-way love inside me for all eternity.",
+   "status": "done"
   },
   {
    "id": "sc236_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうでなければ、\\n私は稟くんの傍にいる資格が\\nないと思ったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I believed that otherwise, I had no right to be by Rin-kun's side.",
+   "status": "done"
   },
   {
    "id": "sc236_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんから、大切なものを\\n……家族を奪ってしまった\\n私には、そんなことで\\n許されていいはずがない\\nから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I took something precious from Rin-kun... I took his family from him. And I should never be forgiven as easily as that.",
+   "status": "done"
   },
   {
    "id": "sc236_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど……\\nそれでも……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But... even so...",
+   "status": "done"
   },
   {
    "id": "sc236_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "分かっていても\\n止められなかった。\\nそれが限界だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I knew all that, and I still couldn't stop myself. I had reached my limit.",
+   "status": "done"
   },
   {
    "id": "sc236_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "覚えていてくれた。\\n私との約束を覚えていて\\nくれた。その小さな事実が\\n私の中では大きすぎて……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He remembered. He remembered his promise to me. And that one small fact was far too big for my heart to hold...",
+   "status": "done"
   },
   {
    "id": "sc236_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ想いのままに、\\n私は稟くんに抱きついて\\nいた。\\nただただ、泣いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I simply gave in to my feelings and threw my arms around Rin-kun. I just cried, and cried.",
+   "status": "done"
   },
   {
    "id": "sc236_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「怖いんです……\\n　稟くんに嫌われてしまう\\n　ことが……\\n　稟くんにだけは……\\n　嫌われたくないんです！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm scared... of you coming to hate me, Rin-kun... You're the one person, Rin-kun... I don't want to be hated by!\"",
+   "status": "done"
   },
   {
    "id": "sc236_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんにとって、\\n　わたしが少しでも必要で\\n　いたかった……\\n　不必要だって思われたく\\n　なかった……！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wanted you to need me, Rin-kun, even if only a little... I didn't want you to think you had no need of me...!\"",
+   "status": "done"
   },
   {
    "id": "sc236_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ幼馴染というだけの\\n存在でもいい。それでも\\nいいから、稟くんにとって\\n必要でいたかった。嫌われる\\nことだけは嫌だった。\\nいらない、なんて思われたく\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't mind being nothing more than a childhood friend. Even that would be enough, as long as Rin-kun needed me. The one thing I couldn't bear was to be hated. I didn't want him to think he had no use for me.",
+   "status": "done"
   },
   {
    "id": "sc236_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あんな罪を犯してしまった\\n私だから、いつ傍にいられ\\nなくなってもおかしくない。\\n今この瞬間だって、\\nもしかしたら傍にいては\\nいけないのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After committing a sin like that, it wouldn't be strange if I lost my place by his side at any time. Even now, at this very moment, perhaps I shouldn't be by his side at all.",
+   "status": "done"
   },
   {
    "id": "sc236_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、稟くんは\\n私をしっかりと\\n抱きとめてくれた。\\n私を受け入れてくれていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Rin-kun caught me firmly in his arms. He was accepting me.",
+   "status": "done"
   },
   {
    "id": "sc236_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたら、私は、\\n稟くんの傍にいてもいいの\\nかもしれない……私は、\\n許されてもいいのかも\\nしれない……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it's all right for me to be by Rin-kun's side... Maybe it's all right for me to be forgiven...",
+   "status": "done"
   },
   {
    "id": "sc236_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは……\\n　稟くん、は……\\n　私を許してくれますか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun... will you... Rin-kun, will you... forgive me?\"",
+   "status": "done"
   },
   {
    "id": "sc236_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな私の言葉に、\\n稟くんは優しく\\n笑ってくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those words of mine, Rin-kun gave me a gentle smile.",
+   "status": "done"
   },
   {
    "id": "sc236_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私のすべてを\\n許してくれて……\\n私のすべてを\\n受け入れてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He forgave everything about me... He accepted everything about me.",
+   "status": "done"
   },
   {
    "id": "sc236_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから私は笑いました。\\n稟くんと一緒に笑いました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so I smiled. I smiled together with Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc236_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのときと同じ場所で。\\nあのときと同じことを\\nしながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the same place as back then. Doing the same thing we did back then.",
+   "status": "done"
   },
   {
    "id": "sc236_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのときと同じ\\n言葉を……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the same words we said back then...",
+   "status": "done"
   },
   {
    "id": "sc236_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのときと同じ、\\n約束を──。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The same promise we made back then—",
+   "status": "done"
   },
   {
    "id": "sc236_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私たちは、\\nこれからもずっと……\\nずっとずっと、\\n一緒にいます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From now on and always... forever and ever, we will be together.",
+   "status": "done"
   }
  ]
 }

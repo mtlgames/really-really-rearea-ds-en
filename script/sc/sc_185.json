@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし。\\n　これでまた次の記憶世界に\\n　入れるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right. Does this mean we can get into the next memory world?\"",
+   "status": "done"
   },
   {
    "id": "sc185_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そのことなんですが、\\n　すみません。\\n　一つ、話し忘れていた\\n　ことがありまして……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"About that... I'm sorry. There's one thing I forgot to tell you...\"",
+   "status": "done"
   },
   {
    "id": "sc185_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この精神世界内に\\n　外部の人が留まるには\\n　一つ制限があって……\\n　この精神世界に入った日\\n　から、日付が変わっては\\n　いけないんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There is one restriction on people from outside staying in this mental world... The date must not change from the day on which they entered this mental world.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまり午前０時を過ぎた\\n　時点で、この記憶世界へと\\n　通じる道が崩壊します。\\n　それと同時に、その道を\\n　使って入って来た方達は、\\n　全員、現実世界へと戻され\\n　ることになります」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, the moment it passes midnight, the path leading to this memory world will collapse. At the same time, everyone who came in by that path will be sent back to the real world.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この強制帰還は、\\n　神王様と魔王様による\\n　安全装置と考えて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please think of this forced return as a safety device, set up by the King of Gods and the King of Devils.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待った。\\n　今になってそんな話を\\n　するということは？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hold on. The fact that you're bringing this up now means...?\"",
+   "status": "done"
   },
   {
    "id": "sc185_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。\\n　まもなく現実世界の\\n　日付が変わります」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. The date in the real world is about to change.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、丁度いいといえば\\n　丁度いいかもね。\\n　みんななんだかんだいって\\n　疲れてるだろうし、\\n　ここは一旦帰って、\\n　休憩ってところかしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I guess you could call it good timing. Everybody's gotta be tired, whatever they say, so how about we head home for now and take a break?\"",
+   "status": "done"
   },
   {
    "id": "sc185_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ですが、亜沙先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc185_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「急がば回れっていう\\n　でしょ。どのみち、\\n　これ以上留まれないんじゃ\\n　仕方ないじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haste makes waste, right? Besides, if we can't stay any longer, there's nothing we can do about it.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、稟ちゃんのことだから\\n　日付が変わったらすぐ\\n　戻ってくるとかいうんで\\n　しょうけど、そんなの\\n　身体がもたないわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, knowing you, Rin-chan, you're gonna say you'll come right back the second the date changes, but your body won't hold up.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓を助けに行って、\\n　代わりに稟ちゃん\\n　倒れてみなさい。\\n　あの子、下手したら\\n　自殺するわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just imagine you go to save Kaede and you're the one who collapses instead, Rin-chan. That girl might actually kill herself, y'know.\"",
+   "status": "done"
   },
   {
    "id": "sc185_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、いくら\\n　なんでもそれは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, surely she would not go as far as that...\"",
+   "status": "done"
   },
   {
    "id": "sc185_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「します！\\n　絶対します！\\n　そんな状況になって、\\n　おめおめと生きてなんて\\n　いけませんっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She would! She absolutely would! To go on living after something like that, as if nothing had happened... Impossible!\"",
+   "status": "done"
   },
   {
    "id": "sc185_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……嫌と言うほど\\n　よく分かりました……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You've made that painfully clear...\"",
+   "status": "done"
   },
   {
    "id": "sc185_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんな、\\n　今日はありがとう。\\n　ただ申し訳ないけど、\\n　楓を救うにはもう少し\\n　かかってしまうと思う。\\n　それまで、出来たら協力\\n　お願いしますっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Everyone, thank you for today. I'm sorry to say it, but I think it's going to take a little longer to save Kaede. Until then, if you can, please lend me your help!\"",
+   "status": "done"
   }
  ]
 }

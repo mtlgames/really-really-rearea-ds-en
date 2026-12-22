@@ -21,8 +21,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラ、\\n　何してるかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder what Primula's up to...\"",
+   "status": "done"
   },
   {
    "id": "sc192_0001",
@@ -36,8 +36,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓がいるときは話をしたり、\\n面倒を見てくれていたけど。\\nその役割を、今は俺が担う\\n必要がある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When Kaede's here, she's the one who talks with her and looks after her. For now, I need to take over that role.",
+   "status": "done"
   },
   {
    "id": "sc192_0002",
@@ -51,8 +51,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず、\\n　プリムラ相手に会話を\\n　するんだったら、\\n　まずはケーキだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, if I'm going to have a conversation with Primula, the first thing I need is cake.\"",
+   "status": "done"
   },
   {
    "id": "sc192_0003",
@@ -66,8 +66,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし、よく考えれば\\n時間も時間なわけで、\\nプリムラの奴もう寝てる\\n可能性もあるんだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But come to think of it, it's pretty late. There's a chance that Primula's already asleep.",
+   "status": "done"
   },
   {
    "id": "sc192_0004",
@@ -81,8 +81,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はプリムラの部屋の前へ\\n着くと、そっとノブを握り、\\nもし寝ていたとしても\\n起こさないですむよう、\\n静かに扉を開けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I got to Primula's room, I took hold of the doorknob and quietly opened the door, so that I wouldn't wake her if she was sleeping.",
+   "status": "done"
   }
  ]
 }

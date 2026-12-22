@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "窓から入り込んでくる\\n眩い光に、気持ちよく\\n晴れ渡ってるだろう天気を\\n知る。今日は雨の心配は\\nなさそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The dazzling light pouring in through the window told me there must be a beautiful clear sky out there. It didn't look like I'd have to worry about rain today.",
+   "status": "done"
   },
   {
    "id": "sc167_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、外を歩くとか\\n言うわけでもないんだけれ\\nど、やっぱり晴れているのに\\nこしたことはない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Not that I'd be spending the day walking around outside or anything, but still, you can't beat good weather.",
+   "status": "done"
   },
   {
    "id": "sc167_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごちそうさま。\\n　それじゃあ、行ってくる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks for the meal. Well, I'm off.\"",
+   "status": "done"
   },
   {
    "id": "sc167_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、茶碗と箸とを\\nテーブルの上に置くと\\n席を立った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I put my rice bowl and chopsticks down on the table and got up from my seat.",
+   "status": "done"
   },
   {
    "id": "sc167_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと、今夜は夕食\\n　いらないんでしたよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me see, you won't be needing dinner tonight, will you?\"",
+   "status": "done"
   },
   {
    "id": "sc167_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、悪いけど\\n　よろしく頼む」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right. Sorry, but I'm leaving things here to you.\"",
+   "status": "done"
   },
   {
    "id": "sc167_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、玄関へと向かう\\n俺を見送ろうと慌てて席を\\n立つと、後をついて\\nキッチンを出た。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede hurriedly got up to see me off and followed me out of the kitchen as I headed for the front door.",
+   "status": "done"
   },
   {
    "id": "sc167_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行ってくるな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, I'm heading out.\"",
+   "status": "done"
   },
   {
    "id": "sc167_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。いってらっしゃい、\\n　無理はしないで下さいね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Have a good day, and please don't push yourself too hard.\"",
+   "status": "done"
   },
   {
    "id": "sc167_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあこれからを考えると、\\nそれこそ無理な気も\\nするけどな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Considering what's ahead of me, that's probably asking the impossible.",
+   "status": "done"
   },
   {
    "id": "sc167_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつも通りの笑顔に\\n見送られて、\\n俺は家を出る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Seen off by the same smile as always, I left the house.",
+   "status": "done"
   },
   {
    "id": "sc167_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これから三軒。\\nよりにもよって、\\n神・魔・人の代表、\\n三大騒乱一家のお宅訪問。\\nしかも一日で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Three houses, starting now. And of all the houses there are, I'd be calling on the three great families of mayhem, representing the gods, the devils, and the humans. All in a single day.",
+   "status": "done"
   },
   {
    "id": "sc167_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……まあ、おじさん達さえ\\n上手くかわせれば、\\nあとはなんとかなるだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Well, as long as I can dodge the two kings and company, I should be able to manage the rest somehow.",
+   "status": "done"
   }
  ]
 }

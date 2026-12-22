@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "駅前は、仕事帰りの人々で\\n雑多に賑わっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The station front was a jumble of people on their way home from work.",
+   "status": "done"
   },
   {
    "id": "sc015_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その賑わいの中、一際目立つ\\n艶やかな金髪が視界の端で\\n揺れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the middle of all that bustle, a head of lustrous golden hair, impossible to miss, swayed at the edge of my vision.",
+   "status": "done"
   },
   {
    "id": "sc015_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さんに楓さん？\\n　そんなに焦って\\n　どうかしましたの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-san and Kaede-san? Whatever is the matter? You seem to be in such a hurry.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カレハ先輩？亜沙先輩と\\n　一緒だったんじゃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kareha-senpai? Weren't you with Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc015_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たった今、亜沙ちゃんと\\n　お別れしたばかりなんです\\n　のよ。私の家、駅の向こう\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I said goodbye to Asa-chan only a moment ago. My house is on the other side of the station, you see.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さんたちこそ、\\n　家は反対側だったと\\n　記憶しているのです\\n　けれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I seem to recall that your own house is in the opposite direction, Rin-san...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、ちょっと思春期\\n　まっさかりの男どもに\\n　追われてまして……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you see, we're being chased by a bunch of guys in the full bloom of puberty...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、あそこにっ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, over there...!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の細い指が指し示す先、\\n明らかなバーベナ制服の\\n男子が、その身を隠しながら\\nこちらの様子を窺っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Where Kaede's slender finger pointed, a boy in an unmistakable Verbena uniform was keeping himself hidden and watching us.",
+   "status": "done"
   },
   {
    "id": "sc015_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、亜沙ちゃんが\\n　言ってましたわね。\\n　最近学園内で、愛さえ\\n　あれば犯罪行為も部活動、\\n　な団体が色々と励んでいる\\n　らしい、って」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that you mention it, Asa-chan did tell me something. It seems a certain group has been hard at work around the school lately, one that believes even crime is a club activity so long as there is love.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと、ミサイルを\\n　撃っても人工衛星の\\n　打ち上げ、くらいで\\n　許してもらえるって\\n　思ってますのね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am sure they believe they could fire off a missile, call it a satellite launch, and be forgiven♪\"",
+   "status": "done"
   },
   {
    "id": "sc015_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんてはた迷惑な\\n団体だ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What a public nuisance of a group...",
+   "status": "done"
   },
   {
    "id": "sc015_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと呑気に話していたのが\\nマズかったか、複数の人影が\\n突如として俺達の前へと降り\\n立った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe standing around chatting like that was our mistake. All of a sudden, several figures leapt down in front of us.",
+   "status": "done"
   },
   {
    "id": "sc015_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「見つけたぞ、土見稟っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Found you, Rin Tsuchimi!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「我ら校内\\n　二大親衛隊が一つ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We are one of the two great fan clubs of our school!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「Ｒ３こと『りんりん\\n　らんらん稟くん』！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R3, also known as 'Rin-Rin Ran-Ran Rin-kun'!!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるでテレビの中の\\nヒーローの如くにポーズを\\n決めつつ名乗りをあげていく\\n親衛隊員。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The fan club members struck poses as they announced themselves one after another, for all the world like heroes on TV.",
+   "status": "done"
   },
   {
    "id": "sc015_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大人しく我々と、\\n　いちゃいちゃして\\n　もらおうかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now come quietly and get all lovey-dovey with us!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大人しく私たちと、\\n　きゃぴきゃぴして\\n　もらおうじゃないっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come quietly and get all giddy and bubbly with us!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大人しくあたし達と、\\n　うふふあははして\\n　もらいましょうかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come quietly and go 'tee-hee-hee' and 'ha-ha-ha' with us!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「させませんっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I won't let you!!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや楓さん、否定するのは\\n　俺の役目……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Kaede-san, turning them down is supposed to be my job...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ♪お二人の心はすでに\\n　一つに繋がっているの\\n　ですわね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh my♪ Your two hearts are already joined as one, I see.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そんな世界に、\\n　けれど諦めきれず\\n　飛び込んでいく\\n　亜沙ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, and into that world of two, unable to give up even so, leaps Asa-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc015_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あえて無視して先へ\\n　行こうっ。そんな親衛隊、\\n　初耳なんだが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm going to make a point of ignoring that and moving on! This is the first I've ever heard of a fan club like that.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「言ったら反対\\n　するだろうがっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because you'd say no if we told you!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうしましょう稟くん。\\n　正論ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do we do, Rin-kun? That's a perfectly sound argument!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正論以前に大事なことが\\n　抜けてないか、それっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sound or not, isn't it missing something pretty important!?\"",
+   "status": "done"
   },
   {
    "id": "sc015_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「非合法だから楽しめること\\n　だってあるのよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Some things are only fun because they're against the rules!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いったいどんな……\\n　お、教えて下さいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What sort of things...? P-Please tell me!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「心の中の稟くんは、\\n　何をしたって許して\\n　くれるわっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Rin-kun in my heart forgives me no matter what I do!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、優しいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun is very kind, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん？\\nそれは優しいんじゃなくて、\\n都合がいいって言うんだよ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san? That isn't called being kind. That's called being convenient.",
+   "status": "done"
   },
   {
    "id": "sc015_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さんったら、\\n　人気者ですわね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, Rin-san, you are quite the popular one.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんですから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, he's Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc015_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「出来れば、その一言で\\n　済ませるのだけは\\n　勘弁して欲しいかなあー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If at all possible, I'd really rather you didn't settle everything with that one line...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、稟くん、\\n　女の子の人気、\\n　凄いんですよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But Rin-kun, you're amazingly popular with the girls, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も、結構羨ましいって\\n　言われますし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"People quite often tell me they envy me, too.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの親衛隊なら、\\n　私も入りたいくらいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If there's a Rin-kun fan club, I'd like to join it myself.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「望むな、頼むから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't wish for that. I'm begging you.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さんの親衛隊……\\n　いちゃいちゃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-san's fan club... all lovey-dovey...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんと……\\n　うふふ……あはは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With Rin-kun... tee-hee-hee... ha-ha-ha...\"",
+   "status": "done"
   },
   {
    "id": "sc015_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まままあ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, my♪\"",
+   "status": "done"
   },
   {
    "id": "sc015_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お願いですから\\n　帰ってこい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please come back to us. I'm asking nicely.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それで、あの、\\n　その入隊方法は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So, um, well, how exactly does one join...?\"",
+   "status": "done"
   },
   {
    "id": "sc015_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞いてるんじゃ\\n　ありませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't go asking them that!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そんな！\\n　稟さんが……稟さんが\\n　迸る筋肉の海の中にっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, how dreadful! Rin-san is... Rin-san is being swallowed by a surging sea of muscles!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……この人へのツッコミは\\n不要だな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...No comeback required for this one, I think...",
+   "status": "done"
   },
   {
    "id": "sc015_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず逃げるぞ楓っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, we're running for it, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、でも……\\n　は、はいぃっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, but... Y-Yesss!!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "後ろ髪を引かれる楓の手を\\n強引に引っ張り、俺は\\nその場から走り出した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede was clearly reluctant to leave. I dragged her along by the hand and broke into a run.",
+   "status": "done"
   },
   {
    "id": "sc015_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「我らが愛のある\\n　かぎりっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For as long as our love endures!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たぎる心は永遠不滅っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Our burning hearts shall be everlasting!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの全行動範囲は\\n　チェック済みっ。\\n　逃がしませんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We've already mapped out everywhere Rin-kun ever goes! You won't get away!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それ、立派にストーキング\\n　っていう犯罪行為じゃない\\n　のか、おい！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey! Isn't that a perfectly good crime known as stalking!?\"",
+   "status": "done"
   },
   {
    "id": "sc015_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愛あるストーキングは\\n　合法ですっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stalking with love is legal!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0057",
@@ -875,8 +875,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "いや、言い切るなよ、\\n頼むから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, don't say it like it's a fact. Please.",
+   "status": "done"
   },
   {
    "id": "sc015_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やはり戻ってきたな、\\n　土見稟っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew you'd come back, Rin Tsuchimi!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ私たちと、\\n　もふもふしてもらおう\\n　じゃないっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, come and get all snuggly-wuggly with us!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さあ、あたし達と、\\n　いや〜んばか〜んして\\n　もらいましょうかっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, come and go 'Oh, you big silly!' with us!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり稟さん、\\n　愛されてますわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You truly are loved, Rin-san♪\"",
+   "status": "done"
   },
   {
    "id": "sc015_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええい、内も外もっ。\\n　正直付き合い切れん！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Argh, friend and foe alike! I honestly can't keep up with this!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「逃げるぞ楓っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Run for it, Kaede!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、は、はいっ。\\n　カレハ先輩、お疲れ様\\n　でしたあっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, y-yes! Have a good evening, Kareha-senpaiii!!\"",
+   "status": "done"
   },
   {
    "id": "sc015_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いくらなんでも、\\n　俺に親衛隊なんて\\n　聞いたこと無いぞ、楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, Kaede. Me, with a fan club? I've never heard of any such thing.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて……これで対象が\\n　変わるわけだし、包囲網に\\n　穴が出来てくれると\\n　助かるんだけどなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right... That should change who they're after, so it'd be a big help if it opened up a hole in the net.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえずは\\n　移動してみるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's try moving on for now.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、もしダメだったら\\n　もう少し逃げ回るか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, if it's no good, we'll just run around a little longer.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc015_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うーん……とりあえず、\\n　ここの包囲網に穴は\\n　ない、か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm... So there's no hole in the net here, at least.\"",
+   "status": "done"
   },
   {
    "id": "sc015_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他の場所を探してみるかな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe I'll try looking somewhere else.",
+   "status": "done"
   },
   {
    "id": "sc015_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

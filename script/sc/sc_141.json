@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここが１−Ｂ。\\n　俺と楓の教室だな。\\n　はい説明終わり次行こう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This is 1-B. Kaede's and my classroom. And that concludes the explanation, on to the next one.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「異議有りっ！\\n　こここそ最もじっくり\\n　見せる思い出の理想郷\\n　（ユートピア）ですっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Objection! This, of all places, is the utopia of memories that ought to be shown at the greatest leisure!\"",
+   "status": "done"
   },
   {
    "id": "sc141_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、そうは\\n　言うけどさあ……\\n　本当に何もないぞ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you say that, but... there's really nothing here, you know?\"",
+   "status": "done"
   },
   {
    "id": "sc141_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうでもないよ。こうして\\n　ここにいるだけで稟くん\\n　たちの普段の様子を想像\\n　出来るもん。あ、稟くんと\\n　楓ちゃんの机どこ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's not true. Just by being here like this, I can imagine what you two are like every day. Oh, which desks are yours and Kaede-chan's, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc141_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "興味津々で教室内を歩き\\n回る桜に、俺は二つの机を\\n指し示す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura was walking around the classroom, full of curiosity. I pointed out the two desks to her.",
+   "status": "done"
   },
   {
    "id": "sc141_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここが、稟くんの景色……\\n　それから、向こうが\\n　楓ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So this is the view you have, Rin-kun... And over there is Kaede-chan's...\"",
+   "status": "done"
   },
   {
    "id": "sc141_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "近づいて、\\n俺の席へと座る桜。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura went up to my desk and sat down in my seat.",
+   "status": "done"
   },
   {
    "id": "sc141_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もし私が稟くんたちと\\n　バーベナに来てたら、\\n　私もこの景色の中に\\n　入れたかな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...If I'd come to Verbena with you two, Rin-kun, I wonder if I could have been part of this view, too...\"",
+   "status": "done"
   },
   {
    "id": "sc141_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、もしかしてだけど\\n　……後悔、してるのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, this is just a thought, but... do you regret it?\"",
+   "status": "done"
   },
   {
    "id": "sc141_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "少し遠慮気味に尋ねた\\n俺の質問に、けれど桜は\\n首を左右に振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd asked a little hesitantly, but Sakura shook her head.",
+   "status": "done"
   },
   {
    "id": "sc141_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「後悔じゃなくて、未練\\n　かな。だけど間違ってたと\\n　は思ってないから大丈夫。\\n　ああ、稟くん机の中に\\n　教科書いっぱい。\\n　いざという時困るよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's not regret. More like a lingering attachment. But I don't think I made a mistake, so I'm fine. Oh, Rin-kun, your desk is full of textbooks. You'll be in trouble when it really counts.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑いながら言う桜の声は、\\n本当に少しの翳りもなくて。\\nただ純粋にこの教室の空気を\\n楽しんでいるみたいだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura laughed as she said it, and there truly wasn't the slightest shadow in her voice. She just seemed to be enjoying the air of this classroom, pure and simple.",
+   "status": "done"
   },
   {
    "id": "sc141_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあその時は\\n　二つに一つだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, when that happens, it's one of two things.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃんに頼るか、\\n　潔く諦める？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Either you rely on Kaede-chan, or you gracefully give up?\"",
+   "status": "done"
   },
   {
    "id": "sc141_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正解」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Correct.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "黒板に大きく丸を書く俺に、\\n桜は楽しそうに笑っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I drew a big circle on the blackboard, as if marking her answer right, and Sakura laughed merrily.",
+   "status": "done"
   },
   {
    "id": "sc141_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、そろそろ次行こう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, it's about time we moved on.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見つかっても多分なんとか\\nなるだろうけど、\\n校庭五十週は確定だしな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We'd probably manage somehow even if we got caught, but it'd be fifty laps of the schoolyard for sure.",
+   "status": "done"
   },
   {
    "id": "sc141_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "桜は頷くと、そっと椅子から\\n立ち上がった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura nodded and quietly got up from the chair.",
+   "status": "done"
   },
   {
    "id": "sc141_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「またここかあ。\\n　まぁ他の部屋に比べれば\\n　まだ色々と見るものは\\n　あるのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here again, huh? Well, I guess there's more to see here than in the other rooms.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんたちが普段生活\\n　してる部屋だからね。\\n　そこにいるっていうだけで\\n　結構感慨深いな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's the room where you two spend your everyday lives, Rin-kun. Just being in it feels pretty special to me.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ、ここだけ\\n　見てても仕方ないし。\\n　他回ろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, there's no point in looking at nothing but this. Let's go see the rest.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay.\"",
+   "status": "done"
   },
   {
    "id": "sc141_0023",
@@ -365,8 +365,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　　・\\n　　　　　　・\\n　　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc141_0024",
@@ -380,8 +380,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　　・\\n　　　　　　・\\n　　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

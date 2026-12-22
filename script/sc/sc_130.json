@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "表に楓の姿は既に無かった。\\n街灯の明かりを頼りに周囲を\\n見回すけれども、やはり\\n近くには見当たらない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Outside, Kaede was already gone. I looked around by the light of the streetlamps, but she was nowhere to be seen nearby.",
+   "status": "done"
   },
   {
    "id": "sc130_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「闇雲に捜しても\\n　時間の無駄だな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Searching blindly would just be a waste of time...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "考えろ。\\n今、楓が行くとしたら\\nどこか。\\n何を求めて、\\nどこに向かうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Think. If Kaede were to go somewhere now, where would it be? What would she be looking for, and where would she head to find it?",
+   "status": "done"
   },
   {
    "id": "sc130_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "友人の家に行くとは\\n思えない。\\n過去を突きつけられた楓が、\\n過去を知らない誰かのもとに\\n行くとは思えない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't see her going to a friend's house. Kaede had just had her past thrust in front of her. I couldn't see her going to someone who knew nothing about it.",
+   "status": "done"
   },
   {
    "id": "sc130_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、そもそも\\n目的地があるとも思えない。\\nただ自分が思うままに\\n走っているはず。\\n自分の心に浮かぶ方向へ、\\n何も考えずに走っていると\\nすれば……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I didn't think she had a destination to begin with. She had to be running wherever her feelings took her. If she was running without a thought, toward whatever place came up in her heart...",
+   "status": "done"
   },
   {
    "id": "sc130_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし俺なら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it were me...",
+   "status": "done"
   },
   {
    "id": "sc130_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あそこしか\\n　ないよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...There's only one place, isn't there?\"",
+   "status": "done"
   },
   {
    "id": "sc130_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心に浮かぶ場所は、\\n一箇所しかなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Only one place came up in my heart.",
+   "status": "done"
   },
   {
    "id": "sc130_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの日。\\nあの幼かった日の夜。\\n楓が正面からその思いを\\nぶつけてきた場所。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day. That night, when we were small. The place where Kaede had thrown her feelings at me head-on.",
+   "status": "done"
   },
   {
    "id": "sc130_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が……\\n俺を切り捨てた場所。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The place where Kaede... had cut me out of her life.",
+   "status": "done"
   },
   {
    "id": "sc130_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしそこにいなかったら、\\nまた別の場所を捜せばいい。\\n俺は全力で走り出していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If she wasn't there, I'd just look somewhere else. I broke into a run, as fast as I could go.",
+   "status": "done"
   },
   {
    "id": "sc130_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あれからどれだけ時間が\\n過ぎただろう。\\n何年の時間が過ぎただろう。\\nあの日、この場所で、\\n確かに何かが終わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much time had passed since then? How many years had gone by? That day, in this place, something had without a doubt come to an end.",
+   "status": "done"
   },
   {
    "id": "sc130_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、その終わったはずの\\n場所で、終わったはずの\\n二人が、今こうしてまったく\\n逆の立場で立っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But in that place where it should have ended, the two of us who should have ended were standing here now, our positions completely reversed.",
+   "status": "done"
   },
   {
    "id": "sc130_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"!\"",
+   "status": "done"
   },
   {
    "id": "sc130_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の呼びかけに、\\n楓の細い肩がビクリと\\n震えた。\\nゆっくりと振り返った\\nその顔は、すっかり涙で\\n濡れている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's slender shoulders jerked at the sound of my voice. She slowly turned around, and her face was wet all over with tears.",
+   "status": "done"
   },
   {
    "id": "sc130_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こないで！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay away!\"",
+   "status": "done"
   },
   {
    "id": "sc130_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その場所へ一歩を\\n踏み出そうとした俺に、\\n怯えきった楓の泣き声が\\n投げつけられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was about to take a step toward that place when Kaede's cry, tearful and utterly terrified, was flung at me.",
+   "status": "done"
   },
   {
    "id": "sc130_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、どれだけ楓を\\n苦しませてきたんだろう……\\n幼かったとはいえ、自分の\\n浅はかさが本当に嫌になる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How much had I made Kaede suffer...? I may have been little, but it made me truly sick of my own thoughtlessness.",
+   "status": "done"
   },
   {
    "id": "sc130_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓をしっかりと\\n見据えたままで、\\n一歩を踏み出す。\\n楓の泣き声を耳に\\n残しながら、それでも\\n近づいていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I kept my eyes firmly on Kaede and took one step. With her crying in my ears, I still went closer.",
+   "status": "done"
   },
   {
    "id": "sc130_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや……こないで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... Stay away...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は嘘をつききれ\\nなかったから。\\n楓を騙しきってやることが\\n出来なかったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I couldn't keep the lie up to the end. Because I couldn't keep Kaede fooled for good.",
+   "status": "done"
   },
   {
    "id": "sc130_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、その責任を\\n取らなくちゃいけないから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I have to take responsibility for that.",
+   "status": "done"
   },
   {
    "id": "sc130_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、また一歩を進む。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I took another step.",
+   "status": "done"
   },
   {
    "id": "sc130_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こないで……\\n　こないで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay away... Stay away...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あんな嘘が無くても\\n楓が笑えるように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So that Kaede can smile, even without a lie like that.",
+   "status": "done"
   },
   {
    "id": "sc130_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓が胸を張って、\\n生きていけるように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So that Kaede can live with her head held high.",
+   "status": "done"
   },
   {
    "id": "sc130_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一歩ずつ歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One step at a time, I walked toward her.",
+   "status": "done"
   },
   {
    "id": "sc130_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こない……で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Stay... away...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "近づいて来る俺から\\n逃げることも出来ず、\\n逃げられる場所もなく、\\n楓は、ただ泣きながら、\\nその場にくずおれていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Unable to run from me as I came closer, with nowhere to run to, Kaede could only cry as she slowly crumpled where she stood.",
+   "status": "done"
   },
   {
    "id": "sc130_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "くずおれ、地面の上で、\\n力なく泣き続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She crumpled to the ground, and went on crying there, all her strength gone.",
+   "status": "done"
   },
   {
    "id": "sc130_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなふうにするはずじゃ\\nなかった。\\n俺のことも次第に忘れて\\nいって……知らないままで\\nいられるはずだったのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was never supposed to be like this. She was supposed to forget about me little by little... She was supposed to go on never knowing.",
+   "status": "done"
   },
   {
    "id": "sc130_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、もう時間は戻らない。\\n今俺にできることは……\\n楓が泣きやむように、\\n思いつく限りのことを\\nするしかない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But time won't turn back now. All I can do... is everything I can think of, so that Kaede will stop crying.",
+   "status": "done"
   },
   {
    "id": "sc130_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓を守るみたいに、\\n俺は楓の前にしゃがみ\\nこんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I crouched down in front of Kaede, as if to shelter her.",
+   "status": "done"
   },
   {
    "id": "sc130_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うな垂れるように\\n言った俺の言葉に、\\n楓がハッと顔を上げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I said it with my head hanging, and Kaede looked up with a start.",
+   "status": "done"
   },
   {
    "id": "sc130_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、しがみつくみたいに\\n俺の胸へと抱きつくと、\\nしゃくりあげながら言葉を\\n搾り出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Then she threw her arms around me, clinging to my chest, and forced out words between her sobs.",
+   "status": "done"
   },
   {
    "id": "sc130_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ち、ちがっ……\\n　謝る、のは……\\n　私、で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No... The one who should be... sorry... is me...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必死に俺に謝ろうとする\\n楓の姿が、声が、胸に痛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sight of Kaede trying so desperately to apologize to me, the sound of her voice, made my chest hurt.",
+   "status": "done"
   },
   {
    "id": "sc130_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その細い身体を抱き締めて、\\n俺は今度こそ本当に、\\n自分の口から真実を\\n言葉にする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I held her slender body tight, and this time I truly put the truth into words, from my own mouth.",
+   "status": "done"
   },
   {
    "id": "sc130_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……もう一度笑って\\n　欲しかったんだ。\\n　楓に、\\n　生きてて欲しかった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I wanted you to smile again. I wanted you to live, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc130_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓のこんな姿を\\n見ないために頑張って\\n来たつもりだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd thought I was doing all of it so that I'd never have to see Kaede like this.",
+   "status": "done"
   },
   {
    "id": "sc130_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの言葉が原因で、\\n　楓がどれだけ\\n　苦しむかなんて\\n　考えてなかった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I never thought about how much those words would make you suffer, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ずっと見ないで\\n済むって思ってた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd believed I could go forever without seeing it.",
+   "status": "done"
   },
   {
    "id": "sc130_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺が悪者になればいいって\\n　思ってた。\\n　けど違ったんだよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought it'd be fine as long as I was the bad guy. But I was wrong, wasn't I...?\"",
+   "status": "done"
   },
   {
    "id": "sc130_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓の優しさを\\n　知ってたら……\\n　俺を傷付けることを\\n　生きがいにしてほしい\\n　なんて、思っちゃ\\n　いけなかったんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew how kind you are, Kaede... I should never have wanted you to make hurting me your reason to live.\"",
+   "status": "done"
   },
   {
    "id": "sc130_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓を助けるつもりで、\\n自分のことしか考えて\\nいなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd meant to save Kaede, and all along I'd only been thinking of myself.",
+   "status": "done"
   },
   {
    "id": "sc130_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ごめんな。\\n　結局、こうやって楓を\\n　苦しめてる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm sorry. In the end, here I am, making you suffer like this, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc130_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちがう……私が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No... I'm the one who...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二度目の謝罪。\\nけれど楓は、頭を振って\\nそれを否定した。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was my second apology. But Kaede shook her head and denied it.",
+   "status": "done"
   },
   {
    "id": "sc130_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ごめん……\\n　……なさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm......... sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして小さく、\\nその口から小さく、\\n言葉がこぼれだす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And softly, the words spilled softly from her lips.",
+   "status": "done"
   },
   {
    "id": "sc130_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一度こぼれだしたそれは\\n次々と流れ出し……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once they had started to spill, they came flowing out, one after another...",
+   "status": "done"
   },
   {
    "id": "sc130_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめん……なさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm... sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今、楓の中にある\\n想いのすべてを、\\nただ一つの言葉で形にする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everything Kaede felt inside her now took shape in that one single phrase.",
+   "status": "done"
   },
   {
    "id": "sc130_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　ごめんなさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... I'm sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とめどなく流れ続ける\\n楓の想い。\\nそれは、どれほど流しても\\nおさまる気配をみせず……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's feelings flowed on and on. And no matter how much she let out, they showed no sign of running dry...",
+   "status": "done"
   },
   {
    "id": "sc130_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ、\\n　ごめんなさいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc130_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までしてきたすべての\\nことのひとつひとつを数える\\nように。\\n楓は何度も謝りつづけた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Again and again Kaede went on apologizing, as if she were counting up everything she had ever done, one by one.",
+   "status": "done"
   },
   {
    "id": "sc130_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！\\n　ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry! I'm sorry! I'm sorry! I'm sorry! I'm sorry! I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc130_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい！\\n　ごめんなさい！\\n　ごめんなさいっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry! I'm sorry! I'm sorry!\"",
+   "status": "done"
   },
   {
    "id": "sc130_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "他になんの言葉もなく、\\nただ謝り続ける楓。\\n俺の服を、手が血色を\\n失うほどの力で握り締め\\nながら泣き続ける楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had no other words. She only went on apologizing. She went on crying, clutching my clothes so hard that the color left her hands.",
+   "status": "done"
   },
   {
    "id": "sc130_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今の楓を受け入れるのに、\\n言葉では意味がない気が\\nした。\\nだから俺は、そんな楓を\\nただ黙って強く抱き締める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had the feeling that words would mean nothing if I was to accept Kaede as she was now. So I just held her tight, without saying anything.",
+   "status": "done"
   },
   {
    "id": "sc130_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんなさい……\\n　ごめんなさい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry... I'm sorry...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……謝らなくていい。\\n　また一緒にいられるなら、\\n　それで俺は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You don't have to apologize. If we can be together again, then I...\"",
+   "status": "done"
   },
   {
    "id": "sc130_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は肩を震わせながら、\\n今も小さな声で\\nごめんなさい、と\\n繰り返し続ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her shoulders trembling, Kaede still went on repeating \"I'm sorry\" in a small voice.",
+   "status": "done"
   },
   {
    "id": "sc130_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今だから、おじさんの\\n気持ちがよく分かる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now, at last, I understand very well how Mikio-san felt.",
+   "status": "done"
   },
   {
    "id": "sc130_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日まで楓は生きていた。\\nけれど、ただ生きていた\\nだけだった。\\n生きてはいたけれど、\\n幸せじゃなかったんだ。\\n幸せにはしてやれなかった\\nんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Up until today, Kaede had been alive. But being alive was all it was. She was alive, but she wasn't happy. I hadn't been able to make her happy.",
+   "status": "done"
   },
   {
    "id": "sc130_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからきっと、\\nこれから幸せになれるんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I'm sure that from now on, she can be.",
+   "status": "done"
   },
   {
    "id": "sc130_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "腕の中に確かに感じる\\n体温を抱き締めながら、\\n俺はただ、楓の想いを\\n聞き続けていた……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Holding tight to the warmth I could feel so surely in my arms, I just went on listening to what was in Kaede's heart...",
+   "status": "done"
   }
  ]
 }

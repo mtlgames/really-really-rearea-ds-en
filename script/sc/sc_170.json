@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へー、今日の昼間だけで\\n　そんなに色々あったんだ。\\n　それは大変よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, all that happened just this afternoon? Sounds rough.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ついさっきまでに起こった\\nことを報告すると、\\n亜沙先輩は愉快そうに笑って\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I finished reporting everything that had happened up until a moment ago, Asa-senpai laughed, thoroughly entertained.",
+   "status": "done"
   },
   {
    "id": "sc170_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「にしても、みんな諦めて\\n　いませんか……宣戦布告\\n　されてる、ボク？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, sounds like nobody's giving up... Did they just declare war on me?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違いなくされてます\\n　ねえ。あの雰囲気だと、\\n　二人ともまだまだ魅力的な\\n　女性になりそうで、五年後\\n　くらいが楽しみです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"They most definitely did. And from the look of things, the two of them are only going to get more charming from here on. I'm looking forward to seeing them in five years or so.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん？\\n　それってボクのこと\\n　捨て宣言？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan? Is that you announcing you're gonna dump me?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、五年後の話です\\n　からねえ。そのときの\\n　亜沙先輩が、あの二人\\n　よりも上ならそんなことは\\n　ありえませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, we're talking about five years from now, you know. As long as the Asa-senpai of that time is a cut above those two, there's no chance of that happening.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺のわざとらしい挑発に、\\n亜沙先輩はジト目で睨んで\\nくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my blatant provocation, Asa-senpai narrows her eyes and glares at me.",
+   "status": "done"
   },
   {
    "id": "sc170_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、簡単に言って\\n　くれるわよね。\\n　あの二人どころか、\\n　それ以上にとんでもない\\n　ライバルがいるってのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You make it sound sooo easy, don'tcha? When I've got a rival out there who's way scarier than those two put together.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ライバル？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A rival?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の至極当然とばかりの\\n疑問に、亜沙先輩は呆れ度\\n１２０％の視線で答えて\\nくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I thought it was a perfectly natural question. Asa-senpai answered it with a look that was 120% exasperation.",
+   "status": "done"
   },
   {
    "id": "sc170_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まずはやっぱり楓に\\n　決まってるでしょ。\\n　あの子は、はっきり言った\\n　もの。これからも稟ちゃん\\n　のこと好きでいさせて\\n　下さいって」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Kaede for starters, obviously. She came right out and said it to me, y'know. Asked me to please let her go on loving you, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、今更他の男の子\\n　好きになるなんて無理で\\n　しょうしね、あの子は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I mean, there's no way that girl could fall for some other boy at this point.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺が楓のことを\\n　縛りすぎてたんですかね。\\n　一緒にいたいからって、\\n　俺に執着するように\\n　仕向けて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I wonder if I tied Kaede down too much. Because I wanted us to be together, I steered her into clinging to me...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供の頃についた小さな嘘。\\nそれを始まりとした二人の\\n関係。そして、楓が抱いて\\nしまった罪悪感。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A little lie I told when we were children. The relationship between us that began with it. And the guilt that Kaede ended up carrying.",
+   "status": "done"
   },
   {
    "id": "sc170_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩もそういう見方を\\nしてる。俺は楓の選べる\\n色んな可能性を、奪って\\nしまったのかも……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So Asa-senpai sees it that way, too. Maybe I did rob Kaede of all sorts of possibilities she could have chosen...",
+   "status": "done"
   },
   {
    "id": "sc170_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、そうでなかったら\\n　間違いなく生きてなかった\\n　わよ、楓。\\n　楓が納得してるんだもん。\\n　稟ちゃんが責任を感じる\\n　必要はなし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if you hadn't, Kaede wouldn't be alive today, no question about it. And she's happy with how things are. There's no need for you to feel responsible, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それにリムちゃんだって。\\n　ボク五年後のリムちゃん\\n　想像したくないのよ。\\n　どんな美人になってるか\\n　想像するだけで\\n　怖いんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And then there's Rim-chan. I don't even wanna imagine Rim-chan in five years. Just thinking about what a beauty she'll grow up to be scares me.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、なんだかんだ\\n　いって桜も稟ちゃん好き\\n　じゃない？麻弓ちゃんや\\n　カレハだって悪くは思って\\n　ないみたいだし……なんで\\n　こうもレベル高いかしら\\n　ね、ライバル全員」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Plus, when you get right down to it, doesn't Sakura love you too, Rin-chan? And Mayumi-chan and Kareha don't seem to think too badly of you either... Why's every last one of my rivals so high-level?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺自身、すごすぎて……\\n　感覚がマヒしそうになった\\n　ところで、改めて実感する\\n　ことの繰り返しです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Speaking for myself, they're all so amazing... that just when I'm about to go numb to it, it hits me all over again. It's a never-ending cycle.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでこんなにすごい\\n　女の子たちが親しくして\\n　くれるのかって、首を\\n　ひねるばっかりですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do nothing but scratch my head over why girls that amazing would be friends with me.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうやって自分の\\n　やってきたことを過小評価\\n　してるから、じゃないかと\\n　思うんだけど、ボクは」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you ask me, it's 'cause you're always underrating the things you've done, just like that.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は、ピッタリと\\n身体を寄せてくると、\\n恥ずかしそうに、上目遣いで\\n俺を覗き込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai scooted right up against my side and peered up at me bashfully.",
+   "status": "done"
   },
   {
    "id": "sc170_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、亜沙先輩？\\n　ちょっとくっつきすぎ\\n　じゃあ……いや、嬉しいん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Asa-senpai? Aren't you sitting a little too close...? I mean, I'm happy about it, but...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「未だにモテモテの\\n　誰かさんに、ちょっと\\n　ヤキモチ……。\\n　ピッタリくっついて、\\n　稟ちゃんパワー充電中」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm a teeny bit jealous over a certain somebody who's still Mr. Popular... So I'm sticking to you and recharging my Rin-chan power.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一応言ってはおきます\\n　けど、どんなに強力な\\n　ライバルが何十人、何百人\\n　来たって、ボクは稟ちゃん\\n　を渡す気ないからね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Just so we're clear, I don't care how strong they are, or if they come by the dozens or the hundreds. I'm not handing you over to any rival, Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクだって、それくらい\\n　稟ちゃんのこと好きなんだ\\n　から。ちゃんと覚えて\\n　おいてよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's how much I love you too, Rin-chan. So don't you forget it.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「大丈夫ですよ、知ってます\\n　から。ちなみにですね、\\n　俺もどんなに綺麗な子や\\n　優しい子が来たって、\\n　亜沙先輩と離れる気ない\\n　ですから。それくらい\\n　本気なんで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't worry, I know. And for the record, no matter how pretty or how kind a girl comes along, I have no intention of leaving you, Asa-senpai. That's how serious I am.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟ちゃん……\\n　恥ずかしくない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-chan... Aren't you embarrassed?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あなたが先に言った\\n　セリフとほとんど一緒な\\n　はずですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I believe that was almost word for word what you said to me first...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからこんなに恥ずかし\\n　がってるんでしょ、\\n　ボクは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why I'm this embarrassed, okay...?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩の恥ずかしがった顔、\\n　可愛いから問題無しです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're cute when you're embarrassed, Senpai, so I see no problem.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううー……色々言い返し\\n　たいのに、言われたことが\\n　嬉しすぎて何も言い返せ\\n　ない……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuu... There's so much I wanna say back, but I'm so happy about what you said that nothing'll come out...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、こういうところも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See? That's cute, too.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり可愛い人\\nなんだよな、亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She really is an adorable person, Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc170_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日泊まっていきなさい。\\n　それから、当然この意味\\n　分かってるわよね、\\n　以上っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're staying over tonight. And you do know I'm not taking no for an answer, right? That is all!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……前言撤回。\\nやっぱり積極的な人なんだ\\nよな、亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...I take that back. She really is a forceful person, Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc170_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、泊まっていけって、\\n　いくらなんでも家の人が」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hang on, stay over? Surely your family would have something to say abou—\"",
+   "status": "done"
   },
   {
    "id": "sc170_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん、明後日まで\\n　出張中！つまり、この\\n　いつ何が起こっても\\n　おかしくない不安な\\n　現代家屋の中に、か弱き\\n　女の子が二人っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad's away on business till the day after tomorrow! In other words, in this scary modern home where anything could happen at any moment, there are just two frail, helpless girls!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩がいれば十分\\n　……嘘です、いや本当に\\n　嘘です！だからその手に\\n　した目覚まし時計を下ろ\\n　して下さいっ！持った\\n　ことあるけど、それ本当に\\n　重いですから！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"With you here, Asa-senpai, that's more than enough prote—I'm kidding! No, really, I'm kidding! So please put down that alarm clock! I've held that thing before, and it's seriously heavy!!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ答えは……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And your answer is...?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと何の……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Er, my answer to what...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こーたーえーはー？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your. An. Swer?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あぁぁ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Aaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "か弱い女の子がふたり、\\nと言われて。お父さんの\\n代わりに家を守れと\\n言われたら、断わっては\\n人間としてダメな気が\\nする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Two frail, helpless girls, she says. When I'm told to protect the house in her father's place, I get the feeling that refusing would make me a failure as a human being.",
+   "status": "done"
   },
   {
    "id": "sc170_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……でも、亜沙先輩\\n魅力的だしな……\\n一日ひとつ屋根の下で\\n耐えきれるだろうか。\\nいや、耐えてこそだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...But then, Asa-senpai is awfully charming... Can my heart hold out for a whole day under the same roof? No. Holding out is the whole point.",
+   "status": "done"
   },
   {
    "id": "sc170_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「分かりました、\\n　喜んでボディガード\\n　務めさせていただきます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Understood. I'd be delighted to serve as your bodyguard.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よろしい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good boy♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、その期待は\\nきっと外れない。\\n今にも鼻歌くらいは歌いだし\\nそうな機嫌のよさで、\\n亜沙先輩は言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And I'm sure that expectation won't be disappointed. Asa-senpai was in such a good mood, she looked ready to start humming any second.",
+   "status": "done"
   },
   {
    "id": "sc170_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さーてそれじゃあ、\\n　料理の腕振るっちゃいま\\n　しょうか。\\n　お母さん帰ってくるの、\\n　まだ当分かかりそうだから\\n　食べちゃいましょ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right then, time to show off my cooking skills! It'll be ages before Mom gets home, so let's go ahead and eat.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0051",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "相変わらず外れることの\\nない亜沙先輩の手料理を\\nしっかりとご馳走になり、\\n再び部屋でのんびりする。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I ate my fill of Asa-senpai's home cooking, which never misses the mark, and then we were back in her room, taking it easy.",
+   "status": "done"
   },
   {
    "id": "sc170_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜麻さん遅いですね……\\n　連絡もないですけど\\n　大丈夫かな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ama-san's late, isn't she...? She hasn't called, either. I hope she's all right...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、遅いといっても\\n　まだ八時も回ってないし。\\n　それにね、お母さんの場合\\n　あまりに遅いと国家権力が\\n　守ってくれるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I say late, but it's not even eight yet. Besides, when Mom's out too late, the authorities take care of her.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんですか、それ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's that supposed to mean?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「職質。でもって保護。\\n　何度確認の連絡が\\n　あったことか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The police stop her for questioning. And then take her into protective custody. I can't tell you how many calls we've had to confirm who she is...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……笑えませんね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That's not even funny...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんと、笑えない\\n　事実よねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, it's a fact, and it's really not funny.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、一切の\\n疑問も否定も挟む余地が\\nないという……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How should I put it? There's simply no room to doubt it or deny it...",
+   "status": "done"
   },
   {
    "id": "sc170_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば亜沙先輩。\\n　今日風呂って借りること\\n　できますかね？\\n　ダメなら近くの銭湯に\\n　行ってきますけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, Asa-senpai, would it be all right if I used your bath today? If not, I'll go to the public bath nearby.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「他の人ならともかく、\\n　稟ちゃんだもん。\\n　全然平気よ。\\n　やっぱり、一日でも\\n　入らないと気になる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd mind if it was anybody else, but it's you, Rin-chan. No problem at all. Does it bug you to skip even one day?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「明日、普通に学園\\n　ありますからね。\\n　カバンの方は楓が持って\\n　きてくれるって言って\\n　ましたけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, we have school tomorrow like normal. Kaede did say she'd bring my bag for me, though.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「制服は洗濯しておけば？\\n　うちには乾燥機が\\n　あるから、すぐに\\n　乾いちゃうわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why not throw your uniform in the wash? We've got a dryer, so it'll be dry in no time.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど……じゃあ、\\n　入っても大丈夫そう\\n　ですね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see... Then I guess I can go ahead and get the bath ready.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　先に行って待っててね、\\n　稟ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep. You go on ahead and wait for me, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ん……今のはどういう\\n意味だ？\\n先に行って待っててって\\nことは、後で先輩も来るって\\nいうわけで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hm... What did she mean by that? If I'm supposed to go on ahead and wait, then that means Senpai's coming along later...",
+   "status": "done"
   },
   {
    "id": "sc170_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ああ、着替えを持って\\n来てくれるってことだな。\\nじゃあお言葉に甘えて、\\n風呂を借りることにしよう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, she must mean she'll bring me a change of clothes. In that case, I'll take her up on it and borrow the bath.",
+   "status": "done"
   },
   {
    "id": "sc170_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一日の終わりには、やっぱり\\n風呂に入らないとな……\\n布団に入ったときの感じが\\n全然違う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You just have to end the day with a bath... It makes all the difference when you crawl into your futon.",
+   "status": "done"
   },
   {
    "id": "sc170_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体を洗うためのスポンジを\\n借りて、泡立て始める。\\n全身をくまなく洗い、\\n髪を洗い……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But first, a guest ought to earn his bath by scrubbing the tub. Sleeves rolled up, I borrow a sponge and start working up a lather. I scrub every last inch of it, the rim, the corners...",
+   "status": "done"
   },
   {
    "id": "sc170_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りーんちゃーん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩、着替えなら\\n　そこのところに置いて\\n　おいてください……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Senpai, if it's the change of clothes, please just leave it over there...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "がらがらがらっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rattle, rattle, slam!",
+   "status": "done"
   },
   {
    "id": "sc170_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっ……あ、亜沙先輩！\\n　いきなり開けるのは\\n　さすがに悪ふざけが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wha—A-Asa-senpai! Don't you think bursting in here with a scrub brush is taking the joke a bit far...?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、\\n　稟ちゃんと一緒に\\n　入りたいんだもん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I wanna do the scrubbing with you, Rin-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしてもしかして、\\nと思っていたとおりの展開に\\nなり……俺は恐る恐る目を\\n開ける。まさにそのとき……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "One foam fight later, I wipe the suds from my eyes and look around—both of us white from head to toe. At that very moment...",
+   "status": "done"
   },
   {
    "id": "sc170_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーちゃーん、\\n　ただいまー♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aa-chaaan, I'm hooome♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その突然の声に飛び上がる。\\nなんというか、古典的表現で\\nいくなら、口から心臓飛び\\n出そうになった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I jump at the sudden voice. To use the classic expression, my heart just about leapt out of my mouth.",
+   "status": "done"
   },
   {
    "id": "sc170_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お母さん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mom!?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ついさっき、遅いねと\\n話していたばかりの人。\\nその人がこの状況で、\\n扉一枚隔てた場所にいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The very person we had just been saying was late. And now, with us in this state, she's standing one door away.",
+   "status": "done"
   },
   {
    "id": "sc170_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえねえ？\\n　玄関に靴あったけどー、\\n　りっちゃん来てるのー？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, heeey? There were shoes by the front doooor. Is Ricchan heeere?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。ボクの部屋に\\n　いるはずだけど、\\n　も、もしかしたらコンビニ\\n　でも行ったかなぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. He oughta be in my room, but, m-maybe he went out to the convenience store or something...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……\\n　俺、靴置きっぱなし……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... My shoes are still sitting there...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「サンダル履いて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He wore sandals...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかぁ、やっぱり、\\n　りっちゃん来てるんだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I seee, so Ricchan is here after all.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。\\n　あとで会わせるから……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. I'll bring him to say hi later, so...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうだ、\\nその調子だ亜沙先輩。\\nあとで挨拶うかがい\\nますんで、どうぞ今は黙って\\n見逃して下さい、亜麻さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's it, keep it up, Asa-senpai. I'll come and pay my respects later, Ama-san, so for now, please say nothing and let us go.",
+   "status": "done"
   },
   {
    "id": "sc170_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふんふふ〜ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm-hm-hmmm♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、こちらの期待とは\\n正に逆。出て行くどころか\\n鼻歌を歌いだす亜麻さん。\\nそれになにやらゴゾゴゾと\\n音がするのが非常に不気味。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But the exact opposite of what we're hoping for happens. Far from leaving, Ama-san starts to hum. And there's a rummaging sound along with it, which is extremely unsettling.",
+   "status": "done"
   },
   {
    "id": "sc170_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お母さん……？\\n　どうかした……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mom...? What's going on...?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさかとばかりに\\n尋ねる亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai asks as if to say, she wouldn't, would she?",
+   "status": "done"
   },
   {
    "id": "sc170_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その質問に答えるような\\n抜群のタイミングで……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And as if in answer to that question, with impeccable timing...",
+   "status": "done"
   },
   {
    "id": "sc170_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっ邪魔しま〜す♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Coming iiin♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "扉が開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The door opened.",
+   "status": "done"
   },
   {
    "id": "sc170_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜麻さんは銭湯でもない\\nのに戦闘態勢だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The only thing in here to battle was bathtub grime, but Ama-san had come in full battle gear: rubber boots, swimming goggles, and a scrub brush in each hand.",
+   "status": "done"
   },
   {
    "id": "sc170_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お母さん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Mom!?\"",
+   "status": "done"
   },
   {
    "id": "sc170_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やっぱり、りっちゃん\\n　ここにいた♪\\n　こんばんわ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I knew Ricchan was in here♪ Good eeevening♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お、お邪魔してます……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"P-Pardon the intrusion...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "な、なんといいますか……\\n世間の女性陣が羨ましがる\\nナイスなプロポーション\\nなんですが……肌とかも\\n凄く綺麗だし……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "H-How should I put this...? That's a brush stance that would make homemakers the world over green with envy... Even her goggles are polished to a gorgeous shine...",
+   "status": "done"
   },
   {
    "id": "sc170_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、こら稟ちゃん見るな！\\n　見ちゃダメー！！\\n　見たいならボクのを\\n　見てなさいーっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Rin-chan, don't look! No looking!! If you wanna admire somebody's scrubbing, admire mine!!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、あ〜ちゃんたらぁ。\\n　こんなおばさんにまで\\n　嫉妬してたら、りっちゃん\\n　かわいそうだよ。\\n　街中歩けなくなっちゃう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Aa-chan, honestly. If you get jealous even over an old lady like me, I feel sorry for Ricchan. He won't be able to walk down the street anymore.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いいいえ……\\n　あ、亜麻さん、本当に\\n　一児の母ですか……？\\n　ぜ、全然そう見えないん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-N-Not at all... A-Ama-san, are you really somebody's mother...? Y-You don't look it in the slightest...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ありがと、りっちゃん♪\\n　でもダメですよ。\\n　そういう言葉は、\\n　たとえお世辞でも、\\n　恋人さんに言って\\n　あげなくちゃ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you, Ricchan♪ But that's a no-no. Even if you're only being polite, you have to save words like that for your girlfriend.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ね、あ〜ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiight, Aa-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc170_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それは\\n　その通りなんだけど、\\n　い、いいからお母さん、\\n　早く出てってっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That's absolutely true, but, n-never mind that, Mom, just get out already!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、あーちゃんズルイ。\\n　ほら、親子三人で、\\n　洗いっこしよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Awww, no fair, Aa-chan. Come on, let's all scrub the tub together, one big happy family.\"",
+   "status": "done"
   },
   {
    "id": "sc170_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、あの、\\nさすがにそれは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No, um, I really don't think there's room in here...",
+   "status": "done"
   },
   {
    "id": "sc170_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さん……自覚がない\\n　にも程というものがあるん\\n　だからね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mom... There's a limit to how clueless a person can be, y'know...\"",
+   "status": "done"
   },
   {
    "id": "sc170_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、こら稟ちゃん！\\n　だから見るならボクの\\n　見なさい！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And hey, Rin-chan! I told you, if you're gonna watch somebody, watch me!\"",
+   "status": "done"
   },
   {
    "id": "sc170_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、\\n　やっぱり仲いいね。\\n　りっちゃんと\\n　あ〜ちゃん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, you two really do get along, Ricchan and Aa-chan♪\"",
+   "status": "done"
   }
  ]
 }

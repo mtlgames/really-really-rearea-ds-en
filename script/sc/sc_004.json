@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだか\\n　ドキドキしますね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-My heart is beating a little fast...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供みたいに\\n真剣な目をした楓に、\\nつい口元を緩めてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's eyes were as earnest as a child's, and I couldn't help but smile.",
+   "status": "done"
   },
   {
    "id": "sc004_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目前にそびえる白亜の校舎。\\nまだ設立間もない\\nその建物は、いかにもな\\n新しさをその白さで\\n表していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The white school building towered in front of us. It hadn't been standing for long, and its whiteness made it look every bit as new as it was.",
+   "status": "done"
   },
   {
    "id": "sc004_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「試験に来たとはいっても、\\n　あの時はまだ部外者だった\\n　しなあ。\\n　いざ入学するとなると\\n　やっぱり違うな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We came here for the exam, but we were still outsiders then. It really does feel different when you're about to become a student here.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ学園。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Verbena Academy.",
+   "status": "done"
   },
   {
    "id": "sc004_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "作られてからまだ四年ほど\\nしか経っていない、\\n歴史も建物も設備も、\\nすべてが新しい新設校。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A brand-new school, founded only about four years ago. Its history, its buildings, its facilities: everything about it is new.",
+   "status": "done"
   },
   {
    "id": "sc004_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "約十年前の開門をきっかけ\\nとして、世界はその変貌に\\n早急に対応する必要が\\n生じた。\\nそしてその結果の一つが\\nこの学園だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the Opening of the Gates about ten years ago, the world was forced to adapt in a hurry to its own transformation. This academy is one of the results.",
+   "status": "done"
   },
   {
    "id": "sc004_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "神族と魔族。\\nすでに当たり前となっている\\n人とは違う種族の存在。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Gods and devils. The existence of races other than humans, which everyone takes for granted by now.",
+   "status": "done"
   },
   {
    "id": "sc004_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "魔法という、\\n人には使うことの出来ない\\n未知の力。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Magic, an unknown power that humans can't use.",
+   "status": "done"
   },
   {
    "id": "sc004_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までの常識を覆す\\nそれらのものの突然の\\n登場によって、人間界の\\n未来は、誰も予想して\\nいなかった白紙の世界へと\\n向かいつつある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With the sudden appearance of these things that overturned all common sense, the future of the Human Realm is heading for a blank page that nobody ever foresaw.",
+   "status": "done"
   },
   {
    "id": "sc004_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな予想外の未来へと\\n対応するための学園。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "This is an academy made to deal with that unforeseen future.",
+   "status": "done"
   },
   {
    "id": "sc004_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "人間・神族・魔族が共に\\n勉学に励む空間。\\nそして、魔法というものに\\n対する知識と制御法を\\n正しく教える学び舎。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A place where humans, gods and devils study side by side. And a school that teaches the right knowledge of magic, and how to control it.",
+   "status": "done"
   },
   {
    "id": "sc004_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "似たような学園は各地で\\n作られつつあるが、\\nそのすべての見本と\\nなっている最初の学園だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Similar academies are being built all over, but this was the very first, the model for all the rest.",
+   "status": "done"
   },
   {
    "id": "sc004_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすがというか……\\n　やっぱり他の種族が\\n　多いな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess that's Verbena for you... There really are a lot of people from the other races.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "駅の方から歩いてくる同じ\\n制服の集団を眺める俺に、\\n楓は少し驚いたような顔で\\n同意する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was watching the crowd in the same uniform as ours walking up from the station. Kaede agreed, looking a little surprised.",
+   "status": "done"
   },
   {
    "id": "sc004_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当ですね……\\n　前の学校じゃ考えられない\\n　光景です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There really are... You would never have seen this at our old school.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "比率的にはまだまだ\\n人間の方が上だけれど、\\nもう数年もすれば\\n五分五分くらいになるのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Humans were still in the majority, but in a few more years it might be about fifty-fifty.",
+   "status": "done"
   },
   {
    "id": "sc004_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃ、俺達も\\n　初登校といきますか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, shall we head in for our first day?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑顔で頷く楓と一緒に\\n校門をくぐる。\\nこれからの新しい学園生活、\\nその第一歩で。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Together with Kaede, who nodded with a smile, I walked through the school gate. It was the first step of our new school life.",
+   "status": "done"
   },
   {
    "id": "sc004_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ、これだけ\\n　他種族がいるなら、\\n　同じクラスにも\\n　当然なるってことだよな。\\n　いったいどんなクラスに\\n　なるんだか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, with this many people from other races, of course we'll have some in our class too. I wonder what kind of class it'll be.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　また……クラス……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... our class... again...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は小さく何かを言おうと\\nするものの、言い切る前に、\\nその顔を真っ赤にして\\n俯いてしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede tried to say something in a small voice, but before she could finish, her face turned bright red and she looked down.",
+   "status": "done"
   },
   {
    "id": "sc004_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？\\n　どうかしたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm? Is something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、\\n　なんでもないです……\\n　あ、あそこでみたい\\n　ですね、クラス発表っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, it's nothing... Ah, i-it looks like the class lists are over there!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ごまかすみたいに楓が\\n視線を向けた先には\\nかなりの人だかり。\\nどうやら間違いない\\nみたいだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede looked away, as if to change the subject, and where she was looking there was quite a crowd. That had to be it.",
+   "status": "done"
   },
   {
    "id": "sc004_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "と同時に、こっちを見ている\\n男子が周囲にやたらと\\n多いことに気が付く。\\nまあこれもいつものことだ。\\n楓くらいの美少女を見れば\\n普通の男子ならまず間違い\\nなく視線を向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the same time, I noticed an awful lot of boys around us looking our way. Well, that's nothing new either. When there's a girl as beautiful as Kaede, any normal boy is all but sure to look.",
+   "status": "done"
   },
   {
    "id": "sc004_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「他の種族も、女性に対する\\n　好みっていうのは\\n　やっぱり変わらない\\n　もんなんだなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess taste in girls is the same for the other races too...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　どうかしましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, is something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、なんでもないよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's nothing.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "足を止めていた俺を律儀に\\n待っていてくれた楓に\\n笑いかけると、俺は再び\\n足を進めだす。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'd stopped walking, and Kaede had faithfully waited for me. I smiled at her and started off again.",
+   "status": "done"
   },
   {
    "id": "sc004_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さて、記念すべき\\nバーベナ学園生活の始まり。\\nまずは何が飛び出すか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now then, the start of our momentous life at Verbena Academy. What would pop out first?",
+   "status": "done"
   },
   {
    "id": "sc004_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り〜んく〜ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin-kuuun♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなん出ましたー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, THAT popped out.",
+   "status": "done"
   },
   {
    "id": "sc004_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん？\\n　どうかしましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun? Is something wrong?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やり直しを要求する……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I demand a do-over...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は軽く頭を左右に振って\\n気を取り直す。うん。何か\\nおぞましいものを見た気も\\nするがきっとやっぱり\\n気のせいだ。\\nだって記憶に残ってない\\nもん。まったくないもん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave my head a light shake and pulled myself together. Yep. I feel like I saw something horrifying, but it must have been my imagination after all. I mean, I have no memory of it. None at all.",
+   "status": "done"
   },
   {
    "id": "sc004_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「１−Ｂは……\\n　間違いなくここ\\n　だよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Class 1-B... This has to be the place...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "上に表示されたクラス名を\\nしっかりと確認し、\\n俺はドアに手をかける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I made good and sure of the class name displayed above, then put my hand on the door.",
+   "status": "done"
   },
   {
    "id": "sc004_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "三年にも渡る新たな\\n学園生活。その始まり。\\n最初の一歩。\\nこれから一年間、今この\\nドアの向こうにいる\\n連中と付き合っていく\\nことになる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A new school life that would last three whole years. The beginning of it. The very first step. For the next year, I'd be spending my time with the people on the other side of this door.",
+   "status": "done"
   },
   {
    "id": "sc004_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからどんな三年間が\\n始まるのか、どんな連中と\\n付き合っていくことに\\nなるのか。\\n不安と期待を半々に、\\n俺はドアを一気に開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of three years were about to begin, and what kind of people would I be spending them with? Half anxious and half excited, I threw the door open.",
+   "status": "done"
   },
   {
    "id": "sc004_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り〜んく〜ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin-kuuun♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん？\\n　やっぱりどうか\\n　しましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun? Is something wrong after all?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、そこら辺に\\n　バット落ちてないか。\\n　出来れば釘バットが\\n　望ましい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, is there a bat lying around here somewhere? Preferably a nail bat.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、どうぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, here you are.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あるんかいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You actually HAVE one!?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんの望むもの\\n　ですから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's what you wanted, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓さん。\\nあなたは一体どんな高みに\\n辿り着こうとしているの\\nですか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede-san. Just what heights are you trying to reach...?",
+   "status": "done"
   },
   {
    "id": "sc004_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあなんだ……\\n　さすがに刃傷沙汰に\\n　するのはまずいよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, you know... I guess bloodshed would be going a bit too far.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は流れる冷や汗を\\nごまかしながら、それを\\n見なかったことにする。\\nその時──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tried to hide the cold sweat running down my face and pretended that I hadn't seen the thing. And at that moment—",
+   "status": "done"
   },
   {
    "id": "sc004_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、稟くんったら\\n　ひどいんだからぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun, you're such a meanie!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "歴史が動いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "History was made.",
+   "status": "done"
   },
   {
    "id": "sc004_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「女の子を邪険にすると、\\n　バチ当たっちゃうぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you're cold to a girl, you'll be punished for it, you know!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0053",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日から一緒の学校でぇ、\\n　一緒のクラスだなんて、\\n　樹、嬉しさいっぱい\\n　夢いっぱ〜い♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Starting today, we're in the same school, and the same claaass! Itsuki's just bursting with joy and dreeeams♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0055",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えいっ、抱き♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here goes, huggies♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0057",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟くん！？\\n　しっかり、しっかりして\\n　下さい！\\n　い、今すぐ救急車を\\n　呼びますからー！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"R-Rin-kun!? Hang on, please hang on! I-I'll call an ambulance right away!!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、稟くんったら\\n　何かしゃべってくれても\\n　いいのにぃ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun, you could at least saaay something!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日のこの日を\\n　半年前から、\\n　指折り数えて\\n　待ってたんだからぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've been counting the days on my fingers for half a year, just waiting for today!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは俺の息の根を\\n止める日を待ち望んでいた\\nということか……\\n本人の意思にかかわらず、\\nこれは殺人的だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So she'd been looking forward to the day she'd finish me off... Whether she meant it or not, this was lethal.",
+   "status": "done"
   },
   {
    "id": "sc004_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉樹。\\n　稟くん一直線の、\\n　花も恥らう乙女でーす」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm Itsuki Midoriba. A maiden who only has eyes for Rin-kun, and so fair that even the flowers blush!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目の前で必要以上に笑顔を\\n振り撒く、鼻も恥らう\\n緑葉樹……だめだ、何か\\n気が遠くなる……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There in front of me, flashing far more smiles than necessary, was Itsuki Midoriba, so foul that even my nose blushed... It's no good, I feel faint...",
+   "status": "done"
   },
   {
    "id": "sc004_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これはいったいどういう\\n嫌がらせだ。\\nご丁寧に夏服で、\\n露出度並びに密着度まで\\nアップさせやがって！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What kind of harassment was this!? She'd even gone out of her way to wear the summer uniform, just to cling to me with more freedom of movement!",
+   "status": "done"
   },
   {
    "id": "sc004_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "現在目の前にいる人物が\\n生物学的に女子だとしても、\\n俺は……俺は認められ\\nないっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even if the person in front of me right now is, biologically speaking, a girl, I... I refuse to accept it!",
+   "status": "done"
   },
   {
    "id": "sc004_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの、稟くん……\\n　この方とはどんな\\n　関係で……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um, Rin-kun... What kind of relationship do you have with this person...?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ俺が聞きたい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's what I'd like to know...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんな関係♪\\n　り〜んくん♪\\n　再び抱きっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"This kind♪ Riiin-kun♪ Huggies again♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0069",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんな時、どんな顔すれば\\nいいか分からないよっ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know what kind of face to make at a time like this!",
+   "status": "done"
   },
   {
    "id": "sc004_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、稟くんったらぁ。\\n　そんな暗い顔、\\n　似合わないぞっ。\\n　ほら笑顔、え・が・お♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun, you! Such a gloomy face doesn't suit you! Come on, smile, S-M-I-L-E♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑えばいいのか！\\nここで笑えと俺に\\n言うのかっ！？\\nそれはある種の暴力\\nだったりしませんかあっ！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I should just smile!? You're telling me to smile, here and now!? Doesn't that count as a form of violence!?",
+   "status": "done"
   },
   {
    "id": "sc004_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと、あの、\\n　その、あの、その、\\n　あのその……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, well, er, um, well, um, er...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、個性的で可愛らしい\\n　方ですよね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sh-She's a very unique and adorable person, isn't she♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その無理やりな\\n　♪マークをまず\\n　外してくれっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"First of all, please take off that forced ♪ of yours!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そもそも、個性的という\\n言葉の範囲には限度が\\nありますから、楓さん……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's only so much ground the word \"unique\" can cover, you know, Kaede-san...",
+   "status": "done"
   },
   {
    "id": "sc004_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、緑葉さんも\\n　女の子ですし、\\n　その気持ちは大切に\\n　扱ってあげてほしい\\n　ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But Midoriba-san is a girl too, and I'd like you to treat her feelings with care.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これから、\\n　よろしくお願いしますね、\\n　緑葉さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I look forward to getting to know you, Midoriba-san.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って、柔らかな笑顔を\\n浮かべる楓。\\nなんというか、楓がいかに\\nいい子なのか、こういう\\nときに思い知らされるよな、\\nほんと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Kaede smiled softly. It's moments like this that really bring home to me what a good person she is.",
+   "status": "done"
   },
   {
    "id": "sc004_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん……\\n　もう、可愛すぎっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan... Oh, you're just too cute!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあぁっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeek!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "勢いに身を任せ楓へと\\n抱きつこうとする緑葉。\\nなぜだろう。\\n女同士のはずなのに、\\nこいつと楓を抱きつかせると\\n思うとなぜだか無性に\\n腹が立つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Carried away by her own momentum, Midoriba went to hug Kaede. I wondered why. They were both girls, and yet the thought of letting this one hug Kaede made me inexplicably furious.",
+   "status": "done"
   },
   {
    "id": "sc004_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓と緑葉の間に、\\n強引にその身を\\n滑り込ませた。\\n瞬間──\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I forced my way in between Kaede and Midoriba. And in that instant—",
+   "status": "done"
   },
   {
    "id": "sc004_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ズボンのポケットの\\n中にある何かが、\\n強烈な光を放ち始める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something in my trouser pocket began to give off a powerful light.",
+   "status": "done"
   },
   {
    "id": "sc004_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだ、これ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What is this!?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "慌てて取り出してみれば、\\nそれは紅葉の葉が\\nあしらわれた小さな細い\\n棒状のアクセサリー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hurriedly pulled it out. It was a small, thin, stick-shaped accessory, decorated with maple leaves.",
+   "status": "done"
   },
   {
    "id": "sc004_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時、紅葉おばさんの\\n格好をした魔女ッこに\\n渡されたアクセサリー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The accessory I'd been given back then by the magical girl dressed up as Momiji-san.",
+   "status": "done"
   },
   {
    "id": "sc004_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅葉おばさん？\\n渡された？\\n魔女ッこ……楓……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji-san? Given to me? Magical girl... Kaede...",
+   "status": "done"
   },
   {
    "id": "sc004_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まるで、荷物の山を押さえ\\n込んでいた扉が急に\\n開かれたみたいに、\\n大量の記憶が頭の中に\\n流れ込んでくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if a door holding back a mountain of luggage had suddenly been opened, a flood of memories came pouring into my head.",
+   "status": "done"
   },
   {
    "id": "sc004_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "封じ込まれていた記憶が\\n蘇ってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The memories that had been sealed away came back to life.",
+   "status": "done"
   },
   {
    "id": "sc004_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうか、これが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I see, so this is...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓……紅葉が語っていた\\n記憶の歪。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The distortion in the memories that Kaede... that Momiji had told us about.",
+   "status": "done"
   },
   {
    "id": "sc004_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "このアクセサリーに\\n込められた力か、\\nこのときだけは、\\n『楓の記憶世界の土見稟』で\\nなく、『現実世界の土見稟』\\nでいられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe it was the power contained in this accessory. For this moment only, I could be not \"the Rin Tsuchimi of Kaede's memory world\" but \"the Rin Tsuchimi of the real world\".",
+   "status": "done"
   },
   {
    "id": "sc004_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "歪を直すことが出来る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I could put the distortion right.",
+   "status": "done"
   },
   {
    "id": "sc004_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "幸い、今回の歪はあまりに\\n明確すぎるし、さっき\\nもらったキーワードで\\n充分対応できそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Luckily, this distortion was all too obvious, and it looked like the keywords we'd just been given would be more than enough to deal with it.",
+   "status": "done"
   },
   {
    "id": "sc004_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　ちょっとやってみるか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right then, let's give it a try.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きゃあぁっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Eeeek!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「残念そこまで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, that's as far as you go.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、稟くんったらぁ、\\n　自分から抱きつかれに\\n　きてくれるなんて……\\n　大胆なんだからぁ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, Rin-kun, you! Coming over to get hugged all on your own... You're so booold!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なぜだろう。\\n女同士のはずなのに、\\nこいつと楓を抱きつかせると\\n思うとなぜだか無性に\\n腹が立つ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I wondered why. They were both girls, and yet the thought of letting this one hug Kaede made me inexplicably furious.",
+   "status": "done"
   },
   {
    "id": "sc004_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……そもそもこれこそが\\nまず大前提なんだが……\\n本当に女か？こいつ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Actually, there was a much more basic question to settle first... Is this one really a girl?",
+   "status": "done"
   },
   {
    "id": "sc004_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一瞬確認してみる\\nべきだろうか、なんて\\n危険な考えも浮かぶものの、\\nたとえ答えがどっちで\\nあったにせよ泣きたく\\nなりそうなのでやめて\\nおこう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "For a second, I had the dangerous idea of demanding to see some ID. But whichever way the answer turned out, I'd probably want to cry, so let's not.",
+   "status": "done"
   },
   {
    "id": "sc004_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、これから\\n　恋のライバルとして\\n　よろしくね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede-chan, let's be good rivals in love from now on, okay♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あうぅ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Auuu...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから！\\n　そこに俺の意思とか\\n　選ぶ権利とかそーいった\\n　ものはないのかとっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey! Don't I get a say in this!? Or the right to choose, or anything like that!?\"",
+   "status": "done"
   },
   {
    "id": "sc004_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、どう返答していいか\\n分からないのだろう。\\nその顔に困ったような笑顔と\\n汗を張り付かせ小さく\\nうめいているその前で、\\n俺は必死に緑葉の身体を\\n引き剥がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede probably didn't know how to answer. While she groaned faintly, with a troubled smile and beads of sweat stuck to her face, I desperately peeled Midoriba off me.",
+   "status": "done"
   },
   {
    "id": "sc004_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人共を隷属させる\\n　義務ならあるかもよん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe not, but you might just have a duty to make us both your loyal followers, teehee.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……すいません。\\n入学式前の退学届って\\n有効でしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Excuse me. Is a withdrawal form valid before the entrance ceremony...?",
+   "status": "done"
   },
   {
    "id": "sc004_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "三年にも渡る新たな\\n学園生活。その始まり。\\n最初の一歩。\\nこれから一年間、\\n今この目の前にいる連中と\\n付き合っていくことになる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A new school life that would last three whole years. The beginning of it. The very first step. For the next year, I'd be spending my time with the people right here in front of me.",
+   "status": "done"
   },
   {
    "id": "sc004_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「誰か嘘だと\\n　言って下さい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Somebody, please tell me this is a lie...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと……\\n　う、嘘だと思いますよ、\\n　きっと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... I-I'm sure it's a lie. Probably.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "根拠のない慰めは\\nいりません……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't need comfort with nothing to back it up...",
+   "status": "done"
   },
   {
    "id": "sc004_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り〜んくん♪\\n　何度でも抱きっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin-kun♪ Huggies as many times as you like♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんというか、\\n　人間の環境適応能力って\\n　凄いよな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You know, the human ability to adapt to one's environment is really something...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もはや無我の境地。\\n悟りの世界。別名諦め。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had reached a state of perfect selflessness. The realm of enlightenment. Also known as giving up.",
+   "status": "done"
   },
   {
    "id": "sc004_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の横で、\\n楓は困ったような笑みを\\n浮かべている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Beside me, Kaede was wearing a troubled smile.",
+   "status": "done"
   },
   {
    "id": "sc004_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと、あの、\\n　その、あの、その、\\n　あのその……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, well, er, um, well, um, er...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな楓の言葉と同時、\\nポケットのアクセサリーが\\n輝きだす。\\nそして、また流れ込んで\\nくる現実の記憶。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At the same moment as Kaede's words, the accessory in my pocket began to shine. And once more, memories of reality came flowing in.",
+   "status": "done"
   },
   {
    "id": "sc004_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、今度こそ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, this time for sure!\"",
+   "status": "done"
   },
   {
    "id": "sc004_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからそこまでだと\\n　言ってるだろうに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I keep telling you, that's as far as you go...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったら稟くーん♪\\n　私様の胸の中に\\n　よーこそーっ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In that case, Rin-kuuun♪ Weeelcome to the great lady Itsuki's embrace♪\"",
+   "status": "done"
   },
   {
    "id": "sc004_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺の無念の中に\\n　ようこそ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Welcome to my disgrace...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと……\\n　だ、大丈夫ですよ。\\n　純粋な好意からのもの\\n　ですから。間違いなく」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... I-It's all right. It comes from pure affection. Without a doubt.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "根拠のある慰めも\\n虚しいです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Comfort with something to back it up feels just as empty...",
+   "status": "done"
   },
   {
    "id": "sc004_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「非常に申し訳ないが楓、\\n　この間違いだけは\\n　勘弁してくれ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm terribly sorry, Kaede, but this is one mistake I really can't let you get away with...\"",
+   "status": "done"
   },
   {
    "id": "sc004_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あまりにも分かり\\n　易すぎるけれど、\\n　樹は女じゃない。\\n　女でいられても正直困る」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's almost too obvious, but Itsuki is not a girl. And frankly, I'd be in trouble if he were.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "澄んだ何かが割れる音が\\n響いた。まるで今までの\\n世界が砕け散った……\\nそんなイメージを連想\\nさせるような音が。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was a clear sound of something breaking. A sound that made me think... that the whole world up to now had shattered.",
+   "status": "done"
   },
   {
    "id": "sc004_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これで、樹が男に戻った\\n　世界になるわけか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So now we get a world where Itsuki is back to being a guy, huh.\"",
+   "status": "done"
   },
   {
    "id": "sc004_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の呟きに\\n応えるように、\\nアクセサリーが光を\\n失っていく。\\nそして意識が霧の中を\\n歩くように薄まり始める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As if in answer to my murmur, the light faded from the accessory. And my consciousness began to grow thin, as if I were walking into a fog.",
+   "status": "done"
   },
   {
    "id": "sc004_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "目覚めた時はきっとまた、\\n楓の記憶世界の住人に\\nなっているんだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I wake up, I'll surely be a resident of Kaede's memory world again.",
+   "status": "done"
   },
   {
    "id": "sc004_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までよりも少しだけ\\n現実よりの……\\n思い出の住人に……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A resident of memories... just a little closer to reality than before...",
+   "status": "done"
   }
  ]
 }

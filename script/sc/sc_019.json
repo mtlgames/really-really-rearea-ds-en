@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんとか、はあ……\\n　はあ……撒いた……か？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Did we... haah... haah... shake them off...?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず……\\n　はあ……大丈夫、\\n　そう……はあ……\\n　です……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For now... haah... we seem to be... haah... all right...\"",
+   "status": "done"
   },
   {
    "id": "sc019_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すっかり切れた呼吸を\\nなんとか整えつつも、周囲を\\n見る。やたらと走り回って\\nきたせいだろうか、この道に\\nいたはずの連中も増援として\\n移動したようで見当たら\\nない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I got my ragged breathing under control somehow and looked around. Maybe it was thanks to all that running about, but the guys who should have been on this street were gone. They must have been called away as reinforcements.",
+   "status": "done"
   },
   {
    "id": "sc019_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「中々スリリングな\\n　マラソンだったよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was a pretty thrilling marathon, wasn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あんな全速力で\\n　マラソンが出来たら世界が\\n　狙えてしまうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-If you can run a marathon flat out like that, you could go for a world title!\"",
+   "status": "done"
   },
   {
    "id": "sc019_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれくらいの速度なら\\n　大丈夫だよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'd be fine at a speed like that.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええい、\\n　この体力無尽蔵娘があっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Argh, you and your bottomless stamina!\"",
+   "status": "done"
   },
   {
    "id": "sc019_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "運動は苦手なくせに、なぜか\\nスタミナは凄いんだよなあ。\\nフルマラソン担当なら、\\n陸上部でもいけるだろうに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's bad at sports, and yet for some reason her stamina is incredible. If they put her in charge of full marathons, she could even make it on the track team.",
+   "status": "done"
   },
   {
    "id": "sc019_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でもまあ、無事に\\n　辿り着いたか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, anyway, we made it here safely.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "現状を正式に把握し、\\nやっと安堵の息を吐く俺に、\\n桜はちょっと困ったように\\n微笑んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I finally took in where we were and let out a sigh of relief, Sakura gave me a slightly troubled smile.",
+   "status": "done"
   },
   {
    "id": "sc019_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……でも、本当に凄いね。\\n　あの人達まだ頑張って\\n　るんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...They really are amazing, though. Those people are still trying their best.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん、とっくに\\n　誰かのものになってる\\n　のに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even though Kaede-chan has belonged to someone for ages now.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さ、桜ちゃんっ。\\n　そ、それは！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Sakura-chan! Th-That's...!\"",
+   "status": "done"
   },
   {
    "id": "sc019_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "真っ赤になって言葉の\\n先を止めようとする楓を\\n振り切り、桜は最後まで\\n言い切る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede turned bright red and tried to stop her from going on, but Sakura brushed her off and said it to the end.",
+   "status": "done"
   },
   {
    "id": "sc019_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「守ってあげてね、\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Protect her, okay, Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "軽い口調で紡がれたそれは、\\nけれども自分の気持ちを\\n土台にしたからこその強い\\n意味があった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She said it lightly. But it was built on her own feelings, and that gave it a powerful meaning.",
+   "status": "done"
   },
   {
    "id": "sc019_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しっかりと強い視線で\\n俺を見つめながら、\\nまっすぐな言葉で伝えられる\\n桜の願い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With her eyes fixed firmly on me, Sakura told me her wish in the plainest of words.",
+   "status": "done"
   },
   {
    "id": "sc019_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは……俺と桜が\\nあの夕焼けの教室で\\n交わした約束が、今日まで\\nつながっていることを\\n示すものだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It showed that... the promise Sakura and I made in that classroom at sunset was still alive today.",
+   "status": "done"
   },
   {
    "id": "sc019_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「任せてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Leave it to me.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じく軽い口調での返答。\\nあの日の約束を胸の中で\\nしっかりと確認しながらの\\nその言葉を、桜は満足そうな\\n笑顔で聞いてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I answered just as lightly, while in my heart I made sure of the promise we'd made that day. Sakura listened with a satisfied smile.",
+   "status": "done"
   },
   {
    "id": "sc019_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、あの、\\n　それって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, um, what do you mean...?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を赤らめたままでポカンと\\nしている楓を見やり、\\n思ったままに口元を緩める。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked at Kaede, who was staring blankly with her face still red, and let my mouth relax into the smile it wanted.",
+   "status": "done"
   },
   {
    "id": "sc019_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "完璧超人とも称される楓の、\\n少しだけ抜けているところの\\nある素顔。こういう姿を\\n知っているからこそやっぱり\\n思う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "They call her the perfect superhuman, but this was the real Kaede, just a little bit scatterbrained. And because I know this side of her, I can't help thinking it.",
+   "status": "done"
   },
   {
    "id": "sc019_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "隣にいて見ていたい。\\nもっといろんな顔を見せて\\nほしいと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I want to be next to her and watch her. I want her to show me many more faces.",
+   "status": "done"
   },
   {
    "id": "sc019_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかし、桜まで付き合って\\n　逃げなくてよかったん\\n　だけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You know, you didn't have to go and run away with us, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は照れくささから赤らんで\\nしまいそうな顔を楓から\\n背けると、そのまま桜へと\\n向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was embarrassed enough that my face was about to turn red, so I looked away from Kaede and over at Sakura.",
+   "status": "done"
   },
   {
    "id": "sc019_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、楽しくなかった？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But wasn't it fun?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私はちょっと楽しかった\\n　よ。子供の頃に遊んだ、\\n　鬼ごっこみたいで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I had a little bit of fun. It was like when we used to play tag as kids.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それは……あったかも\\n　しれませんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now that you say it... maybe it was, a little.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少しばかり、身の危険も\\n　感じたけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I also felt just a little bit in danger of my life.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ちょっとした\\n　税金みたいなものだよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you can think of it as a sort of small tax.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは、\\n　いっぱい苦労して、\\n　いっぱい頑張るから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You go through a lot of hardship, Rin-kun, and you try a whole lot.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと、\\n　いっぱい幸せになれるよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I'm sure you'll become a whole lot happy.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "飾らない言葉……\\nだからこそ、桜が俺のことを\\n大切に思ってくれる気持ちが\\n伝わる。けれど、ひとつだけ\\n言いたい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Simple, unadorned words... And that's exactly why they told me how much Sakura cares about me. But there was just one thing I wanted to say.",
+   "status": "done"
   },
   {
    "id": "sc019_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと違うな。\\n　俺は幸せになるんじゃ\\n　なくて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's not quite right. I'm not going to become happy...\"",
+   "status": "done"
   },
   {
    "id": "sc019_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟くん………？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin-kun...?\"",
+   "status": "done"
   },
   {
    "id": "sc019_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「幸せにしてもらえるんだ、\\n　きっと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Someone's going to make me happy. I'm sure of it.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah...\"",
+   "status": "done"
   },
   {
    "id": "sc019_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言葉と一緒に掴んだ\\n小さな手のひら。\\nその手を引いて、\\n楓と一緒に歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I spoke, I took hold of a small hand. I tugged on it, and Kaede and I walked on together.",
+   "status": "done"
   },
   {
    "id": "sc019_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "向かう先には、見慣れた家。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ahead of us was the house we knew so well.",
+   "status": "done"
   },
   {
    "id": "sc019_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　それじゃあ、またね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. Well then, see you again.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺達をあえて\\nその場で見送る幼馴染みに\\n見送られて、住み慣れた\\n家へと歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our childhood friend made a point of staying where she was to see us off, and we walked toward the house where we'd lived for so long.",
+   "status": "done"
   },
   {
    "id": "sc019_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれだけ走りましたし、\\n　お腹すいてますよね\\n　稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You must be hungry after all that running, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は、ちょっと\\n　ボリュームのあるものに\\n　しますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll make something a little more filling today.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすが楓。言わなくても\\n　分かってくれてるようで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's Kaede for you. You know without my even saying it.\"",
+   "status": "done"
   },
   {
    "id": "sc019_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんのことですから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's you, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc019_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こうして幸せでいられる\\nなら、少しくらいは\\nこの税金も、払ってやっても\\nいいかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I get to stay this happy, maybe I don't mind paying a little of that tax now and then.",
+   "status": "done"
   }
  ]
 }

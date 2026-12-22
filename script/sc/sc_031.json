@@ -21,8 +21,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに授業終了直後、下校\\n時間の真っ只中。真っ先に\\n家へと帰ろうとする者。\\n遅れた理由を考えながら、\\n部活へと急ぎ走る者。\\n昼休み以上の賑やかな光景が\\nそこにはあった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Classes had only just ended, so it was the height of the rush home. Some were racing to be first out the door. Others were running to their clubs, thinking up excuses for being late. The place was even livelier than at lunch.",
+   "status": "done"
   },
   {
    "id": "sc031_0001",
@@ -36,8 +36,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、この集団の中に\\n　楓の姿は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, is Kaede anywhere in this crowd...?\"",
+   "status": "done"
   },
   {
    "id": "sc031_0002",
@@ -51,8 +51,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普通これだけの集団の中から\\n一人の人間を捜し出すと\\nいうのはかなりの困難が\\n予想されるが、今回はその\\nターゲットが普通じゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Picking a single person out of a crowd this size would normally be quite a challenge, but this time the target isn't normal.",
+   "status": "done"
   },
   {
    "id": "sc031_0003",
@@ -66,8 +66,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉楓。\\n光陽学園どころか\\n光陽町のアイドルとも\\n言われている少女だ。\\nその目立ちっぷりは\\n尋常じゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou. They call her the idol not just of Koyo Academy, but of all Koyo Town. The way she stands out is no ordinary thing.",
+   "status": "done"
   },
   {
    "id": "sc031_0004",
@@ -81,8 +81,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "トレードマークともいえる\\n頭のリボンの色を\\n思い出しながら、\\nその人ごみの中をぐるりと\\n見回し……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Picturing the color of the ribbon in her hair, which is practically her trademark, I took a good look around the crowd...",
+   "status": "done"
   },
   {
    "id": "sc031_0005",
@@ -96,8 +96,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いない、か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not here, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc031_0006",
@@ -111,8 +111,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この場にはいないことを\\n確認する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I confirmed that she wasn't in this spot.",
+   "status": "done"
   },
   {
    "id": "sc031_0007",
@@ -126,8 +126,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「念のため、\\n　周囲の教室の中も\\n　覗いてみるかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe I'll check the classrooms around here too, just in case.\"",
+   "status": "done"
   },
   {
    "id": "sc031_0008",
@@ -141,8 +141,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わずかな可能性に\\nしがみ付きながら、\\n今度は窓から教室の中も\\n覗いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Clinging to that slim chance, I started peeking through the windows into the classrooms.",
+   "status": "done"
   },
   {
    "id": "sc031_0009",
@@ -156,8 +156,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結果は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And the result...",
+   "status": "done"
   },
   {
    "id": "sc031_0010",
@@ -171,8 +171,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この周囲には\\n　特にいないか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Doesn't look like she's anywhere around here...\"",
+   "status": "done"
   },
   {
    "id": "sc031_0011",
@@ -186,8 +186,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やはりＮＧ。\\n仕方ないな。\\nよし、他に行こう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "No good, as expected. Oh well. All right, on to the next place.",
+   "status": "done"
   },
   {
    "id": "sc031_0012",
@@ -201,8 +201,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc031_0013",
@@ -216,8 +216,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、さっきより人は\\n　減ってきてるけれど、\\n　やっぱり楓は\\n　見当たらないな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Well, there are fewer people than before, but still no sign of Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc031_0014",
@@ -231,8 +231,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "よし、次行こう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All right, next.",
+   "status": "done"
   },
   {
    "id": "sc031_0015",
@@ -246,8 +246,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "　　　　　・\\n　　　　　・\\n　　　　　・\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   }
  ]
 }

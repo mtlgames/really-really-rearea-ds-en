@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、とりあえず……\\n　ここにはいない\\n　みたいだな……休憩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"O-Okay... Looks like they're not here... Break time...\"",
+   "status": "done"
   },
   {
    "id": "sc017_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "すっかり重くなった足を\\n投げ出すように、空いていた\\nベンチに座り込む。\\n昼にもあれだけ走らされた\\n上でのこれだ。\\nさすがにキツイ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I dropped onto an empty bench and flung out my legs, which by now weighed a ton. They'd already made me run that much at lunch, and now this. It was rough, even for me.",
+   "status": "done"
   },
   {
    "id": "sc017_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「飲み物買ってきますね。\\n　待っていて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll go and buy us something to drink. Please wait here.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い……頼む」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry... Thanks.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがは完璧超人芙蓉楓。\\n疲れてはいるものの、\\nまだ余裕もあるらしい。\\n笑顔で自動販売機へと\\n向かっていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's Kaede Fuyou, perfect superhuman, for you. She was tired, but she still seemed to have energy to spare. She headed off to the vending machine with a smile.",
+   "status": "done"
   },
   {
    "id": "sc017_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は、大きく深呼吸を\\nすると、改めて公園内を\\n見回していく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took a deep breath and had another look around the park.",
+   "status": "done"
   },
   {
    "id": "sc017_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "昼間はそれなりの人達で\\n埋まるこの公園も、\\nこれだけ陽の傾く時間とも\\nなればさすがに人影は\\nまばらだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the daytime this park gets fairly crowded, but with the sun this low there were only a few people left.",
+   "status": "done"
   },
   {
    "id": "sc017_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供達は親に連れられて\\n帰り、休んでいた人達も\\n家路を辿った。\\n他のベンチで読書をしていた\\n人が、静かに本を閉じて\\n立ち上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The children had been led home by their parents, and the people taking a rest had set off home too. On another bench, someone who had been reading quietly closed their book and stood up.",
+   "status": "done"
   },
   {
    "id": "sc017_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……静か、だな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...It's so... quiet...\"",
+   "status": "done"
   },
   {
    "id": "sc017_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供の頃、まだ三人\\nだった頃。\\nあの狭い公園を走り回って\\nいた自分を思い出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Back when we were kids. Back when there were still three of us. I remembered myself running all over that tiny park.",
+   "status": "done"
   },
   {
    "id": "sc017_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの頃の自分達は\\nどうだったろう。\\nまだ遊び足りないとばかり\\nに、もう少しもう少しと\\nねだっていたのは、\\nいつもあの少女で……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What were we like in those days? The one who hadn't played enough yet, who always begged for just a little longer, just a little longer, was that girl...",
+   "status": "done"
   },
   {
    "id": "sc017_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　お待たせしました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry to keep you waiting, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「サンキュ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "よく冷えたペットボトルの\\nスポーツ飲料が渡される。\\n俺はとにかく渇きを\\nうるおしたくて、慌てて喉に\\n流し込んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She handed me a nicely chilled bottle of sports drink. All I wanted was to quench my thirst, so I hurriedly poured it down my throat.",
+   "status": "done"
   },
   {
    "id": "sc017_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺の行動が\\nおかしかったのか、\\n隣に座った楓が小さく笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe that looked funny to her. Kaede sat down next to me and gave a little laugh.",
+   "status": "done"
   },
   {
    "id": "sc017_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、\\n　桜ちゃんの家\\n　この近くでしたよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, Sakura-chan's house is near here, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc017_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "唐突にそんなことを\\n言い出したのは、\\nやっぱり俺と同じ感傷に\\n浸っていたからだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She brought it up out of the blue. Was that because she'd been wrapped up in the same memories as me?",
+   "status": "done"
   },
   {
    "id": "sc017_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だったな。子供の頃に\\n　ここがあったら、こっちが\\n　遊び場になってたかも\\n　しれないぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It is, yeah. If this place had been here when we were kids, we might have played here instead.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「広いですし、隠れんぼ\\n　するにも充分ですもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's so big. There would have been plenty of room for hide-and-seek, too.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ストレリチア女学院。\\nここから電車で三十分ほどの\\n場所にあるそこに、俺たちの\\nもう一人の幼馴染みが\\n通っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Strelitzia Girls' Academy. It's about thirty minutes from here by train, and it's where our other childhood friend goes to school.",
+   "status": "done"
   },
   {
    "id": "sc017_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "バーベナ入学以来、\\n麻弓達のゴタゴタに\\n巻き込まれることも\\n多くて桜とは会っていない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ever since we started at Verbena, I've kept getting dragged into Mayumi and Itsuki's messes, and we haven't seen Sakura at all.",
+   "status": "done"
   },
   {
    "id": "sc017_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "夢のためとはいえ、\\n毎日のように会うのが\\n当たり前だった存在との\\n距離が急に開くのは、\\nやっぱり寂しいものがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She's doing it for her dream, I know. But when someone you took for granted you'd see practically every day is suddenly far away, it does get lonely.",
+   "status": "done"
   },
   {
    "id": "sc017_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「久しぶりに、\\n　会いに行ってみるか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want to go and see her? It's been a while.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、今は寮生活です\\n　から、こっちには\\n　いませんよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But she lives in a dormitory now, so she isn't around here.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーそっか。\\n　ストレリチアだもんなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ohh, right. It's Strelitzia, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜ってさ、ぬいぐるみの\\n　造形作家が夢だったん\\n　だよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's Sakura's dream to design plush toys, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc017_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。子供の頃からずっと\\n　言ってましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. She's been saying so ever since we were children.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこの部活動は、\\n　よく本物の職人さんを\\n　講師として招くんです\\n　けど、その講師に、\\n　桜ちゃんが憧れてる\\n　造形作家さんがいる\\n　らしいんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The clubs there often invite real craftspeople as instructors, and I hear one of them is a toy designer Sakura-chan looks up to.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「じゃあ、さっきの\\n　みたいなのを作るのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So I guess she'll be making things like the one we saw earlier.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "クレーンゲームの中に入って\\nいたネコのぬいぐるみ。\\nそれを抱いて喜ぶ女の子。\\nどこかで見覚えのある光景が\\n脳裏に映る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The plush cat in the crane game. A little girl hugging it with joy. A scene I'd seen somewhere before flickered through my mind.",
+   "status": "done"
   },
   {
    "id": "sc017_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いつか、桜ちゃんの作った\\n　ぬいぐるみを抱いてる\\n　子供がこの公園で遊ぶよう\\n　になるかもしれませんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Maybe one day there will be children playing in this park with plush toys that Sakura-chan made in their arms.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜の作ったぬいぐるみか。\\n　今度一つ作ってもらおう。\\n　リビングにでも飾って\\n　おけば、結構癒される\\n　んじゃないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A plush toy made by Sakura, huh? Let's get her to make us one sometime. Put it in the living room, and it'd be pretty soothing, don't you think?\"",
+   "status": "done"
   },
   {
    "id": "sc017_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいですね。\\n　ぜひお願いしましょう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That sounds lovely. Let's be sure to ask her.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、さすがに夏休み\\n　くらいは戻ってくる\\n　だろうし、その時には\\n　押しかけてやろうぜ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, she's bound to come home for summer vacation at least. When she does, let's go and barge in on her.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, let's.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "笑顔の返事を耳にしながら、\\nベンチから立ち上がる。\\nさすがにいつまでもこんな\\nところで時間潰しもして\\nいられない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that smiling answer in my ears, I got up from the bench. We couldn't very well kill time in a place like this forever.",
+   "status": "done"
   },
   {
    "id": "sc017_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それなりに休めたし、\\n　そろそろ行くか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm more or less rested. Shall we get going?\"",
+   "status": "done"
   },
   {
    "id": "sc017_0037",
@@ -575,8 +575,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "親衛隊の皆様がいいかげん\\n諦めてくれていることを\\n祈りつつ、俺達は公園の\\n出口の一つに足を向けた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Praying that the good ladies and gentlemen of the fan club had finally given up, we headed for one of the park exits.",
+   "status": "done"
   },
   {
    "id": "sc017_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここに来ると、どうしても\\n　桜のことを思い出すなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whenever I come here, I can't help thinking of Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夏休みになったら、\\n　桜ちゃんの家、\\n　遊びに行きましょうね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"When summer vacation comes, let's go and visit Sakura-chan at her house.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ。お互い話すことは\\n　いっぱいあるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. We'll all have plenty to talk about.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「桜か……現実じゃ今日\\n　会ってるし変な感じだな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sakura, huh...? In the real world I saw her just today, so this feels weird.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、それもあいつが\\n　自宅通いだからなわけ\\n　だけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then again, that's only because she commutes from home.\"",
+   "status": "done"
   },
   {
    "id": "sc017_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、次行こう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, on to the next one.\"",
+   "status": "done"
   }
  ]
 }

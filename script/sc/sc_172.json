@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふんふんふ〜ん♪\\n　わーい、あ〜ちゃんの\\n　ごっ飯♪\\n　あ〜ちゃんのごっ飯♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm-hm-hmmm♪ Yaaay, Aa-chan's cooking♪ Aa-chan's cooking♪\"",
+   "status": "done"
   },
   {
    "id": "sc172_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "静まり返った部屋の中、\\n妙に元気に亜麻さんが\\nはしゃいでいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the dead-silent room, Ama-san is frolicking about with a strange amount of energy.",
+   "status": "done"
   },
   {
    "id": "sc172_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ〜ちゃんも、\\n　りっちゃんも、\\n　ちょっと待っててね。\\n　よ〜く冷えた梨が\\n　あるから♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aa-chan, Ricchan, wait just a teeny bit, okaaay? I've got some niiice cold pears for you♪\"",
+   "status": "done"
   },
   {
    "id": "sc172_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あ、あのね、\\n　お母さん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...U-Um, Mom...?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さすがに堪りかねたのか、\\n茹でダコみたいになってる\\n顔をどうにか上げる\\n亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Perhaps unable to stand it any longer, Asa-senpai somehow manages to raise her face, which is as red as a boiled octopus.",
+   "status": "done"
   },
   {
    "id": "sc172_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあに？\\n　あ〜ちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whaaat is it, Aa-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで、\\n　そんなに元気なの……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Why are you so cheerful...?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だってえ、あ〜ちゃんと、\\n　りっちゃんが愛し合ってる\\n　って教えてもらったんだ\\n　もん。母親として、\\n　こんなに嬉しいことって\\n　ないじゃない♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Becaaause, I just found out that Aa-chan and Ricchan are in love. Nothing could make a mother happier♪\"",
+   "status": "done"
   },
   {
    "id": "sc172_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは実の母親の発する\\n言葉として正しいのでしょう\\nか……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is that really the correct thing for a mother to say...?",
+   "status": "done"
   },
   {
    "id": "sc172_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "鮮明に思い出してしまった\\nのか、逃げたいとばかりに\\nテーブルに突っ伏す\\n亜沙先輩。\\nいや、気持ちは激しく\\n分かります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Perhaps it all came back to her in vivid detail. Asa-senpai collapses face-first onto the table as if she'd like to run away. No, believe me, I know exactly how you feel.",
+   "status": "done"
   },
   {
    "id": "sc172_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それは……一緒に\\n　お風呂に入るっていうのは\\n　……そういうことかも\\n　しれないけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well... scrubbing the bathtub together... I guess you could say it means that, but...\"",
+   "status": "done"
   },
   {
    "id": "sc172_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せ、先輩……それ自分で\\n　言っちゃったら、もっと\\n　恥かしいんじゃ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-Senpai... Isn't it even more embarrassing if you say it yourself...?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何言ってるの、稟ちゃん\\n　だって共犯でしょ。\\n　全然嫌がってなかった\\n　じゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What're you talking about? You were my partner in crime, Rin-chan. I didn't see you complaining one bit.\"",
+   "status": "done"
   },
   {
    "id": "sc172_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ごもっともです……\\n返す言葉もありません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You're quite right... I have nothing to say in my defense.",
+   "status": "done"
   },
   {
    "id": "sc172_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな俺たちを見て、\\n「ボクもお父さんのことが\\n恋しくなっちゃったなあ\\n……」なんてつぶやく\\n亜麻さん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Watching the two of us, Ama-san murmurs, \"Now I'm starting to miss Dad, toooo...\"",
+   "status": "done"
   },
   {
    "id": "sc172_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……あの衝撃の場面が\\n今も目に焼き付いていて、\\nかなり恥かしい。\\nもう少し自重してください\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...The shocking sight of her in those goggles is still burned into my eyes, and it's pretty embarrassing. Please show a little more restraint...",
+   "status": "done"
   },
   {
    "id": "sc172_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……本気で\\n　同じ部屋で寝るんですか、\\n　俺？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Er... Am I seriously sleeping in the same room as you?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「同じ部屋どころか、\\n　同じベッド」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not just the same room. The futon right next to my bed.\"",
+   "status": "done"
   },
   {
    "id": "sc172_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自らが毎日使っている\\nベッドの上に座りながら、\\nそれをポンポン叩く\\n亜沙先輩。\\nやっぱりここで寝ろ、\\nということらしい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sitting on the bed she uses every day, Asa-senpai pats the futon laid out beside it. It seems I really am supposed to sleep here.",
+   "status": "done"
   },
   {
    "id": "sc172_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そ、そりゃあまあ、\\n　泊まれと言われた段階で\\n　期待してしまっていたのは\\n　事実ですが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...W-Well, I can't deny that I started looking forward to this the minute you told me to stay over, but...\"",
+   "status": "done"
   },
   {
    "id": "sc172_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでも最後の理性を\\n働かせようとする俺に、\\n亜沙先輩はニパッと笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I try to put the last of my common sense to work, and Asa-senpai flashes me a grin.",
+   "status": "done"
   },
   {
    "id": "sc172_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、最初から\\n　そのつもりだったし。\\n　恋人同士なら\\n　いいんじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it was the plan from the start. A sleepover's fine if we're going out, isn't it?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな言葉と一緒に、\\n亜沙先輩の両手が伸びる。\\nそして俺の身体をギュっと\\n抱き締めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With those words, Asa-senpai stretches out both arms. And then she catches me in a great big bear hug.",
+   "status": "done"
   },
   {
    "id": "sc172_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩の体温が、\\nその柔らかさと一緒に、\\n俺の体の奥底まで染み\\n渡ってくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My ribs creak. Asa-senpai's warmth soaks all the way through to the very core of me.",
+   "status": "done"
   },
   {
    "id": "sc172_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「時雨亜沙抱き枕の感触、\\n　じっくりお楽しみ\\n　下さい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please take your time and enjoy the genuine Asa Shigure Bear Hug♪\"",
+   "status": "done"
   },
   {
    "id": "sc172_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その発言は、男としての\\n俺を刺激するには充分\\n過ぎた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That one line was more than enough to send my heart racing.",
+   "status": "done"
   },
   {
    "id": "sc172_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、まだ\\nパジャマにも着替えて\\nいないけれども、このまま\\n朝まで抱き締めていたく\\nなる……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How do I put this? I haven't even changed into my pajamas yet, and I'm running a little short of air, but I wouldn't mind if she didn't let go until morning...",
+   "status": "done"
   },
   {
    "id": "sc172_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あの、本当に\\n　じっくり楽しんじゃっても\\n　いいですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Um, is it really okay if I take my time and enjoy this?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この正直者め」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're way too honest, you know that?\"",
+   "status": "done"
   },
   {
    "id": "sc172_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『恋人』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lover\"",
+   "status": "done"
   },
   {
    "id": "sc172_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "土見稟という名の人間の\\n選んだ相手、土見稟とい\\nう名の人間からの告白を\\n受け入れた少女、芙蓉楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The one chosen by the person named Rin Tsuchimi, the girl who accepted a confession from the person named Rin Tsuchimi, is Kaede Fuyou.",
+   "status": "done"
   }
  ]
 }

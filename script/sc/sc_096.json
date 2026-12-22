@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うあー、やっと一息ついた\\n　のですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaah, I can finally catch my breath, you knooow...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お疲れ。先行休憩部隊が\\n　大多数戻ったからな、\\n　これで楽になるはずだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good work. Most of the first break squad's back, so it should get easier from here on.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　人員を減らした途端に客が\\n　増えるのは、昔からある\\n　法則通りだね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. The moment you cut the staff, the customers multiply. It's one of the oldest laws there is.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほんとよねー。\\n　まるで団体ツアー客でも\\n　二・三組同時到着した\\n　みたいだったわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No kidding. It was like two or three whole tour groups showed up at the same time.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、みたい、じゃなくて\\n　まさにその通りな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uh, not 'like.' That's exactly what happened.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……はあっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Come again!?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「このバーベナは\\n　神・魔・人の共存生活に\\n　対する一種のモデルケース\\n　だからね。\\n　世間の関心もそれなりに\\n　高いってことさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Verbena is a kind of model case for gods, devils, and humans living side by side, you see. The public takes a fair amount of interest in us.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからってまあ、\\n　どこの世界に観光ツアーの\\n　メニューに文化祭組み込む\\n　学園があるんだか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even so, what kind of school gets its culture festival put on a sightseeing tour?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「観光会社から相当な\\n　リベートもらってると\\n　見たわね。これは\\n　ちょっと追及のしがいが\\n　あるのですよぉ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I bet they're getting a fat kickback from the tour company. Now this looks like it's worth digging into, yes indeeeed.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その時の、実に活き活きと\\nした麻弓の笑顔を、俺は\\nきっと忘れないだろう。\\n学園長もまた不幸なことだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll surely never forget Mayumi's smile at that moment. She looked so very alive. Our poor principal.",
+   "status": "done"
   },
   {
    "id": "sc096_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば楓と\\n　さっちゃんは？\\n　姿見ないけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come to think of it, where are Kaede and Sacchan? I don't see them around.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、我がクラスの\\n　二大看板娘として\\n　充分以上の働きをして\\n　くれていたわけだが、\\n　そのせいかかなりきつそう\\n　だったんでな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, as our class's two star attractions, they were doing more than their share, and maybe because of that, they looked pretty worn out.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボディガード抜きで\\n　悪いとは思ったけど、\\n　先に休憩入ってもらった。\\n　俺も、他の連中も手が\\n　あけられなくてな。\\n　まあ、一人でいくよりは\\n　安全だろう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I felt bad about sending them without a bodyguard, but I had them go on break first. Neither I nor anyone else could get away. It should be safer than either of them going alone, at least.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、それでなんだ。\\n　今多少暇になったの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, so that's why. That's why things have calmed down a bit.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ちゃん目当てに\\n　訪れた男女問わずの幅広い\\n　見物客を残らず捕まえる。\\n　これがこのクラスの基本\\n　だからね。しかもそこに\\n　桜ちゃんまで加わっていた\\n　わけだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Capture every last one of the sightseers who come to see Kaede-chan, whoever they may be. That is this class's basic strategy. And with Sakura-chan on top of that, well.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「名づけて『蟻地獄は\\n　恋焦がれる』商法っ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I call it the 'Antlion Pit Pining for Love' sales method!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何度聞いても嫌な名前\\n　だよな、それ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No matter how many times I hear it, that's still a horrible name...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、二人も今のうちに\\n　休んでおいた方が\\n　いいんじゃないか。\\n　楓ちゃんと桜ちゃんが\\n　戻ってくれば、また客も\\n　増えるだろうしね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In any case, you two had better rest while you can. Once Kaede-chan and Sakura-chan return, the customers will multiply again.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうよね。\\n　ここで強引にでも休憩\\n　取らないと、今日はもう\\n　無理な気がしてきた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, you're right. I'm starting to feel like if we don't grab a break now, we'll never get one today.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹はどうするんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What about you, Itsuki?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふ……それこそ愚問っ！\\n　俺様目当てにこの店を\\n　訪れる可憐な乙女達幼女\\n　から老婆まで幅広く！！\\n　を裏切れるとでも\\n　思うかい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heh... What a foolish question! Fair ladies of every generation, from granddaughters to grandmothers, come to this shop to see the great Itsuki! Do you think I could ever betray them?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さーて休憩入りましょ、\\n　土見くん。おなか\\n　すいちゃったし、まずは\\n　やっぱり屋台よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okaaay, let's go on break, Tsuchimi-kun. I'm starving, so first stop's gotta be the food stalls.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく異議無しだな。\\n　屋台なくして何が\\n　文化祭か」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I couldn't agree more. What's a culture festival without food stalls?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "程よいスルーをかましつつ、\\n俺達は遠慮など何一つ。\\n休憩へと入ることにした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Having ignored him to just the right degree, we went off on our break without the slightest hesitation.",
+   "status": "done"
   },
   {
    "id": "sc096_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こうして見ると、\\n　結構盛況だな。\\n　文化祭ってのは、どこも\\n　こんなもんなのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Looking at it like this, it's a pretty big success. Are culture festivals like this everywhere?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、混む所は混む\\n　だろうけど、ここは特別\\n　じゃない？\\n　なんといっても神と魔と\\n　人とが交わる学園だもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I guess the popular ones get crowded, but isn't this place special? I mean, it's a school where gods, devils, and humans all mix.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多種族の存在が当然に\\n　なったとはいえ、数の\\n　比率でいけばまだまだ\\n　少ないし、身近で見て\\n　みたいって人も多いんじゃ\\n　ないかしら」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's normal to have other races around now, but going by the numbers, there still aren't many. I bet lots of people want to see them up close.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかもこの学園の文化祭、\\n　結構無茶してるとこは\\n　してるしね。クラスに\\n　よってはなんでこんなの\\n　が認められてるんだ？\\n　っていう出し物\\n　やってるわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Plus, some of the stuff at this school's culture festival is pretty out there. There are classes doing things that make you go, 'How did this ever get approved?'\"",
+   "status": "done"
   },
   {
    "id": "sc096_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たとえば……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"For example...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くっそぉ！なんで\\n　そこで三番くるかなあ！\\n　あと一秒くらいブレーキ\\n　我慢しろよ！客のために\\n　命かけろよ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dammit! Why'd it have to be number three!? You could've held off the brakes for one more second! Put your life on the line for your customers!!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、今までのレース\\n　見てれば妥当じゃない？\\n　接戦になると、いつも\\n　ブレーキ早まってたわよ、\\n　あの選手」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Isn't that about right, if you'd watched the earlier heats? That rider always brakes too early when it's close.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうそう、\\n　外したお前が悪いって。\\n　特に二つ前のレースで\\n　事故発生してるしな。\\n　治癒魔法なきゃ死んでる\\n　って、あれ絶対」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, it's your own fault for betting wrong. Besides, there was that accident two races ago. He'd have been dead for sure without healing magic.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二輪自動車同好会による\\n　チキンレースとかね。\\n　特にトトカルチョが\\n　大盛況。プロの予想屋まで\\n　呼んでるみたいだし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's the Motorcycle Club's game of chicken, for one. The betting pool's a smash hit. I hear they even brought in a professional tipster.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「学園として大問題も\\n　いいところじゃないのか\\n　それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Isn't that about as big a scandal as a school could possibly have...?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「バレなきゃいいのですよ、\\n　バレなきゃ。我が学園には\\n　魔法のスペシャリストが\\n　多数揃っております」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's fine as long as nobody finds out, you know! As long as nobody finds out. Our school is fully stocked with specialists in magic.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……魔法による隠ぺい\\n工作っていうのも、正直\\n使い方間違えてるよなあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Using magic for a cover-up. Honestly, I think that's the wrong way to use it.",
+   "status": "done"
   },
   {
    "id": "sc096_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……でも、さあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...But, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hm?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "急に雰囲気が変わり、\\nどこか大人しげになる麻弓に\\n首を捻る。麻弓は廊下だけで\\nなく、クラス内まで覗き込む\\nようにしながら、ボソリと\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The mood had suddenly changed. I tilted my head at Mayumi, who had gone sort of quiet. She was peering not just along the hallway but into the classrooms, too. Then she murmured something.",
+   "status": "done"
   },
   {
    "id": "sc096_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「意外に、\\n　カップルのお客さん、\\n　多いわよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There are a lot more couples here than I expected...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、言われてみれば\\n　そうだな。バーベナの生徒\\n　にも、それらしいの\\n　多いし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, now that you mention it, yeah. There are a lot of likely-looking ones among the Verbena students, too.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私たちは……どう\\n　見られてると思う……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What do you think... we look like to people...?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その一言で、俺の体温が\\n途端に上がる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those words, my temperature shot right up.",
+   "status": "done"
   },
   {
    "id": "sc096_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、ほら、私たちも\\n　仲良さそうな男女の\\n　コンビを問答無用で\\n　カップル認定してた\\n　わけじゃない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You know how it is. Whenever we saw a boy and a girl who looked friendly, we'd declare them a couple, no questions asked, right?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だったらもしかしてぇ\\n　……私たちも……なのか\\n　なあ、なんて……\\n　あ、あはは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So then, maaaybe... we might be... one too... or something... A-Ahaha...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ確かに、\\n　そう言われてみれば\\n　まったくもって否定する\\n　根拠も証拠も理由もない\\n　よなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, true, now that you put it that way, I have absolutely no grounds, no evidence, and no reason to deny it.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、理由もない……んだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No reason to... huh?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやだからなんだ\\n　その……なあ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I mean, that's, uh... you know?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうかもしれない\\n　のかもしれなかったりして\\n　……ねえ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"M-Maybe we might be, or maybe we might not not be... right?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は、互いに赤く染まった\\n顔をチラリ見やり、そのまま\\n黙ってしまう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We each stole a glance at the other's bright red face, and then neither of us could say a word.",
+   "status": "done"
   },
   {
    "id": "sc096_0050",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "し、しかし、こんな風に顔\\n赤らめた男女が横に並んで\\n歩いてれば、誰がどう\\n見たってカップルだよな\\n絶対に……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But when a boy and a girl walk along side by side, both blushing like this, anyone who sees them is going to think they're a couple. No question about it...",
+   "status": "done"
   },
   {
    "id": "sc096_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、なんだ。\\n　見られて困るわけでも\\n　嫌なわけでもないし、\\n　どうせだったら胸張って\\n　しまった方がいいだろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you know. It's not like it'd be a problem if people saw us, and I don't mind it either. So we might as well walk tall and show some poise.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「胸ペタンコですけど\\n　いい……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even though I've got zero poise...?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろそれがいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's exactly what I like about it.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……土見くんって、\\n　実はそっち系……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Tsuchimi-kun, don't tell me you've got a thing for the hopelessly unpoised...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待て！違う！\\n　俺が好きなのは胸が無い\\n　少女全般ではなく、\\n　胸が無い麻弓個人だ！\\n　前提条件を誤るな！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wait! No! It's not girls without poise in general that I like! It's you, Mayumi, an individual who happens to have no poise! Don't get the premise wrong!!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、小さいならこの先\\n　大きくなるかならないか\\n　見守るのもアリだからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides, if you haven't got any now, there's also the fun of watching over you to see whether you ever develop some.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……何気に凄いこと\\n　言ってるんですけど、\\n　土見くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...You do realize you just casually said something incredible, Tsuchimi-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、土見くん\\n　だったら、確かにその権利\\n　もってるんだけどねぇ、\\n　えへへへぇ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, I guess if it's you, Tsuchimi-kun, you do have the right to do that. Eheheheh♪\"",
+   "status": "done"
   },
   {
    "id": "sc096_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それじゃあ、\\n　ご飯食べに行こっか。\\n　屋台、けっこう出てるの\\n　ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"S-So, shall we go get something to eat? There are plenty of food stalls out there, you know.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうだな。\\n　さすがに腹減ったし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"G-Good idea. I really am hungry.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、胸は脂肪だから\\n　な。しっかり食ってもらわ\\n　ないと、大きくも……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Besides, poise runs on calories. If you don't eat properly, you'll never build any up...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まだそっちで\\n　引っ張るかっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you still dragging that out!?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん！チャンスよ！\\n　お好み焼きが丁度焼き\\n　あがる！しかも待つのが\\n　みんな嫌だったらしくて、\\n　ほとんど列が無いわっ！\\n　でもみんな気付いてる、\\n　急いで！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Tsuchimi-kun! Now's our chance! The okonomiyaki's just about done! And it looks like nobody wanted to wait, so there's hardly any line! But they've all noticed, so hurry!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ＯＫ、そっちは任された。\\n　麻弓は向こうのたこ焼きと\\n　フランクフルトを！\\n　ヤキソバは後でいい。\\n　むしろそこが列を吸収して\\n　いる間に！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, leave that one to me. Mayumi, you take the takoyaki and the frankfurters over there! The yakisoba can wait. In fact, move in while it's soaking up the line!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこの串焼き、\\n　ジャンケンで勝つと\\n　半額サービス。\\n　しかも出す順番に決まりが\\n　あるのですよ。\\n　いくしかないわよね！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"At that skewer stall, you get half off if you win at rock-paper-scissors. And they always throw their hands in a set order, you know. We've gotta go for it!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし、ヤキソバの列に\\n　知り合い発見！\\n　ついでに頼んでくる！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, I've spotted a friend in the yakisoba line! I'll go ask him to get ours too!!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "といった、激しい戦略と\\n戦術双方の応酬によること\\n十数分。戦闘は、我が軍の\\n圧倒的勝利に終わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And so, after ten-odd minutes of fierce exchanges in both strategy and tactics, the battle ended in an overwhelming victory for our forces.",
+   "status": "done"
   },
   {
    "id": "sc096_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "主だった屋台はほぼ制覇。\\n屋台最大の魅力である\\n中途半端な味と値段を、\\n実に心行くまで楽しませて\\nいただいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We had conquered nearly all the major stalls. The greatest charm of a food stall is its so-so flavor at a so-so price, and we'd enjoyed that to our hearts' content.",
+   "status": "done"
   },
   {
    "id": "sc096_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「にも関わらず、よくまだ\\n　食えるなお前……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And even after all that, you can still eat...?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「甘いものは別腹\\n　なのですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There's always room for dessert, yes indeed♪\"",
+   "status": "done"
   },
   {
    "id": "sc096_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ハンバーガーを甘いものに\\n　分類する人間に、俺は\\n　初めて出会ったぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're the first person I've ever met who classifies a hamburger as dessert.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くんも食べる？\\n　少なくとも、駅前の\\n　ファーストフードくらい\\n　には美味しいわよ。この、\\n　ウナギ梅干バーガー。\\n　牛肉と一緒に挟まれた鰻と\\n　梅肉がポイント」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Want some, Tsuchimi-kun? It's at least as good as the fast food by the station. It's an eel and pickled plum burger. The secret is the eel and plum paste they put in with the beef.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「狙ってなのか天然なのかを\\n　ぜひとも尋ねてみたくなる\\n　商品だな、それは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's the kind of product that makes me really want to ask if they did it on purpose or if they're just like that...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、あ〜ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, say 'aaah'♪\"",
+   "status": "done"
   },
   {
    "id": "sc096_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こちらの回答を待つことも\\nなく、口元へと差し出される\\nハンバーガー……麻弓は\\n気付いているんだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She held the hamburger up to my mouth without waiting for an answer... I wonder if Mayumi has noticed.",
+   "status": "done"
   },
   {
    "id": "sc096_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "見事にかじった跡の\\nついているハンバーガー。\\n立派な間接キスであるという\\nことに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There's a fine set of bite marks in this hamburger. In other words, this is a textbook indirect kiss.",
+   "status": "done"
   },
   {
    "id": "sc096_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なあ、麻弓……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Mayumi...?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何？\\n　お金取ったりしないから\\n　安心していいわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What? Don't worry, I won't charge you for it.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、さすがにこれで\\n　請求されても困ってしまう\\n　だけだが」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I'd be at a loss if you sent me a bill for this.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なんか、本当に気付いて\\nないのか、気にしてないって\\n感じだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Either she really hasn't noticed, or she just doesn't care.",
+   "status": "done"
   },
   {
    "id": "sc096_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、間接キスくらいは\\n今更か……もっと先まで\\n行き着いてしまってるん\\nだし……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I guess it's a bit late to fuss over an indirect kiss... We've already had the real thing, after all...",
+   "status": "done"
   },
   {
    "id": "sc096_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んじゃもらい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then don't mind if I do.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「グッといっちゃえ、\\n　なのですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Go for it, one big bite, yes indeed!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "遠慮することなく、\\n麻弓の食べたその部分に\\nかぶりつく。\\nうん。もう少し奇抜な味を\\n想像していたけれど、\\n梅さえ苦手じゃなければ\\n結構普通に食えるな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Without holding back, I bit into the part Mayumi had been eating. Yep. I'd imagined a slightly wackier flavor, but as long as you don't mind pickled plum, it's surprisingly normal.",
+   "status": "done"
   },
   {
    "id": "sc096_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「確かにまあ、\\n　生徒の作った屋台ものとは\\n　思えないな。これ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're right, you'd never think this came from a student-run stall.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でしょ。んふふ〜♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right? Mm-hm-hmmm♪\"",
+   "status": "done"
   },
   {
    "id": "sc096_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……麻弓って、\\n　そんなにハンバーガー\\n　好きだったか？\\n　やけに上機嫌だけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Mayumi, did you always like hamburgers that much? You're in an awfully good mood.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ハンバーガーが\\n　理由じゃないわよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The hamburger's not the reason.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、俺のかじった部分に\\n麻弓もかぶりつく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With that, Mayumi took a bite too, right where I had bitten it.",
+   "status": "done"
   },
   {
    "id": "sc096_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くんの味、よね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now we've shared it, Tsuchimi-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「前からやってみたかったの\\n　ですよ、このあ〜ん、って\\n　いうの。新婚奥様みたいな\\n　感じでいちゃいちゃ気分\\n　よね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I've always wanted to try that 'say aaah' thing, you know. It's all lovey-dovey, like being a newlywed♪\"",
+   "status": "done"
   },
   {
    "id": "sc096_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前、せっかく人が苦労\\n　して振り切ったものを、\\n　そんなにも簡単に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, I worked hard to put that out of my mind, and you just go and say it...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、恋人同士の\\n　定番だと思わない？\\n　やっぱり男と女の関係に\\n　なったからには、\\n　一度はやってみなくちゃ\\n　いけないこと第一位だと\\n　思うのですよっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But don't you think it's a classic for couples? Now that we're going out, I'd say it's number one on the list of things we have to do at least once, and that's a fact!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちなみに、二位は砂浜で\\n　追いかけっこで、三位は\\n　ひらひらスカートでくるり\\n　一回転ね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By the way, number two is chasing each other along the beach, and number three is doing a twirl in a fluttery skirt.\"",
+   "status": "done"
   },
   {
    "id": "sc096_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お前と樹が幼馴染だという\\n　事実を、今ほど強く認識\\n　できたことはないな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have never been more keenly aware of the fact that you and Itsuki are childhood friends...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん、\\n　そういうのって嫌い？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Do you hate that kind of thing, Tsuchimi-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc096_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今度、ぜひに\\n　お願いします！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Next time, I'd be most grateful if you would!\"",
+   "status": "done"
   },
   {
    "id": "sc096_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり、王道って\\n大切なことだよな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "You just can't beat the classics.",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生、失礼します……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse us, Sensei...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こっそりと扉を開けて、\\n中の様子を窺う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I opened the door on the sly and peeked inside.",
+   "status": "done"
   },
   {
    "id": "sc051_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どう、ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"How does it look?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうやら大丈夫みたい\\n　だな。養護の先生は\\n　いないみたいだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think we're in the clear. The school nurse doesn't seem to be in.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺ははっきりと言い切ると、\\n真っ直ぐ部屋に入って\\nいった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Having declared the coast clear, I walked straight into the room.",
+   "status": "done"
   },
   {
    "id": "sc051_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「失礼します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse us.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "覗き見た通り、\\nそこには誰もいなかった。\\nあえて言うなら……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as it had looked from the door, nobody was there. Or if I had to name somebody...",
+   "status": "done"
   },
   {
    "id": "sc051_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんだお前達。\\n　こんな場所に\\n　まで……っ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What are you all doing here!? Of all the places to...!\"",
+   "status": "done"
   },
   {
    "id": "sc051_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「誰も来ないでいい、\\n　と伝言をお願いして\\n　おいたはずだろうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I left a message asking that nobody come!\"",
+   "status": "done"
   },
   {
    "id": "sc051_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ベッドの上の、\\nこのお方くらいだろうか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...it would be this fine lady on the bed.",
+   "status": "done"
   },
   {
    "id": "sc051_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何をおっしゃいます。\\n　だから来たんじゃ\\n　ないですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you saying, Sensei? That is exactly why we came.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「きっと照れ隠しだろうと\\n　思いましたので」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was certain that you were merely being bashful.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "樹は実に楽しそうに\\nありえない格好の紅女史を\\n眺めやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki, enjoying himself immensely, surveyed Ms. Beni in her impossible outfit.",
+   "status": "done"
   },
   {
    "id": "sc051_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、こら見るな！\\n　この格好は仕方ないんだ！\\n　スーツをしわにする\\n　わけにはいかんだろうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, don't look! I had no choice about these clothes! I couldn't let my suit get creased, now could I!?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だから、こんな普通の休み\\n　時間に、それもコッソリ\\n　来たんじゃないですかあ。\\n　他の人にバレないように」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's why we came during a plain old break, and on tiptoe, tooo! So that nobody else would find out.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生、きっとケガして\\n　殊勝な態度になってる\\n　からって気を遣って\\n　みたんですけどぉ……\\n　失敗でした？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We figured getting hurt must've made you all meek and mild, so we tried to be considerate, but... did we blow it?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今の先生を見たならば、\\n　我ら男子学生一同涙を\\n　流し、永遠の従者として\\n　この魂までをも捧げる\\n　ことを誓うでしょう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Were they to behold you now, Sensei, we, the entire male student body, would weep, and pledge to offer up our very souls as your eternal servants...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それほどまでの力が\\n　あるのですっ！\\n　ブルマにはっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Such is the power it holds! The power of the school gym uniform!!\"",
+   "status": "done"
   },
   {
    "id": "sc051_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あるんですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Does it have that?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ある……い、いや、\\n　今のはＮＧだ。\\n　否定したことにしてくれ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It do— N-No, cut, that take's no good. Pretend I said it doesn't.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、にしても実に\\n　眼福ですねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"My, my, but this truly is a historic sight.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ば、ばかっ。\\n　だから来るなといって\\n　おいたんだ……そもそも、\\n　この歳でこんな格好……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-You idiot! This is why I told you not to come... Good grief, dressed like this, at my age...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "先生、その格好で顔赤らめ\\nたりしたら完全な逆効果\\nですよ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sensei, going red in the face in that getup is only making it worse.",
+   "status": "done"
   },
   {
    "id": "sc051_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、先生、\\n　どうかしたんですか？\\n　階段で足踏み外すなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But what happened, Sensei? It isn't like you to miss a step on the stairs.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、ちょっとな、\\n　魔界と神界との間で色々と\\n　折衝があってなあ……\\n　それをシアとリンの\\n　担任ということで私が\\n　担当しているんだが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, you see, there are various negotiations going on between the Realm of Devils and the Realm of Gods... and as Sia and Lin's homeroom teacher, I've been put in charge of them...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「親が親だろう……\\n　はあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And you know what their fathers are like... Haaah...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "肺の底からすべての空気を\\n吐き出すような長い溜息。\\nそこにいた全員が乾いた\\n笑いを浮かべるしか\\n出来なかったのは仕方ない\\nだろう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a long sigh, as if she were squeezing every last bit of air from the bottom of her lungs. I don't think anyone can blame us for all managing nothing better than a dry laugh.",
+   "status": "done"
   },
   {
    "id": "sc051_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、そんなことを\\n　考えながら歩いていた\\n　せいか、階段への距離を\\n　少し見誤った。\\n　まったく情けない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I must have been walking along with that on my mind, because I slightly misjudged the distance to the stairs. How pathetic of me.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんというか、\\nその心情たるや容易に\\n想像可能だな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "How to put it? I could imagine her state of mind with the greatest of ease.",
+   "status": "done"
   },
   {
    "id": "sc051_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、大したケガも\\n　なかったっていうので\\n　安心しました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, I was relieved to hear that you weren't badly hurt.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、不幸中の幸いという\\n　やつではあるが……\\n　おかげでこの有様だ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I suppose I was lucky it wasn't worse... but thanks to that, I'm in this sorry state...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何をおっしゃいますか、\\n　先生っ！今のあなたの姿に\\n　欲情しない男など男では\\n　ありませんっ。具体的に\\n　言うなら、その胸っ！\\n　麻弓、横に並んでっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What are you saying, Sensei!? Any man who is not moved to tears by you as you are now is no man at all! To be specific, that air of dignity! Mayumi, stand beside her for comparison!\"",
+   "status": "done"
   },
   {
    "id": "sc051_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「緑葉くーん。あなたとは\\n　ちょーっと語りたいこと\\n　があるのですよ。\\n　巨乳ブルマと貧乳スク水\\n　夢の大決戦とかねー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Midoriba-kuuun. I'd like to have a teeny little chat with you, yes indeed. Say, about the ultimate dream match: Elegant Teacher in Gym Clothes vs. Undignified Classmate with a Folding Chair.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すまなかった麻弓。\\n　俺様の全面的な敗北\\n　だよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Forgive me, Mayumi. The great Itsuki admits total defeat...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「両膝ついて涙流す\\n　ほどのことなのか、\\n　おい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is this really worth falling to your knees and crying over...?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあなんだ。\\n　心配かけてすまんな。\\n　見ての通り私は\\n　ピンピンしているから、\\n　お前達も教室に戻れ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, anyway. I'm sorry to have worried you. As you can see, I'm alive and kicking, so back to your classroom, all of you.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これでも羞恥心の一つ\\n　くらいはあるんでな……\\n　生徒の前でこんな格好、\\n　恥かしいんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even I have some sense of shame, you know... It's embarrassing to be dressed like this in front of my students...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、ごもっとも。\\n　それじゃあ、俺達は\\n　戻りますんで、先生も\\n　気をつけて下さいよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fair enough. We'll be heading back, then. You take care of yourself, too, Sensei.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、わざわざ来て\\n　くれたのにすまんな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I will. And I'm sorry, when you came all this way.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は紅女史への\\n挨拶をすませると、\\n出口へと振り返った。\\nが、不意に紅女史に\\n呼び止められる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We said our goodbyes to Ms. Beni and turned toward the door. But all of a sudden, Ms. Beni called after us.",
+   "status": "done"
   },
   {
    "id": "sc051_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人に負けるなよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't you lose to those two.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……ええっ！？\\n　せ、先生、あの、\\n　それって……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Whaaat!? S-Sensei, um, do you mean...?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、それだけだ。\\n　授業に遅れるぞ、\\n　早く行け」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, that's all I had to say. You'll be late for class. Get going, quick march.\"",
+   "status": "done"
   },
   {
    "id": "sc051_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな言葉に促され、\\n俺達は保健室を後にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hurried along by those words, we left the infirmary behind us.",
+   "status": "done"
   },
   {
    "id": "sc051_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さすが、\\n　なっちゃんよねー。\\n　最後にやってくれるの\\n　ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's our Nacchan for you! She always delivers in the end, so there!\"",
+   "status": "done"
   },
   {
    "id": "sc051_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくだね。\\n　俺様達の言いたかった\\n　ことをしっかり言って\\n　くれた……今の気分は\\n　どうだい、稟？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Quite so. She said precisely what yours truly and company had been wanting to say... So, how do you feel right now, Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc051_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あえて、\\n　ノーコメントで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll go with 'no comment'...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、先生の\\n　お言葉ですけど、\\n　ほ、本当になんでも\\n　ないので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, I know that's what Sensei said, but, i-it really isn't anything like that...\"",
+   "status": "done"
   },
   {
    "id": "sc051_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんなバラバラな\\nコメントを残しつつ、\\n俺達は廊下を歩く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving a trail of such completely unrelated comments, we walked along the hallway.",
+   "status": "done"
   },
   {
    "id": "sc051_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あー……まったく\\nもって……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Man... I've got to hand it to her...",
+   "status": "done"
   },
   {
    "id": "sc051_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紅女史、やるなあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ms. Beni sure is good...",
+   "status": "done"
   }
  ]
 }

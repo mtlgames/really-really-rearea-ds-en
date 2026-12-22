@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　お待たせしました。\\n　先食べちゃってて下さい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry to keep you waiting, Rin-kun. Please go ahead and start eating.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "久方振りに味わう、\\nいつも通りの朝。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A morning just like any other, the first one I've tasted in a long while.",
+   "status": "done"
   },
   {
    "id": "sc181_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の作ってくれる\\n朝食の香りを楽しみつつ、\\nそのありがたみを実感する。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Enjoying the smell of the breakfast Kaede is making for me, I fully appreciate how blessed I am.",
+   "status": "done"
   },
   {
    "id": "sc181_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、あまり時間に余裕が\\nないのもいつも通りだったり\\nするわけですが。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, it's also just like any other in that we don't have a whole lot of time to spare.",
+   "status": "done"
   },
   {
    "id": "sc181_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いただくよ。にしても、\\n　こんな状況でも学園は\\n　しっかりあるという所が\\n　不条理だよなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks, I will. Still, it's pretty unreasonable that we have school like normal, even in a situation like this.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「仕方ないですよ。\\n　ただでさえ、数日\\n　休んじゃいましたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It can't be helped. We've already missed several days as it is.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……にしても、楓、\\n　本当に元気だな。\\n　俺なんか眠くて\\n　仕方ないんだが……\\n　まったく、\\n　よく起きれたもんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...By the way, you're really full of energy, Kaede. I'm so sleepy, I can hardly stand it... Honestly, I'm amazed you managed to get up...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何気なくそんなことを\\n言ってみた瞬間……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The instant I casually said that...",
+   "status": "done"
   },
   {
    "id": "sc181_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんのそばなので、\\n　すごく安心して\\n　眠れたんです……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I was by your side, Rin-kun, so I felt very safe, and I slept well...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ぼんっ、と音を立てて\\n楓の顔が真っ赤になった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's face turned bright red with an audible poof.",
+   "status": "done"
   },
   {
    "id": "sc181_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……一理あるような\\n　気もするな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I feel like there may be something to that...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、その、\\nなんと言いますか……\\nゆうべは頼りがいのある\\nところを見せたくて、\\n楓を腕枕してたりしたしな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, er, how should I put this...? We sat up talking last night, and I wanted to show her how dependable I am, so when Kaede dozed off, I let her use my arm as a pillow.",
+   "status": "done"
   },
   {
    "id": "sc181_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……そりゃ、俺だけ体力を\\n消耗してるわけだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...No wonder I'm the only one who's worn out.",
+   "status": "done"
   },
   {
    "id": "sc181_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "互いに、あはははと乾いた\\n笑いをこぼしつつごまかし\\n合う。\\nこのなんとも照れくさい\\n空気をどうしようか……\\nというとき。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We cover it up by exchanging a dry little \"ahaha.\" What to do about this incredibly awkward, bashful atmosphere...? And just then...",
+   "status": "done"
   },
   {
    "id": "sc181_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "救世主が現れた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our savior appeared.",
+   "status": "done"
   },
   {
    "id": "sc181_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはよう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まだ少し眠そうな目を\\n擦りつつ、挨拶の言葉を\\n口にするプリムラ。\\nなんだかその様子が、\\nひどく懐かしく感じる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rubbing her still slightly sleepy eyes, Primula says her good-mornings. Somehow, the sight of her like that feels terribly nostalgic.",
+   "status": "done"
   },
   {
    "id": "sc181_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おはよう、プリムラ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Morning, Primula.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな思いを噛み締める\\nようにして、俺達も挨拶を\\n返す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Savoring that feeling, we return her greeting.",
+   "status": "done"
   },
   {
    "id": "sc181_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはそんな俺達を\\n見回して……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula looks from one of us to the other...",
+   "status": "done"
   },
   {
    "id": "sc181_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟が起きてる？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin is awake?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実に失礼なことを\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And said something really quite rude.",
+   "status": "done"
   },
   {
    "id": "sc181_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……眠れなかった\\n　だけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I just couldn't sleep.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あはは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahaha...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当なら、ここからゆっくり\\n会話でもしながら朝食と\\n行きたいところなのですが\\n……どうやらそんな時間は\\nないようだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By rights, this is where I'd like to have breakfast over a nice, leisurely chat... but it seems we don't have the time for that.",
+   "status": "done"
   },
   {
    "id": "sc181_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "壁にかけられた時計は、\\nすでにギリギリの時間を\\n指し示していた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The clock on the wall was already pointing at the last possible minute.",
+   "status": "done"
   },
   {
    "id": "sc181_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあとりあえずだ、\\n　起き立てのところ悪いが、\\n　俺達はそろそろ学園へと\\n　向かわなければならない\\n　時間だ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Anyway, for now, sorry to do this when you've only just woken up, but it's about time we had to head for school.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……じゃあ、魔王の……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Then, the King of Devils'...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の言葉に、プリムラの\\n顔がわずかに翳る。\\n少し寂しげなその声を\\n聞き終える前に、\\n俺は次の言葉を言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At my words, a slight shadow falls over Primula's face. Before that faintly lonely voice could finish, I said my next line.",
+   "status": "done"
   },
   {
    "id": "sc181_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんで留守番よろしくな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So look after the house for us, okay?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "以前の記憶のせいか、\\n流されるように頷く\\nプリムラ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe out of old habit, Primula nods, just going along with it.",
+   "status": "done"
   },
   {
    "id": "sc181_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もし出来たら、\\n　洗濯物も取り込んで\\n　おいてもらえますか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you can, would you bring in the laundry for us, too?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お昼は冷蔵庫の中に\\n　入ってますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Your lunch is in the refrigerator, all right?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……うん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、三度目の返事をした\\nところでその意味に気付く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But as she gave her third reply, she realized what it meant.",
+   "status": "done"
   },
   {
    "id": "sc181_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "小さな驚きの込められた\\n声と共に、その瞳が\\n見開いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a small voice full of surprise, her eyes opened wide.",
+   "status": "done"
   },
   {
    "id": "sc181_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさか、という疑問符を\\n顔いっぱいに表して、\\nそのまま言葉もなく\\n俺を見る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her whole face is one big question mark, saying it can't be, and she looks at me without a word.",
+   "status": "done"
   },
   {
    "id": "sc181_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その心の中にあるだろう\\n疑問に応えようと、\\n俺は笑顔で首を縦に振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To answer the question that must be in her heart, I smiled and nodded.",
+   "status": "done"
   },
   {
    "id": "sc181_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「魔王と神王の\\n　おじさんから、\\n　実験結果は確認した。\\n　今回の件を盾に、\\n　うんとも言わせた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I got the results of the experiment from the King of Devils and the King of Gods. And I used this whole incident as leverage to make them say yes.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの二人が言ったからには\\n必ず実現させてくれる\\nだろう。\\n例え向こうの世界で、どんな\\nことがあったとしても。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If those two said it, then they're sure to make it happen. No matter what may go on over in the other worlds.",
+   "status": "done"
   },
   {
    "id": "sc181_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからもう障害はない。\\n心配することも何もない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So there's nothing in the way anymore. There's nothing to worry about, either.",
+   "status": "done"
   },
   {
    "id": "sc181_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "当然だとばかりに、\\nその言葉を投げかけてやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I toss her the words as if they were only natural.",
+   "status": "done"
   },
   {
    "id": "sc181_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「家族だろ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're family, aren't we?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラの小さな肩が、\\nピクリ、とかすかに震えて\\n見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I thought I saw Primula's small shoulders give the slightest twitch.",
+   "status": "done"
   },
   {
    "id": "sc181_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……もしまた\\n　同じことがあったら……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... if the same thing happens again...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「起こせばいいさ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then let it happen.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "自分への不安。\\n自分がいることで周囲に\\n起こる何かへの恐怖。\\n自分の存在に対する恐れを\\n含んだその言葉を、\\n俺はあっさり切り捨てる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Worry about herself. Fear of what might happen to those around her because she's there. Her words hold a dread of her own existence, and I cut it down without a second thought.",
+   "status": "done"
   },
   {
    "id": "sc181_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「気にするな。\\n　たとえまた同じ事故を\\n　起こしたって、俺が\\n　また助けにいってやる。\\n　元に戻してやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Don't let it bother you. Even if you cause the same accident again, I'll come and save you again. I'll put everything back the way it was.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「間違いならいくらでも\\n　犯していいんだ。\\n　取り返せない間違いなんて\\n　ないからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You can make as many mistakes as you like. Because there's no such thing as a mistake that can't be undone.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「必要なら、いくらでも\\n　一緒に謝ってやる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If we have to, I'll go and apologize with you as many times as it takes.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それが、家族っていう\\n　ものだろ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's what family is, right?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の周囲で毎日起こる\\nドタバタ騒ぎに比べれば、\\nプリムラの起こす問題なんて\\n可愛いもんだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Compared to the madcap commotion that goes on around me every single day, any trouble Primula causes is downright cute.",
+   "status": "done"
   },
   {
    "id": "sc181_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大丈夫。\\nきっとなんとか出来る。\\n何が起こってもなんとか\\nしてみせる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's okay. I'm sure we can manage somehow. Whatever happens, I'll make sure we manage.",
+   "status": "done"
   },
   {
    "id": "sc181_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に甘えていいのか。\\nそんな迷いがその顔にある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is it really all right to lean on them? That hesitation shows on her face.",
+   "status": "done"
   },
   {
    "id": "sc181_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラは優しい子だから、\\nそれでも俺達を巻き込むこと\\nにまだ不安を持っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula's a kind girl, so she still feels uneasy about getting us mixed up in things.",
+   "status": "done"
   },
   {
    "id": "sc181_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の顔をジッと見上げた\\nまま、自分の心を懸命に\\n整理しているみたいだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Staring up at my face, she seemed to be trying her hardest to sort out her own heart.",
+   "status": "done"
   },
   {
    "id": "sc181_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうですよ、リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's right, Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "心配ない。\\n絶対に、心配ない。\\nそんな俺達の心を伝える\\nように、楓が笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Don't worry. You absolutely don't have to worry. Kaede smiles, as if to tell her what's in both our hearts.",
+   "status": "done"
   },
   {
    "id": "sc181_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラが、今一番罪悪感を\\n抱いてるだろう少女が、\\nそんなつまらないものを\\n吹き飛ばすように優しく\\n笑う。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The girl Primula must feel guiltiest toward right now gives her a gentle smile, one that blows such silly things clean away.",
+   "status": "done"
   },
   {
    "id": "sc181_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もし稟くんが同じような\\n　状況になったら、今度は\\n　私が必ず元に戻します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If the same sort of thing should ever happen to Rin-kun, then this time, I will be the one to bring him back, no matter what.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃんが同じような\\n　状況になったら、稟くんと\\n　私が必ず元に戻します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And if the same sort of thing should ever happen to you, Rim-chan, then Rin-kun and I will bring you back, no matter what.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私たちは、\\n　家族になるんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because we're going to be a family.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「家族、なんですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because we are a family.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆっくりと\\nプリムラの顔が動く。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Slowly, Primula's face turns.",
+   "status": "done"
   },
   {
    "id": "sc181_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺と楓を順番に、けれど\\nしっかりと見回して……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She looks at me, then at Kaede, one after the other, but long and carefully...",
+   "status": "done"
   },
   {
    "id": "sc181_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いい……の……？\\n　邪魔に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Is it... okay...? Not... in the way...?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わずかに震えて聞こえる\\n声で、その感情を表に\\n伝える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In a voice that sounds as if it's trembling ever so slightly, she lets her feelings show.",
+   "status": "done"
   },
   {
    "id": "sc181_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それは疑問でもなければ\\n質問でもない。\\n簡単すぎてなりえない。\\n考えることもなく、\\nその答えを伝えてやる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's neither a doubt nor a question. It's too simple to be one. I give her the answer without even having to think.",
+   "status": "done"
   },
   {
    "id": "sc181_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もう、いないほうが\\n　不自然なんだ。\\n　俺たちにとっては……\\n　だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"By now, it'd be unnatural not to have you here. For us, anyway... So...\"",
+   "status": "done"
   },
   {
    "id": "sc181_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「神王様や魔王様に\\n　頼んで、権力だって\\n　使っちゃいます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We'll ask the King of Gods and the King of Devils, and even abuse their authority if we must.\"",
+   "status": "done"
   },
   {
    "id": "sc181_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんたって寂しいからな。\\n　一緒にいてくれないか、\\n　この家で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"After all, we'd be lonely. So won't you stay with us, here in this house?\"",
+   "status": "done"
   },
   {
    "id": "sc181_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "プリムラはその答えを\\n受け取って、もう一度\\nしっかり俺達を見て……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Primula takes in that answer, takes one more good look at the two of us...",
+   "status": "done"
   },
   {
    "id": "sc181_0079",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "無言で自分に\\n問い掛けて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Silently asks herself the question...",
+   "status": "done"
   },
   {
    "id": "sc181_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes!\"",
+   "status": "done"
   },
   {
    "id": "sc181_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして自分の思うままに、\\nただ最高の笑顔を\\n見せてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, just as her heart told her to, she simply showed us the best smile in the world.",
+   "status": "done"
   },
   {
    "id": "sc181_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "紛れもない自分の想いを、\\nその感情を、見せてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She showed us her own true wish, her own true feelings.",
+   "status": "done"
   }
  ]
 }

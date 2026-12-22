@@ -1,0 +1,96 @@
+# Minigames: title plates, result screens, slot guide pages, bouncing call-outs, success / failure.
+# pt[112] and pt[152] are not here: their messages are composed by the game from shared glyph tiles.
+
+# title plates on the pink checker
+%plate	button;font=extra;size=13;fill=FFE6E6;line=B4394A;w1=1.2;erase=tile18x16@4,4
+%result_title	plate;size=14;line=7B3939
+45	6,4,120,16	plate	Spot the Difference
+111	24,4,80,16	plate	Slots
+92-94	92,6,72,16	result_title;erase=tile18x16@56,6	Results
+
+# result rows: every label and unit looks the same; the clean checker column is x 140..161 (period 22)
+%row	button;font=extra;size=12;fill=FFE6E6;line=8B4A4A;w1=1.1;align=left;minx=0.62
+%unit	row;align=right
+92	24,31,104,16	row;erase=tile22x16@140,31	Dish
+92	33,55,104,16	row;erase=tile22x16@140,55	Primula's score
+92	33,79,104,16	row;erase=tile22x16@140,79	Rin's score
+92	33,103,104,16	row;erase=tile22x16@140,103	Mikio's score
+92	24,131,104,16	row;erase=tile22x16@140,131	Overall rating
+92	214,131,20,16	unit;erase=tile22x16@140,131	pts
+92	24,156,104,16	row;erase=tile22x16@140,156	High score
+92	214,156,20,16	unit;erase=tile22x16@140,156	pts
+
+93	24,40,104,16	row;erase=tile22x16@140,40	1st stage
+93	214,40,20,16	unit;erase=tile22x16@140,40	sec
+93	24,67,104,16	row;erase=tile22x16@140,67	2nd stage
+93	214,67,20,16	unit;erase=tile22x16@140,67	sec
+93	24,95,104,16	row;erase=tile22x16@140,95	3rd stage
+93	214,95,20,16	unit;erase=tile22x16@140,95	sec
+93	24,131,104,16	row;erase=tile22x16@140,131	Total time
+93	214,131,20,16	unit;erase=tile22x16@140,131	sec
+93	24,156,104,16	row;erase=tile22x16@140,156	High score
+93	214,156,20,16	unit;erase=tile22x16@140,156	sec
+
+94	24,40,104,16	row;erase=tile22x16@140,40	Accuracy
+94	24,67,104,16	row;erase=tile22x16@140,67	Answer time
+94	214,67,20,16	unit;erase=tile22x16@140,67	sec
+94	24,95,104,16	row;erase=tile22x16@140,95	Wrong touches
+94	212,95,23,16	unit;erase=tile22x16@140,95	\N
+94	24,131,104,16	row;erase=tile22x16@140,131	Overall rating
+94	214,131,20,16	unit;erase=tile22x16@140,131	pts
+94	24,156,104,16	row;erase=tile22x16@140,156	High score
+94	214,156,20,16	unit;erase=tile22x16@140,156	pts
+
+# slot guide pages (the same layout on all three)
+%tip	button;font=bold;size=11;lead=13;fill=FFFFFF;line=;align=left;erase=ink=FFFFFF+FFF6F6+EED5CD+FFD5CD+E6BDAC;tol=95;minx=0.62
+# the fonts have no diamond: the original one stays, line 1 is set beside it
+149-151	20,20,97,17	button;erase=ink=FFFFFF+FFF6F6+EED5CD+FFD5CD+E6BDAC;tol=95	\N
+149-151	7,34,13,3	button;erase=ink=FFFFFF+FFF6F6+EED5CD+FFD5CD+E6BDAC;tol=95	\N
+149-151	7,36,111,56	button;erase=ink=FFFFFF+FFF6F6+EED5CD+FFD5CD+E6BDAC;tol=95	\N
+149	21,22,97,14	tip;erase=none	Machines differ!
+149	7,36,111,54	tip;erase=none	High settings pay|out small wins and|bonuses more often.|Spot the high ones!
+150	21,22,97,14	tip;erase=none	Small-win method
+150	7,36,111,54	tip;erase=none	Aim for BAR or|the blue 7 as you|play, and you'll|miss fewer wins!
+151	21,22,97,14	tip;erase=none	Top setting trick!
+151	7,36,111,54	tip;erase=none	Hold L, R and Up on|the +Control Pad|all at once while you|pick a machine...?
+
+%logo	button;font=extra;size=14;lead=15;fill=AC1810;line=FFFFFF;w1=1.2;line2=100000;w2=1.0;erase=none
+# the whole masthead goes: every row takes the sky colour of the clean column 252
+149-151	137,4,115,55	button;erase=row252	\N
+149-151	137,59,115,9	button;erase=row140	\N
+149-151	133,20,4,20	button;erase=row132	\N
+149-151	134,5,119,32	logo	Pachislot|Strategy King
+149-151	142,36,104,12	button;font=bold;size=8;fill=312920;line=;erase=none	Big special feature!
+149-151	146,46,19,18	button;font=extra;size=8;lead=8;fill=FFFFFF;line=;erase=FF7300;minx=0.55	Full|guide
+149-151	167,44,78,23	button;font=extra;size=19;fill=FF7300;line=FFFFFF;w1=1.8;erase=none	ReaRea
+149-151	141,141,48,8	button;erase=000000	\N
+149-151	141,139,48,12	button;font=bold;size=8;fill=FFFFFF;line=;erase=none;minx=0.6	Specs and data
+
+# bouncing call-outs
+%cheer	read_wave;font=bold;fill=FFFFFF;line=FF7B5A;size=10;w1=1.0;use=5;minx=0.7
+223.1-8	*	cheer	Cheer her on!
+224.1-8	*	cheer	Cheer her on!
+225.1-8	*	cheer	Cheer her on!
+226.1-8	*	cheer	Cheer her on!
+227.1-8	*	cheer	Cheer her on!
+228.1-8	*	cheer	Cheer her on!
+%aloud	read_wave;fill=F6C59C;line=525A6A;w1=0.6;line2=C5C5D5;w2=1.0;size=12
+235.28-40	*	aloud	Read aloud!
+%look	read_wave;font=bold;fill=FFFFFF;line=FF7B5A;size=10;w1=1.0;minx=0.7
+# cells 14-25 and 26-38 share four OBJ tiles: each headline takes two of them and switches the other two off
+237.14-25	*	look;order=0+1+2+3+5+6+7+8+4+9;use=8	Memorize this picture!
+237.26-38	*	look;order=0+1+2+3+4+5+6+7+10+8+9;use=9	Touch the differences!
+
+# coach call-outs (not bouncing)
+%coach	button;font=extra;size=13;fill=FF625A;line=B4947B;w1=1.5;erase=clear;track=0.5
+235.3	*	coach	Faster!
+235.5	*	coach	Slower!
+235.26	*	coach	Keep it up♪
+
+# the small Japanese word under Success! / failure: ribbon left plain
+238.29	90,55,48,8	button;erase=row88	\N
+238.29	90,63,48,9	button;erase=tile8x8@136,64	\N
+238.30	68,44,26,6	button;erase=F6F6FF	\N
+238.30	68,50,26,10	button;erase=row66	\N
+338	47,56,35,15	button;erase=row44	\N
+382	37,57,55,15	button;erase=row34	\N

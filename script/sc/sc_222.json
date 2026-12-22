@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、だから俺一人で\\n　じゃなくてだな、楓も\\n　一緒にいかないか、と」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, I mean, not by myself. I was wondering if you'd like to come along, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "最初にそう聞いた時、\\n一瞬意味が分かりません\\nでした。\\nだって二人きりでだなんて、\\nまるでデートみたいで\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When I first heard that, for a moment I didn't understand what he meant. Because, just the two of us... That would be almost like a date...",
+   "status": "done"
   },
   {
    "id": "sc222_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もうここ何年も、\\n稟くんとお出かけなんて\\nしていませんし、ほ、本当に\\nいいんでしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I hadn't gone out anywhere with Rin-kun in years. W-Was it really all right...?",
+   "status": "done"
   },
   {
    "id": "sc222_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……私も、\\n　ですか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...? Me... too...?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、つい\\n聞き返してしまって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So, without thinking, I asked him again...",
+   "status": "done"
   },
   {
    "id": "sc222_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうそう、二人で」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Right, right. Just the two of us.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでもやっぱり\\nそう言われて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And still, that was what he told me...",
+   "status": "done"
   },
   {
    "id": "sc222_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「二人でっていうことは\\n　…………ええっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it's just the two of us, then that means............ Whaaat!?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、でも……\\n　そ、それって……\\n　その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, but... th-that would be... um...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「デ、デート……に\\n　なっちゃいますよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That would make it... a d-date... wouldn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、そうだな。\\n　外からみれば間違いなく\\n　そうかも。\\n　ま、いいんじゃないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, I guess so. To anybody watching, that's definitely what it'd be. Well, why not?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それじゃあ……\\n　簡単に準備してきちゃい\\n　ますねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Then... I'll just go and get ready quickly!\"",
+   "status": "done"
   },
   {
    "id": "sc222_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "デ、デデデデート、ですっ。\\nり、稟くんと……二人きりで\\n……わ、私、いいんでしょう\\nか……こんな幸せで……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A d-d-d-date! It's a date! W-With Rin-kun... just the two of us... I-Is it really all right for me... to be this happy...?",
+   "status": "done"
   },
   {
    "id": "sc222_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ゆ、夢、じゃない\\nですよね……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Th-This isn't a dream... is it...?",
+   "status": "done"
   },
   {
    "id": "sc222_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ほっぺたを思い切り\\nつねってみたら……\\nうう……痛いです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tried pinching my cheek as hard as I could, and... uuu... it hurts...",
+   "status": "done"
   },
   {
    "id": "sc222_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほら、前見ないと\\n　ぶつかるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come on, you'll bump into something if you don't look ahead.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんとデート……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A date with Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc222_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「結構、\\n　カップル多いんだな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There sure are a lot of couples here...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんとデート……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A date with Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc222_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、周囲から見れば、\\n　俺達も充分カップルか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, I guess to everyone around us, we make a pretty good couple ourselves.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんとデート……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A date with Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc222_0024",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes!?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「カ、カップル、\\n　ですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A c-couple!? Us!?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わ、私と稟くんが……\\nカップル……\\nそ、そうなんでしょうか\\nそう見えるんでしょうか\\nほんとですか稟くん！？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun and I... a c-couple... A-Are we, do we look like one, is that really true, Rin-kun!?",
+   "status": "done"
   },
   {
    "id": "sc222_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "で、でもそうですよね。\\n周囲にこれだけカップルさん\\nいるんですし……わ、私たち\\nだってそう見えないと、\\n稟くんに恥をかかせちゃい\\nますし……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But of course. With this many couples all around us... i-if we didn't look like one too, I would be embarrassing Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc222_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "で、でも、私じゃあ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But with somebody like me...",
+   "status": "done"
   },
   {
    "id": "sc222_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが、私の握っている\\n袖を見てます。\\nやっぱり……迷惑、\\nでしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun is looking at his sleeve, where I'm holding on to it. I really am... bothering him, aren't I...?",
+   "status": "done"
   },
   {
    "id": "sc222_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもそれを気にする私に、\\n稟くんはむしろ近づいて\\n構わないって言って\\nくれました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But when he saw me worrying about it, Rin-kun told me that, if anything, he didn't mind my coming closer.",
+   "status": "done"
   },
   {
    "id": "sc222_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だ、だけど、その……\\n近づきたいんですけれど……\\nで、でも……り、稟くんと\\n……ピッタリ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But, um... I do want to get closer, but... b-but... right up against... R-Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc222_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だ、だめ、です……\\nこれ以上なんて、\\nそんな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I... can't... Any closer than this would be...",
+   "status": "done"
   },
   {
    "id": "sc222_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほどねー。\\n　楓ったら、\\n　もうベッタベタ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I seeee. My, my, Kaede, all lovey-dovey already?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥ずかしさでいっぱい\\nいっぱいの私の耳に、\\n不意に知ってる声が\\n聞こえました。\\nで、でも……ええっ？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was full to bursting with embarrassment when, out of nowhere, a voice I knew reached my ears. B-But... whaaat?",
+   "status": "done"
   },
   {
    "id": "sc222_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Excuse me?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は〜ろ〜♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hel-looo♪\"",
+   "status": "done"
   },
   {
    "id": "sc222_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Asa-senpai!?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "な、なんでこんなところで\\n亜沙先輩が……\\nだ、だめですっ！\\n稟くんに、料理クラブのこと\\nバレちゃいますっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Why is Asa-senpai in a place like this...? N-No, she mustn't! Rin-kun is going to find out about the Cooking Club!",
+   "status": "done"
   },
   {
    "id": "sc222_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふんふん、キミが噂の\\n　土見稟ちゃんなわけね。\\n　うん、結構かっこいい\\n　じゃない♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmm, hmm, so you're the Rin Tsuchimi-chan I've heard so much about. Yep, you're pretty cool♪\"",
+   "status": "done"
   },
   {
    "id": "sc222_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どうしていいか分からず、\\n泣きそうになっている私。\\nだけど、そんな私に\\n亜沙先輩は苦笑すると……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had no idea what to do, and I was close to tears. But Asa-senpai just gave me a wry smile, and...",
+   "status": "done"
   },
   {
    "id": "sc222_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ごめんごめん。\\n　それじゃあ、お邪魔虫は\\n　ここまでで〜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry, sorry. All right, the third wheel's gonna roll on outta heeere.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "手を振りながら\\n去っていきました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...off she went, waving as she walked away.",
+   "status": "done"
   },
   {
    "id": "sc222_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……最後、稟くんに\\n何か言っていったみたいです\\nけど……亜沙先輩、さすがに\\n油断なりません……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...She seemed to say something to Rin-kun at the very end, though... One really can't let one's guard down around Asa-senpai...",
+   "status": "done"
   },
   {
    "id": "sc222_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「中々に……\\n　楽しい人だったな。\\n　知り合い、か……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She was quite... a fun person. Just an 'acquaintance,' huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、今のは亜沙先輩の冗談\\n　ですから……き、気に\\n　しないで下さいね！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-That was just one of Asa-senpai's jokes... P-Please don't pay any attention to it!\"",
+   "status": "done"
   },
   {
    "id": "sc222_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの人、\\n　亜沙先輩だっけ？\\n　うちの先輩なのか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That was Asa-senpai, right? Is she a senpai at our school?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "も、もしここで違うと\\n言えたら……はあ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-If only I could say she isn't... Haah.",
+   "status": "done"
   },
   {
    "id": "sc222_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あのいたずら好きな\\nところさえなければ、\\nとっても頼れるいい人\\nなんですけれど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it weren't for that mischievous streak of hers, she would be such a wonderful, dependable person...",
+   "status": "done"
   },
   {
    "id": "sc222_0050",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good afternoon, Asa-senpai.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日はどんな料理を\\n教わろう。色々な候補を\\n考えながら家庭科室へと\\n入った私は……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What dish should I ask her to teach me today? I walked into the home ec room with all sorts of ideas in my head, and...",
+   "status": "done"
   },
   {
    "id": "sc222_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこにいる稟くんの\\n姿を見て青ざめました。\\nな、なんで稟くんが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...the sight of Rin-kun sitting there made me turn pale. Wh-Why is Rin-kun here...?",
+   "status": "done"
   },
   {
    "id": "sc222_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おっはよー、楓。\\n　紹介するわね、\\n　こちら本日の見学希望者、\\n　土見稟ちゃん。\\n　外見もだけど、中身も\\n　結構いい男の子♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heya, Kaede! Lemme introduce you. This is today's visitor, here to observe the club, Rin Tsuchimi-chan. He's a pretty great guy on the outside, and on the inside too♪\"",
+   "status": "done"
   },
   {
    "id": "sc222_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ニッコリ笑う亜沙先輩。\\nどうやら……やられちゃった\\nみたいです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai was beaming. It seems... she got me...",
+   "status": "done"
   },
   {
    "id": "sc222_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は分かりませんでした。\\n私のために自分すら捨てて\\nくれていた稟くん。\\nその稟くんに、どうしたら\\n今以上に報いることが\\n出来るのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I just didn't know. Rin-kun had thrown away even himself for my sake. How could I ever repay him more than I was doing now?",
+   "status": "done"
   },
   {
    "id": "sc222_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は、何をすればいいのか。\\nどうすれば稟くんは喜んで\\nくれるのか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What should I do? What would make Rin-kun happy?",
+   "status": "done"
   },
   {
    "id": "sc222_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが私に何かを\\n求めてくれるなら、\\nそれに答えるために\\nどんなことでもしようと\\n思いました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If there was anything Rin-kun wanted from me, I was ready to do whatever it took to answer him.",
+   "status": "done"
   },
   {
    "id": "sc222_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、稟くんは何も\\n望んでくれませんでした。\\nただ笑っていてくれれば\\nいいって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But Rin-kun didn't wish for anything. He said it was enough for him if I just kept smiling...",
+   "status": "done"
   },
   {
    "id": "sc222_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、そんなことで\\n許されるようなことじゃ\\nありません。\\n私のしてきたことは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But the things I had done could never be forgiven with something as small as that.",
+   "status": "done"
   },
   {
    "id": "sc222_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、何かを\\nさせてほしかったんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So I wanted him to let me do something. Anything.",
+   "status": "done"
   },
   {
    "id": "sc222_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "考えながら校舎内を\\n歩いているうちに、\\n私は、いつの間にか\\nある教室の前にいました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was walking around the school building, lost in thought, when I found myself standing in front of a certain classroom.",
+   "status": "done"
   },
   {
    "id": "sc222_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、思い出したんです。\\n稟くんが、好きだって\\n言ってたお味噌汁。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then I remembered. The miso soup that Rin-kun had said he liked.",
+   "status": "done"
   },
   {
    "id": "sc222_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはーい、\\n　もしかして入部希望者？\\n　ああ、大丈夫。\\n　我が光陽学園料理クラブは\\n　老若男女に優しいクラブ。\\n　男の子にだって大歓迎っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, yeees, are you here to join, by any chance? Oh, don't worry. Our Koyo Academy Cooking Club is kind to everybody, young or old, man or woman. Boys are more than welcome!\"",
+   "status": "done"
   },
   {
    "id": "sc222_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "開いた扉の向こう、\\n元気に笑う、一人の\\n先輩の姿がありました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Beyond the open door stood a senpai with a bright, cheerful smile.",
+   "status": "done"
   },
   {
    "id": "sc222_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが、私と亜沙先輩の\\n出会い……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was how Asa-senpai and I met...",
+   "status": "done"
   },
   {
    "id": "sc222_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしまあ、\\n　料理クラブに入ったなら\\n　入ったで、そう言えば\\n　いいものを」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still, if you'd joined the Cooking Club, you could've just said so.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、恥ずかしかったん\\n　です。もう何年も家事を\\n　してきたはずなのに、\\n　今更教えてもらってる\\n　なんて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I was embarrassed. I've been doing the housework for years now, and here I am, only now having somebody teach me...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、それが稟くんの\\nためだって知ったら、\\nきっと稟くん、\\n困るでしょうから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, if he knew it was for his sake, I'm sure Rin-kun would only be troubled by it.",
+   "status": "done"
   },
   {
    "id": "sc222_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺からすれば、\\n　今のでも充分だと\\n　思うんだけれどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you ask me, what you make now is already plenty good.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめですっ。\\n　今のじゃまだ……\\n　まだ全然足りません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It isn't! What I can do now is still... still not nearly enough...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もっと頑張って……\\n　頑張らないと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have to try harder... If I don't try harder...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は、これから稟くんの\\nために尽くすって\\n決めました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I decided that from now on, I would devote myself to Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc222_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもこれは、\\n私が選んだんです。\\n稟くんのためになるん\\nだって。\\n稟くんに尽くすんだって。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But this is something I chose. To be of help to Rin-kun. To devote myself to Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc222_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私がやりたいからやってる\\nことなんです。\\n稟くんに、稟くんのために、\\n尽くしていきたいんです\\n……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm doing it because I want to do it. I want to go on devoting myself to Rin-kun, for Rin-kun's sake...",
+   "status": "done"
   },
   {
    "id": "sc222_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あ、あの……\\n　怒ったりとか、\\n　してませんか……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...U-Um... you aren't... angry with me...?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「怒るって……楓を？\\n　俺が？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Angry...? With you, Kaede? Me?\"",
+   "status": "done"
   },
   {
    "id": "sc222_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……私、\\n　ずっと黙ってて……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... I kept it from you all this time...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「怒るというか、\\n　とりあえずちょっと\\n　安心したかな。\\n　驚きもしたけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not angry so much as a little relieved, I guess. I was surprised, too, though.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正直、俺は楓がどんな\\n　目的のためにそこまで\\n　頑張ろうとしてるのか\\n　分からない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Honestly, I don't know what purpose is making you want to work that hard, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だけど、楓が本気で\\n　頑張るっていうならさ、\\n　それを応援するくらいは\\n　出来る人間のつもりだ。\\n　だから、もし何か手伝える\\n　ことがあったら、\\n　遠慮なく言ってくれよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But if you're serious about it, Kaede, then I'd like to think I'm at least a decent enough guy to cheer you on. So if there's anything I can do to help, don't hold back. Just tell me.\"",
+   "status": "done"
   },
   {
    "id": "sc222_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言って、優しく\\n笑ってくれる稟くん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With those words, Rin-kun gave me a gentle smile.",
+   "status": "done"
   },
   {
    "id": "sc222_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc222_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私、本当にまだまだですね。\\n稟くんがこういう人だって\\nいうことくらい、とっくに\\n分かっていたのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really do have a long way to go, don't I? Even though I've known all along that this is the kind of person Rin-kun is.",
+   "status": "done"
   },
   {
    "id": "sc222_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "反対なんてするはずがない。\\nむしろ応援してくれる……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He would never be against it. On the contrary, he cheers me on...",
+   "status": "done"
   },
   {
    "id": "sc222_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私、頑張りますね。\\n稟くんが喜んでくれるよう\\nに。\\n稟くんのお世話を、\\nもっともっと出来るように♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'll do my best, Rin-kun. So that I can make you happy. So that I can look after you more, and more, and more♪",
+   "status": "done"
   }
  ]
 }

@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin... kun...\"",
+   "status": "done"
   },
   {
    "id": "sc178_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まだ言葉いるか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Do you still need more words?\"",
+   "status": "done"
   },
   {
    "id": "sc178_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓は、ゆっくりと首を\\n左右に振った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede slowly shook her head from side to side.",
+   "status": "done"
   },
   {
    "id": "sc178_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこには本当の楓がいる。\\n本当の楓が、微笑みながら\\nそこにいる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There stands the real Kaede. The real Kaede is right there, smiling.",
+   "status": "done"
   },
   {
    "id": "sc178_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今、稟くんがはっきりと\\n　示してくれたから、\\n　私も、\\n　言うことが出来ます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You've shown me so clearly just now, Rin-kun, so now I can say it, too.\"",
+   "status": "done"
   },
   {
    "id": "sc178_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「偽りの記憶なんて\\n　どこにもない、\\n　本当の私として、\\n　言うことが出来ます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As the real me, without a single false memory anywhere, I can say it.\"",
+   "status": "done"
   },
   {
    "id": "sc178_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当の楓の本当の意思で、\\n満面の笑みをもって、\\n楓は言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Of the real Kaede's own real will, and with the brightest of smiles, Kaede said it.",
+   "status": "done"
   },
   {
    "id": "sc178_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「芙蓉楓は、\\n　あなたを……\\n　土見稟くんを\\n　愛しています。\\n　未来永劫、\\n　例え死んだとしても」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Kaede Fuyou, love you... Rin Tsuchimi-kun. For all eternity, even should I die.\"",
+   "status": "done"
   },
   {
    "id": "sc178_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はその言葉を素直に\\n受け入れる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I accept those words just as they are.",
+   "status": "done"
   },
   {
    "id": "sc178_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "照れくささに顔を\\nわずかにそらして、\\nだけどすぐに正面を向いて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I turn my face away a little out of embarrassment, but soon I'm facing her again.",
+   "status": "done"
   },
   {
    "id": "sc178_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なら、俺からも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then here's mine.\"",
+   "status": "done"
   },
   {
    "id": "sc178_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今の心そのままに、\\n自然に笑って。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Smiling naturally, just as my heart feels right now.",
+   "status": "done"
   },
   {
    "id": "sc178_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見稟は、\\n　芙蓉楓を愛しています。\\n　昔も今も、\\n　そしてこれからも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I, Rin Tsuchimi, love you, Kaede Fuyou. In the past, in the present, and from now on, too.\"",
+   "status": "done"
   },
   {
    "id": "sc178_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう決して失うことのない\\n想いを口にした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I gave voice to feelings that I will never lose again.",
+   "status": "done"
   }
  ]
 }

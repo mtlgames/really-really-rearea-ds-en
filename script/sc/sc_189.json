@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、えっと……\\n　あの、亜沙先輩……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Er... Um, Asa-senpai...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええいっ、\\n　みなまで言うなっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaargh, don't you say another word!\"",
+   "status": "done"
   },
   {
    "id": "sc189_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まったくもう……\\n　楓ったら、どういう世界に\\n　しちゃってるのよ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Honestly... That Kaede, what kinda world is she dreaming up in here...?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まさか、ボクが\\n　稟ちゃんとキス……\\n　な、なんてねえ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I mean, me, kissing Rin-chan... A-As if, right?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほ、ほんとですよね。\\n　まったく、楓にも困った\\n　もんだ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah, really. Honestly, what are we going to do with Kaede...?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でもよ、\\n　稟ちゃん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"B-But listen, Rin-chan...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのときのボクね、\\n　完全に、初めてって感じ\\n　じゃなかったのよ。\\n　そうするのが自然っていう\\n　感じで……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-The me back there, y'know, it totally didn't feel like it was her first time. It was like it was the natural thing to do...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺と亜沙先輩が、\\n　そういう関係に\\n　ある思い出が……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You mean there may be a memory where you and I are in that kind of relationship, Asa-senpai...?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……も、もしかしたら、\\n　だけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...M-Maybe. Just maybe...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「も、もし本当にあったら、\\n　亜沙先輩、\\n　どうします……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-If there really was one, Asa-senpai, what would you do...?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうするも何も……\\n　楓のためだし……\\n　い、行くしかない、\\n　わよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What would I do...? It's for Kaede's sake... W-We'd just have to go in, wouldn't we...?\"",
+   "status": "done"
   },
   {
    "id": "sc189_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうですよねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I guess we would...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、\\n　仕方ないわよね、\\n　う、うん。だ、大丈夫。\\n　よーし、ガンバロー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, it can't be helped. Y-Yeah. I-It's fine. Oookay, let's give it our best...\"",
+   "status": "done"
   },
   {
    "id": "sc189_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いや、もしあったら、\\n　本当にどうしようかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...No, seriously, if there is one, what am I going to do?\"",
+   "status": "done"
   }
  ]
 }

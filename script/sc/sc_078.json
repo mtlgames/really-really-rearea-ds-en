@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "別れなんてなければ\\nいいのに。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If only there were no such thing as goodbyes.",
+   "status": "done"
   },
   {
    "id": "sc078_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までそう思ったことは\\nなかった。いや、意識した\\nことはなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I had never thought that before. No, I'd never been aware of it.",
+   "status": "done"
   },
   {
    "id": "sc078_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に大切な人達に\\n会うことが出来て、\\nその人達と一緒にいることが\\n当たり前だったから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because I'd been able to meet people who truly mattered to me, and being with them was something I took for granted.",
+   "status": "done"
   },
   {
    "id": "sc078_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "子供の頃に、悲しい別れを\\n唐突に経験してしまった\\nから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because as a child, I'd been through a sad goodbye that came without any warning.",
+   "status": "done"
   },
   {
    "id": "sc078_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "本当に悲しい別れだった\\nから、あんな思いは\\nもう二度とない。\\n起きるはずがないって、\\n無意識のうちに考えてた。\\n祈っていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Because it was such a truly sad goodbye, without realizing it I'd come to believe I would never feel that way again, that it couldn't possibly happen twice. I'd been praying for it.",
+   "status": "done"
   },
   {
    "id": "sc078_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、思ったことなんて\\nなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So the thought had never crossed my mind.",
+   "status": "done"
   },
   {
    "id": "sc078_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今までは。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Not until now.",
+   "status": "done"
   },
   {
    "id": "sc078_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うえ〜〜〜〜〜〜〜〜〜〜\\n　〜〜んっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お母さんってば、\\n　そこまで本気に\\n　泣かなくても……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"C'mon, Mom, you don't have to bawl your eyes out...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、だってえぇっ……\\n　あーちゃん、\\n　おめでとう〜〜〜〜〜！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, but, buuut... Aa-chan, congratulaaaaaations!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うええええええ〜〜〜〜〜\\n　〜〜〜〜〜〜〜んっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaaaaaaaaaaaaaah!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だからね、ほら。\\n　みんなこっち見てるから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"L-Look, Mom, see? Everybody's staring at us.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、鼻かんで。ち〜ん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Here, blow your nose. Hooonk.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう、\\n　ありがどお……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu, thag you...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほらほら、いい子だから\\n　泣かない泣かない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"There, there, be a good girl. No more crying, no more crying.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うえ〜〜〜〜〜ん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaah...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "校庭の一角で、どの生徒\\nよりも一際大きく泣いている\\n少女にしか見えない女性と、\\nそれを懸命にあやしている\\n姉にしか見えない女性の\\n姿に、自然と笑みが\\nこぼれる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In a corner of the schoolyard, a woman who looked for all the world like a girl was crying louder than any student, while another who looked for all the world like her big sister tried desperately to soothe her. The sight made me smile.",
+   "status": "done"
   },
   {
    "id": "sc078_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「相変わらずだなあ、\\n　亜麻さんは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ama-san never changes, does she...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普通は逆ですよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It is normally the other way around, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれで制服着て\\n　なかったら、どう見ても\\n　亜麻さんの方が卒業生\\n　だよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If it weren't for the uniform, anyone would think Ama-san was the one graduating...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "卒業式が私服着用でなくて\\nよかったよなあ、亜沙先輩。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Good thing graduation isn't a plain-clothes affair, huh, Asa-senpai?",
+   "status": "done"
   },
   {
    "id": "sc078_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時雨亜麻。\\n間違いなく嘘偽りなく夢でも\\n幻でも空想の産物でもなく、\\nしっかりはっきりきっちりと\\n亜沙先輩の実の母親。\\n見事に親バカ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ama Shigure. Without a doubt, without a lie, and neither a dream nor a phantom nor a figment of anyone's imagination, she is truly, clearly, and most definitely Asa-senpai's real mother. And a magnificently doting one.",
+   "status": "done"
   },
   {
    "id": "sc078_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "分かってはいるものの、\\nやっぱり一児の母には\\n見えないよな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I know that in my head, but she still doesn't look like anybody's mother...",
+   "status": "done"
   },
   {
    "id": "sc078_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何言ってんの。\\n　幹夫おじさんだって、\\n　親バカっぷりじゃ\\n　変わらないでしょ。\\n　楽しみにしてなさい、\\n　来年はそっちの\\n　番なんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What're you talking about? Mikio-san's every bit as much of a doting parent. Just you wait, next year it's your turn.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "疲れたように言う亜沙先輩の\\n言葉に、ものの見事に乾いた\\n笑いしか出てこない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai sounded worn out, and all I could manage in reply was a perfectly hollow laugh.",
+   "status": "done"
   },
   {
    "id": "sc078_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あははは……\\n　まったく否定する言葉が\\n　見つかりませんな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ahahaha... I can't find a single word to deny it with...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お恥かしい父で\\n　ご迷惑おかけします……\\n　行事のために仕事放棄、\\n　さえなければ別に構わな\\n　いんですけれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry for all the trouble my embarrassing father causes... If only he wouldn't abandon his work for every school event, I wouldn't really mind...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「愛されてる証拠だと\\n　思うけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I think it's proof that he loves you.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『恥かしい親達』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Embarrassing Parents\"",
+   "status": "done"
   },
   {
    "id": "sc078_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "現状で面識のある親達は溜息\\nつくような方ばかり。子供の\\nために他の何かを諦めるなん\\nて日常茶飯事。まだ会ったこ\\nとのない神王妃と魔王妃もや\\nはりそうなのかな？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Every parent I currently know is the kind that makes you sigh. Giving up something else for their child's sake is an everyday event for them. I wonder if the wives of the King of Gods and the King of Devils, whom I've yet to meet, are the same?",
+   "status": "done"
   },
   {
    "id": "sc078_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そういえば、最近の\\n　幹夫おじさんは元気？\\n　楓の家、結構ご無沙汰\\n　してるし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Speaking of which, how's Mikio-san doing these days? I haven't been over to your place in ages, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、おかげさまで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"He's very well, thank you.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっと……元気すぎる\\n　くらいですけれど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Perhaps... a little too well, in fact...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、今でも平然と、\\n　風呂で絶叫カラオケ\\n　一時間とかやる人です\\n　からねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, he is a man who'll still calmly spend an hour in the bath screaming karaoke...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日、これから待ち合わせ\\n　てお昼に行く予定なんです\\n　けれど、よかったら、\\n　亜沙先輩達もどう\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're meeting up with him after this and going out for lunch. If you'd like, would you two care to join us, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うーん、久しぶりの\\n　幹夫おじさんは興味\\n　あるんだけど、ごめん。\\n　ちょっとね、\\n　今夜の準備が……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm, I'd love to see Mikio-san again after so long, but sorry. I've kinda got to get ready for tonight...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、亜沙先輩？\\n　今の亜麻さんを一人に\\n　しておくのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um, Asa-senpai? I don't think you should leave Ama-san on her own right now...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まさか、とばかりに\\n振り向いた亜沙先輩の\\n視線に映るのは……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai turned around as if to say \"Oh no\", and there before her eyes was...",
+   "status": "done"
   },
   {
    "id": "sc078_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ〜〜ぢゃ〜〜〜んっ！！\\n　よがっだよ〜〜〜〜！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaaa-chaaaaad!! I'b so habby for youuuu!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もはや生ける噴水と化した\\n亜麻さんの、娘に対する\\n愛の姿だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...the very image of a mother's love for her daughter: Ama-san, who had by now turned into a living fountain.",
+   "status": "done"
   },
   {
    "id": "sc078_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うわー、大洪水ー！！\\n　ほら、お母さん、\\n　ちーんしよ、ちーんっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whoa, it's a flood!! C'mon, Mom, blow your nose, bloooow!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓……愛されるって\\n　大変なんだなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Kaede... Being loved is hard work, isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……本当に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... it truly is...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、あの光景は\\n　かなり特殊だと\\n　思うけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"W-Well, I think that's a rather special case...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『待ち合わせ』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Meeting Up\"",
+   "status": "done"
   },
   {
    "id": "sc078_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "芙蓉幹夫は親バカである。\\nだからこそ娘達との約束は\\n何より大事と考えている。\\n楓の卒業式で写真をとる約束\\nを放棄することはまずありえ\\nない。うん、ありえない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio Fuyou is a doting father. That is exactly why he believes that nothing is more important than a promise to his girls. He would never, ever break his promise to take pictures at Kaede's graduation. Nope, never.",
+   "status": "done"
   },
   {
    "id": "sc078_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うううう……\\n　りっちゃんも、\\n　かえちゃんも、\\n　さっちゃんも、\\n　みんなありがとうね。\\n　あーちゃんがおぜわに\\n　なりまじだあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uuuuu... Ricchan, Kae-chan, Sacchan, thank you, all of you. You've been so good to by Aa-chad...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ〜、もう、\\n　また泣くんだからあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah, jeez, there you go crying again...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だっで、だっでえ……\\n　あんなにがらだの\\n　弱がっだ、\\n　あーぢゃんが……\\n　ごんなに、\\n　ごんなにい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, bud... by Aa-chad, who used to be so frail... is dow so, so...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そっか……\\n　そうだよね……\\n　お母さんには\\n　本当に迷惑かけちゃった\\n　から……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah... That's right... I really did give you a lot of trouble, Mom...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……って、稟ちゃん。\\n　何かな？\\n　その不服そうな顔は♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Hey, Rin-chan. What might that skeptical look on your face be about♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……いえ……今、\\n　どうもありえないことを\\n　聞いてしまった\\n　みたいなので……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Oh, nothing... It's just that I seem to have heard something utterly impossible...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーっと……\\n　どなたの身体が\\n　弱いんでしょうか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ummm... And who might it be who's frail?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボ、ク♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Lit-tle me♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、悪い。\\n　俺の保険証って\\n　今持ってるか？\\n　帰りにちょっと耳鼻科\\n　寄ってくわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Kaede, sorry, do you have my health insurance card on you? I'm going to stop by the ear doctor on the way home.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、もちろん持って\\n　ますけど……\\n　あ、亜沙先輩、\\n　お手柔らかに……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, of course I have it with me, but... Ah, A-Asa-senpai, please go easy on him...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん、病院だったら、\\n　ボクがいい所紹介して\\n　あげる。特に打撲治療に\\n　定評ありよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-chan, if you need a hospital, let me recommend a good one. They're especially famous for treating bruises♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのにこやかな笑顔の裏に、\\n般若の顔が隠れて見えるのは\\n気のせいですか。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Is it just my imagination, or is there a demon's face hiding behind that beaming smile?",
+   "status": "done"
   },
   {
    "id": "sc078_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先輩……そのケリは……\\n　ピンクのチェックが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Senpai... that kick... I'm seeing pink stars...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃん男の子よねえ……\\n　見るとこしっかり見てる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really are something, Rin-chan... Getting knocked down and still paying attention to the colors.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今のは見たくて見たんじゃ\\n　ないような……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't think he had much choice in seeing them...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん！？\\n　稟くん、しっかりして\\n　下さいっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun!? Rin-kun, please hang in there!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーちゃんのキックは、\\n　滅多に見れないレアもの\\n　よね。\\n　腰の入ったいいキック♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aa-chan's kick is a real rarity, you know. You hardly ever get to seeee it. Nice form, all from the hips♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、本当に初めて\\nみました……\\n亜沙先輩のキック……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah, I really had never seen it before... Asa-senpai's kick...",
+   "status": "done"
   },
   {
    "id": "sc078_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、稟ちゃんたちと、\\n　こんなはしゃぐのも今日で\\n　最後かあ。\\n　ちょっと寂しくなるわね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But today's the last time I get to goof around like this with you guys, huh, Rin-chan? I'm gonna miss it a little.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんないきなりの\\n亜沙先輩のセリフに、\\n唐突に、亜沙先輩の卒業、\\nという実感が湧いてくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At those unexpected words, it suddenly hit me: Asa-senpai was really graduating.",
+   "status": "done"
   },
   {
    "id": "sc078_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "明日以降この学園に来ても、\\nもうこの人はいないんだ。\\n後ろからいきなり背中を\\n叩いての挨拶も、\\n小悪魔めいた笑顔での\\nイタズラも、もうこない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "From tomorrow on, I could come to this school and she wouldn't be here anymore. No more greetings in the form of a sudden slap on the back, no more pranks with that impish smile.",
+   "status": "done"
   },
   {
    "id": "sc078_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……本当に。\\n　本当に……\\n　お世話になりました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... Truly. Thank you... truly, for everything.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "同じことを思ったのか、\\n楓も桜も寂しげな顔を\\n亜沙先輩に向ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe they were thinking the same thing. Both Kaede and Sakura turned sad faces toward Asa-senpai.",
+   "status": "done"
   },
   {
    "id": "sc078_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩は対照的に、\\nそんな俺達へと明るい笑顔を\\n向けてくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai, on the other hand, gave us a bright smile.",
+   "status": "done"
   },
   {
    "id": "sc078_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何言ってるの。\\n　ボクもね、楽しかったよ。\\n　みんなと知り合えて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What're you saying? I had fun too, y'know. Getting to know all of you.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩と出会ってから、\\n　急に時間が早くなった気が\\n　します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ever since we met you, Asa-senpai, it feels like time has suddenly sped up.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、よく……時々\\n　無茶してましたから。\\n　見るのも巻き込まれるのも\\n　楽しかったですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You were always... sometimes doing such reckless things, Asa-senpai. It was fun to watch, and fun to be dragged into.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「微妙な言い換えによる\\n　心遣いありがとう、桜」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you for that subtle and considerate change of wording, Sakura.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、なんか実感湧かない\\n　なあ。これで卒業なんて。\\n　明日からは、ここで\\n　みんなに会うこともないん\\n　だよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But y'know, it just doesn't feel real. That this is graduation. From tomorrow on, I won't be seeing you all here anymore...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達とはまったく正反対の\\nことを言う亜沙先輩。\\n残される者と出て行く者。\\nこれはその違いなのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai was saying the exact opposite of what we felt. Maybe that's the difference between those who are left behind and those who leave.",
+   "status": "done"
   },
   {
    "id": "sc078_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、これで永遠の\\n　別れっていうわけでも\\n　ないですから。\\n　同じ光陽町なんですし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, it's not as if this is goodbye forever. We'll all still be in Koyo Town.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう、これが終わりでない\\nことは事実だ。\\nその気になれば、\\nまたいつだって会える。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's right. It's a fact that this isn't the end. If we feel like it, we can meet again anytime.",
+   "status": "done"
   },
   {
    "id": "sc078_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……まあ、そうよね。\\n　何かあったらいつでも\\n　お騒がせに行くから、\\n　みんな覚悟しておく\\n　よーに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah, I guess so. If anything comes up, I'll be right over to stir up trouble, so you'd all better be ready!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、決してこれで\\n終わりなわけじゃない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So this is by no means the end.",
+   "status": "done"
   },
   {
    "id": "sc078_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "何一つ変わらない目の前の\\n女性の姿に、きっと\\nこれからも変わらない\\n自分達を見て、\\n普通に嬉しくなった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the woman before my eyes, who hadn't changed one bit, I could see the rest of us, who surely wouldn't change either, and I was simply happy.",
+   "status": "done"
   },
   {
    "id": "sc078_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「特に楓には、まだまだ\\n　教えてないことが\\n　いっぱいありますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Especially since there's still tons of stuff I haven't taught you, Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0083",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクの特製ケーキの\\n　作り方、しっかり\\n　会得してよね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You've gotta master the recipe for my special cake, okay♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "『特製ケーキレシピ』\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Special Cake Recipe\"",
+   "status": "done"
   },
   {
    "id": "sc078_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙のレパートリーでも、\\n特に自信ありのもの。\\n市販品より格段に上だが、\\nフライパンなんかでは絶対\\nに上手く作れません。\\nフライパンで作るエビチリ\\nなどと一緒にしないように。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The pride of Asa's repertoire. It's leagues above anything sold in a store, but there is absolutely no way to make it well in a frying pan. Kindly do not confuse it with chili shrimp and other things one does make in a frying pan.",
+   "status": "done"
   },
   {
    "id": "sc078_0086",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい、ぜひに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, I'd love to.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、ちょっと\\n　意外でした。亜沙先輩が\\n　バーベナ選んだの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But I was a little surprised, Asa-senpai. That you chose Verbena.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そう？家から近いし\\n　出来たてホヤホヤ。\\n　建物綺麗で設備良しっ。\\n　別におかしくもないと\\n　思うんだけどな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Really? It's close to home and fresh out of the oven. Pretty buildings, great facilities! I don't think it's all that weird.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩、もっと本格的に\\n　ケーキ作り学びたいって\\n　言ってましたし、\\n　ストレリチアに行くの\\n　かなって思ってたんです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You said you wanted to study cake making more seriously, Asa-senpai, so I thought you might be going to Strelitzia.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー……まあ、確かに\\n　あそこならプロの手ほどき\\n　受けられるもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahhh... Well, yeah, you can get lessons from the pros over there.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分の進みたい道が\\n　ちゃんと見えてるなら、\\n　行って損はないんじゃ\\n　ないかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you can clearly see the path you wanna take, I'd say it's well worth going.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その言い方に、\\nちょっと疑問が湧いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Something about the way she put it made me wonder.",
+   "status": "done"
   },
   {
    "id": "sc078_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それって、\\n　亜沙先輩には見えて\\n　ないってことですよね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Meaning you can't see yours, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、亜沙先輩の\\n　夢ってなんなんです？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then what is your dream, Asa-senpai?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞きたい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wanna know?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「差し支えなければ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you don't mind telling me.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふ〜ん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Heh heeeh♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、嫌な予感。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ah. I have a bad feeling about this.",
+   "status": "done"
   },
   {
    "id": "sc078_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう思うも既に遅し。\\n亜沙先輩は、その腕を俺の\\n腕へと素早く絡ませると、\\n身体ごと思い切り押し付けて\\nくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By the time I thought so, it was already too late. Asa-senpai swiftly hooked her arm through mine and clamped down on it with all her might.",
+   "status": "done"
   },
   {
    "id": "sc078_0100",
@@ -1520,8 +1520,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……先輩、本気で\\nスタイルいいな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Senpai, that is one seriously impressive grip...",
+   "status": "done"
   },
   {
    "id": "sc078_0101",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟ちゃんのお嫁さん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"To be Rin-chan's bride♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0102",
@@ -1550,8 +1550,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ああああ亜沙先輩！？\\n　あ、あの、あのあのあの\\n　あのっ、おおおお嫁さん\\n　っていったいっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-A-A-A-Asa-senpai!? U-Um, umumumum, wh-wh-what do you mean, b-b-b-bride!?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0103",
@@ -1565,8 +1565,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「落ち着け楓。これは\\n　亜沙先輩のワナだっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Calm down, Kaede. This is one of Asa-senpai's traps!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0104",
@@ -1580,8 +1580,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だってぇ、ボクの身体が\\n　稟ちゃんでなきゃ嫌だ、\\n　って毎晩泣くんだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But my poor little heart cries every single night that it won't have anybody but Rin-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0105",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か、身体っ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Your heart!?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0106",
@@ -1610,8 +1610,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「毎晩泣いてっ！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Cries every night!?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0107",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りっちゃ〜〜〜〜〜〜〜〜\\n　〜〜〜〜〜〜んっ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ricchaaaaaaaaaaaaaaan!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0108",
@@ -1640,8 +1640,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の名前を叫びながら、\\n亜麻さんが俺へと\\n突進してくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Screaming my name, Ama-san came charging straight at me.",
+   "status": "done"
   },
   {
    "id": "sc078_0109",
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜麻さん！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Ama-san!?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして亜麻さんは、俺の手を\\nギュっと握り締めると\\n滝のような涙を流して\\n言った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then Ama-san clasped my hand tightly and, with tears pouring down like a waterfall, said to me...",
+   "status": "done"
   },
   {
    "id": "sc078_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「りっちゃん、あーちゃんの\\n　ことお願いねっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ricchan, take good care of Aa-chan for me, okay!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜沙先輩っ、亜麻さん\\n　信じきっちゃってるじゃ\\n　ないですか！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Asa-senpai, Ama-san completely believes you!!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……ひょっとして、\\n　効果絶大？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Did that maybe work a little too well?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0114",
@@ -1730,8 +1730,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜麻さんも公認……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Even Ama-san approves...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0115",
@@ -1745,8 +1745,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これって……婚約？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Would this be... an engagement?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0116",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、さすがに冗談に\\n　ならなくなっちゃうかな、\\n　これ以上は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahhh, I guess if I take it any further, it really won't be a joke anymore...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この時点で既になって\\n　ないんですけどねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It already stopped being one, you know...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "出来れば冗談を言う前に、\\nこの結末を予想していただけ\\nないでしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If at all possible, could you please foresee this sort of outcome before you make the joke...?",
+   "status": "done"
   },
   {
    "id": "sc078_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクがバーベナに行く\\n　理由はね、ちゃんとした\\n　理由がないっていうのも\\n　事実なんだけど、\\n　大事なのは一つ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The reason I'm going to Verbena... well, it's true that I don't have a proper one, but there's one thing that matters.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0120",
@@ -1820,8 +1820,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "疲れたように嘆息をする\\n俺の前で、亜沙先輩の表情が\\n変わった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I heaved a weary sigh, the look on Asa-senpai's face changed.",
+   "status": "done"
   },
   {
    "id": "sc078_0121",
@@ -1835,8 +1835,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あそこに行けばね、\\n　もう少しあの人に近づける\\n　かなって、そう思ったの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I thought that if I went there, I might get a little closer to that person.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0122",
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その目には、今までみたいな\\n冗談めいたものじゃなく、\\n真剣に何かを目指している\\n輝きがある。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There was none of the earlier joking in her eyes, only the gleam of someone seriously aiming for something.",
+   "status": "done"
   },
   {
    "id": "sc078_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして嬉しそうに言う\\n亜沙先輩の視線は、\\n実の娘の卒業を\\nただ感激一色で祝う母親へと\\n向いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And as she spoke so happily, Asa-senpai's gaze was turned toward the mother who was celebrating her daughter's graduation with nothing but pure emotion.",
+   "status": "done"
   },
   {
    "id": "sc078_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いまのボクなんかじゃ到底\\n　追いつけない人だけどね。\\n　でも、いつの日か、あの人\\n　みたいになれたらいいな、\\n　って……ううん。\\n　なるんだって決めたから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's way too far ahead for somebody like me to catch up with right now. But I hope that someday I can be like her... No. I've decided that I will be.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0125",
@@ -1895,8 +1895,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普段はどう見ても亜沙先輩の\\n方が年上に見える二人の\\n関係。でも、こういうときに\\n見せる亜麻さんへの亜沙先輩\\nの顔は、母を尊敬する、\\n一人の少女の顔だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Usually, Asa-senpai looks like the older of the two, whichever way you slice it. But the face she shows toward Ama-san at times like this was that of a girl who looks up to her mother.",
+   "status": "done"
   },
   {
    "id": "sc078_0126",
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃ、お母さん。\\n　帰ろっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right, Mom. Shall we go home?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩の呼びかけに、\\n亜麻さんが振り返る。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At Asa-senpai's call, Ama-san turned around.",
+   "status": "done"
   },
   {
    "id": "sc078_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。今夜の準備も\\n　あるしね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm-hmmm. We've got to get ready for tonight, too.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0129",
@@ -1955,8 +1955,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えっと……あれ、\\n　本当にやるの……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um... Are we really doing that...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0130",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もちろん♪\\n　旦那さまも、今日は\\n　早く帰って来てくれるって\\n　約束してくれたんだから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Of course♪ My darling husband promised he'd come home early today, tooo.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「『よく頑張った、\\n　感動した！あーちゃん\\n　卒業おめでとう朝まで\\n　パーティー』。\\n　食べ物もた〜っくさん\\n　買ってあるから\\n　期待しててね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"The 'You Did Great, I Was Deeply Moved! Congratulations on Graduating, Aa-chan, All-Night Party'! I bought looots and lots of food too, so look forward to it♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、いっか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh well, why not?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0133",
@@ -2015,8 +2015,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩はゆっくりと\\n歩き出す。そして、\\n校舎の正面で立ち止まる。\\n振り返り、お世辞にも\\n最新式だなんていえない\\n古ぼけた校舎を見上げて、\\nそして深く頭を下げた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai slowly walked off, then stopped in front of the school building. She turned, looked up at the shabby old building, which nobody could call modern even to be polite, and bowed deeply.",
+   "status": "done"
   },
   {
    "id": "sc078_0134",
@@ -2030,8 +2030,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「三年間、ありがとう\\n　ございましたっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thank you for these three years!\"",
+   "status": "done"
   },
   {
    "id": "sc078_0135",
@@ -2045,8 +2045,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お辞儀をしたままの\\n亜沙先輩。微かに震える\\n両肩は、必死に涙を\\n堪えているのかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa-senpai stayed bowed. Her shoulders were trembling slightly. Maybe she was fighting with all her strength to hold back the tears.",
+   "status": "done"
   },
   {
    "id": "sc078_0136",
@@ -2060,8 +2060,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "実感が湧かない。\\nそう言っていた卒業を、\\n今確かに感じているのかも\\nしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It doesn't feel real, she'd said. Maybe now, at this moment, she truly was feeling it: her graduation.",
+   "status": "done"
   },
   {
    "id": "sc078_0137",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それから数秒後、\\n顔を上げた亜沙先輩は、\\nいつも通りの亜沙先輩\\nだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A few seconds later, when she raised her head, Asa-senpai was the same Asa-senpai as always.",
+   "status": "done"
   },
   {
    "id": "sc078_0138",
@@ -2090,8 +2090,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあね、稟ちゃん、\\n　楓、桜。\\n　それぞれの道はあると\\n　思うけれど、一年後、\\n　もしまだ行くべき道が\\n　決まってなかったら、\\n　バーベナおいで」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"See ya, then, Rin-chan, Kaede, Sakura. I know you've each got your own path, but a year from now, if you still haven't decided which way to go, come to Verbena.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0139",
@@ -2105,8 +2105,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一足お先に行って、\\n　待ってるからね♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll go on ahead and be waiting for you♪\"",
+   "status": "done"
   },
   {
    "id": "sc078_0140",
@@ -2120,8 +2120,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜沙先輩らしい眩しい笑顔と\\n共に、亜沙先輩が走り出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With a dazzling smile that was just like her, Asa-senpai broke into a run.",
+   "status": "done"
   },
   {
    "id": "sc078_0141",
@@ -2135,8 +2135,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "翻る長い髪と短いスカート。\\nその光景はどこまでも\\n鮮やかで、ああ亜沙先輩だ\\nなあと心の中で呟いていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Her long hair and short skirt fluttered behind her. It was a vivid sight from first to last, and in my heart I murmured: ah, that's Asa-senpai, all right.",
+   "status": "done"
   },
   {
    "id": "sc078_0142",
@@ -2150,8 +2150,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "時雨亜沙。\\n出会いは偶然ともいえる\\nものだった。付き合い的には\\nわずか半年程度。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Asa Shigure. You could call it chance that we met. We'd known her for a mere half a year or so.",
+   "status": "done"
   },
   {
    "id": "sc078_0143",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど、出会えて本当に\\n良かったと思える人だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And yet she was someone I was truly glad to have met.",
+   "status": "done"
   },
   {
    "id": "sc078_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この人と会わなかった\\n俺達を、今ではまったく\\n想像できない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By now, I can't even imagine an us that had never met her.",
+   "status": "done"
   },
   {
    "id": "sc078_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからこそ最後まで笑顔で、\\n俺達はこの人を送り出す。\\n時雨亜沙という先輩に\\n出会えた奇跡を\\n感謝しながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And that's exactly why we'll keep smiling to the very end as we see her off. Giving thanks for the miracle that let us meet a senpai named Asa Shigure.",
+   "status": "done"
   },
   {
    "id": "sc078_0146",
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……行っちゃったね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...There she goes.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0147",
@@ -2225,8 +2225,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……本当に……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes... She really has...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0148",
@@ -2240,8 +2240,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺達も行くか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Shall we get going, too...?\"",
+   "status": "done"
   },
   {
    "id": "sc078_0149",
@@ -2255,8 +2255,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結局、亜沙先輩が卒業しても\\n俺達は変わらない。\\nいままで通りの学園での\\n生活が残っている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the end, even with Asa-senpai graduated, nothing changes for us. Our school life goes on, just as it always has.",
+   "status": "done"
   },
   {
    "id": "sc078_0150",
@@ -2270,8 +2270,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれどもあの人の\\nいなくなったこの学園は、\\n昨日までとはまったく別の\\nものになってしまいそうな\\n気がした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And yet, with her gone, I had the feeling that this school was about to become something completely different from what it had been until yesterday.",
+   "status": "done"
   },
   {
    "id": "sc078_0151",
@@ -2285,8 +2285,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私たちも、あと一年だね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We only have one more year, too.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0152",
@@ -2300,8 +2300,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あと一年あるはず\\n　なんだけど、たった\\n　一年って感じがするよな。\\n　一年なんてほんと、\\n　あっという間だよ。\\n　特に今年は……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We should have a whole year left, but it feels like just one year. A year really does go by in a flash. Especially this one...\"",
+   "status": "done"
   },
   {
    "id": "sc078_0153",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。今年は……\\n　私にとって本当に大切な年\\n　でしたから……だから\\n　この学年の時のこと、\\n　忘れられそうに\\n　ありません」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. This year... was a truly precious one to me... So I don't think I'll ever be able to forget our time in this grade.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0154",
@@ -2330,8 +2330,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "頬を僅かに朱に染めながら、\\n申し訳なさそうに言う楓。\\nでもその顔は、嬉しそうに\\n微笑んでいた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede said it almost apologetically, her cheeks faintly tinged with red. But on her face was a happy smile.",
+   "status": "done"
   },
   {
    "id": "sc078_0155",
@@ -2345,8 +2345,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな楓に\\n応えるように……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And, as if in answer to Kaede...",
+   "status": "done"
   },
   {
    "id": "sc078_0156",
@@ -2360,8 +2360,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺もだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Same here.\"",
+   "status": "done"
   },
   {
    "id": "sc078_0157",
@@ -2375,8 +2375,8 @@
    "term": "fffd",
    "box": "narration",
    "jp": "俺も、やっぱり笑顔を\\n浮かべていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sure enough, I was smiling, too.",
+   "status": "done"
   }
  ]
 }

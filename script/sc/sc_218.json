@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父さん！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dad!!\"",
+   "status": "done"
   },
   {
    "id": "sc218_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "突然現れた長い髪の女の子\\nが、びっくりするくらいに\\n大きな風切り音を立てながら\\n椅子を振り回して、目の前の\\n大きな和服の男性を殴りつけ\\nました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A long-haired girl appeared all of a sudden, swung a chair with a whoosh so loud that it startled me, and hit the large man in Japanese clothes in front of her.",
+   "status": "done"
   },
   {
    "id": "sc218_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その頭が大きくずれて、\\n普通だったら死んじゃうん\\nじゃないかって思ったん\\nですけど……全然大丈夫\\nだったみたいでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "His head was knocked a good way sideways, and I thought that anyone else would surely have died... but he seemed to be perfectly fine.",
+   "status": "done"
   },
   {
    "id": "sc218_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お父様もやりすぎです。\\n　稟さまが驚いてらっしゃる\\n　じゃないですか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You go too far as well, Father. Look how startled Rin-sama is.\"",
+   "status": "done"
   },
   {
    "id": "sc218_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そしてもう一人。\\n今度は大人しそうな女の子が\\n……とても、胸が、\\nおっきいです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And one more. This time it was a quiet-looking girl... She was very, very... elegant...",
+   "status": "done"
   },
   {
    "id": "sc218_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、驚かせるつもりじゃ\\n　なかったんだけどねえ。\\n　やっぱりパパとして挨拶\\n　くらいはしておきたいじゃ\\n　ないか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Now, now, I didn't mean to startle him. But as your papa, I did want to say hello, at the very least.\"",
+   "status": "done"
   },
   {
    "id": "sc218_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "椅子でお父さんを\\n黙らせてしまった女の子と、\\n言葉でお父さんを押さえ\\nつけてしまった女の子。\\nどちらもとっても可愛い子\\nで、思わず見とれてしまい\\nました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A girl who silenced her father with a chair, and a girl who subdued her father with words. They were both so pretty that I couldn't help staring.",
+   "status": "done"
   },
   {
    "id": "sc218_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その二人が、前に\\n麻弓ちゃんの言っていた、\\n他の世界から来る二人の\\n転校生だったんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Those two were the transfer students from the other worlds that Mayumi-chan had told us about before.",
+   "status": "done"
   },
   {
    "id": "sc218_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな\\n二人の自己紹介……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, the two of them introduced themselves...",
+   "status": "done"
   },
   {
    "id": "sc218_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「つまりだ、稟ちゃんは\\n　ネリネちゃんとシアちゃん\\n　二人の婚約者候補に\\n　選ばれたわけなのだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"In other words, Rin-chan, you've been chosen as a prospective fiance for both Sia-chan and my little Nerine-chan, you see.\"",
+   "status": "done"
   },
   {
    "id": "sc218_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はあっ！！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"E-Excuse meee!!?\"",
+   "status": "done"
   },
   {
    "id": "sc218_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、はっきり\\n　言っちまえば、\\n　神界・魔界の次期王候補\\n　ってわけだな。\\n　どっちがほしいんだ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, to put it bluntly, you're in line to be the next king of the Realm of Gods or the Realm of Devils. So which one d'ya want?\"",
+   "status": "done"
   },
   {
    "id": "sc218_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よろしくね、稟くん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nice to meet you, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc218_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よろしくお願いします、\\n　稟さま♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I am delighted to make your acquaintance, Rin-sama♪\"",
+   "status": "done"
   },
   {
    "id": "sc218_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが、婚約者……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun is... a fiance...",
+   "status": "done"
   },
   {
    "id": "sc218_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが、婚約者……\\n神王様と魔王様の娘さんの\\n……婚約者。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun is a fiance... of the daughters of the King of Gods and the King of Devils... A fiance.",
+   "status": "done"
   },
   {
    "id": "sc218_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あんなに可愛くて、\\n元気いっぱいなひとと……\\nおしとやかで、\\n胸も大きいひとと……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Someone so pretty and so full of energy... and someone so graceful and so elegant...",
+   "status": "done"
   },
   {
    "id": "sc218_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はうっ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hauuu...\"",
+   "status": "done"
   },
   {
    "id": "sc218_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「か、楓！？\\n　ちょっとしっかり！\\n　なに座ったまま気絶\\n　してるのよぉ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"K-Kaede!? Hey, get a grip! How can you faint sitting up!?\"",
+   "status": "done"
   },
   {
    "id": "sc218_0019",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "休み時間。\\n気が付いたら私は、\\n屋上に出て来ていました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Break time. Before I knew it, I had come out onto the roof.",
+   "status": "done"
   },
   {
    "id": "sc218_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "シアちゃんとリンちゃん。\\nどちらも稟くんのことが\\n本気で好きみたいです。\\n子供の頃に一度出会って、\\nそれから……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sia-chan and Lin-chan. It seems they are both truly in love with Rin-kun. They met him once, when they were children, and ever since then...",
+   "status": "done"
   },
   {
    "id": "sc218_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし何かあったとするなら、\\nあの事件の直後くらいです\\nよね……。\\n私が稟くんを苦しめた、\\nあの……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If something did happen, it must have been right after that accident... The time when I made Rin-kun suffer, that...",
+   "status": "done"
   },
   {
    "id": "sc218_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私が稟くんを\\n知らない時期……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A time when I didn't know Rin-kun...",
+   "status": "done"
   },
   {
    "id": "sc218_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんが私を\\n知らない時期……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A time when Rin-kun didn't know me...",
+   "status": "done"
   },
   {
    "id": "sc218_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私と稟くん。\\n幼馴染で……同居人で……\\nどんなことだって知ってる\\nなんて思うこともあります\\nけど……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun and I. We're childhood friends... and we live in the same house... Sometimes I even think that I know everything there is to know about him, but...",
+   "status": "done"
   },
   {
    "id": "sc218_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの時のこと、\\n全然知りません……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know anything at all about that time...",
+   "status": "done"
   },
   {
    "id": "sc218_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何かを言う資格なんて……\\n　ありません……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I have no right... to say anything...\"",
+   "status": "done"
   },
   {
    "id": "sc218_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、私はどうせ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Besides, I could never...",
+   "status": "done"
   },
   {
    "id": "sc218_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "暗い気持ちで見上げた空は、\\nそんな私を笑ってるみたいに\\n晴れ渡っていて……\\n私もちょっぴり笑って\\nしまいました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The sky I looked up at with my gloomy heart was perfectly clear, as if it were laughing at me... and I ended up laughing a little, too.",
+   "status": "done"
   }
  ]
 }

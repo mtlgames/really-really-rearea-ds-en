@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうかなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-How is it...?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この前の失敗のせいか、\\n不安いっぱいに結果を聞いて\\nくる楓。\\nボクは、迷うことなく笑顔で\\n答えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede asked me how they'd turned out. She looked really worried, maybe because she'd messed up the last time. I smiled and answered right away.",
+   "status": "done"
   },
   {
    "id": "sc069_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、美味しかった。\\n　凄いよ、楓。\\n　こんなの作れちゃう\\n　なんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, they were good! You're amazing, Kaede. You can really make stuff like this.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "約束した通りに、また\\nクッキーを作ってくれた楓。\\nボクも約束した通りにそれを\\n食べに来たんだけれど、\\n思ってた以上においしくて\\n驚いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede had made me cookies again, just like she promised. And I'd come to eat them, just like I promised, but they were so much better than I thought that it surprised me.",
+   "status": "done"
   },
   {
    "id": "sc069_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなことないよ……\\n　でも、よかった。\\n　今日はちゃんと美味しく\\n　作れて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I'm not amazing... But I'm so glad. I got them to come out right today.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "さっきまでの不安な顔とは\\n違い、明るい笑顔で本当に\\n喜んでくれる楓。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The worried face from before was gone. Kaede had a bright smile now, and she was really, truly happy.",
+   "status": "done"
   },
   {
    "id": "sc069_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はやっぱり、\\n笑っている方が可愛い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede really is cuter when she's smiling.",
+   "status": "done"
   },
   {
    "id": "sc069_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ねえ、楓。\\n　おばさん、さっきから\\n　どうしたの？\\n　なにか、こっち見て\\n　笑ってるけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, Kaede. What's up with your mom? She's been looking over here and smiling the whole time.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え？……お、お母さん、\\n　ダメだからね！\\n　絶対絶対ダメだからね！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? ...M-Mom, don't you dare! You really, really can't, okay!?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はいはい、ちゃんと\\n　分かってますから\\n　大丈夫よ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, yes, I know perfectly well, so don't you worry.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、これからも\\n　楓の料理上達に協力して\\n　あげてね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, please keep on helping Kaede get better at cooking, won't you?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "おばさんは、それだけ\\n言うと部屋から出て行った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was all Momiji-san said, and then she left the room.",
+   "status": "done"
   },
   {
    "id": "sc069_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おばさん、\\n　どうしたのかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder what's up with your mom.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんでもないと\\n　思うよ。\\n　そ、それより稟くん、\\n　今日は夜って、\\n　約束とかある？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-I don't think it's anything. A-Anyway, Rin-kun, do you have any plans for tonight?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日？\\n　ううん、いつも通りに家で\\n　ご飯食べて、\\n　お父さんとテレビ取り合う\\n　くらいかなあ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Today? Nope. Just the usual, eat dinner at home and fight with Dad over the TV, I guess.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それじゃあっ、\\n　一緒に花火やらない？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Then do you want to do fireworks with us?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「花火？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fireworks?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う、うん。\\n　今日ね、お父さん早く\\n　帰ってこれるんだって。\\n　だから帰ってきたらやろう\\n　ねって、約束したの」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Y-Yeah. See, Dad says he can come home early today. So we promised we'd do them when he gets back.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、これから\\n　たっくさん、花火を買いに\\n　行く予定なんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"So we're going to go out now and buy lots and looots of fireworks.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「へえ、花火かあ。\\n　うん、楽しそうだね。\\n　ボクも参加していいの？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wow, fireworks, huh? Yeah, that sounds fun. Is it okay if I come too?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪\\n　おじさんやおばさんも\\n　呼んで、みんなで\\n　やろうよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah♪ Let's ask your mom and dad too, and all do it together.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "みんなでたっくさんの\\n花火に火をつけて笑い合う。\\n思い描いたその風景は、\\nとっても綺麗で楽しそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Everybody lighting lots and looots of fireworks and laughing together. When I pictured it, it looked really pretty and really fun.",
+   "status": "done"
   },
   {
    "id": "sc069_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、分かった。\\n　それじゃあ、お父さん達に\\n　話してくるから、\\n　そうしたら一緒に\\n　花火買いにいこう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, got it. I'll go talk to my dad and mom, and then let's go buy the fireworks together.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah♪\"",
+   "status": "done"
   },
   {
    "id": "sc069_0024",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨、かあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rain, huh...\"",
+   "status": "done"
   },
   {
    "id": "sc069_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "空から降り注ぐ無数の\\n水の粒。夕方くらいから\\n降り出したそれは、\\nあっという間に外に出れない\\nくらいの強さになった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Drops and drops of water, too many to count, coming down from the sky. It had started around evening, and in no time it was raining so hard we couldn't go outside.",
+   "status": "done"
   },
   {
    "id": "sc069_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これじゃあ、\\n　花火、無理かな……\\n　出来なくて残念だね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess we can't do the fireworks like this... It's too bad we can't.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "部屋の中から外を眺めて、\\n楓が言った。\\nうん。本当に残念だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede said that while she looked outside from the room. Yeah. It really was too bad.",
+   "status": "done"
   },
   {
    "id": "sc069_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「せっかく\\n　買ってきたのにな……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And we went and bought them and everything...\"",
+   "status": "done"
   },
   {
    "id": "sc069_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「花火、綺麗なのにね。\\n　たくさん種類もあるのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Fireworks are so pretty, too. And we've got so many different kinds.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　打ち上げ花火上げてくれる\\n　っていったのに」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And you said you'd set off a big rocket for me, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　お店で一番大きいの買って\\n　きたんだけどなあ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I bought the biggest one in the store, too...\"",
+   "status": "done"
   },
   {
    "id": "sc069_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、仕方ないよね。\\n　天気のせいだもん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But it can't be helped. It's the weather's fault.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん……\\n　仕方ないよね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... It can't be helped...\"",
+   "status": "done"
   },
   {
    "id": "sc069_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう言いながら、\\nボクたちはずっと外を\\n眺めてた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even while we said that, we kept on looking outside.",
+   "status": "done"
   },
   {
    "id": "sc069_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたらやんで\\nくれるんじゃないかって、\\nほんのちょっぴり期待\\nしながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hoping just a teeny tiny bit that maybe it would stop for us.",
+   "status": "done"
   },
   {
    "id": "sc069_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だけど、そんな期待は\\nやっぱり期待でしか\\nなくって……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But hoping was only hoping, after all...",
+   "status": "done"
   },
   {
    "id": "sc069_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "雨は次の日に\\nなってもやんでなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The next day came, and the rain still hadn't stopped.",
+   "status": "done"
   },
   {
    "id": "sc069_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　お部屋で遊ぶ？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then, do you want to play in my room?\"",
+   "status": "done"
   },
   {
    "id": "sc069_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだね。\\n　雨もやんでくれそうに\\n　ないし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, let's. It doesn't look like the rain's going to stop for us.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。やんで\\n　くれそうにないから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. It doesn't look like it's going to stop for us.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "テレビの天気予報でも、\\n明日までは雨だって\\n言ってる。だから\\nボクたちは諦めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Even the weather report on TV said it would rain until tomorrow. So we gave up.",
+   "status": "done"
   },
   {
    "id": "sc069_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "諦めて、楓の部屋に\\n行って……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We gave up, and went to Kaede's room...",
+   "status": "done"
   },
   {
    "id": "sc069_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それでやっぱり、\\n外を眺めてた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And we looked outside again after all.",
+   "status": "done"
   },
   {
    "id": "sc069_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やんでくれないかなって、\\nずっと祈りながら。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Praying the whole time for it to stop.",
+   "status": "done"
   },
   {
    "id": "sc069_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ稟くん。\\n　また後でね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, Rin-kun. See you later.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。お父さん達に話し\\n　たらすぐ戻ってくるよ。\\n　そうしたら花火だね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah. I'll come right back once I've talked to my dad and mom. Then it's fireworks time.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0050",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨、やんでくれそうに\\n　ないね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It doesn't look like the rain's going to stop for us, huh.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだね……\\n　お部屋で遊ぼうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah... Let's play in my room, I guess...\"",
+   "status": "done"
   },
   {
    "id": "sc069_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしたら、少し待てば\\n雨もやんでくれるかもしれ\\nない。そんな風に期待して\\nみたけれど、やっぱり\\n無理だった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Maybe the rain would stop for us if we waited a little while. I tried hoping that, but it was no use after all.",
+   "status": "done"
   },
   {
    "id": "sc069_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓の部屋でボクたちは、\\nただ黙って外を眺めていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In Kaede's room, we just looked outside and didn't say anything.",
+   "status": "done"
   },
   {
    "id": "sc069_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「雨は降らなかった。\\n　この日だけは絶対に。\\n　だから俺たちは、\\n　花火をやった。\\n　やらなかったはずが\\n　ないんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It didn't rain. Not on this day, of all days. So we did have the fireworks. There's no way we didn't.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この日に俺達は、\\n　あの約束をしたん\\n　だから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Because this was the day we made that promise.\"",
+   "status": "done"
   },
   {
    "id": "sc069_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その約束があるから、\\n　今の俺達もあるんだよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And because of that promise, we're here now, the way we are.\"",
+   "status": "done"
   }
  ]
 }

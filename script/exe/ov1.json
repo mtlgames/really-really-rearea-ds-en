@@ -21,8 +21,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "夏の終わりの桜",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura at Summer's End",
+   "status": "done"
   },
   {
    "id": "keywords_001",
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "魔力制御実験",
-   "en": "",
-   "status": "todo"
+   "en": "The Magic Control Experiment",
+   "status": "done"
   },
   {
    "id": "keywords_002",
@@ -45,8 +45,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界へようこそ",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome to the Memory World",
+   "status": "done"
   },
   {
    "id": "keywords_003",
@@ -57,8 +57,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "入学式の朝",
-   "en": "",
-   "status": "todo"
+   "en": "Morning of the Entrance Ceremony",
+   "status": "done"
   },
   {
    "id": "keywords_004",
@@ -69,8 +69,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "嘘だと言ってよハニー",
-   "en": "",
-   "status": "todo"
+   "en": "Say It Ain't So, Honey",
+   "status": "done"
   },
   {
    "id": "keywords_005",
@@ -81,8 +81,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "リアリーにも程がある",
-   "en": "",
-   "status": "todo"
+   "en": "You Can't \"Really\" Mean That",
+   "status": "done"
   },
   {
    "id": "keywords_006",
@@ -93,8 +93,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "人類失格なのですよー！",
-   "en": "",
-   "status": "todo"
+   "en": "Disqualified as a Human Being!",
+   "status": "done"
   },
   {
    "id": "keywords_007",
@@ -105,8 +105,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "再会はバーベナで",
-   "en": "",
-   "status": "todo"
+   "en": "Meet Me Again at Verbena",
+   "status": "done"
   },
   {
    "id": "keywords_008",
@@ -117,8 +117,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "亜沙降臨",
-   "en": "",
-   "status": "todo"
+   "en": "The Advent of Asa",
+   "status": "done"
   },
   {
    "id": "keywords_009",
@@ -129,8 +129,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "その一言が聞きたくて",
-   "en": "",
-   "status": "todo"
+   "en": "Just to Hear Those Words",
+   "status": "done"
   },
   {
    "id": "keywords_010",
@@ -141,8 +141,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "Ｋ３登場！",
-   "en": "",
-   "status": "todo"
+   "en": "Enter K3!",
+   "status": "done"
   },
   {
    "id": "keywords_011",
@@ -153,8 +153,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "世にも幸せな衝突",
-   "en": "",
-   "status": "todo"
+   "en": "The Happiest Collision in the World",
+   "status": "done"
   },
   {
    "id": "keywords_012",
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "遊びに行こうよ",
-   "en": "",
-   "status": "todo"
+   "en": "Let's Go Have Some Fun",
+   "status": "done"
   },
   {
    "id": "keywords_013",
@@ -177,8 +177,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "美女＜美少女",
-   "en": "",
-   "status": "todo"
+   "en": "Beautiful Women < Beautiful Girls",
+   "status": "done"
   },
   {
    "id": "keywords_014",
@@ -189,8 +189,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "中継地点はゲームセンター",
-   "en": "",
-   "status": "todo"
+   "en": "Stopover at the Arcade",
+   "status": "done"
   },
   {
    "id": "keywords_015",
@@ -201,8 +201,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ＶＳ・Ｋ３？",
-   "en": "",
-   "status": "todo"
+   "en": "Versus K3?",
+   "status": "done"
   },
   {
    "id": "keywords_016",
@@ -213,8 +213,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "彼ら、潜入工作同好会",
-   "en": "",
-   "status": "todo"
+   "en": "They Are the Infiltration Club",
+   "status": "done"
   },
   {
    "id": "keywords_017",
@@ -225,8 +225,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜の記憶",
-   "en": "",
-   "status": "todo"
+   "en": "Memories of Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_018",
@@ -237,8 +237,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜の再会",
-   "en": "",
-   "status": "todo"
+   "en": "Reunion with Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_019",
@@ -249,8 +249,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "きっといっぱいの幸せ",
-   "en": "",
-   "status": "todo"
+   "en": "Surely, So Much Happiness",
+   "status": "done"
   },
   {
    "id": "keywords_020",
@@ -261,8 +261,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "プリムラブラブララブ騒動",
-   "en": "",
-   "status": "todo"
+   "en": "The Primu-Love-Love-Love Affair",
+   "status": "done"
   },
   {
    "id": "keywords_021",
@@ -273,8 +273,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "紫色の少女達",
-   "en": "",
-   "status": "todo"
+   "en": "The Girls in Violet",
+   "status": "done"
   },
   {
    "id": "keywords_022",
@@ -285,8 +285,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "子猫の来訪",
-   "en": "",
-   "status": "todo"
+   "en": "The Kitten Pays a Visit",
+   "status": "done"
   },
   {
    "id": "keywords_023",
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "黒玉を探せっ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Find Kurotama!!",
+   "status": "done"
   },
   {
    "id": "keywords_024",
@@ -309,8 +309,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ありがとう",
-   "en": "",
-   "status": "todo"
+   "en": "Thank You",
+   "status": "done"
   },
   {
    "id": "keywords_025",
@@ -321,8 +321,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "膝枕注意報",
-   "en": "",
-   "status": "todo"
+   "en": "Lap Pillow Warning",
+   "status": "done"
   },
   {
    "id": "keywords_026",
@@ -333,8 +333,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "プリムラ〜記憶の中で目覚めて",
-   "en": "",
-   "status": "todo"
+   "en": "Primula: Awake in Memory",
+   "status": "done"
   },
   {
    "id": "keywords_027",
@@ -345,8 +345,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "好きの意味",
-   "en": "",
-   "status": "todo"
+   "en": "What \"Love\" Means",
+   "status": "done"
   },
   {
    "id": "keywords_028",
@@ -357,8 +357,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "一人の朝",
-   "en": "",
-   "status": "todo"
+   "en": "A Morning Alone",
+   "status": "done"
   },
   {
    "id": "keywords_029",
@@ -369,8 +369,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜に守られて",
-   "en": "",
-   "status": "todo"
+   "en": "Watched Over by Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_030",
@@ -381,8 +381,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "光陽学園料理クラブ",
-   "en": "",
-   "status": "todo"
+   "en": "The Koyo Academy Cooking Club",
+   "status": "done"
   },
   {
    "id": "keywords_031",
@@ -393,8 +393,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "アイドルを捜せ",
-   "en": "",
-   "status": "todo"
+   "en": "Find the Idol",
+   "status": "done"
   },
   {
    "id": "keywords_032",
@@ -405,8 +405,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "幼馴染の関係",
-   "en": "",
-   "status": "todo"
+   "en": "Between Childhood Friends",
+   "status": "done"
   },
   {
    "id": "keywords_033",
@@ -417,8 +417,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "階段",
-   "en": "",
-   "status": "todo"
+   "en": "The Stairs",
+   "status": "done"
   },
   {
    "id": "keywords_034",
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "悪人としての結末",
-   "en": "",
-   "status": "todo"
+   "en": "The Way a Villain Ends",
+   "status": "done"
   },
   {
    "id": "keywords_035",
@@ -441,8 +441,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "二人きりの暗闇",
-   "en": "",
-   "status": "todo"
+   "en": "Alone Together in the Dark",
+   "status": "done"
   },
   {
    "id": "keywords_036",
@@ -453,8 +453,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "慣れない朝",
-   "en": "",
-   "status": "todo"
+   "en": "An Unfamiliar Morning",
+   "status": "done"
   },
   {
    "id": "keywords_037",
@@ -465,8 +465,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "洗濯日和",
-   "en": "",
-   "status": "todo"
+   "en": "A Fine Day for Laundry",
+   "status": "done"
   },
   {
    "id": "keywords_038",
@@ -477,8 +477,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "とある休日の一幕",
-   "en": "",
-   "status": "todo"
+   "en": "A Scene from a Day Off",
+   "status": "done"
   },
   {
    "id": "keywords_039",
@@ -489,8 +489,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓の責任",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede's Responsibility",
+   "status": "done"
   },
   {
    "id": "keywords_040",
@@ -501,8 +501,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "天国と地獄の境界線",
-   "en": "",
-   "status": "todo"
+   "en": "On the Border of Heaven and Hell",
+   "status": "done"
   },
   {
    "id": "keywords_041",
@@ -513,8 +513,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓との出会い",
-   "en": "",
-   "status": "todo"
+   "en": "Meeting Kaede",
+   "status": "done"
   },
   {
    "id": "keywords_042",
@@ -525,8 +525,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓とりん",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede and Rin-kun",
+   "status": "done"
   },
   {
    "id": "keywords_043",
@@ -537,8 +537,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜との出会い",
-   "en": "",
-   "status": "todo"
+   "en": "Meeting Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_044",
@@ -549,8 +549,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "リアリーにも限度がある",
-   "en": "",
-   "status": "todo"
+   "en": "Even \"Really\" Has Its Limits",
+   "status": "done"
   },
   {
    "id": "keywords_045",
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "Ｎｅｒｉｎｅは積極的に",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine Takes the Initiative",
+   "status": "done"
   },
   {
    "id": "keywords_046",
@@ -573,8 +573,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "朱に染まる紅い薔薇",
-   "en": "",
-   "status": "todo"
+   "en": "A Crimson Rose Dyed Scarlet",
+   "status": "done"
   },
   {
    "id": "keywords_047",
@@ -585,8 +585,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "撫子先生との関係",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-sensei and I",
+   "status": "done"
   },
   {
    "id": "keywords_048",
@@ -597,8 +597,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "お隣はプリンセス",
-   "en": "",
-   "status": "todo"
+   "en": "The Princess Next Door",
+   "status": "done"
   },
   {
    "id": "keywords_049",
@@ -609,8 +609,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "転校生はプリンセス",
-   "en": "",
-   "status": "todo"
+   "en": "The New Students Are Princesses",
+   "status": "done"
   },
   {
    "id": "keywords_050",
@@ -621,8 +621,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "撫子",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko",
+   "status": "done"
   },
   {
    "id": "keywords_051",
@@ -633,8 +633,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "紅薔薇はここにあり",
-   "en": "",
-   "status": "todo"
+   "en": "The Crimson Rose Is Here",
+   "status": "done"
   },
   {
    "id": "keywords_052",
@@ -645,8 +645,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "目覚ましプリムラ",
-   "en": "",
-   "status": "todo"
+   "en": "Primula the Alarm Clock",
+   "status": "done"
   },
   {
    "id": "keywords_053",
@@ -657,8 +657,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "おねがい☆撫子先生",
-   "en": "",
-   "status": "todo"
+   "en": "Please☆Nadeshiko-sensei",
+   "status": "done"
   },
   {
    "id": "keywords_054",
@@ -669,8 +669,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "純愛の教科書",
-   "en": "",
-   "status": "todo"
+   "en": "The Textbook of Pure Love",
+   "status": "done"
   },
   {
    "id": "keywords_055",
@@ -681,8 +681,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "授業の後に",
-   "en": "",
-   "status": "todo"
+   "en": "After Class",
+   "status": "done"
   },
   {
    "id": "keywords_056",
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "恋人同士の最終ライン",
-   "en": "",
-   "status": "todo"
+   "en": "The Final Line Between Lovers",
+   "status": "done"
   },
   {
    "id": "keywords_057",
@@ -705,8 +705,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "添い寝プリムラ",
-   "en": "",
-   "status": "todo"
+   "en": "Primula Falls Asleep Beside You",
+   "status": "done"
   },
   {
    "id": "keywords_058",
@@ -717,8 +717,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "時雨邸にて",
-   "en": "",
-   "status": "todo"
+   "en": "At the Shigure House",
+   "status": "done"
   },
   {
    "id": "keywords_059",
@@ -729,8 +729,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "亜沙とのキス",
-   "en": "",
-   "status": "todo"
+   "en": "A Kiss with Asa",
+   "status": "done"
   },
   {
    "id": "keywords_060",
@@ -741,8 +741,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "プリムラのいる夏",
-   "en": "",
-   "status": "todo"
+   "en": "A Summer with Primula",
+   "status": "done"
   },
   {
    "id": "keywords_061",
@@ -753,8 +753,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "キス……",
-   "en": "",
-   "status": "todo"
+   "en": "A Kiss...",
+   "status": "done"
   },
   {
    "id": "keywords_062",
@@ -765,8 +765,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "早朝ファンタジー",
-   "en": "",
-   "status": "todo"
+   "en": "Early Morning Fantasy",
+   "status": "done"
   },
   {
    "id": "keywords_063",
@@ -777,8 +777,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "愛あるピクニック",
-   "en": "",
-   "status": "todo"
+   "en": "A Picnic Full of Love",
+   "status": "done"
   },
   {
    "id": "keywords_064",
@@ -789,8 +789,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ピクニックは大騒ぎ",
-   "en": "",
-   "status": "todo"
+   "en": "A Riot of a Picnic",
+   "status": "done"
   },
   {
    "id": "keywords_065",
@@ -801,8 +801,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "神王Ｘ魔王",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods × King of Devils",
+   "status": "done"
   },
   {
    "id": "keywords_066",
@@ -813,8 +813,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "料理特訓戦争勃発",
-   "en": "",
-   "status": "todo"
+   "en": "The Cooking Lesson War Breaks Out",
+   "status": "done"
   },
   {
    "id": "keywords_067",
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "稟と桜と楓と紅葉",
-   "en": "",
-   "status": "todo"
+   "en": "Rin, Sakura, Kaede and Momiji",
+   "status": "done"
   },
   {
    "id": "keywords_068",
@@ -837,8 +837,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楽しみにしてるよ",
-   "en": "",
-   "status": "todo"
+   "en": "I'll Be Looking Forward to It",
+   "status": "done"
   },
   {
    "id": "keywords_069",
@@ -849,8 +849,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "雨",
-   "en": "",
-   "status": "todo"
+   "en": "Rain",
+   "status": "done"
   },
   {
    "id": "keywords_070",
@@ -861,8 +861,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "約束",
-   "en": "",
-   "status": "todo"
+   "en": "The Promise",
+   "status": "done"
   },
   {
    "id": "keywords_071",
@@ -873,8 +873,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓・アタック！",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede, Attack!",
+   "status": "done"
   },
   {
    "id": "keywords_072",
@@ -885,8 +885,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "二人きりで行きましょう",
-   "en": "",
-   "status": "todo"
+   "en": "Let's Go, Just the Two of Us",
+   "status": "done"
   },
   {
    "id": "keywords_073",
@@ -897,8 +897,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "衝撃の時雨亜沙",
-   "en": "",
-   "status": "todo"
+   "en": "The Shock of Asa Shigure",
+   "status": "done"
   },
   {
    "id": "keywords_074",
@@ -909,8 +909,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "芙蓉楓は逃走中",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede Fuyou Is on the Run",
+   "status": "done"
   },
   {
    "id": "keywords_075",
@@ -921,8 +921,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "我は料理クラブ部長！",
-   "en": "",
-   "status": "todo"
+   "en": "I Am the Cooking Club President!",
+   "status": "done"
   },
   {
    "id": "keywords_076",
@@ -933,8 +933,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "意味深桜さん",
-   "en": "",
-   "status": "todo"
+   "en": "The Mysterious Sakura-san",
+   "status": "done"
   },
   {
    "id": "keywords_077",
@@ -945,8 +945,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "あの人のために",
-   "en": "",
-   "status": "todo"
+   "en": "For Him",
+   "status": "done"
   },
   {
    "id": "keywords_078",
@@ -957,8 +957,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "さようなら亜沙先輩",
-   "en": "",
-   "status": "todo"
+   "en": "Goodbye, Asa-senpai",
+   "status": "done"
   },
   {
    "id": "keywords_079",
@@ -969,8 +969,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "卒業式の帰り道",
-   "en": "",
-   "status": "todo"
+   "en": "The Way Home from Graduation",
+   "status": "done"
   },
   {
    "id": "keywords_080",
@@ -981,8 +981,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "卒業式の終わるころに",
-   "en": "",
-   "status": "todo"
+   "en": "As the Graduation Ceremony Ends",
+   "status": "done"
   },
   {
    "id": "keywords_081",
@@ -993,8 +993,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "夕方の光陽学園",
-   "en": "",
-   "status": "todo"
+   "en": "Koyo Academy at Dusk",
+   "status": "done"
   },
   {
    "id": "keywords_082",
@@ -1005,8 +1005,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "逃亡者・八重桜",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura Yae, Fugitive",
+   "status": "done"
   },
   {
    "id": "keywords_083",
@@ -1017,8 +1017,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "行方不明人・八重桜",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura Yae, Missing Person",
+   "status": "done"
   },
   {
    "id": "keywords_084",
@@ -1029,8 +1029,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "家庭科室で会いましょう",
-   "en": "",
-   "status": "todo"
+   "en": "Let's Meet in the Home Ec Room",
+   "status": "done"
   },
   {
    "id": "keywords_085",
@@ -1041,8 +1041,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "告白",
-   "en": "",
-   "status": "todo"
+   "en": "The Confession",
+   "status": "done"
   },
   {
    "id": "keywords_086",
@@ -1053,8 +1053,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "クロスロード",
-   "en": "",
-   "status": "todo"
+   "en": "Crossroads",
+   "status": "done"
   },
   {
    "id": "keywords_087",
@@ -1065,8 +1065,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "約束",
-   "en": "",
-   "status": "todo"
+   "en": "A Promise",
+   "status": "done"
   },
   {
    "id": "keywords_088",
@@ -1077,8 +1077,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "課題戦線異常有り",
-   "en": "",
-   "status": "todo"
+   "en": "Trouble on the Homework Front",
+   "status": "done"
   },
   {
    "id": "keywords_089",
@@ -1089,8 +1089,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "麻弓・サマーデイズ",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi: Summer Days",
+   "status": "done"
   },
   {
    "id": "keywords_090",
@@ -1101,8 +1101,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "麻弓〜二色の瞳に",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi: In Two-Colored Eyes",
+   "status": "done"
   },
   {
    "id": "keywords_091",
@@ -1113,8 +1113,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "夕暮れのわがまま",
-   "en": "",
-   "status": "todo"
+   "en": "A Selfish Wish at Sunset",
+   "status": "done"
   },
   {
    "id": "keywords_092",
@@ -1125,8 +1125,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "勝利の余韻",
-   "en": "",
-   "status": "todo"
+   "en": "The Afterglow of Victory",
+   "status": "done"
   },
   {
    "id": "keywords_093",
@@ -1137,8 +1137,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "課題戦線ヘルプ有り",
-   "en": "",
-   "status": "todo"
+   "en": "Homework Front: Help Has Arrived",
+   "status": "done"
   },
   {
    "id": "keywords_094",
@@ -1149,8 +1149,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "光陽祭が始まるよっ",
-   "en": "",
-   "status": "todo"
+   "en": "The Koyo Festival Begins!",
+   "status": "done"
   },
   {
    "id": "keywords_095",
@@ -1161,8 +1161,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "薔薇の雄叫び・桜の舞",
-   "en": "",
-   "status": "todo"
+   "en": "Roar of the Rose, Dance of Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_096",
@@ -1173,8 +1173,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "麻弓・休憩ＣＨＵ",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi: Break Time Kiss",
+   "status": "done"
   },
   {
    "id": "keywords_097",
@@ -1185,8 +1185,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ハンバーガーキス",
-   "en": "",
-   "status": "todo"
+   "en": "Hamburger Kiss",
+   "status": "done"
   },
   {
    "id": "keywords_098",
@@ -1197,8 +1197,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "麻弓〜夢見る少女",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi: A Girl Who Dreams",
+   "status": "done"
   },
   {
    "id": "keywords_099",
@@ -1209,8 +1209,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ハッピーパーティー",
-   "en": "",
-   "status": "todo"
+   "en": "Happy Party",
+   "status": "done"
   },
   {
    "id": "keywords_100",
@@ -1221,8 +1221,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "休憩はお一人で",
-   "en": "",
-   "status": "todo"
+   "en": "Take Your Break Alone",
+   "status": "done"
   },
   {
    "id": "keywords_101",
@@ -1233,8 +1233,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "そう見せかけてやっぱり二人で",
-   "en": "",
-   "status": "todo"
+   "en": "...Or So It Seemed: It's for Two",
+   "status": "done"
   },
   {
    "id": "keywords_102",
@@ -1245,8 +1245,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "二人の指導室",
-   "en": "",
-   "status": "todo"
+   "en": "The Guidance Room for Two",
+   "status": "done"
   },
   {
    "id": "keywords_103",
@@ -1257,8 +1257,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "亜沙〜裸足の女神",
-   "en": "",
-   "status": "todo"
+   "en": "Asa: Barefoot Goddess",
+   "status": "done"
   },
   {
    "id": "keywords_104",
@@ -1269,8 +1269,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "夜の帳の光陽際",
-   "en": "",
-   "status": "todo"
+   "en": "The Koyo Festival at Nightfall",
+   "status": "done"
   },
   {
    "id": "keywords_105",
@@ -1281,8 +1281,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "光陽祭を二人で",
-   "en": "",
-   "status": "todo"
+   "en": "The Koyo Festival, Just Us Two",
+   "status": "done"
   },
   {
    "id": "keywords_106",
@@ -1293,8 +1293,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ミス・バーベナ！",
-   "en": "",
-   "status": "todo"
+   "en": "Miss Verbena!",
+   "status": "done"
   },
   {
    "id": "keywords_107",
@@ -1305,8 +1305,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "終業式の朝",
-   "en": "",
-   "status": "todo"
+   "en": "The Morning of the Closing Ceremony",
+   "status": "done"
   },
   {
    "id": "keywords_108",
@@ -1317,8 +1317,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "終業式の学園",
-   "en": "",
-   "status": "todo"
+   "en": "The Academy on the Last Day",
+   "status": "done"
   },
   {
    "id": "keywords_109",
@@ -1329,8 +1329,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "今だけ同じ学年で",
-   "en": "",
-   "status": "todo"
+   "en": "In the Same Year, Just for Now",
+   "status": "done"
   },
   {
    "id": "keywords_110",
@@ -1341,8 +1341,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "亜沙〜二人のお祝い",
-   "en": "",
-   "status": "todo"
+   "en": "Asa: A Celebration for Two",
+   "status": "done"
   },
   {
    "id": "keywords_111",
@@ -1353,8 +1353,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "選手交代",
-   "en": "",
-   "status": "todo"
+   "en": "Player Substitution",
+   "status": "done"
   },
   {
    "id": "keywords_112",
@@ -1365,8 +1365,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "パーティーやろうぜっ",
-   "en": "",
-   "status": "todo"
+   "en": "Let's Have a Party!",
+   "status": "done"
   },
   {
    "id": "keywords_113",
@@ -1377,8 +1377,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜ちゃん大パニック",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura-chan's Big Panic",
+   "status": "done"
   },
   {
    "id": "keywords_114",
@@ -1389,8 +1389,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "木漏れ日通りのケーキ屋さん",
-   "en": "",
-   "status": "todo"
+   "en": "The Cake Shop on Komorebi Street",
+   "status": "done"
   },
   {
    "id": "keywords_115",
@@ -1401,8 +1401,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "パーティーが始まるっ",
-   "en": "",
-   "status": "todo"
+   "en": "The Party Begins!",
+   "status": "done"
   },
   {
    "id": "keywords_116",
@@ -1413,8 +1413,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "パーティー・パーティー",
-   "en": "",
-   "status": "todo"
+   "en": "Party, Party",
+   "status": "done"
   },
   {
    "id": "keywords_117",
@@ -1425,8 +1425,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "二年目の朝",
-   "en": "",
-   "status": "todo"
+   "en": "The Morning of the Second Year",
+   "status": "done"
   },
   {
    "id": "keywords_118",
@@ -1437,8 +1437,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "問題児集まるっ！",
-   "en": "",
-   "status": "todo"
+   "en": "Troublemakers, Assemble!",
+   "status": "done"
   },
   {
    "id": "keywords_119",
@@ -1449,8 +1449,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "子猫の子守唄",
-   "en": "",
-   "status": "todo"
+   "en": "A Kitten's Lullaby",
+   "status": "done"
   },
   {
    "id": "keywords_120",
@@ -1461,8 +1461,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "エールに応えて",
-   "en": "",
-   "status": "todo"
+   "en": "Answering Their Cheers",
+   "status": "done"
   },
   {
    "id": "keywords_121",
@@ -1473,8 +1473,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "私を好きにならないで下さい",
-   "en": "",
-   "status": "todo"
+   "en": "Please Don't Fall in Love with Me",
+   "status": "done"
   },
   {
    "id": "keywords_122",
@@ -1485,8 +1485,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "幼馴染",
-   "en": "",
-   "status": "todo"
+   "en": "Childhood Friends",
+   "status": "done"
   },
   {
    "id": "keywords_123",
@@ -1497,8 +1497,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "出発・暗転",
-   "en": "",
-   "status": "todo"
+   "en": "Departure, Then Darkness",
+   "status": "done"
   },
   {
    "id": "keywords_124",
@@ -1509,8 +1509,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "眠り姫",
-   "en": "",
-   "status": "todo"
+   "en": "Sleeping Princess",
+   "status": "done"
   },
   {
    "id": "keywords_125",
@@ -1521,8 +1521,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "嘘つき",
-   "en": "",
-   "status": "todo"
+   "en": "Liar",
+   "status": "done"
   },
   {
    "id": "keywords_126",
@@ -1533,8 +1533,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "死んじゃえばいいんだっ！",
-   "en": "",
-   "status": "todo"
+   "en": "You Should Just Die!",
+   "status": "done"
   },
   {
    "id": "keywords_127",
@@ -1545,8 +1545,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "疑惑の鼓動",
-   "en": "",
-   "status": "todo"
+   "en": "The Heartbeat of Doubt",
+   "status": "done"
   },
   {
    "id": "keywords_128",
@@ -1557,8 +1557,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "空っぽの夢",
-   "en": "",
-   "status": "todo"
+   "en": "An Empty Dream",
+   "status": "done"
   },
   {
    "id": "keywords_129",
@@ -1569,8 +1569,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "真実",
-   "en": "",
-   "status": "todo"
+   "en": "The Truth",
+   "status": "done"
   },
   {
    "id": "keywords_130",
@@ -1581,8 +1581,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ごめんなさい……",
-   "en": "",
-   "status": "todo"
+   "en": "I'm Sorry...",
+   "status": "done"
   },
   {
    "id": "keywords_131",
@@ -1593,8 +1593,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "はじまりの日",
-   "en": "",
-   "status": "todo"
+   "en": "The Day It All Began",
+   "status": "done"
   },
   {
    "id": "keywords_132",
@@ -1605,8 +1605,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "黄昏の父",
-   "en": "",
-   "status": "todo"
+   "en": "A Father at Twilight",
+   "status": "done"
   },
   {
    "id": "keywords_133",
@@ -1617,8 +1617,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "卒業前日",
-   "en": "",
-   "status": "todo"
+   "en": "The Day Before Graduation",
+   "status": "done"
   },
   {
    "id": "keywords_134",
@@ -1629,8 +1629,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "始まりの風",
-   "en": "",
-   "status": "todo"
+   "en": "The Wind of Beginnings",
+   "status": "done"
   },
   {
    "id": "keywords_135",
@@ -1641,8 +1641,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "時雨邸へ向かって進め",
-   "en": "",
-   "status": "todo"
+   "en": "Onward to the Shigure House",
+   "status": "done"
   },
   {
    "id": "keywords_136",
@@ -1653,8 +1653,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "幹夫くんと亜麻ちゃん",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio-kun and Ama-chan",
+   "status": "done"
   },
   {
    "id": "keywords_137",
@@ -1665,8 +1665,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "カップルフェア",
-   "en": "",
-   "status": "todo"
+   "en": "The Couples' Fair",
+   "status": "done"
   },
   {
    "id": "keywords_138",
@@ -1677,8 +1677,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜のラブぐるみ",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura's Lovable Plush",
+   "status": "done"
   },
   {
    "id": "keywords_139",
@@ -1689,8 +1689,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "でっかいりんくん",
-   "en": "",
-   "status": "todo"
+   "en": "Great Big Rin-kun",
+   "status": "done"
   },
   {
    "id": "keywords_140",
@@ -1701,8 +1701,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "いざバーベナ",
-   "en": "",
-   "status": "todo"
+   "en": "And Now, to Verbena",
+   "status": "done"
   },
   {
    "id": "keywords_141",
@@ -1713,8 +1713,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出の理想郷",
-   "en": "",
-   "status": "todo"
+   "en": "The Utopia of Memories",
+   "status": "done"
   },
   {
    "id": "keywords_142",
@@ -1725,8 +1725,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "校内見学前進中",
-   "en": "",
-   "status": "todo"
+   "en": "School Tour in Progress",
+   "status": "done"
   },
   {
    "id": "keywords_143",
@@ -1737,8 +1737,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "保健室には危険がまったく",
-   "en": "",
-   "status": "todo"
+   "en": "The Infirmary Is Perfectly Sa—",
+   "status": "done"
   },
   {
    "id": "keywords_144",
@@ -1749,8 +1749,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "バーベナからストレリチアへ",
-   "en": "",
-   "status": "todo"
+   "en": "From Verbena to Strelitzia",
+   "status": "done"
   },
   {
    "id": "keywords_145",
@@ -1761,8 +1761,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜〜思い出作り",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura: Making Memories",
+   "status": "done"
   },
   {
    "id": "keywords_146",
@@ -1773,8 +1773,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "恋人関係の終端",
-   "en": "",
-   "status": "todo"
+   "en": "Where Lovers Part",
+   "status": "done"
   },
   {
    "id": "keywords_147",
@@ -1785,8 +1785,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "桜と楓",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura and Kaede",
+   "status": "done"
   },
   {
    "id": "keywords_148",
@@ -1797,8 +1797,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "八重桜",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura Yae",
+   "status": "done"
   },
   {
    "id": "keywords_149",
@@ -1809,8 +1809,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "土見稟限定ファッションショー",
-   "en": "",
-   "status": "todo"
+   "en": "Rin Tsuchimi's Private Fashion Show",
+   "status": "done"
   },
   {
    "id": "keywords_150",
@@ -1821,8 +1821,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "十一月十日",
-   "en": "",
-   "status": "todo"
+   "en": "November Tenth",
+   "status": "done"
   },
   {
    "id": "keywords_151",
@@ -1833,8 +1833,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "狂乱の宴",
-   "en": "",
-   "status": "todo"
+   "en": "A Banquet of Madness",
+   "status": "done"
   },
   {
    "id": "keywords_152",
@@ -1845,8 +1845,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓〜",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede...",
+   "status": "done"
   },
   {
    "id": "keywords_153",
@@ -1857,8 +1857,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "想い、穢れて",
-   "en": "",
-   "status": "todo"
+   "en": "Tainted Feelings",
+   "status": "done"
   },
   {
    "id": "keywords_154",
@@ -1869,8 +1869,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ハッピーバースディ・ディア・楓",
-   "en": "",
-   "status": "todo"
+   "en": "Happy Birthday, Dear Kaede",
+   "status": "done"
   },
   {
    "id": "keywords_155",
@@ -1881,8 +1881,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "輝ける神魔",
-   "en": "",
-   "status": "todo"
+   "en": "Shining Gods and Devils",
+   "status": "done"
   },
   {
    "id": "keywords_156",
@@ -1893,8 +1893,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "光ヶ浜ナンパ倶楽部",
-   "en": "",
-   "status": "todo"
+   "en": "The Hikarigahama Pickup Club",
+   "status": "done"
   },
   {
    "id": "keywords_157",
@@ -1905,8 +1905,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "プリムラ〜教えてほしくて",
-   "en": "",
-   "status": "todo"
+   "en": "Primula: Teach Me",
+   "status": "done"
   },
   {
    "id": "keywords_158",
@@ -1917,8 +1917,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "一緒にいたい",
-   "en": "",
-   "status": "todo"
+   "en": "I Want to Be with You",
+   "status": "done"
   },
   {
    "id": "keywords_159",
@@ -1929,8 +1929,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "家族として・恋人として",
-   "en": "",
-   "status": "todo"
+   "en": "As Family, As Lovers",
+   "status": "done"
   },
   {
    "id": "keywords_160",
@@ -1941,8 +1941,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "少女の来ない光陽町",
-   "en": "",
-   "status": "todo"
+   "en": "A Koyo the Girl Never Came To",
+   "status": "done"
   },
   {
    "id": "keywords_161",
@@ -1953,8 +1953,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "お兄ちゃん♪",
-   "en": "",
-   "status": "todo"
+   "en": "Big Brother♪",
+   "status": "done"
   },
   {
    "id": "keywords_162",
@@ -1965,8 +1965,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "少女が街にやってきた",
-   "en": "",
-   "status": "todo"
+   "en": "The Girl Who Came to Town",
+   "status": "done"
   },
   {
    "id": "keywords_163",
@@ -1977,8 +1977,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "プリムラ行進曲",
-   "en": "",
-   "status": "todo"
+   "en": "The Primula March",
+   "status": "done"
   },
   {
    "id": "keywords_164",
@@ -1989,8 +1989,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "寂しき芙蓉家",
-   "en": "",
-   "status": "todo"
+   "en": "The Lonely Fuyou House",
+   "status": "done"
   },
   {
    "id": "keywords_165",
@@ -2001,8 +2001,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "芙蓉家の四人目",
-   "en": "",
-   "status": "todo"
+   "en": "The Fourth Member of the Family",
+   "status": "done"
   },
   {
    "id": "keywords_166",
@@ -2013,8 +2013,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "麻弓、ネバーギブアップ！",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi, Never Give Up!",
+   "status": "done"
   },
   {
    "id": "keywords_167",
@@ -2025,8 +2025,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "嵐の前の夜",
-   "en": "",
-   "status": "todo"
+   "en": "The Night Before the Storm",
+   "status": "done"
   },
   {
    "id": "keywords_168",
@@ -2037,8 +2037,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "神王邸にようこそ",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome to the King of Gods' House",
+   "status": "done"
   },
   {
    "id": "keywords_169",
@@ -2049,8 +2049,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "魔王邸にいらっしゃい",
-   "en": "",
-   "status": "todo"
+   "en": "Do Visit the King of Devils' House",
+   "status": "done"
   },
   {
    "id": "keywords_170",
@@ -2061,8 +2061,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "時雨家かもーん！",
-   "en": "",
-   "status": "todo"
+   "en": "C'mon Over to the Shigure House!",
+   "status": "done"
   },
   {
    "id": "keywords_171",
@@ -2073,8 +2073,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "亜沙〜二人でお風呂",
-   "en": "",
-   "status": "todo"
+   "en": "Asa: An Evening for Two",
+   "status": "done"
   },
   {
    "id": "keywords_172",
@@ -2085,8 +2085,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "誘惑の夜・されど……",
-   "en": "",
-   "status": "todo"
+   "en": "A Night of Wavering, and Yet...",
+   "status": "done"
   },
   {
    "id": "keywords_173",
@@ -2097,8 +2097,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "いつもと違う通学路",
-   "en": "",
-   "status": "todo"
+   "en": "Not the Usual Way to School",
+   "status": "done"
   },
   {
    "id": "keywords_174",
@@ -2109,8 +2109,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "いつもと同じ風景",
-   "en": "",
-   "status": "todo"
+   "en": "The Same Scenery as Always",
+   "status": "done"
   },
   {
    "id": "keywords_175",
@@ -2121,8 +2121,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "もう一度約束を",
-   "en": "",
-   "status": "todo"
+   "en": "The Promise, Once Again",
+   "status": "done"
   },
   {
    "id": "keywords_176",
@@ -2133,8 +2133,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "楓〜恋人として",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede: As Lovers",
+   "status": "done"
   },
   {
    "id": "keywords_177",
@@ -2145,8 +2145,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "僕と同じ思い出を持つ君に",
-   "en": "",
-   "status": "todo"
+   "en": "To You, Who Share My Memories",
+   "status": "done"
   },
   {
    "id": "keywords_178",
@@ -2157,8 +2157,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "君と同じ思い出を持つ僕へ",
-   "en": "",
-   "status": "todo"
+   "en": "To Me, Who Shares Your Memories",
+   "status": "done"
   },
   {
    "id": "keywords_179",
@@ -2169,8 +2169,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "隣にいる君に",
-   "en": "",
-   "status": "todo"
+   "en": "To You, Here Beside Me",
+   "status": "done"
   },
   {
    "id": "keywords_180",
@@ -2181,8 +2181,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ふたりの誓い",
-   "en": "",
-   "status": "todo"
+   "en": "The Vow We Share",
+   "status": "done"
   },
   {
    "id": "keywords_181",
@@ -2193,8 +2193,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "家族が一人増えました",
-   "en": "",
-   "status": "todo"
+   "en": "Our Family Grew by One",
+   "status": "done"
   },
   {
    "id": "keywords_182",
@@ -2205,8 +2205,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day One",
+   "status": "done"
   },
   {
    "id": "keywords_183",
@@ -2217,8 +2217,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day One",
+   "status": "done"
   },
   {
    "id": "keywords_184",
@@ -2229,8 +2229,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day One",
+   "status": "done"
   },
   {
    "id": "keywords_185",
@@ -2241,8 +2241,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day One",
+   "status": "done"
   },
   {
    "id": "keywords_186",
@@ -2253,8 +2253,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "現実世界・一日目",
-   "en": "",
-   "status": "todo"
+   "en": "The Real World, Day One",
+   "status": "done"
   },
   {
    "id": "keywords_187",
@@ -2265,8 +2265,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_188",
@@ -2277,8 +2277,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_189",
@@ -2289,8 +2289,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_190",
@@ -2301,8 +2301,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_191",
@@ -2313,8 +2313,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_192",
@@ -2325,8 +2325,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "現実世界・二日目",
-   "en": "",
-   "status": "todo"
+   "en": "The Real World, Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_193",
@@ -2337,8 +2337,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ツーテールの眠り姫",
-   "en": "",
-   "status": "todo"
+   "en": "The Sleeping Princess with Twin Tails",
+   "status": "done"
   },
   {
    "id": "keywords_194",
@@ -2349,8 +2349,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_195",
@@ -2361,8 +2361,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_196",
@@ -2373,8 +2373,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_197",
@@ -2385,8 +2385,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_198",
@@ -2397,8 +2397,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_199",
@@ -2409,8 +2409,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_200",
@@ -2421,8 +2421,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_201",
@@ -2433,8 +2433,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_202",
@@ -2445,8 +2445,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_203",
@@ -2457,8 +2457,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_204",
@@ -2469,8 +2469,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_205",
@@ -2481,8 +2481,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_206",
@@ -2493,8 +2493,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_207",
@@ -2505,8 +2505,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "記憶世界入り口・最終記憶",
-   "en": "",
-   "status": "todo"
+   "en": "Memory World Entrance, Last Memory",
+   "status": "done"
   },
   {
    "id": "keywords_208",
@@ -2517,8 +2517,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "その隣にいてあげるからさ",
-   "en": "",
-   "status": "todo"
+   "en": "Because I'll Be There Beside You",
+   "status": "done"
   },
   {
    "id": "keywords_209",
@@ -2529,8 +2529,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "私からの誓い",
-   "en": "",
-   "status": "todo"
+   "en": "A Vow from Me",
+   "status": "done"
   },
   {
    "id": "keywords_210",
@@ -2541,8 +2541,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "ＳＨＵＦＦＬＥ！",
-   "en": "",
-   "status": "todo"
+   "en": "SHUFFLE!",
+   "status": "done"
   },
   {
    "id": "keywords_211",
@@ -2553,8 +2553,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "笑顔の中で",
-   "en": "",
-   "status": "todo"
+   "en": "Surrounded by Smiles",
+   "status": "done"
   },
   {
    "id": "keywords_212",
@@ -2565,8 +2565,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・バーベナ学園",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Verbena Academy",
+   "status": "done"
   },
   {
    "id": "keywords_213",
@@ -2577,8 +2577,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・その名はＫ３",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Name Is K3",
+   "status": "done"
   },
   {
    "id": "keywords_214",
@@ -2589,8 +2589,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・ありがとう",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Thank You",
+   "status": "done"
   },
   {
    "id": "keywords_215",
@@ -2601,8 +2601,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・すれ違い",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Passing Each Other By",
+   "status": "done"
   },
   {
    "id": "keywords_216",
@@ -2613,8 +2613,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・あなたのために",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: For Your Sake",
+   "status": "done"
   },
   {
    "id": "keywords_217",
@@ -2625,8 +2625,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・始まり",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Beginning",
+   "status": "done"
   },
   {
    "id": "keywords_218",
@@ -2637,8 +2637,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・神にも悪魔にも",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: To Gods and to Devils",
+   "status": "done"
   },
   {
    "id": "keywords_219",
@@ -2649,8 +2649,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・夏休み",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Summer Vacation",
+   "status": "done"
   },
   {
    "id": "keywords_220",
@@ -2661,8 +2661,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・ピクニック",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Picnic",
+   "status": "done"
   },
   {
    "id": "keywords_221",
@@ -2673,8 +2673,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・約束",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Promise",
+   "status": "done"
   },
   {
    "id": "keywords_222",
@@ -2685,8 +2685,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・先輩",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Senpai",
+   "status": "done"
   },
   {
    "id": "keywords_223",
@@ -2697,8 +2697,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・また会おうね",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: See You Again",
+   "status": "done"
   },
   {
    "id": "keywords_224",
@@ -2709,8 +2709,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・課題戦線",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Homework Front",
+   "status": "done"
   },
   {
    "id": "keywords_225",
@@ -2721,8 +2721,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・光陽際開催",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Koyo Festival Begins",
+   "status": "done"
   },
   {
    "id": "keywords_226",
@@ -2733,8 +2733,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・願いと進級",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: A Wish and a New Year",
+   "status": "done"
   },
   {
    "id": "keywords_227",
@@ -2745,8 +2745,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・告白",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Confession",
+   "status": "done"
   },
   {
    "id": "keywords_228",
@@ -2757,8 +2757,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・嘘",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Lie",
+   "status": "done"
   },
   {
    "id": "keywords_229",
@@ -2769,8 +2769,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・真実",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Truth",
+   "status": "done"
   },
   {
    "id": "keywords_230",
@@ -2781,8 +2781,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・光陽学園卒業",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Koyo Academy Graduation",
+   "status": "done"
   },
   {
    "id": "keywords_231",
@@ -2793,8 +2793,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・桜",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Sakura",
+   "status": "done"
   },
   {
    "id": "keywords_232",
@@ -2805,8 +2805,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・はっぴーばーすでい",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Happy Birthday",
+   "status": "done"
   },
   {
    "id": "keywords_233",
@@ -2817,8 +2817,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・うーみー",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: The Seaside",
+   "status": "done"
   },
   {
    "id": "keywords_234",
@@ -2829,8 +2829,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・新しい家族",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: A New Member of the Family",
+   "status": "done"
   },
   {
    "id": "keywords_235",
@@ -2841,8 +2841,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・恋人同士",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Lovers",
+   "status": "done"
   },
   {
    "id": "keywords_236",
@@ -2853,8 +2853,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・芙蓉楓",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: Kaede Fuyou",
+   "status": "done"
   },
   {
    "id": "keywords_237",
@@ -2865,8 +2865,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "思い出・これからと今まで",
-   "en": "",
-   "status": "todo"
+   "en": "Memory: From Now On, and Until Now",
+   "status": "done"
   },
   {
    "id": "keywords_238",
@@ -2877,8 +2877,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "一日目",
-   "en": "",
-   "status": "todo"
+   "en": "Day One",
+   "status": "done"
   },
   {
    "id": "keywords_239",
@@ -2889,8 +2889,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "二日目",
-   "en": "",
-   "status": "todo"
+   "en": "Day Two",
+   "status": "done"
   },
   {
    "id": "keywords_240",
@@ -2901,8 +2901,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "三日目",
-   "en": "",
-   "status": "todo"
+   "en": "Day Three",
+   "status": "done"
   },
   {
    "id": "keywords_241",
@@ -2913,8 +2913,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Day Four",
+   "status": "done"
   },
   {
    "id": "keywords_242",
@@ -2925,8 +2925,8 @@
    "speaker": "",
    "box": "slot_title",
    "jp": "四日目",
-   "en": "",
-   "status": "todo"
+   "en": "Day Four",
+   "status": "done"
   }
  ]
 }

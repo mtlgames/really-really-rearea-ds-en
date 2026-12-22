@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はっきりきっかり\\n　しっかり言い切ろう。\\n　暇だ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let me state this clearly, precisely and definitively. I'm bored...\"",
+   "status": "done"
   },
   {
    "id": "sc037_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺はベッドの上で数回\\n寝返りを繰り返すと、\\n天井を見上げながら呟いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tossed and turned a few times on my bed, then muttered this up at the ceiling.",
+   "status": "done"
   },
   {
    "id": "sc037_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "日曜日。\\n俺達学生にとっては\\n天国ともいえる週に\\n一度の完全休養日。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Sunday. To us students, the one day a week of total rest that might as well be heaven.",
+   "status": "done"
   },
   {
    "id": "sc037_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普段の激務に励む俺達が\\n休息するための、決して\\n働いてはいけない日。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A day for us to recover from the grueling work we do all week, on which one must never, ever work.",
+   "status": "done"
   },
   {
    "id": "sc037_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とはいえ、ただ何もせずに\\nゴロゴロしてるというのも\\nこれまた結構キツかったり\\nするものだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "All the same, just lolling around doing nothing can be pretty tough in its own way.",
+   "status": "done"
   },
   {
    "id": "sc037_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hmmm...\"",
+   "status": "done"
   },
   {
    "id": "sc037_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は再び寝返りを\\n数回繰り返し。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I tossed and turned a few more times.",
+   "status": "done"
   },
   {
    "id": "sc037_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よし決めた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay, that settles it.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "勢いよく起き上がった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I sat up with a bounce.",
+   "status": "done"
   },
   {
    "id": "sc037_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「とりあえず洗濯でも\\n　してこよう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'll go do the laundry, for starters.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そのままベッドの上から\\n飛び降りると、元気に部屋を\\n飛び出していく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I jumped straight down off the bed and dashed out of the room, full of energy.",
+   "status": "done"
   },
   {
    "id": "sc037_0011",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、よく働いた」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ahh, that was a good bit of work.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "思っていたよりも\\n大量だった洗濯物を\\nすべて物干し竿へと\\nかけ終えて、俺は労働の\\n汗を手で拭った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "There had been a lot more laundry than I'd expected. With every last piece of it hung on the clothesline, I wiped the sweat of honest labor from my brow.",
+   "status": "done"
   },
   {
    "id": "sc037_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんだかんだ言っても身体を\\n動かすのは気持ちいい。\\nそれに、家の仕事を手伝った\\nという満足感がつくなら\\n尚更だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Say what you like, it feels good to get moving. All the more so when it comes with the satisfaction of having helped out around the house.",
+   "status": "done"
   },
   {
    "id": "sc037_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日は楓に先回りも\\nされなかったからな……\\n洗濯物が終わるまで\\n楓が来ないなんて、\\n真夏の雪と同じくらい\\nありえなさそうな確率だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And Kaede didn't beat me to it today, either... The odds of her not showing up before the laundry was done had to be about as low as snow in midsummer.",
+   "status": "done"
   },
   {
    "id": "sc037_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun?\"",
+   "status": "done"
   },
   {
    "id": "sc037_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ソファーの上で身体を\\n伸ばす俺の前に、楓が\\nひょっこりと姿を見せる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As I stretched out on the sofa, Kaede popped up in front of me.",
+   "status": "done"
   },
   {
    "id": "sc037_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、もしかして\\n　洗濯ってもう終わり\\n　ましたか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, is the laundry already done, by any chance?\"",
+   "status": "done"
   },
   {
    "id": "sc037_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、たった今終わった」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yeah, I just finished it.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言って、視線で外を示す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I pointed outside with my eyes as I said it.",
+   "status": "done"
   },
   {
    "id": "sc037_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……やっぱり。\\n　すいません。\\n　数、多かったですよね。\\n　先週は少し忙しかった\\n　んで、週末にまとめて\\n　洗おうと思ってたん\\n　ですけど……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I knew it. I'm sorry. There was a lot of it, wasn't there? I was a little busy last week, so I was going to wash it all together on the weekend...\"",
+   "status": "done"
   },
   {
    "id": "sc037_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、いい運動になったし\\n　気にしないでくれ。\\n　きっちりしっかり完璧な\\n　仕事の自信がある」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nah, it was good exercise, so don't worry about it. I'm confident I did a neat, thorough and perfect job.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　お洗濯得意ですもんね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You really are good at laundry, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓ほどじゃあないけど、\\n　そこそこにはな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Not as good as you, Kaede, but I get by.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おかげ様で時間も\\n　空きましたし、\\n　お昼ご飯、少し\\n　頑張っちゃいますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Thanks to you, I have some time to spare, so I'm going to put a little extra effort into lunch.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、頼むよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Great, I'm counting on you.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "機嫌よくキッチンの方へと\\n向かう楓の後ろ姿を\\n眺めながら、俺はソファーに\\n大きく背を沈めた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I watched Kaede head off to the kitchen in high spirits, and sank deep into the sofa.",
+   "status": "done"
   },
   {
    "id": "sc037_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "とりあえず、今日は\\n中々いい日になりそうだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was shaping up to be a pretty good day.",
+   "status": "done"
   },
   {
    "id": "sc037_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "必要な仕事をしっかり\\n終えて、こうしてソファーで\\n横になる。\\nなんか、凄い贅沢なこと\\nしてるな、俺も。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Get all the necessary work done, then lie down on the sofa like this. It's kind of an incredible luxury, even for me.",
+   "status": "done"
   },
   {
    "id": "sc037_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ま、今日一日、\\nのんびりとさせてもらおう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I'll just take it nice and easy for the rest of the day.",
+   "status": "done"
   },
   {
    "id": "sc037_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん、のんびりと」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yep, nice and easy.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱりまあ、\\n多少なりとも仕事を\\n終えて休むというのは\\n気分がいいもんだな。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It really does feel good to rest after getting some work done, even if it's only a little.",
+   "status": "done"
   },
   {
    "id": "sc037_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんだかんだいっても、\\n　俺って居候なんだしな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm just a freeloader here, after all, when you get right down to it.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "などと呟いたところで、\\n部屋の扉がカチャリと開く。\\nそのまま部屋へと入ってくる\\n幼馴染の少女の姿が見えた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Just as I muttered that, the door clicked open. I saw my childhood friend come walking into the room.",
+   "status": "done"
   },
   {
    "id": "sc037_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「よーし。\\n　あとは楓の作ってくれた\\n　メシでも食って、\\n　またのんびりするだけだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"All right. Now all that's left is to eat the lunch Kaede's made me and then take it easy some more.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "珍しく満足感に溢れた\\n気持ちで、\\n俺はソファーに横になった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Filled with a rare sense of contentment, I lay down on the sofa.",
+   "status": "done"
   },
   {
    "id": "sc037_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えーと……俺は特に家事が\\n　得意でもないし、\\n　何より楓がやらせて\\n　くれないんだよな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Let's see... I'm not particularly good at housework, and more to the point, Kaede never lets me do any.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「洗濯とかは……\\n　特にいろんな理由で、\\n　やりにくい仕事なんだ。\\n　こんな、呼吸するように\\n　自然にはできない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And laundry is... a tough job for me to do, for all sorts of reasons in particular. I can't do it like this, as naturally as breathing.\"",
+   "status": "done"
   },
   {
    "id": "sc037_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「と、とりあえず\\n　修正完了っ！ぶいっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"A-Anyway, that's another correction done! Peace!\"",
+   "status": "done"
   }
  ]
 }

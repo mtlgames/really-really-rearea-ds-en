@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大きく深呼吸を一回。\\nだめです足りません。\\nもう一回。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I take one deep, deep breath. It's no good, that's not enough. One more.",
+   "status": "done"
   },
   {
    "id": "sc212_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "一生懸命に落ち着けようとす\\nるけれど、やっぱり\\n無理みたいです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I try as hard as I can to calm myself down, but it seems it's impossible after all.",
+   "status": "done"
   },
   {
    "id": "sc212_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日は私たちにとって\\n新しい生活の始まり。\\nどうしても緊張して\\nしまいます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today is the start of a new life for us. I just can't help being nervous.",
+   "status": "done"
   },
   {
    "id": "sc212_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私はもう一度だけ\\n深呼吸をすると、\\n覚悟を決めて扉を\\nノックしました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I took one last deep breath, made up my mind, and knocked on the door.",
+   "status": "done"
   },
   {
    "id": "sc212_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いつも通り返事は\\n有りませんでした。\\nですから、いつも通りに\\n部屋へと入ります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "As always, there was no answer. So, as always, I went into the room.",
+   "status": "done"
   },
   {
    "id": "sc212_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ベッドの中で、\\nまだ気持ちよさげな\\n寝息を立てている男の子。\\n『土見稟』くん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "In the bed was a boy, still breathing softly and comfortably in his sleep. \"Rin Tsuchimi\"-kun.",
+   "status": "done"
   },
   {
    "id": "sc212_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょっとだけ\\nお寝坊な彼を起こし、\\n学校へ行くまでの\\nお世話をする。\\nそれが毎朝の私の日課。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He's a bit of a sleepyhead, so I wake him up and look after him until we leave for school. That is my daily task every morning.",
+   "status": "done"
   },
   {
    "id": "sc212_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、もう朝ですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, it's morning.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その身体を優しく\\n揺すりながら\\n呼びかけること数回。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I called to him several times, gently shaking him.",
+   "status": "done"
   },
   {
    "id": "sc212_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「んー……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mmm...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんがようやく\\n目を覚まし始めます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At last, Rin-kun begins to wake up.",
+   "status": "done"
   },
   {
    "id": "sc212_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　おはようございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、だよな……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're Kaede... right?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。楓です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. I'm Kaede.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "起き立てで寝ぼけている\\nせいか、どこかぼんやりと\\nしている稟くん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun seems a little hazy, perhaps because he's only just woken up and is still half asleep.",
+   "status": "done"
   },
   {
    "id": "sc212_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "普段はどちらかというと\\nかっこいいイメージの\\n強い稟くんですけど、\\nこの時だけは可愛いらしい\\nです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Most of the time I think of Rin-kun as being on the cool side, but at this one moment, he's adorable.",
+   "status": "done"
   },
   {
    "id": "sc212_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、あの、突然そんな\\n　ことを聞くなんて……\\n　も、もしかして寝癖とか\\n　ついたりしてますか私？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But, um, for you to ask me that all of a sudden... D-Don't tell me I have bed hair or something?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「むしろ今、現在進行中で\\n　大変なことになってるぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If anything, it's turning into a disaster right now, as we speak.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「え、あ、きゃああああ！\\n　み、見ないで下さい、\\n　稟くん！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ah, eeeeek! P-Please don't look, Rin-kun!\"",
+   "status": "done"
   },
   {
    "id": "sc212_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "げんざいしんこうちゅう？\\nたいへん？\\nりんくんのまえで？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Right now? As we speak? A disaster? In front of Rin-kun?",
+   "status": "done"
   },
   {
    "id": "sc212_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ちょ、ちょっと\\n待って下さいっ！\\nそ、それって、\\nそんなのって！！\\nひどすぎます！！！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "W-Wait just a moment, please! Th-That's... How could that be!! It's too cruel!!!",
+   "status": "done"
   },
   {
    "id": "sc212_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私は全速力で稟くんの\\n部屋を飛び出すと、\\nそのまま一階の洗面所へと\\n飛び込んで行きました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I ran out of Rin-kun's room as fast as I could and dashed straight into the washroom on the first floor.",
+   "status": "done"
   },
   {
    "id": "sc212_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "うう……よりによって、\\n今日という日にこんな……\\n私のバカ……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu... Today, of all days, I had to look like this... I'm such a fool...",
+   "status": "done"
   },
   {
    "id": "sc212_0024",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「べ、別にもう\\n　おかしなところ、\\n　ないですよね？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-There's nothing odd about me anymore, is there?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "鏡台相手に問いかけながら、\\n全身を見直すことも八回目。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Putting the question to my mirror, I looked myself over from head to toe for the eighth time.",
+   "status": "done"
   },
   {
    "id": "sc212_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなことなら\\nもう何回か着ておく\\nべきだったかなとも\\n思うけど、それももう今更。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If I'd known it would be like this, I should have worn it a few more times beforehand. But it's much too late for that now.",
+   "status": "done"
   },
   {
    "id": "sc212_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大丈夫だとは思うんだけど、\\nそれでもやっぱり\\n気になって怖い。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I think it's all right, but even so, I can't stop worrying, and I'm scared.",
+   "status": "done"
   },
   {
    "id": "sc212_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんといっても、この姿の\\n私を見せるのは初めて。\\nもし、似合わないとか\\n言われてしまったら……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After all, this is the first time I'll be letting him see me like this. If he were to say that it doesn't suit me...",
+   "status": "done"
   },
   {
    "id": "sc212_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、大丈夫です。\\n　絶対、絶対大丈夫です。\\n　そう、大丈夫なんです！\\n　大丈夫……\\n　ですよねえ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-It's all right. It's absolutely, absolutely all right. Yes, I'm sure it's all right! It's all right... isn't it...?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だめです。\\nもういかないと。\\n覚悟を決めると、\\n私はようやく部屋から\\n一歩を踏み出しました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It's no good. I have to go now. I made up my mind and finally took a step out of my room.",
+   "status": "done"
   },
   {
    "id": "sc212_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ドキドキと高鳴る鼓動を\\n懸命に押さえて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Trying desperately to quiet my pounding heart...",
+   "status": "done"
   },
   {
    "id": "sc212_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行って来ますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well then, we're off.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、気をつけて\\n　行くんだぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, take care on your way.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんに見送られながら、\\nドアを開ける。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With Dad there to see us off, I opened the door.",
+   "status": "done"
   },
   {
    "id": "sc212_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「準備できた……か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Are you rea... dy...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません。\\n　試しに一度着てみただけ\\n　だったんで、着替えに\\n　手間取っちゃいました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm sorry. I'd only tried it on once before, so it took me a while to get changed.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "出来るだけの平静は\\n装ってみたものの……\\nだめです、赤面してしまう\\nのが抑えられません……。\\n稟くんは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I did my best to look calm, but... it's no good, I can't stop myself from blushing... And Rin-kun is...",
+   "status": "done"
   },
   {
    "id": "sc212_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、稟くん……\\n　その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Um, Rin-kun... Well...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もし出来ることなら、\\n一言でいいから誉めて\\n欲しいなって……\\nそんなのはやっぱり、\\n自分勝手なお願い\\nでしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If it's at all possible, I'd like him to praise me, even with just a single word... Or is that too selfish a wish after all...?",
+   "status": "done"
   },
   {
    "id": "sc212_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ど、どうか……\\n　しましたか？\\n　稟くん……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I-Is something... the matter? Rin-kun...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いや、その……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"N-No, I just...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでもない。行くか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It's nothing. Shall we go?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私が着替えに時間を\\nかけてしまったせいか、\\n普段よりも少し早足で\\n稟くんが歩き始めます。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Perhaps because I took so long to get changed, Rin-kun set off at a slightly quicker pace than usual.",
+   "status": "done"
   },
   {
    "id": "sc212_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はあ……。\\nやっぱり、\\nそうですよね……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... I suppose I should have known...",
+   "status": "done"
   },
   {
    "id": "sc212_0048",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "入学式だけで終わった今日。\\n放課後は朝に約束していた\\n稟くんとの買い物です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Today ended with just the entrance ceremony. After school, Rin-kun and I go shopping, as we'd promised this morning.",
+   "status": "done"
   },
   {
    "id": "sc212_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんをこういう私の仕事に\\n付き合わせてしまうのは\\n猛省すべき部分ですけれど、\\nこうして一緒に歩けるのは、\\nその……デートみたいで……\\n凄く嬉しいです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I really ought to be ashamed of making Rin-kun keep me company in my work like this, but getting to walk together this way is, um... like a date... and it makes me very happy.",
+   "status": "done"
   },
   {
    "id": "sc212_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ただ稟くんは\\n優しいですから、\\nちょっと気を抜いて\\nしまうと……\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The trouble is that Rin-kun is so kind. If I let my guard down for even a moment...",
+   "status": "done"
   },
   {
    "id": "sc212_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そうだな。\\n　荷物持ちなら任せて\\n　くれていいぞ。\\n　せっかくだし、\\n　まとめ買いしちゃおう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good idea. You can leave the carrying to me. Since we're here, let's stock up.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "会話の中に普通に\\nこういうことを\\n混ぜてくるので\\n油断出来ません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "He slips things like that into the conversation as if they were nothing, so I can't afford to be careless.",
+   "status": "done"
   },
   {
    "id": "sc212_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんは荷物\\n　持ったらダメですよ♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're not allowed to carry anything, Rin-kun♪\"",
+   "status": "done"
   },
   {
    "id": "sc212_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だから、ちゃんと\\n釘はさしておかないと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's why I have to put my foot down properly.",
+   "status": "done"
   },
   {
    "id": "sc212_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ……悪い、楓ちょっと\\n　待っててくれるか。\\n　今日発売の雑誌のこと\\n　すっかり忘れてたんで。\\n　そこの本屋で買ってくる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah... Sorry, Kaede, could you wait here a second? There's a magazine out today, and I completely forgot about it. I'll go buy it at the bookstore over there.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、はい、\\n　分かりました。\\n　ごゆっくりどうぞ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, yes, of course. Please take your time.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そういう私に、\\n「全速力で戻る」と残して\\n本当に走っていく稟くん。\\nこんな時、当たり前に人を\\n気遣ってくれるのが、\\n稟くんのいいところだと\\n思います。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That's what I told him, but Rin-kun said, \"I'll be back at full speed,\" and really did go running off. The way he naturally thinks of others at times like this is one of the good things about him, I think.",
+   "status": "done"
   },
   {
    "id": "sc212_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも……\\n　本当によかった……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... I'm really so glad...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんと同じクラス。\\nこれで、少なくとも\\n一年間は、稟くんと\\n一緒にいられる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I'm in the same class as Rin-kun. Now I can be with Rin-kun for at least one whole year.",
+   "status": "done"
   },
   {
    "id": "sc212_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "新しいクラスメイトの\\n麻弓＝タイムちゃんと、\\n緑葉樹くん。どちらも\\nとっても……こほん。\\n少し変わった人でしたけど、\\nでも、楽しい人たちでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My new classmates are Mayumi Thyme-chan and Itsuki Midoriba-kun. They're both very... ahem. They were slightly unusual people, but they were fun, too.",
+   "status": "done"
   },
   {
    "id": "sc212_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「これから一年……\\n　楽しい生活が\\n　送れそうです、お母さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It looks as though I'm going to have a happy year ahead of me, Mom.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "晴れ渡った青空を見上げて、\\nそこにいるはずの人へと\\n呟く。\\nあの悲しい事故も、\\nどうにか記憶の一つに\\n出来ました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I looked up at the clear blue sky and murmured it to the person who must be there. That sad accident has become just one of my memories, somehow.",
+   "status": "done"
   },
   {
    "id": "sc212_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今なぜ私が\\n生きていられるのか……\\nなぜ生きていたいって\\n思えるのか。\\n私は、絶対に忘れません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Why I am able to be alive now... why I am able to feel that I want to live. I will never, ever forget it.",
+   "status": "done"
   },
   {
    "id": "sc212_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　かえちゃん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Kae-chan?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "どこか甘えるようなゆったり\\nとした声。我に返って振り\\n返れば、そこには亜麻さんが\\n立っていました。\\n手にした買い物袋を見る\\nかぎり、きっと目的は\\n私たちと同じです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was a leisurely voice, with something sweet and coaxing about it. I came back to myself and turned around, and there stood Ama-san. Judging by the shopping bag in her hand, she must have been here for the same reason we were.",
+   "status": "done"
   },
   {
    "id": "sc212_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「亜麻さん、こんにちわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello, Ama-san.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんにちわ♪\\n　うわ〜、かえちゃん\\n　制服よく似合ってるよ。\\n　うん、とっても可愛い♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hellooo♪ Wowww, that uniform looks so good on you, Kae-chan. Mm-hmm, you're super cute♪\"",
+   "status": "done"
   },
   {
    "id": "sc212_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、ありがとう\\n　ございます」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Thank you very much.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そっかぁ、\\n　今日からだもんね。\\n　入学おめでとう。\\n　あ〜ちゃんも朝から\\n　お手伝いに行ったけど、\\n　会えた？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ohhh, right, it starts today, doesn't it? Congratulations on getting in! Aa-chan went off to help out this morning, too. Did you see her?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。光陽学園の頃よりも\\n　元気みたいで、\\n　ホっとしました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes. She seems even livelier than she was back at Koyo Academy, so I was relieved.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ〜ちゃんは、\\n　ずっと、あ〜ちゃんの\\n　ままだもん♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, Aa-chan is always, aaalways going to be Aa-chan♪\"",
+   "status": "done"
   },
   {
    "id": "sc212_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あれ？\\n　あ〜、りっちゃ〜ん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Huh? Ohhh, Ricchaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc212_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな亜麻さんの視線の\\n先に、やっぱり走って\\n帰ってくる稟くんの姿が\\n見えました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Following Ama-san's gaze, I saw Rin-kun on his way back. He was running, just as I'd expected.",
+   "status": "done"
   },
   {
    "id": "sc212_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「悪い、待たせた……\\n　って、亜麻さん？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Sorry to keep you wai... Oh, Ama-san?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こんにちわ、りっちゃん♪\\n　入学おめでとう。\\n　あ〜ちゃんのこと、\\n　またよろしくね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hello, Ricchan♪ Congratulations on getting in! Be nice to Aa-chan again, okaaay?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0079",
@@ -1205,8 +1205,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「この一年寂しがって\\n　たから、これから暇な\\n　時にでも遊んであげてね。\\n　一日中でもいいから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"She's been lonely this past year, so play with her from now on whenever you're free. All day long would be fine, too.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0080",
@@ -1220,8 +1220,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いやー、どちらかといえば\\n　俺達の方が引っ張られるん\\n　じゃないかと。なんと\\n　いってもあの人ですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wellll, if anything, I think we'll be the ones getting dragged around. This is Asa-senpai we're talking about, after all.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0081",
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「でも、あ〜ちゃんて、\\n　ああ見えて甘えん坊さん\\n　だから。うん。それじゃあ\\n　ボクは行くね。二人とも、\\n　新しい学園生活、\\n　頑張って♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But you know, Aa-chan's a big baby who loves to be spoiled, even if she doesn't look it. Mm-hmm. Okay, I'm gonna get going. Have fun with your new school life, you two♪\"",
+   "status": "done"
   },
   {
    "id": "sc212_0082",
@@ -1250,8 +1250,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "にこやかな笑顔のままで\\n去っていく亜麻さん。\\nあの若さで一児の\\n母親というのは、今でも\\n疑いたくなります……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Ama-san went on her way, smiling brightly all the while. Someone that young, the mother of a child... Even now, I sometimes find it hard to believe...",
+   "status": "done"
   },
   {
    "id": "sc212_0083",
@@ -1310,8 +1310,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっといっぱい\\n　買っちゃいましたね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We bought a little too much, didn't we?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0087",
@@ -1325,8 +1325,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いっぱい買ったって\\n　分かってるなら、\\n　もう少し持たせてくれても\\n　いいんじゃないか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If you know we bought too much, couldn't you let me carry a bit more of it?\"",
+   "status": "done"
   },
   {
    "id": "sc212_0088",
@@ -1340,8 +1340,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう何度目になるか\\n分からないやり取り。\\nだめです。稟くんの\\nやらないでいい仕事は、\\n全部私がやるって\\n決めてるんですから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I've lost count of how many times we've had this exchange. The answer is no. I've made up my mind that I will do every bit of the work that you don't have to do, Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc212_0089",
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日は稟くんの好きな、\\n　なめこ汁作りますね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I'm going to make your favorite nameko soup today, Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0090",
@@ -1370,8 +1370,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "やっぱり今日みたいな日は、\\n稟くんの好きなものでいこう\\nと思います。門を開いて\\n入ろうとする私に、でも\\n稟くんは何かを考えている\\nみたいでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On a day like today, I think it really should be something Rin-kun likes. I opened the gate and was about to go in, but Rin-kun seemed to be thinking about something.",
+   "status": "done"
   },
   {
    "id": "sc212_0091",
@@ -1385,8 +1385,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あのさあ、楓……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"H-Hey, Kaede...\"",
+   "status": "done"
   },
   {
    "id": "sc212_0092",
@@ -1400,8 +1400,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そして、そんな稟くんから\\n出た言葉は……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, the words that came from Rin-kun were...",
+   "status": "done"
   },
   {
    "id": "sc212_0093",
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「似合ってるよな、制服」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That uniform suits you.\"",
+   "status": "done"
   },
   {
    "id": "sc212_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "たった一言で、私のすべてが\\n止まってしまいました。\\n今の言葉の意味をもう一度\\n考えてみて、本当に自分の\\n思っている通りの意味で\\nいいのかを考えて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "With just those few words, everything in me came to a stop. I thought over the meaning of what I'd just heard, and wondered if it could really mean what I thought it did...",
+   "status": "done"
   },
   {
    "id": "sc212_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい♪」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Th-Thank you♪\"",
+   "status": "done"
   },
   {
    "id": "sc212_0096",
@@ -1460,8 +1460,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "嬉しくて、ただ笑うことしか\\n出来ませんでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I was so happy that all I could do was smile.",
+   "status": "done"
   },
   {
    "id": "sc212_0097",
@@ -1475,8 +1475,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今日一番の言葉を、\\nこんな突然で言うなんて。\\nやっぱり稟くんらしいです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To say the best words of the whole day, and so suddenly, too. That really is just like Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc212_0098",
@@ -1490,8 +1490,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私たちの新しい一日。\\nバーベナ学園生としての\\n生活の始まり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A new day for the two of us. The beginning of our life as students of Verbena Academy.",
+   "status": "done"
   },
   {
    "id": "sc212_0099",
@@ -1505,8 +1505,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんだかとっても、\\n楽しいことになりそうです♪\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I have a feeling that it's going to be a lot of fun♪",
+   "status": "done"
   }
  ]
 }

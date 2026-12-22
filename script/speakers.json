@@ -11,8 +11,8 @@
    "box": "speaker",
    "count": 3289,
    "jp": "稟",
-   "en": "",
-   "status": "todo"
+   "en": "Rin",
+   "status": "done"
   },
   {
    "id": "spk_001",
@@ -20,8 +20,8 @@
    "box": "speaker",
    "count": 2024,
    "jp": "楓",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede",
+   "status": "done"
   },
   {
    "id": "spk_002",
@@ -29,8 +29,8 @@
    "box": "speaker",
    "count": 815,
    "jp": "亜沙",
-   "en": "",
-   "status": "todo"
+   "en": "Asa",
+   "status": "done"
   },
   {
    "id": "spk_003",
@@ -38,8 +38,8 @@
    "box": "speaker",
    "count": 779,
    "jp": "桜",
-   "en": "",
-   "status": "todo"
+   "en": "Sakura",
+   "status": "done"
   },
   {
    "id": "spk_004",
@@ -47,8 +47,8 @@
    "box": "speaker",
    "count": 550,
    "jp": "麻弓",
-   "en": "",
-   "status": "todo"
+   "en": "Mayumi",
+   "status": "done"
   },
   {
    "id": "spk_005",
@@ -56,8 +56,8 @@
    "box": "speaker",
    "count": 403,
    "jp": "樹",
-   "en": "",
-   "status": "todo"
+   "en": "Itsuki",
+   "status": "done"
   },
   {
    "id": "spk_006",
@@ -65,8 +65,8 @@
    "box": "speaker",
    "count": 375,
    "jp": "プリムラ",
-   "en": "",
-   "status": "todo"
+   "en": "Primula",
+   "status": "done"
   },
   {
    "id": "spk_007",
@@ -74,8 +74,8 @@
    "box": "speaker",
    "count": 241,
    "jp": "幹夫",
-   "en": "",
-   "status": "todo"
+   "en": "Mikio",
+   "status": "done"
   },
   {
    "id": "spk_008",
@@ -83,8 +83,8 @@
    "box": "speaker",
    "count": 202,
    "jp": "撫子",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko",
+   "status": "done"
   },
   {
    "id": "spk_009",
@@ -92,8 +92,8 @@
    "box": "speaker",
    "count": 149,
    "jp": "紅葉",
-   "en": "",
-   "status": "todo"
+   "en": "Momiji",
+   "status": "done"
   },
   {
    "id": "spk_010",
@@ -101,8 +101,8 @@
    "box": "speaker",
    "count": 147,
    "jp": "リシアンサス",
-   "en": "",
-   "status": "todo"
+   "en": "Lisianthus",
+   "status": "done"
   },
   {
    "id": "spk_011",
@@ -110,8 +110,8 @@
    "box": "speaker",
    "count": 145,
    "jp": "ネリネ",
-   "en": "",
-   "status": "todo"
+   "en": "Nerine",
+   "status": "done"
   },
   {
    "id": "spk_012",
@@ -119,8 +119,8 @@
    "box": "speaker",
    "count": 117,
    "jp": "魔王",
-   "en": "",
-   "status": "todo"
+   "en": "King of Devils",
+   "status": "done"
   },
   {
    "id": "spk_013",
@@ -128,8 +128,8 @@
    "box": "speaker",
    "count": 112,
    "jp": "カレハ",
-   "en": "",
-   "status": "todo"
+   "en": "Kareha",
+   "status": "done"
   },
   {
    "id": "spk_014",
@@ -137,8 +137,8 @@
    "box": "speaker",
    "count": 94,
    "jp": "亜麻",
-   "en": "",
-   "status": "todo"
+   "en": "Ama",
+   "status": "done"
   },
   {
    "id": "spk_015",
@@ -146,8 +146,8 @@
    "box": "speaker",
    "count": 89,
    "jp": "神王",
-   "en": "",
-   "status": "todo"
+   "en": "King of Gods",
+   "status": "done"
   },
   {
    "id": "spk_016",
@@ -155,8 +155,8 @@
    "box": "speaker",
    "count": 64,
    "jp": "セージ",
-   "en": "",
-   "status": "todo"
+   "en": "Sage",
+   "status": "done"
   },
   {
    "id": "spk_017",
@@ -164,8 +164,8 @@
    "box": "speaker",
    "count": 47,
    "jp": "？",
-   "en": "",
-   "status": "todo"
+   "en": "???",
+   "status": "done"
   },
   {
    "id": "spk_018",
@@ -173,8 +173,8 @@
    "box": "speaker",
    "count": 34,
    "jp": "男子生徒Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Male Student A",
+   "status": "done"
   },
   {
    "id": "spk_019",
@@ -182,8 +182,8 @@
    "box": "speaker",
    "count": 23,
    "jp": "ツボミ",
-   "en": "",
-   "status": "todo"
+   "en": "Tsubomi",
+   "status": "done"
   },
   {
    "id": "spk_020",
@@ -191,8 +191,8 @@
    "box": "speaker",
    "count": 22,
    "jp": "男子生徒Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Male Student B",
+   "status": "done"
   },
   {
    "id": "spk_021",
@@ -200,8 +200,8 @@
    "box": "speaker",
    "count": 16,
    "jp": "医師",
-   "en": "",
-   "status": "todo"
+   "en": "Doctor",
+   "status": "done"
   },
   {
    "id": "spk_022",
@@ -209,8 +209,8 @@
    "box": "speaker",
    "count": 15,
    "jp": "少女",
-   "en": "",
-   "status": "todo"
+   "en": "Girl",
+   "status": "done"
   },
   {
    "id": "spk_023",
@@ -218,8 +218,8 @@
    "box": "speaker",
    "count": 11,
    "jp": "女子生徒Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Female Student A",
+   "status": "done"
   },
   {
    "id": "spk_024",
@@ -227,8 +227,8 @@
    "box": "speaker",
    "count": 11,
    "jp": "男子生徒Ｃ",
-   "en": "",
-   "status": "todo"
+   "en": "Male Student C",
+   "status": "done"
   },
   {
    "id": "spk_025",
@@ -236,8 +236,8 @@
    "box": "speaker",
    "count": 10,
    "jp": "テスト",
-   "en": "",
-   "status": "todo"
+   "en": "Test",
+   "status": "done"
   },
   {
    "id": "spk_026",
@@ -245,8 +245,8 @@
    "box": "speaker",
    "count": 10,
    "jp": "女子生徒Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Female Student B",
+   "status": "done"
   },
   {
    "id": "spk_027",
@@ -254,8 +254,8 @@
    "box": "speaker",
    "count": 9,
    "jp": "楓？",
-   "en": "",
-   "status": "todo"
+   "en": "Kaede?",
+   "status": "done"
   },
   {
    "id": "spk_028",
@@ -263,8 +263,8 @@
    "box": "speaker",
    "count": 6,
    "jp": "ナンパ師Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist A",
+   "status": "done"
   },
   {
    "id": "spk_029",
@@ -272,8 +272,8 @@
    "box": "speaker",
    "count": 6,
    "jp": "女生徒",
-   "en": "",
-   "status": "todo"
+   "en": "Female Student",
+   "status": "done"
   },
   {
    "id": "spk_030",
@@ -281,8 +281,8 @@
    "box": "speaker",
    "count": 5,
    "jp": "子供",
-   "en": "",
-   "status": "todo"
+   "en": "Child",
+   "status": "done"
   },
   {
    "id": "spk_031",
@@ -290,8 +290,8 @@
    "box": "speaker",
    "count": 5,
    "jp": "母親",
-   "en": "",
-   "status": "todo"
+   "en": "Mother",
+   "status": "done"
   },
   {
    "id": "spk_032",
@@ -299,8 +299,8 @@
    "box": "speaker",
    "count": 5,
    "jp": "Ｋ３",
-   "en": "",
-   "status": "todo"
+   "en": "K3",
+   "status": "done"
   },
   {
    "id": "spk_033",
@@ -308,8 +308,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "ナンパ師",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist",
+   "status": "done"
   },
   {
    "id": "spk_034",
@@ -317,8 +317,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "ナンパ師Ｄ",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist D",
+   "status": "done"
   },
   {
    "id": "spk_035",
@@ -326,8 +326,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "ナンパ師Ｅ",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist E",
+   "status": "done"
   },
   {
    "id": "spk_036",
@@ -335,8 +335,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "筋肉男",
-   "en": "",
-   "status": "todo"
+   "en": "Muscleman",
+   "status": "done"
   },
   {
    "id": "spk_037",
@@ -344,8 +344,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "色男",
-   "en": "",
-   "status": "todo"
+   "en": "Ladies' Man",
+   "status": "done"
   },
   {
    "id": "spk_038",
@@ -353,8 +353,8 @@
    "box": "speaker",
    "count": 4,
    "jp": "花菖蒲",
-   "en": "",
-   "status": "todo"
+   "en": "Hanashoubu",
+   "status": "done"
   },
   {
    "id": "spk_039",
@@ -362,8 +362,8 @@
    "box": "speaker",
    "count": 3,
    "jp": "二世界の王",
-   "en": "",
-   "status": "todo"
+   "en": "Kings of Two Realms",
+   "status": "done"
   },
   {
    "id": "spk_040",
@@ -371,8 +371,8 @@
    "box": "speaker",
    "count": 3,
    "jp": "二人",
-   "en": "",
-   "status": "todo"
+   "en": "Both",
+   "status": "done"
   },
   {
    "id": "spk_041",
@@ -380,8 +380,8 @@
    "box": "speaker",
    "count": 3,
    "jp": "女の子",
-   "en": "",
-   "status": "todo"
+   "en": "Girl",
+   "status": "done"
   },
   {
    "id": "spk_042",
@@ -389,8 +389,8 @@
    "box": "speaker",
    "count": 3,
    "jp": "女子生徒Ｃ",
-   "en": "",
-   "status": "todo"
+   "en": "Female Student C",
+   "status": "done"
   },
   {
    "id": "spk_043",
@@ -398,8 +398,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "お嬢さん",
-   "en": "",
-   "status": "todo"
+   "en": "Young Lady",
+   "status": "done"
   },
   {
    "id": "spk_044",
@@ -407,8 +407,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "その他全員",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone Else",
+   "status": "done"
   },
   {
    "id": "spk_045",
@@ -416,8 +416,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "どこかのオヤジ",
-   "en": "",
-   "status": "todo"
+   "en": "Some Old Guy",
+   "status": "done"
   },
   {
    "id": "spk_046",
@@ -425,8 +425,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "ナンパ師Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist B",
+   "status": "done"
   },
   {
    "id": "spk_047",
@@ -434,8 +434,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "ナンパ師Ｃ",
-   "en": "",
-   "status": "todo"
+   "en": "Pickup Artist C",
+   "status": "done"
   },
   {
    "id": "spk_048",
@@ -443,8 +443,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "亜沙？",
-   "en": "",
-   "status": "todo"
+   "en": "Asa?",
+   "status": "done"
   },
   {
    "id": "spk_049",
@@ -452,8 +452,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "全校生徒",
-   "en": "",
-   "status": "todo"
+   "en": "Whole School",
+   "status": "done"
   },
   {
    "id": "spk_050",
@@ -461,8 +461,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "女子クラブ員Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Club Girl A",
+   "status": "done"
   },
   {
    "id": "spk_051",
@@ -470,8 +470,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "女子クラブ員Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Club Girl B",
+   "status": "done"
   },
   {
    "id": "spk_052",
@@ -479,8 +479,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "女子クラブ員Ｃ",
-   "en": "",
-   "status": "todo"
+   "en": "Club Girl C",
+   "status": "done"
   },
   {
    "id": "spk_053",
@@ -488,8 +488,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "女子生徒",
-   "en": "",
-   "status": "todo"
+   "en": "Female Student",
+   "status": "done"
   },
   {
    "id": "spk_054",
@@ -497,8 +497,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "嫉妬に狂う男達",
-   "en": "",
-   "status": "todo"
+   "en": "Jealous Mob",
+   "status": "done"
   },
   {
    "id": "spk_055",
@@ -506,8 +506,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "王二人",
-   "en": "",
-   "status": "todo"
+   "en": "Both Kings",
+   "status": "done"
   },
   {
    "id": "spk_056",
@@ -515,8 +515,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "親衛隊Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Fan Club Member A",
+   "status": "done"
   },
   {
    "id": "spk_057",
@@ -524,8 +524,8 @@
    "box": "speaker",
    "count": 2,
    "jp": "親衛隊Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Fan Club Member B",
+   "status": "done"
   },
   {
    "id": "spk_058",
@@ -533,8 +533,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "ウェイトレス",
-   "en": "",
-   "status": "todo"
+   "en": "Waitress",
+   "status": "done"
   },
   {
    "id": "spk_059",
@@ -542,8 +542,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "クラスメイト",
-   "en": "",
-   "status": "todo"
+   "en": "Classmate",
+   "status": "done"
   },
   {
    "id": "spk_060",
@@ -551,8 +551,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "バーベナ連中",
-   "en": "",
-   "status": "todo"
+   "en": "Verbena Crowd",
+   "status": "done"
   },
   {
    "id": "spk_061",
@@ -560,8 +560,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "パパＸ２",
-   "en": "",
-   "status": "todo"
+   "en": "Papa × 2",
+   "status": "done"
   },
   {
    "id": "spk_062",
@@ -569,8 +569,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "俺達",
-   "en": "",
-   "status": "todo"
+   "en": "All of Us",
+   "status": "done"
   },
   {
    "id": "spk_063",
@@ -578,8 +578,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "全員",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone",
+   "status": "done"
   },
   {
    "id": "spk_064",
@@ -587,8 +587,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "土見夫妻",
-   "en": "",
-   "status": "todo"
+   "en": "Mr. & Mrs. Tsuchimi",
+   "status": "done"
   },
   {
    "id": "spk_065",
@@ -596,8 +596,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "夢見る乙女",
-   "en": "",
-   "status": "todo"
+   "en": "Dreaming Maiden",
+   "status": "done"
   },
   {
    "id": "spk_066",
@@ -605,8 +605,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "女性客Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Female Customer A",
+   "status": "done"
   },
   {
    "id": "spk_067",
@@ -614,8 +614,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "女Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Woman A",
+   "status": "done"
   },
   {
    "id": "spk_068",
@@ -623,8 +623,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "少女Ｘ２",
-   "en": "",
-   "status": "todo"
+   "en": "Girl × 2",
+   "status": "done"
   },
   {
    "id": "spk_069",
@@ -632,8 +632,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "店員",
-   "en": "",
-   "status": "todo"
+   "en": "Shop Clerk",
+   "status": "done"
   },
   {
    "id": "spk_070",
@@ -641,8 +641,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "悪魔二人",
-   "en": "",
-   "status": "todo"
+   "en": "Two Fiends",
+   "status": "done"
   },
   {
    "id": "spk_071",
@@ -650,8 +650,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "日直",
-   "en": "",
-   "status": "todo"
+   "en": "Class Monitor",
+   "status": "done"
   },
   {
    "id": "spk_072",
@@ -659,8 +659,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "満場一致",
-   "en": "",
-   "status": "todo"
+   "en": "Unanimous Vote",
+   "status": "done"
   },
   {
    "id": "spk_073",
@@ -668,8 +668,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "男子生徒Ｄ",
-   "en": "",
-   "status": "todo"
+   "en": "Male Student D",
+   "status": "done"
   },
   {
    "id": "spk_074",
@@ -677,8 +677,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "男達",
-   "en": "",
-   "status": "todo"
+   "en": "Men",
+   "status": "done"
   },
   {
    "id": "spk_075",
@@ -686,8 +686,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "男Ａ",
-   "en": "",
-   "status": "todo"
+   "en": "Man A",
+   "status": "done"
   },
   {
    "id": "spk_076",
@@ -695,8 +695,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "男Ｂ",
-   "en": "",
-   "status": "todo"
+   "en": "Man B",
+   "status": "done"
   },
   {
    "id": "spk_077",
@@ -704,8 +704,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "登校日な二人",
-   "en": "",
-   "status": "todo"
+   "en": "School Day Duo",
+   "status": "done"
   },
   {
    "id": "spk_078",
@@ -713,8 +713,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "神界美少女",
-   "en": "",
-   "status": "todo"
+   "en": "Beauty of the Gods",
+   "status": "done"
   },
   {
    "id": "spk_079",
@@ -722,8 +722,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "立場＜娘",
-   "en": "",
-   "status": "todo"
+   "en": "Daughter > Dignity",
+   "status": "done"
   },
   {
    "id": "spk_080",
@@ -731,8 +731,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "苦労してきた二人",
-   "en": "",
-   "status": "todo"
+   "en": "Two Who've Suffered",
+   "status": "done"
   },
   {
    "id": "spk_081",
@@ -740,8 +740,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "魔女ッこ？",
-   "en": "",
-   "status": "todo"
+   "en": "Witch Girl?",
+   "status": "done"
   },
   {
    "id": "spk_082",
@@ -749,8 +749,8 @@
    "box": "speaker",
    "count": 1,
    "jp": "魔界美少女",
-   "en": "",
-   "status": "todo"
+   "en": "Beauty of the Devils",
+   "status": "done"
   }
  ]
 }

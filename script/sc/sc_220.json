@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その日はみんなで\\n光陽公園でのピクニック\\nでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day, we were all having a picnic in Koyo Park.",
+   "status": "done"
   },
   {
    "id": "sc220_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんと私が正式に……\\nその……恋人同士……に\\nなってから、初めての\\n皆でのイベントです。\\nなのに……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "It was our first event with everybody since Rin-kun and I had officially become... um... s-sweethearts... And yet...",
+   "status": "done"
   },
   {
    "id": "sc220_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ううー、ちょっと\\n寝坊してしまいました。\\nお弁当の準備とかで、\\n少し張り切りすぎてしまった\\nかもしれません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Uuu, I overslept a little. I may have gotten just a bit too carried away making the lunches and everything.",
+   "status": "done"
   },
   {
    "id": "sc220_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "大急ぎで駆けつけた\\n公園には、もうみんな\\n揃っていました。\\n見事に一番最後です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "By the time we came rushing into the park, everyone was already there. We were, quite spectacularly, the very last.",
+   "status": "done"
   },
   {
    "id": "sc220_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー来た来たー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ah, they're here, they're here!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「遅いぞー、稟ちゃーん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're laaate, Rin-chaaan!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お二人とも、\\n　お待ちしてました」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We have been waiting for you both.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟さん、\\n　おはようございますわ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good morning to you, Rin-san.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おにーさん、\\n　ちょっぴり遅刻です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You're just a teeny bit late, Rin-oniisan.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、おっきい遅刻」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, big late.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、\\n　賛成多数により本日\\n　大幅遅刻の土見くんは、\\n　会費二倍と\\n　相成りましたー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"And therefore, by majority vote, Tsuchimi-kun, who is massively late today, will be paying double the fee!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待たない」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No waiting.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そこ、\\n　ちょっと待てっ！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hey, wait a minute there!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0013",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「樹……せめて俺の\\n　セリフくらい聞いてからに\\n　してくれないか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Itsuki... Could you at least let me say my line before you answer it...?\"",
+   "status": "done"
   },
   {
    "id": "sc220_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「何を言いたいかは\\n　予想出来たからね。\\n　却下させてもらったよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I could predict what you were going to say, you see. So I took the liberty of rejecting it.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はううー。ごめんなさい。\\n稟くんごめんなさい、私が\\n寝坊なんかしたせいで……\\nこれじゃあ恋人失格です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Hauuu... I'm sorry. I'm so sorry, Rin-kun. It's all because I overslept... I'm a failure as a girlfriend.",
+   "status": "done"
   },
   {
    "id": "sc220_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "結婚したら、こんな失敗\\n許されませんっ。\\n愛する旦那さまを、妻の\\n寝坊で遅刻させるなんて。\\nやっぱり私、まだまだ修行が\\n必要です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Once we're married, a blunder like this would be unforgivable! Making my beloved husband late because his wife overslept... I really do still have a lot of training to do.",
+   "status": "done"
   },
   {
    "id": "sc220_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くん。もうちょっとだけ\\n時間を下さい。結婚する\\nまでには絶対……結婚？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun, please give me just a little more time. By the time we get married, I'll definitely... Married?",
+   "status": "done"
   },
   {
    "id": "sc220_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、あううううう！\\nそ、そうですよね……\\nこのまま上手くいけば……\\n私、稟くんと……\\n幸せです……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "A-Auuuuuu! Th-That's right, isn't it...? If things keep going well like this... Rin-kun and I will... I'm so happy...",
+   "status": "done"
   },
   {
    "id": "sc220_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな光景から始まった\\nそのピクニックは、やはり\\n稟くんにとって受難の時\\nだったのかも知れません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "So began our picnic, and looking back, it may well have been a day of trials for Rin-kun.",
+   "status": "done"
   },
   {
    "id": "sc220_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんで、始まって\\n　十五分足らずで半裸に\\n　されなきゃいけないん\\n　ですか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Why, not even fifteen minutes in, do I have to have ribbons in my hair and whiskers on my face...?\"",
+   "status": "done"
   },
   {
    "id": "sc220_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ズボンにまで\\n　手が伸びなかったことを\\n　感謝してほしいくらい\\n　だけど？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You oughta be thanking me that I never got as far as the lipstick, y'know?\"",
+   "status": "done"
   },
   {
    "id": "sc220_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くん、\\n　スタイルいいっす……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun, you totally pull it off...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0024",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんが……\\n　稟くんが……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin-kun is... Rin-kun is...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんといっても\\nいきなりこれですし……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "After all, this is what happened to him right off the bat...",
+   "status": "done"
   },
   {
    "id": "sc220_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それに、その後では\\n",
-   "en": "",
-   "status": "todo"
+   "en": "And then, after that...",
+   "status": "done"
   },
   {
    "id": "sc220_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟、あったかいー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin, waaarm...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "こんなことにも\\nなってました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...it came to this as well.",
+   "status": "done"
   },
   {
    "id": "sc220_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くんに抱きついて、\\n猫のように甘える\\nリムちゃん。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rim-chan was hugging Rin-kun and snuggling up to him like a cat.",
+   "status": "done"
   },
   {
    "id": "sc220_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……なんでしょう。\\nこの不思議な気持ち。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...What could it be, I wonder? This strange feeling.",
+   "status": "done"
   },
   {
    "id": "sc220_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああー、リムちゃーん。\\n　あたしも、あたしも\\n　あたしも混ぜて下さいー」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aah, Rim-chaaan! Me too, let me join in, me too, me too!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ああ、\\nもうツボミちゃんまで。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, now Tsubomi-chan is doing it too.",
+   "status": "done"
   },
   {
    "id": "sc220_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめ。稟は私の」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. Rin is mine.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もう。二人ともだめですよ。\\n稟くんはモノじゃないん\\nですから。\\nそんな独占とか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly. You mustn't, you two. Rin-kun isn't a thing, you know. You can't just keep him all to yourselves...",
+   "status": "done"
   },
   {
    "id": "sc220_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リムちゃん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rim-chan.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だめですよ……\\n　稟くんの意思を\\n　尊重しないと……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You mustn't... We have to respect Rin-kun's wishes...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あ、あれ？\\nちょっと注意しただけの\\nつもりだったんですけど、\\nリ、リムちゃん？\\nご、ごめんなさい、\\nそんな怯えないで下さいー。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "H-Huh? I only meant to scold her a tiny bit, but... R-Rim-chan? I-I'm sorry, please don't look so frightened!",
+   "status": "done"
   },
   {
    "id": "sc220_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はあ……ダメですね。\\n稟くんが絡むと、つい\\n我を忘れてしまうクセ……\\nなんとかしませんと……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Haah... I'm hopeless, aren't I? This habit of forgetting myself the moment Rin-kun is involved... I really must do something about it...",
+   "status": "done"
   },
   {
    "id": "sc220_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ですが、\\nこんなピクニックも、\\n今日はまだメインでは\\nありませんでした。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But even a picnic like this wasn't the main event of the day yet.",
+   "status": "done"
   },
   {
    "id": "sc220_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この日は夜の部が\\nありました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That day also had an evening session...",
+   "status": "done"
   },
   {
    "id": "sc220_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り・ん・ど・の・\\n　〜・っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin! Dooo! Nooo!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り・ん・ちゃ・ん・\\n　〜・っ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Riiin! Chaaan!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あーそーびーまー\\n　しょ〜〜〜〜！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Come ooout and plaaaaaay!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くん……本当に\\nお疲れ様です。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun... You truly have my sympathy.",
+   "status": "done"
   },
   {
    "id": "sc220_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「聞いたところによれば、\\n　今日は『ぴくにっく』と\\n　やらに行ってたらしいじゃ\\n　ねーか！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Way I hear it, you all went off today on one of them 'pick-nicks'!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「残念だねっ。\\n　実に残念だよっ！\\n　そんな愉快で楽しい\\n　無礼講な会に、私達が\\n　いなかったことがっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"What a pity! What a terrible pity! To think that we weren't there for such a delightful, merry, free-and-easy affair!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「一撃命奪！！\\n　電光一閃スピニングサンダ\\n　ーーーキーーーック！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"One hit, one life taken!! Lightning Flash Spinning Thunderrrr KIIIIICK!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うああああああああ！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Uwaaaaaaaaaagh!!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0051",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……い、一部ダイジェストで\\nお送りいたしました……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Th-The preceding was brought to you in a partially abridged version...",
+   "status": "done"
   },
   {
    "id": "sc220_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "正直、このお二人が出て\\nくると、やはりまともに話は\\n進みません。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "To be honest, whenever those two show up, things never do go anywhere sensible.",
+   "status": "done"
   },
   {
    "id": "sc220_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "だからこそ、\\n今回はセージさんに期待を\\nしていたんですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "That was exactly why I had been counting on Sage-san this time, but...",
+   "status": "done"
   },
   {
    "id": "sc220_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ズルイですよぉ……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's not fair...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「もお……稟くんに、\\n　あんまりご迷惑かけちゃ\\n　ダメですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Oh, all right... But you mustn't cause too much trouble for Rin-kun.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お酒で陥落して\\nしまいました。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She had fallen to the sake.",
+   "status": "done"
   },
   {
    "id": "sc220_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "セージさんと初めて\\nお会いしたのはつい最近で、\\n夏休みが終わって少し経って\\nからだったんですけれど、\\nとっても魔王様の奥さん\\nなんだなあって思っちゃう\\n時があります。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I met Sage-san for the first time only recently, a little while after summer vacation ended, but there are times when I can't help thinking, \"Yes, she really is the King of Devils' wife.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "この瞬間の、稟くんと\\n私の落胆度は、次世代大容量\\nディスクにおける感動度\\nよりも遥かに上だったと\\n思います……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "At that moment, I believe the disappointment Rin-kun and I felt was far, far greater in capacity than all the excitement a next-generation high-capacity disc has to offer...",
+   "status": "done"
   },
   {
    "id": "sc220_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ですが……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "However...",
+   "status": "done"
   },
   {
    "id": "sc220_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　は、はう……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"U-Um... H-Hauuu...\"",
+   "status": "done"
   },
   {
    "id": "sc220_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "な、なんなんでしょうか、\\nこれは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-What in the world is this...?",
+   "status": "done"
   },
   {
    "id": "sc220_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "い、いえ、\\n傷の治療なんです。\\nそれは間違いないんです。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "N-No, they're treating each other's wounds. That much is certain.",
+   "status": "done"
   },
   {
    "id": "sc220_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "で、でも、これは……\\nこのオーラは……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "B-But this... this aura is...",
+   "status": "done"
   },
   {
    "id": "sc220_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「う……く……んうっ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Ugh... kh... nngh!\"",
+   "status": "done"
   },
   {
    "id": "sc220_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ん……んむ……う」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Mm... mmph... mm.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "や、やっぱり、\\nあるんでしょうか……\\nそ、そういう世界が\\nあるんでしょうか……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "S-So it really does exist, then...? Th-That sort of world really does exist...?",
+   "status": "done"
   },
   {
    "id": "sc220_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……あ、あの、セージさん\\n　……これって、友情って\\n　いうんでしょうか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...U-Um, Sage-san... Would you call this friendship...?\"",
+   "status": "done"
   },
   {
    "id": "sc220_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いいえ、愛情です」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No, it's love.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0072",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓さんも気をつけた方が\\n　いいですよ。\\n　親友同士の友情は、\\n　本人達が気付いていない\\n　だけで、実は愛情そのもの\\n　だったりしますから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You should be careful too, Kaede-san. Friendship between best friends sometimes turns out to be love itself, only the two of them haven't noticed.\"",
+   "status": "done"
   },
   {
    "id": "sc220_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ええっ！り、稟くんも\\n　樹くんと……ですか！？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Whaaat!? R-Rin-kun too, with Itsuki-kun... you mean!?\"",
+   "status": "done"
   },
   {
    "id": "sc220_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "わ、私、戦います。\\n相手が樹くんであっても、\\n絶対に戦いますっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I'll fight. Even if my rival is Itsuki-kun, I will absolutely fight!",
+   "status": "done"
   },
   {
    "id": "sc220_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "り、稟くんは渡しません……\\nと、特に男の人になんて……\\n男の人になんて……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I-I won't hand Rin-kun over... E-Especially not to a man... not to a man...",
+   "status": "done"
   },
   {
    "id": "sc220_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "稟くん……し、信じて\\nいいですよね……？\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Rin-kun... I-I can trust you, can't I...?",
+   "status": "done"
   },
   {
    "id": "sc220_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "り、稟くんーっ！\\n",
-   "en": "",
-   "status": "todo"
+   "en": "R-Rin-kun!!",
+   "status": "done"
   }
  ]
 }

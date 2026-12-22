@@ -20,8 +20,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "店を出てみれば、\\n日は既に傾いていた。\\n昼の暑さが嘘のように\\n涼しげな風が、緩やかに道を\\n吹き抜けていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "When we came out of the store, the sun was already low. A breeze so cool that the midday heat seemed like a lie was blowing gently down the street.",
+   "status": "done"
   },
   {
    "id": "sc056_0001",
@@ -35,8 +35,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「少しゆっくりしすぎ\\n　ましたかねえ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I guess we took our time a little too much.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0002",
@@ -50,8 +50,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟が試食コーナーを\\n　ひとつずつ回ったりする\\n　からだ。\\n　庶民派も嫌いでは\\n　ないがな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's because you had to visit every single one of the free sample counters, Rin. Not that I dislike a man of the people.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0003",
@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はは……撫子さんも、\\n　結構長く立ち読み\\n　してたじゃないですか。\\n　何の本を読んでたん\\n　ですか？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haha... You spent a pretty long time reading at the magazine rack yourself, Nadeshiko-san. What were you reading?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……それは秘密だ。\\n　今のところはな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...That's a secret. For now, at least.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0005",
@@ -95,8 +95,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "恥じらうように言って、\\n撫子さんは逃げるように\\n歩き出す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san said this bashfully and walked off as if she were making her escape.",
+   "status": "done"
   },
   {
    "id": "sc056_0006",
@@ -110,8 +110,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "生徒に読んでた本の内容を\\n言うのは、やっぱり\\n恥かしいのかな……\\nその辺は気を遣わないと。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I guess it's embarrassing to tell a student what you've been reading... I should be more considerate about that kind of thing.",
+   "status": "done"
   },
   {
    "id": "sc056_0007",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「待ってください、\\n　撫子さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Please wait, Nadeshiko-san!\"",
+   "status": "done"
   },
   {
    "id": "sc056_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "話を聞いてくれない\\n撫子さんに苦笑しながら、\\nこんなときでもピシッと\\n姿勢のいい後ろ姿を\\n追いかけていった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "She wasn't listening to a word I said. With a wry smile, I chased after Nadeshiko-san, whose back was ramrod straight even at a time like this.",
+   "status": "done"
   },
   {
    "id": "sc056_0009",
@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "互いに買い物袋を手にして\\n並んで歩いていく。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We walked along side by side, both of us carrying shopping bags.",
+   "status": "done"
   },
   {
    "id": "sc056_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "先生と買い物ついでに\\n町を一緒に歩く……って\\nいうのも。\\n撫子さんだからかも\\nしれないが、なんだか新鮮な\\n感じがするものだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Walking around town with a teacher after doing the shopping... Maybe it's because it's Nadeshiko-san, but it feels kind of new and different.",
+   "status": "done"
   },
   {
    "id": "sc056_0011",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "しかし、たまに通り過ぎる\\n人が驚くように俺と\\n撫子さんを見比べている。\\nそれはそうか……やっぱり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Now and then, though, someone passing by would look from me to Nadeshiko-san and back again in surprise. Well, sure... I guess they would.",
+   "status": "done"
   },
   {
    "id": "sc056_0012",
@@ -200,8 +200,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺たちって、\\n　みんなからはどんなふうに\\n　見えてるんですかね」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I wonder what we look like to everybody else.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0013",
@@ -215,8 +215,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「どうだろうな……\\n　年の離れた姉と、\\n　弟くらいか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Who knows...? A big sister and her much younger brother, I suppose.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0014",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それなら大丈夫ですね。\\n　恋人同士って思われたり\\n　したら、ちょっと問題\\n　ですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Then we're fine. If they took us for mother and son, that would be a bit of a problem.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0015",
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私たちが分かっていれば\\n　それでいい。\\n　稟も、そう思われるのは\\n　困るだろう？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"As long as the two of us know we're teacher and student, that's enough. You wouldn't want people getting that idea either, would you, Rin?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0016",
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困るか困らないか、\\nといえば……光栄だ。\\nなんて、的の外れた答えが\\n出てくる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Would I or wouldn't I...? Well, at least I wouldn't have to worry about forgetting Mother's Day. That was the wide-of-the-mark answer that came to mind.",
+   "status": "done"
   },
   {
    "id": "sc056_0017",
@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは魅力的な人だ。\\nこうして親しく接してくれる\\nだけでも、かなり嬉しいん\\nだよな……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san is a wonderful person. Just having her be this friendly with me makes me pretty happy...",
+   "status": "done"
   },
   {
    "id": "sc056_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生の言ってたみたいな\\n　関係になれそうですね、\\n　俺達。名前で呼び合う\\n　先生と生徒には、\\n　もうなってますし」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"It looks like we'll manage to be the way you said, Sensei. We're already a teacher and a student who call each other by name.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ふふっ……一人だけ\\n　だがな。ひいきをする\\n　つもりはないが、\\n　信頼できる教え子が\\n　できてうれしい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Hehe... Only the one student, though. I don't intend to play favorites, but I'm glad to have a pupil I can trust.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0020",
@@ -320,8 +320,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかしな……やはり、\\n　学校の関係者に見られれば\\n　誤解を解くのに\\n　苦労はするだろうな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Still... if someone from school did see us, we'd have a hard time clearing up the misunderstanding.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0021",
@@ -335,8 +335,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「誰かに見られても\\n　『土見のやつがどこぞの\\n　とんでもない美人と一緒に\\n　歩いてやがるっ』とか\\n　親衛隊連中が騒いで\\n　おしまいです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Even if somebody does see us, the fan club guys will just make a fuss, like, 'That bastard Tsuchimi's walking around with some incredible beauty from who knows where!' and that'll be the end of it.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0022",
@@ -350,8 +350,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そんなにいつもと\\n　別人に見えるのか……？\\n　今の私は」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"D-Do I really look that different from usual...? The way I am now?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0023",
@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その時の親衛隊を\\n　相手にするのは、\\n　ちょっと骨が折れそう\\n　ですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Dealing with the fan club at that point does sound like it could be a bit of a pain, though.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0024",
@@ -380,8 +380,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その時は私が守ってやる。\\n　心配するな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If that happens, I'll protect you. Don't you worry.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0025",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そう胸を張る撫子さんは、\\nどこか幼く見えて\\n可愛かった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san puffed herself up as she said it, looking oddly like a kid playing the hero.",
+   "status": "done"
   },
   {
    "id": "sc056_0026",
@@ -410,8 +410,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だが……美人、か……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"But... a 'beauty,' hm...?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0027",
@@ -425,8 +425,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「初めて、だな……\\n　そう言ってもらえて\\n　嬉しかったのは……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"That's a first... I didn't think being called that would actually make me this happy...\"",
+   "status": "done"
   },
   {
    "id": "sc056_0028",
@@ -440,8 +440,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「別に、誰でも思うことを\\n　言っただけなんですけど」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I only said what anybody would think, though.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0029",
@@ -455,8 +455,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったく。\\n　お前はそうやって当然の\\n　ような態度を取りながら、\\n　いつでも私を喜ばせる\\n　んだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Good grief. You act as if it's nothing at all, and yet you always manage to cheer me up.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0030",
@@ -470,8 +470,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは、ニコニコと\\n嬉しそうに笑うと、手にした\\n買い物袋を子供みたいに\\n大きく振り回す。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san gave a big, happy smile and swung her heavy shopping bag around in wide arcs, just like a little kid.",
+   "status": "done"
   },
   {
    "id": "sc056_0031",
@@ -485,8 +485,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は右手をそっと伸ばすと、\\nすぐ隣で揺れている細い指を\\nそっと掴んだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I quietly reached out my right hand and grabbed one of the handles of the bag swinging right beside me.",
+   "status": "done"
   },
   {
    "id": "sc056_0032",
@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「っ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"!\"",
+   "status": "done"
   },
   {
    "id": "sc056_0033",
@@ -515,8 +515,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "驚きに震える撫子さんを\\nそのままに、俺は互いの指を\\n絡ませ合う。\\nその動きを少しずつ激しく、\\nそして多くの指へと広げ、\\nやがてその手をしっかりと\\n握り合った。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Leaving Nadeshiko-san to her surprise, I tugged. She tugged back. Little by little the tug-of-war grew fiercer, until at last each of us had a firm grip on one handle.",
+   "status": "done"
   },
   {
    "id": "sc056_0034",
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "互いの手を包み込む、\\nお互いの温もり。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "The weight of the shopping, shared out evenly between us.",
+   "status": "done"
   },
   {
    "id": "sc056_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺の手が、撫子さんの\\n細く柔らかな手をしっかりと\\n捕まえている。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "My hand on one side, Nadeshiko-san's on the other, and a week's worth of groceries caught in the middle.",
+   "status": "done"
   },
   {
    "id": "sc056_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……あまりに撫子さんが\\n可愛くて。\\n俺は一瞬だけ、いろんな\\n縛りを忘れてしまっていた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...Nadeshiko-san had looked so proud, lugging it all by herself, that for just a moment I'd forgotten it wasn't my place to wrestle a teacher over her groceries.",
+   "status": "done"
   },
   {
    "id": "sc056_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "撫子さんは怒るだろうか……\\nそんな不安をよそに、\\n撫子さんは俺の手をきゅっと\\n握ってくれた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Would Nadeshiko-san be angry...? So I worried, but she simply tightened her grip on her own handle.",
+   "status": "done"
   },
   {
    "id": "sc056_0038",
@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、稟」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Say, Rin.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0040",
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……このまましばらく\\n　歩こうか。\\n　何か、落ち着く」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Let's walk like this for a while. It's somehow relaxing.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Okay.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「撫子さん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Nadeshiko-san.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、何だ……？\\n　やはり嫌か、先生と\\n　手をつなぐなんて」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Wh-What is it...? You don't like it after all, carrying the groceries with your teacher?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0044",
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ。すごく嬉しいって、\\n　言おうとしたんですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"No. I was about to say that it makes me really happy.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうか。ならばいい」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I see. Then all is well.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0046",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "無愛想な言葉。\\nけれど口調はとても\\n女性らしく、穏やかで……\\n自然に俺を笑顔にさせる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Curt words. But the way she said them was gentle and calm... and it put a smile on my face all by itself.",
+   "status": "done"
   },
   {
    "id": "sc056_0047",
@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちはどんな関係だろう\\nか。手をつなぐほど仲の\\nいい先生と生徒……もっと\\n子供のときなら自然でも、\\n今は少し変わって見える\\nはずだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What are we to each other, I wonder? A teacher and a student friendly enough to share a shopping bag... It'd be natural if I were a little kid, but at my age it must look a bit odd.",
+   "status": "done"
   },
   {
    "id": "sc056_0048",
@@ -740,8 +740,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "けれど俺は今、こうしている\\n時間がとても楽しい。\\n同じように先生が笑って\\nくれるなら、他の人の視線は\\n気にならなかった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But right now, I'm really enjoying this. And as long as Sensei was smiling the same way, I didn't care how other people looked at us.",
+   "status": "done"
   },
   {
    "id": "sc056_0049",
@@ -755,8 +755,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "二人歩く時間が、\\n終わりに近づく。\\n木漏れ日通りを出れば、\\nあとは違う帰り道だ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Our walk was coming to an end. Once we were out of Komorebi Street, we'd be taking different roads home.",
+   "status": "done"
   },
   {
    "id": "sc056_0050",
@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は何だか寂しくなるが、\\nそれを顔に出さないように\\nする。\\nけれど撫子さんも、気持ちは\\n同じようだった。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I felt a little sad, somehow, but tried not to let it show on my face. Nadeshiko-san seemed to feel the same way, though.",
+   "status": "done"
   },
   {
    "id": "sc056_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そろそろか……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Almost there...\"",
+   "status": "done"
   },
   {
    "id": "sc056_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そうですね……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Yeah...\"",
+   "status": "done"
   },
   {
    "id": "sc056_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楽しい時間の\\n　終わりは、大人になっても\\n　変わらないな。\\n　もっと続けていたくて、\\n　さみしくなる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...The end of a good time doesn't change even when you're grown up. You wish it would go on longer, and you feel lonely.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が教師じゃなくて……\\n　稟の先輩か何かだったら。\\n　もう少し一緒にいても\\n　咎めはなかっただろうか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"If I weren't a teacher... If I'd been, say, an older girl in your club, Rin. Then nobody would mind if we dawdled a little longer on the way home, would they?\"",
+   "status": "done"
   },
   {
    "id": "sc056_0055",
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「先生が先生だから、\\n　俺たちはこうしてるん\\n　です。それを言うのは\\n　なしですよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're doing this because you're my teacher, Sensei. No fair saying that.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Rin...\"",
+   "status": "done"
   },
   {
    "id": "sc056_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……出会えたことに\\n　感謝してますよ。\\n　一緒に歩いて楽しいって\\n　思える人が……\\n　たとえ、先生でも」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I'm grateful that I met you. Someone who makes even running errands fun... even if she is a teacher.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0058",
@@ -890,8 +890,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺たちが先生と生徒で\\nなかったら、また違う関係が\\n築けていたかもしれない。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If we weren't teacher and student, maybe we could have become a different sort of friends.",
+   "status": "done"
   },
   {
    "id": "sc056_0059",
@@ -905,8 +905,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でもそれと同じくらい……\\n先生と生徒である今も\\n好きだから。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "But just as much as that... I like being teacher and student, the way we are now.",
+   "status": "done"
   },
   {
    "id": "sc056_0060",
@@ -920,8 +920,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……どうしてだろうな。\\n　手を離すことが寂しく\\n　感じる」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I wonder why. I feel sad to let go of this bag.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0061",
@@ -935,8 +935,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……俺もです」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...Me too.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0062",
@@ -950,8 +950,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "先生と手を握る。\\nそんなこと、少し前なら\\n想像もできなかったのに……\\nやってみると、自然にさえ\\n感じる。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Carrying the shopping home with a teacher. Not long ago I couldn't even have imagined it, but now that I've tried it, it almost feels natural.",
+   "status": "done"
   },
   {
    "id": "sc056_0063",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟はときどき私を\\n　困らせてくれるが……\\n　可愛い教え子だからな。\\n　だからかもしれん」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"You do give me trouble from time to time, Rin... but you're my prize pupil. Perhaps that's the reason.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "はにかむように言う\\n撫子さん。\\nこの人は先生にしておくには\\nもったいないほど\\n可愛いな……あらためて。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "Nadeshiko-san said this with a bashful smile. She really is too good to be just a teacher, I thought all over again.",
+   "status": "done"
   },
   {
    "id": "sc056_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……そんなふうに、\\n　甘やかすようなこと\\n　ばかりではいけないとは\\n　分かっている」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...I know that I can't go on spoiling you like this.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「理解はしているが……\\n　稟に対しては、どうしても\\n　そうなってしまうんだ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I do understand it... but when it comes to you, Rin, I just can't seem to help myself.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ははっ……授業やテストの\\n　ときは、結構厳しい感じが\\n　します」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Haha... You feel pretty strict to me in class, and when there's a test.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0068",
@@ -1040,8 +1040,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「みんなと差をつける\\n　わけにはいかないからな。\\n　その辺りは平等に扱わせて\\n　もらう」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I can't treat you differently from the others, after all. In that respect, you'll all be handled equally.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0069",
@@ -1055,8 +1055,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「夏休みはまだ途中だが……\\n　怠けグセをつけるな。\\n　新学期、遅刻なんかしたら\\n　許さんからな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"We're still in the middle of summer vacation... but don't get into lazy habits. If you're late in the new term, I won't forgive you.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0070",
@@ -1070,8 +1070,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私が、お前の顔を\\n　見ることの出来る時間を\\n　一秒たりとも減らさないで\\n　くれよ」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"I don't want to lose so much as a single second of the time I have to teach you.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0071",
@@ -1085,8 +1085,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。俺も先生の授業、\\n　逃さず受けたいですから」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Yes, ma'am. I don't want to miss any of your classes either, Sensei.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0072",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺達は満足げに笑い合って、\\nそしてそれぞれの帰途に\\nついた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "We smiled at each other, satisfied, and set off on our separate ways home.",
+   "status": "done"
   },
   {
    "id": "sc056_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "不思議な関係だとは思う。\\nけれど……撫子さんと過ごす\\n時間は楽しい。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "I do think it's a strange sort of friendship. But... the time I spend with Nadeshiko-san is fun.",
+   "status": "done"
   },
   {
    "id": "sc056_0074",
@@ -1130,8 +1130,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "これからもこんな関係で\\nいられれば……そんなことを\\n考えつつ、夕暮れの道を\\n歩いた。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "If only we could stay like this from now on, too... With that thought, I walked home through the twilight.",
+   "status": "done"
   },
   {
    "id": "sc056_0075",
@@ -1145,8 +1145,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「さて、終業式も終わった\\n　わけだし、ようやく\\n　夏休みか」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Well, the closing ceremony's over and done with, so it's finally summer vacation.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0076",
@@ -1160,8 +1160,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「学生の特権を\\n　満喫させてもらうかな」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"Time to enjoy the privilege of being a student to the fullest.\"",
+   "status": "done"
   },
   {
    "id": "sc056_0077",
@@ -1175,8 +1175,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "まあ、いわゆる寝坊という\\nやつだ。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "What you'd call sleeping in, that is.",
+   "status": "done"
   },
   {
    "id": "sc056_0078",
@@ -1190,8 +1190,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "休みくらいはゆっくりと\\n寝かせていただこう。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "On my days off, at least, kindly let me sleep in peace.",
+   "status": "done"
   }
  ]
 }
