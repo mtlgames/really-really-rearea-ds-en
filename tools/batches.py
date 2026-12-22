@@ -155,7 +155,9 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    jp = TOKEN.sub("", entry.get("jp") or "")
+    # a silent 「……」 needs English too: it would show Japanese brackets and dots
+    return bool(JAPANESE.search(jp) or re.search("[「」『』…。、！？]", jp)) and not entry.get("en")
 
 
 def group_of(entry):

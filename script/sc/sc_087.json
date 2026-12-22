@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc087_0005",
@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そんな桜をまた抱き締めて\\nやりたいと思うが、\\nそれでも必死にガマンする。\\n",
-   "en": "I wanted to hold Sakura tight once more, but I fought with everything I had to keep myself from doing it.",
+   "en": "Once more, I wanted to hold Sakura tight, but I fought with everything I had to keep myself from doing it.",
    "status": "done"
   },
   {

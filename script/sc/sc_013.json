@@ -155,8 +155,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc013_0010",
@@ -170,8 +170,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc013_0011",

@@ -275,8 +275,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0018",
@@ -290,8 +290,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0019",
@@ -305,8 +305,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0020",
@@ -1100,8 +1100,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0073",
@@ -1115,8 +1115,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc012_0074",

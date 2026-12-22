@@ -605,7 +605,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、入った」\\n",
-   "en": "\"Ah, she's gone in.\"",
+   "en": "\"Ah, she's off in her own world.\"",
    "status": "done"
   },
   {
@@ -620,7 +620,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しかもかなり本気で\\n　入ってるわね、これ。\\n　当分はあっちかなあ」\\n",
-   "en": "\"And she's gone in pretty deep this time. She'll be over there for a while, I bet.\"",
+   "en": "\"And she's way out there this time. She'll be gone for a while, I bet.\"",
    "status": "done"
   },
   {
@@ -845,8 +845,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0056",
@@ -860,8 +860,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0057",
@@ -875,8 +875,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0058",
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0117",
@@ -1775,8 +1775,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0118",
@@ -1790,8 +1790,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0119",
@@ -1805,8 +1805,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc156_0120",
@@ -1880,7 +1880,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "でも、やはり体型は\\nほとんど成長……\\nいや、やめよう。\\nやめてさっさと忘れてやる\\nのがあいつのためだ。\\n",
-   "en": "Still, in the middle of a sneeze, of all possible moments... No, let's stop there. Stopping and forgetting it as fast as I can is the kindest thing I can do for her.",
+   "en": "Still, her photo catching her in the middle of a sneeze, of all possible moments... No, let's stop there. Stopping and forgetting it as fast as I can is the kindest thing I can do for her.",
    "status": "done"
   },
   {
@@ -1910,8 +1910,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0127",
@@ -1925,8 +1925,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0128",
@@ -1940,8 +1940,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc156_0129",

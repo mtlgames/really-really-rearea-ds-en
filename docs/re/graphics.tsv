@@ -8,10 +8,11 @@
 314.1-8	ＣＧ鑑賞モード, 思い出鑑賞モード, プロフィール, 景品チェック	menus
 168.1-24	option names and values	names
 168.33-48	character names (voice options)	names
-170.0-29	keyword titles	names
+170.0-28	keyword titles	names
 319.5-22	character names	names
-5-12	character names and labels on the keyword record screens	names
-320.0-69	slot game: 獲得枚数, ボーナス確定, quiz questions and answers, 好きな方を選んでね	names
+5-10	character names and labels on the keyword record screens	names
+12	labels on the keyword record screens	names
+320.15,29,33-50,57-69	slot game: 獲得枚数, ボーナス確定, quiz questions and answers, 好きな方を選んでね	names
 312.16	番台 (machine number)	names
 176.7-32	names of the 26 memories	memories
 299.0-9	memory domes with names	memories
@@ -24,7 +25,7 @@
 306.0-7	memory name banners	memories
 173.1-5	プロローグ, 1-4日目	memories
 174.1-5	the same, blue	memories
-24-27	save and load screens: タイム, 思い出の数, キーワード収集率	memories
+26-27	save and load screens: タイム, 思い出の数, キーワード収集率	memories
 29	思い出	memories
 98	達成率	memories
 100	記憶世界選択中	memories
@@ -46,8 +47,12 @@ bk436	食材選択 (cooking help)	dishes
 45	間違い探し	minigames
 92-94	結果発表, ハイスコア .. (result screens)	minigames
 111	スロット	minigames
-112	slot machine parts, 終了しますか？ はい いいえ	minigames
-149-151	slot guide pages (超攻略王 必勝ガイド)	minigames
+113	確定 on the slot machine's bonus lamp, unlit (tile map over 112)	minigames
+114	終了しますか？ はい いいえ (tile map over 112)	minigames
+268.11	レコード, タイム (puzzle)	minigames
+311.26	確定, bonus lamp lit	minigames
+312.17-28	番 after the machine numbers 101-112	minigames
+149-151	slot guide pages (超攻略王 必勝ガイド); the body text, 2-3 px high and unreadable in the original, stays	minigames
 152	セーブしています しばらくお待ち下さい	minigames
 223.1-8	応援しよう！ (bouncing)	minigames
 224.1-8	応援しよう！	minigames
@@ -63,12 +68,12 @@ bk436	食材選択 (cooking help)	dishes
 382	大成功 under Success	minigames
 350	slot cabinet: 持ち枚数, 前回ボーナスから, 総プレイ数, 枚, 回	extras
 351	きょうのいつき under KYO-NO ITSUKI	extras
-762-788	芙蓉楓 (slot demo movie)	extras
-826-852	八重桜	extras
-864-869	時雨亜沙	extras
+763-788	芙蓉楓 (slot demo movie)	extras
+827-852	八重桜	extras
+866-869	時雨亜沙	extras
 881-885	プリムラ	extras
-896-901	麻弓＝タイム	extras
-912-917	紅薔薇撫子	extras
+897-901	麻弓＝タイム	extras
+913-917	紅薔薇撫子	extras
 14	プロフィール	extras
 bk435	この画像を覚えてね！	extras
 bk437	その調子♪	extras

@@ -185,7 +185,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここじゃあ、ベッドの下も\\n　引き出しの中も本棚の裏も\\n　偽のラベルの貼られた\\n　ビデオテープの中も百科\\n　事典のケースの中も！！\\n　何一つ調べられないじゃ\\n　ないっ！！」\\n",
-   "en": "\"From here, I can't check under your bed, or in your drawers, or behind your bookcase, or inside the videotapes with the fake labels, or in the encyclopedia cases!! I can't investigate a single thing!!\"",
+   "en": "\"From here, I can't check under your bed, or in your drawers, or behind your bookcase, or inside your secret poetry notebooks with fake labels, or in the encyclopedia cases!! I can't investigate a single thing!!\"",
    "status": "done"
   },
   {
@@ -245,8 +245,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc224_0016",

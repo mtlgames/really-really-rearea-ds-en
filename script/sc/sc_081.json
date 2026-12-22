@@ -320,7 +320,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。楓ちゃんにはね、\\n　後日ちゃんと、私から\\n　別の形で言わないと\\n　いけないことだから」\\n",
-   "en": "\"No. You see, it's something I have to tell Kaede-chan myself, properly, another day and in another way.\"",
+   "en": "\"Mm-hm. You see, it's something I have to tell Kaede-chan myself, properly, another day and in another way.\"",
    "status": "done"
   },
   {
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc081_0044",

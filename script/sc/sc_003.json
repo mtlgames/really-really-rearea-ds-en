@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0102",
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc003_0106",

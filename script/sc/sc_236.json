@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私は稟くんが好きです。\\n　だから、稟くんのお世話を\\n　したかった。し続けて\\n　きました」\\n",
-   "en": "\"I love you, Rin-kun. That's why I wanted to look after you, Rin-kun. That's why I've always done it.\"",
+   "en": "\"I love you, Rin-kun. That's why I wanted to look after you. That's why I've always done it.\"",
    "status": "done"
   },
   {
@@ -290,7 +290,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんを愛して、そして\\n　稟くんに愛してもらえれば\\n　それが自分への許しになる\\n　んじゃないかって、そう\\n　思ってる自分が……」\\n",
-   "en": "\"A me who thought that if I loved you, Rin-kun, and if you would love me back, Rin-kun, then perhaps that would mean I was forgiven...\"",
+   "en": "\"A me who thought that if I loved you, Rin-kun, and if you would love me back, then perhaps that would mean I was forgiven...\"",
    "status": "done"
   },
   {
@@ -350,7 +350,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟くんへの想いを……\\n　稟くんの想いを！\\n　私自身への、許しを\\n　得るための道具みたいに\\n　している自分が！」\\n",
-   "en": "\"A me who was treating my feelings for you, Rin-kun... and your feelings for me, Rin-kun! As if they were just tools to win forgiveness for myself!\"",
+   "en": "\"A me who was treating my feelings for you, Rin-kun... and your feelings for me! As if they were just tools to win forgiveness for myself!\"",
    "status": "done"
   },
   {
@@ -605,7 +605,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「怖いんです……\\n　稟くんに嫌われてしまう\\n　ことが……\\n　稟くんにだけは……\\n　嫌われたくないんです！」\\n",
-   "en": "\"I'm scared... of you coming to hate me, Rin-kun... You're the one person, Rin-kun... I don't want to be hated by!\"",
+   "en": "\"I'm scared... of you coming to hate me, Rin-kun... You're the one person... I don't want to be hated by!\"",
    "status": "done"
   },
   {
@@ -800,7 +800,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "私たちは、\\nこれからもずっと……\\nずっとずっと、\\n一緒にいます。\\n",
-   "en": "From now on and always... forever and ever, we will be together.",
+   "en": "From now on and always... we will be together forever.",
    "status": "done"
   }
  ]

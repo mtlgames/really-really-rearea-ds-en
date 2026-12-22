@@ -1460,7 +1460,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ここまで貫き通す信念、\\n　ある意味美しいと\\n　思わないかい。\\n　俺様としては感動の涙を\\n　禁じえないよ」\\n",
-   "en": "\"Convictions held this firmly are a thing of beauty in their own way, don't you think? I, for one, cannot hold back my tears.\"",
+   "en": "\"Convictions held this firmly are a thing of beauty in their own way, don't you think? Yours truly cannot hold back his tears.\"",
    "status": "done"
   },
   {
@@ -1655,8 +1655,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0110",
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0111",
@@ -1685,8 +1685,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0112",
@@ -1700,8 +1700,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0113",
@@ -1715,8 +1715,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc010_0114",

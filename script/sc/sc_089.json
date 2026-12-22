@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc089_0053",
@@ -965,8 +965,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc089_0064",
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc089_0065",
@@ -1100,7 +1100,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「多少肉をつけた方が\\n　いいんじゃないかって\\n　体型しといて何言って\\n　るんだか。特に胸な」\\n",
-   "en": "\"What are you talking about, when you look like you'd blow away in a stiff breeze? You could do with a little more weight. Especially in your head.\"",
+   "en": "\"What are you talking about, when you look like you'd blow away in a stiff breeze? You could do with a little more weight—though maybe a bit more substance upstairs wouldn't hurt either.\"",
    "status": "done"
   },
   {
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc089_0096",
@@ -1745,7 +1745,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私ね、こう見えても\\n　女の子ですから、\\n　こんな雰囲気に憧れたり\\n　してるのですよ」\\n",
-   "en": "\"I may not look it, but I am a girl, you know. I do dream about moments like this, yes indeed.\"",
+   "en": "\"I may not look it, but I am a girl, you know. I do dream about moments like this.\"",
    "status": "done"
   },
   {

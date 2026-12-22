@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なあ、桜……\\n　このホックって、\\n　どうやって\\n　つけるんだ……？」\\n",
-   "en": "\"Hey, Sakura... How do you do up this hook thing...?\"",
+   "en": "\"Hey, Sakura... How does this clasp thing work...? I've never seen an apron with one of these...\"",
    "status": "done"
   },
   {
@@ -620,7 +620,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、楓ちゃんの\\n　下着とか洗ってるなら\\n　知ってるよね、構造」\\n",
-   "en": "\"But if you wash Kaede-chan's pajamas and aprons and things, you must know how they're put together, right?\"",
+   "en": "\"But if you're washing Kaede-chan's cat pajamas and helping with her things, you must have figured out all kinds of clasps by now, right?\"",
    "status": "done"
   },
   {
@@ -665,7 +665,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ついこの前ようやく仲直り\\n　したばかりの関係に、\\n　あなたは何を期待して\\n　らっしゃるか……」\\n",
-   "en": "\"We only just managed to make up the other day. What exactly are you expecting from us, my good lady...?\"",
+   "en": "\"We only just managed to make up the other day. You really think I'm already on apron-fastening duty over there...?\"",
    "status": "done"
   },
   {
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc040_0067",
@@ -1025,8 +1025,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc040_0068",
@@ -1190,7 +1190,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それで、稟ちゃん的には\\n　上手くはめられたの？\\n　桜おっきいから\\n　大変だったでしょ」\\n",
-   "en": "\"So, Rin-chan, how'd it go? Did you manage to hook it up? The bow on Sakura's apron is so big, it must've been tough.\"",
+   "en": "\"So, Rin-chan, how'd it go? Did you manage to clasp it up? That giant bow clasp on Sakura's apron looks pretty tricky.\"",
    "status": "done"
   },
   {
@@ -1280,7 +1280,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやその……\\n　お、男の子なので\\n　今のは勘弁して\\n　いただきたいところ\\n　なのですが……」\\n",
-   "en": "\"N-No, um... I-I'm a boy and I like a nice apron, so I'd be grateful if you could let that one slide...\"",
+   "en": "\"N-No, um... I-I just appreciate good apron design, okay? Have a heart and let that one slide...\"",
    "status": "done"
   },
   {
@@ -1310,7 +1310,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あー、楓もほら、\\n　悔しそうに自分の胸\\n　見てないで」\\n",
-   "en": "\"Oh, and Kaede, quit looking down at your uniform like you wish you had a frilly apron too.\"",
+   "en": "\"Oh, and Kaede, quit looking down like you're jealous you don't have a frilly bow apron like that too.\"",
    "status": "done"
   },
   {
@@ -1385,7 +1385,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、それじゃあ\\n　今日帰ったら\\n　練習しますか？」\\n",
-   "en": "\"U-Um, then would you like to practice tying apron strings when we get home today?\"",
+   "en": "\"U-Um, then would you like to practice fastening apron clasps when we get home today?\"",
    "status": "done"
   },
   {
@@ -1460,7 +1460,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "間違いなく本気な楓に、\\nさすがに戦慄を覚える。\\n",
-   "en": "Kaede was without a doubt completely serious, and even I felt a shiver of dread.",
+   "en": "Kaede was without a doubt completely serious, and even I felt a shiver of dread at the thought of the lesson ahead.",
    "status": "done"
   },
   {

@@ -740,7 +740,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、あの……\\n　さっきシャワーを浴びて、\\n　その時に替えたばかり\\n　ですから……」\\n",
-   "en": "\"Y-Yes, um... They're my pajamas... I only just put them in the wash this morning...\"",
+   "en": "\"U-Um, those are... my pajamas... I only just put them in the wash this morning...\"",
    "status": "done"
   },
   {
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0054",
@@ -830,8 +830,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0055",
@@ -965,7 +965,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それに！\\n　稟くんだって男の子ですし\\n　そ、その……\\n　わ、私にもそういう\\n　知識ありますし……」\\n",
-   "en": "\"A-And besides! You're a boy, Rin-kun, so, um... I-I do know that even boys sometimes want to be a kitty...\"",
+   "en": "\"A-And besides! You're a boy, Rin-kun, so, um... I-I do know you might not just want to wash them, if you've ever wanted to be a kitty...\"",
    "status": "done"
   },
   {
@@ -1355,8 +1355,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0090",
@@ -1505,7 +1505,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓、まさかとは\\n　思うけど……\\n　今身に着けて……？」\\n",
-   "en": "\"...Kaede, you couldn't possibly... have them with you right now...?\"",
+   "en": "\"...Wait, Kaede, don't tell me... you actually brought them with you to school today...?\"",
    "status": "done"
   },
   {
@@ -1595,8 +1595,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc038_0106",

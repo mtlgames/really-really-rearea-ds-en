@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc023_0038",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc023_0066",
@@ -1535,8 +1535,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc023_0102",
@@ -1625,8 +1625,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc023_0108",
@@ -1850,7 +1850,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「リ、リムちゃん！\\n　稟くんいますから、\\n　お部屋で着替えて\\n　きましょうねっ」\\n",
-   "en": "\"R-Rim-chan! Rin-kun is right here, and you'll only make that thread longer! Go on and change in your room, all right?\"",
+   "en": "\"R-Rim-chan! Don't pull on that in front of Rin-kun, you'll only make the thread longer! Go on and change in your room, all right?\"",
    "status": "done"
   },
   {
@@ -1880,7 +1880,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……淡い水色については\\n忘れた方がよさそう\\nですね……。\\n",
-   "en": "...I think it might be best to pretend I never saw how long that pale blue thread had gotten...",
+   "en": "...I think it might be best to pretend I never saw how close that pale blue dress came to unraveling...",
    "status": "done"
   },
   {
@@ -2210,8 +2210,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc023_0147",

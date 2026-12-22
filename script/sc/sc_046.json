@@ -455,7 +455,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "『まあ、どこでどうやって\\n　落としたのかは知らんが、\\n　もう少し節度を持った\\n　行動というものをして\\n　もらえないものかねえ、\\n　土見稟くん』\\n",
-   "en": "'Well, I don't know where or how you swept them off their feet, but could I trouble you to behave with a little more restraint, Rin Tsuchimi-kun?'",
+   "en": "'Well, I don't know where or how you won them over, but I do wish you'd show a little more moderation in your conduct, Rin Tsuchimi-kun.'",
    "status": "done"
   },
   {
@@ -530,8 +530,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc046_0035",
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc046_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc046_0037",
@@ -1265,8 +1265,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc046_0084",
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc046_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc046_0086",

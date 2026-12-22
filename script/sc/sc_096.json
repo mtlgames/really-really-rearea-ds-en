@@ -770,8 +770,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0051",
@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc096_0054",
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それに、胸は脂肪だから\\n　な。しっかり食ってもらわ\\n　ないと、大きくも……」\\n",
-   "en": "\"Besides, poise runs on calories. If you don't eat properly, you'll never build any up...\"",
+   "en": "\"Besides, you can't keep up good poise on an empty stomach. If you don't eat properly, you'll never have the energy for it...\"",
    "status": "done"
   },
   {

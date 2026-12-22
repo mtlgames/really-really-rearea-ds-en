@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「シア、さすがに椅子は\\n　やりすぎだと\\n　教えただろうが……」\\n",
-   "en": "\"Sia, I taught ya that a chair's goin' too far, dammit...\"",
+   "en": "\"Sia, didn't I teach ya that a chair's goin' too far...?\"",
    "status": "done"
   },
   {
@@ -185,7 +185,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、驚かせるつもりじゃ\\n　なかったんだけどねえ。\\n　やっぱりパパとして\\n　挨拶くらいはしておき\\n　たいじゃないか」\\n",
-   "en": "\"Well now, I never meant to startle him. It's just that, as her papa, I did want to say hello, at the very least.\"",
+   "en": "\"Now, now, I didn't mean to startle him. But as your papa, I did want to say hello, at the very least.\"",
    "status": "done"
   },
   {
@@ -1415,8 +1415,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc044_0094",
@@ -1430,8 +1430,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc044_0095",
@@ -1445,8 +1445,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc044_0096",

@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……自己満足だったんだ。\\n　俺がただ、楓に生きていて\\n　ほしかっただけで……\\n　だから、あの時は、これが\\n　原因で楓がどれだけ苦しむ\\n　ことになるかなんて\\n　考えてなかった……」\\n",
-   "en": "\"...I was only satisfying myself. I just wanted you to live, Kaede... So back then, I never thought about how much you'd end up suffering because of it...\"",
+   "en": "\"...It was only for my own sake. I just wanted you to live, Kaede... So back then, I never thought about how much you'd end up suffering because of it...\"",
    "status": "done"
   },
   {
@@ -1850,8 +1850,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc229_0123",
@@ -1865,8 +1865,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc229_0124",
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc229_0125",

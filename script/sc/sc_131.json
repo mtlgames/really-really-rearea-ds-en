@@ -785,8 +785,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc131_0052",
@@ -800,8 +800,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc131_0053",
@@ -815,8 +815,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc131_0054",
@@ -1160,7 +1160,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いえ、これは違うんです。\\n　あの……嬉しくて……」\\n",
-   "en": "\"No, this isn't what it looks like. Um... I'm just so happy...\"",
+   "en": "\"No, it's not that. Um... I'm just so happy...\"",
    "status": "done"
   },
   {
@@ -1235,7 +1235,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……\\n　ごめんなさい……\\n　本当に、違うんです……」\\n",
-   "en": "\"Y-Yes... I'm sorry... It really isn't what it looks like...\"",
+   "en": "\"Y-Yes... I'm sorry... It really isn't that...\"",
    "status": "done"
   },
   {

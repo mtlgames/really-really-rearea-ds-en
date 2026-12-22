@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「俺は楓を受け入れたい……\\n　そして、楓に\\n　受け入れてほしい……」\\n",
-   "en": "\"I want to accept you, Kaede... and I want you to accept me...\"",
+   "en": "\"I want to accept you, Kaede. And I want you to accept me, too...\"",
    "status": "done"
   },
   {
@@ -905,7 +905,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと……\\n　一緒にいてください……」\\n",
-   "en": "\"Please... let us be together... forever...\"",
+   "en": "\"Please stay with me... together forever...\"",
    "status": "done"
   },
   {
@@ -1235,8 +1235,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0082",
@@ -2165,8 +2165,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0144",
@@ -2180,8 +2180,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0145",
@@ -2195,8 +2195,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0146",
@@ -2315,8 +2315,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「！！！！！！！！」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"!!!!!!!!\"",
+   "status": "done"
   },
   {
    "id": "sc000_0154",
@@ -2465,8 +2465,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0164",
@@ -2480,8 +2480,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0165",
@@ -2495,8 +2495,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc000_0166",
@@ -3035,7 +3035,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「し、進行って\\n　誤解されるような言い方\\n　しないでくれ」\\n",
-   "en": "\"P-Please don't say 'stage.' People will get the wrong idea.\"",
+   "en": "\"P-Please don't say it like that. People will get the wrong idea.\"",
    "status": "done"
   },
   {
@@ -4325,7 +4325,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「稟……私、\\n　最初は女の子がいい」\\n",
-   "en": "\"Rin... First, I want to hold hands. Every day.\"",
+   "en": "\"Rin... First, I want a big wedding. Soon.\"",
    "status": "done"
   },
   {
@@ -4385,7 +4385,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの、子供が\\n　欲しいんでしたら……\\n　言ってくれれば……」\\n",
-   "en": "\"U-Um, if you would like to hold hands... you only had to say so...\"",
+   "en": "\"U-Um, if you would like to get married... you only had to say so...\"",
    "status": "done"
   },
   {

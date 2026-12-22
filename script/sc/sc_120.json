@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc120_0041",
@@ -635,8 +635,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc120_0042",
@@ -650,8 +650,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc120_0043",
@@ -665,8 +665,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc120_0044",
@@ -680,7 +680,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……リンちゃん、\\n　それって意味分かって\\n　言ってる……？」\\n",
-   "en": "\"...Lin-chan, do you know what you're saying there...?\"",
+   "en": "\"...Lin-chan, do you realize what you're promising there...?\"",
    "status": "done"
   },
   {
@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いいえ、よくは……\\n　で、ですがあの……\\n　お父様が、まずはこう\\n　言って安心させろと……」\\n",
-   "en": "\"N-No, not entirely... B-But, um... Father told me I should first put him at ease by saying so...\"",
+   "en": "\"N-No, not entirely... B-But, um... Father told me that settling the wedding first is what puts a man at ease...\"",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、ではやはり、\\n　お母様の仰っていた\\n　『まずは一夏の経験が\\n　大事だ！』という……」\\n",
-   "en": "\"Th-Then I suppose it must be as Mother always says, 'The first thing is to sweep him off his feet with one unforgettable summer!'...\"",
+   "en": "\"Th-Then I suppose it must be as Mother always says, 'First, get his seal on the marriage papers before he can blink!'...\"",
    "status": "done"
   },
   {
@@ -980,8 +980,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc120_0065",
@@ -995,8 +995,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc120_0066",
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc120_0067",

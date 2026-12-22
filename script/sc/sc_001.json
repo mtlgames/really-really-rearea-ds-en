@@ -890,7 +890,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「というわけで、\\n　なんとかプリムラを\\n　この人間界に今のまま\\n　住まわせる手はない\\n　ものかと考えていたん\\n　だが、そこに貴重な意見の\\n　提供者が現れてね」\\n",
-   "en": "\"And so we were wondering whether there might be some way for Primula to go on living here in the Human Realm as she is now, when someone came forward with a valuable suggestion.\"",
+   "en": "\"And so we were wondering whether there might be some way for Primula to go on living here in the Human Realm as she is now, when a contributor came forward with a valuable suggestion.\"",
    "status": "done"
   },
   {
@@ -1670,8 +1670,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc001_0111",

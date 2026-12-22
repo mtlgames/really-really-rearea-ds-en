@@ -500,8 +500,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……………………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc011_0033",
@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "その短く身体にピッタリと\\nしたスカートは生徒のもの\\nじゃない。\\nそれはやっぱり……。\\n",
-   "en": "A sensible, no-nonsense bag like this one didn't belong to any student. That could only mean...",
+   "en": "A sensible, no-nonsense work bag like the one holding it didn't belong to any student. That could only mean...",
    "status": "done"
   },
   {

@@ -365,8 +365,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc154_0024",
@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「本当本当。だからさ、\\n　まずはそのめくれあがった\\n　スカートを直してくれ。\\n　見ないようにしてるけど、\\n　目に入るんだよ……」\\n",
-   "en": "\"Really, really. So first of all, could you do something about that paper chain wound around your head? I'm trying not to look, but it keeps catching my eye...\"",
+   "en": "\"Really, really. So first of all, could you do something about that paper chain tangled in the back of your hair? I'm trying not to laugh, honest...\"",
    "status": "done"
   },
   {
@@ -1280,8 +1280,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc154_0085",
@@ -1295,8 +1295,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc154_0086",

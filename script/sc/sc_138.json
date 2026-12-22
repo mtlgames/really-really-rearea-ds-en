@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えへへー。\\n　今夜は一緒に寝るんだよ」\\n",
-   "en": "\"Ehehe. Tonight I'm going to have it next to my pillow.\"",
+   "en": "\"Ehehe. Tonight I'm going to hug it to sleep!\"",
    "status": "done"
   },
   {
@@ -260,8 +260,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0017",
@@ -395,8 +395,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0026",
@@ -710,8 +710,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc138_0047",

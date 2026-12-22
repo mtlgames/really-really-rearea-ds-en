@@ -3,6 +3,11 @@ https://github.com/TakWolf/ark-pixel-font
 
 Copyright (c) 2021, TakWolf (https://takwolf.com).
 
+M PLUS Rounded 1c (MPLUSRounded1c-*.ttf)
+https://github.com/google/fonts/tree/main/ofl/mplusrounded1c
+
+Copyright 2016 The Rounded M+ Project Authors.
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://openfontlicense.org

@@ -92,6 +92,12 @@ separates equal choices), and none of the Avoid forms.
 | 魔界 | Realm of Devils | | | Demon World |
 | 三世界 | three realms | | | |
 | いなりや / いなりやさん | Inariya | | supermarket | |
+| 光陽町駅 | Koyo Town Station | | "Koyo Station" on the drawn map label | |
+| ゲームセンター | arcade | | | game center |
+
+光陽学園付属 is Koyo Academy's attached elementary school: "Koyo Academy Elementary" on the map, "~ Koyo Elementary Days ~"
+on the memory banners. Drawn place labels (gfx/places.tsv): Side Street, Cafe Flora, Fuyou House, Shigure House, King of Gods'
+House, King of Devils' House, Grounds, Roof, Main Gate, Guidance Room, Infirmary, Home Ec Room, 1st-Year Class, Block A-D.
 
 ## Terms
 | JP | EN | max | notes | Avoid |
@@ -127,6 +133,11 @@ separates equal choices), and none of the Avoid forms.
 | 膝枕 | lap pillow / lap | | | |
 | 魔法ハウス | Magic House | | | |
 | 登校日 | attendance day / School Day | | | |
+| 甘酒 | amazake | | | |
+| クレーンゲーム | crane game / crane machine | | | UFO catcher |
+| ラジオ体操 | Radio Calisthenics | | No. 1, No. 2, No. 3 | |
+| サンダーキック | Thunder Kick | | also "Spinning Thunder Kick" | |
+| カレハショック | Kareha Shock | | | |
 | 保健室 | infirmary | | | |
 | 潜入工作同好会 | Infiltration Club | | | |
 | ラジカルモミジ / ラジカル紅葉 | Radical Momiji | | "Magical Girl Radical Momiji" | |
@@ -137,7 +148,14 @@ separates equal choices), and none of the Avoid forms.
 
 Keyword titles (quoted in the script, drawn in the menu): 『二人きり』 "Alone Together"; 『決意』 "Resolve"; 『二人の過去』 "The Past the Two
 Share"; 『丁寧対応』 "Courteous to Everyone"; 『文化祭衣装』 "Festival Costumes"; 『家事』 "Housework"; 『魔族の王女』 "The Devil Princess";
-『恩師』 "Beloved Teacher"; 『親衛隊』 "Fan Club"; 『猫』 "Cats".
+『恩師』 "Beloved Teacher"; 『親衛隊』 "Fan Club"; 『猫』 "Cats"; 『恥ずかしい親達』 "Embarrassing Parents"; 『待ち合わせ』 "Meeting Up";
+『特製ケーキレシピ』 "Special Cake Recipe"; 『初デート』 "First Date"; 『告白』 "Confession"; 『買い物』 "Shopping"; 『ぬいぐるみ』
+"Plush Toys"; 『パーティ』 "Party"; 『花火』 "Fireworks"; 『名前』 "Name"; 『贖罪』 "Atonement"; 『感情』 "Emotions"; 『恋人』 "Lovers".
+
+Memory titles too long for the drawn domes have a short form there (the list has the full title): Passing Each Other By ->
+Passing By, To Gods and to Devils -> Gods and Devils (dome only), The Homework Front -> Homework Front (dome only), The Koyo
+Festival Begins -> Festival Begins, A Wish and a New Year -> Wish, New Year (dome only), Koyo Academy Graduation -> Koyo
+Graduation (dome only), A New Member of the Family -> A New Family. Dish names: `gfx/dishes.tsv`.
 | 魔族の王女 | Devil Princess | | keyword title "The Devil Princess" | |
 | パパラッチ | paparazzo | | Mayumi | |
 | 日直 | class duty / Class Monitor | | | |

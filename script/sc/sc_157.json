@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...?\"",
+   "status": "done"
   },
   {
    "id": "sc157_0008",
@@ -185,8 +185,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「…………」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc157_0012",
@@ -230,8 +230,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...?\"",
+   "status": "done"
   },
   {
    "id": "sc157_0015",

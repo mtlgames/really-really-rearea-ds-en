@@ -11,6 +11,7 @@ import gfx_flat  # noqa: E402
 import gfx_survey  # noqa: E402
 import nitrocell  # noqa: E402
 import nitrogfx  # noqa: E402
+import nitromap  # noqa: E402
 
 PT = "data/pt.bin"
 
@@ -60,3 +61,19 @@ def test_bk_changes_only_the_blocks_that_changed():
     assert np.abs(back[80:96, 100:140].astype(int) - 255).max() < 9
     back[80:96, 100:140] = old[80:96, 100:140]
     assert (back == old).all()
+
+
+@pytest.mark.parametrize("i", [114, 152])
+def test_map_picture_reads_back_and_other_maps_stay(i):
+    sheet = nitromap.SHEET_OF[i]
+    old_sheet = gfx.load(sheet)
+    entry = old_sheet if i == sheet else gfx.load(i)
+    px = nitromap.read(entry, old_sheet)
+    maps = [gfx.load(e) for e in (112, 113)] if sheet == 112 else []
+    before = [nitromap.read(m, old_sheet) for m in maps]
+    px[80:88, 80:120] = px[90, 60]      # wipe some lettering
+    new, new_sheet = nitromap.write(i, entry, old_sheet, maps, px)
+    assert (nitromap.read(new, new_sheet) == px).all()
+    assert len(new) == len(entry) and len(new_sheet) == len(old_sheet)
+    for m, b in zip(maps, before):
+        assert (nitromap.read(m, new_sheet) == b).all()

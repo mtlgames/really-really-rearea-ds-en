@@ -61,6 +61,7 @@ import gfx_flat
 import gfx_survey
 import nitrocell
 import nitrogfx
+import nitromap
 from gfx_styles import STYLES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -451,6 +452,34 @@ def redraw_flat(entry: int, data: bytes, rows: list[Row], errors: list[str]) -> 
         return data
 
 
+def redraw_map(entry: int, rows: list[Row], out: dict[int, bytes], errors: list[str]) -> None:
+    """A picture shown through a tile map: its entry and its tile sheet both go into out."""
+    sheet = nitromap.SHEET_OF[entry]
+    data = out.get(sheet, load(sheet))
+    own = data if entry == sheet else out.get(entry, load(entry))
+    pic = Picture(nitromap.read(own, data), palette_of(sheet, data), False)
+    if nitrogfx.Tiles(data).bpp == 4:
+        pic.allowed = np.arange(1, 16)      # one palette is all these maps use
+    draw_rows(pic, rows, errors)
+    others = [out.get(e, load(e)) for e in {sheet, *nitromap.SHEET_OF} - {entry}
+              if nitromap.SHEET_OF.get(e, e) == sheet and nitromap.map_at(load(e))]
+    try:
+        out[entry], out[sheet] = nitromap.write(entry, own, data, others, pic.px)
+    except ValueError as err:
+        errors.append(str(err))
+
+
+def draw_rows(pic: Picture, rows: list[Row], errors: list[str]) -> None:
+    for r in rows:
+        try:
+            rect = r.rect or (0, 0, pic.px.shape[1], pic.px.shape[0])
+            pic.erase(rect, r.style["erase"], r.style["tol"])
+            if r.text != "\\N":
+                pic.draw(rect, r.text, r.style)
+        except ValueError as err:
+            errors.append(f"{r.src}: {err}")
+
+
 def name_of(entry: int) -> str:
     return f"bk{entry - BK}" if entry >= BK else str(entry)
 
@@ -463,6 +492,9 @@ def redraw(rows: list[Row]) -> dict[int, bytes]:
     out, errors = {}, []
     for entry, rs in sorted(by_entry.items()):
         data = load(entry)
+        if entry in nitromap.SHEET_OF:
+            redraw_map(entry, rs, out, errors)
+            continue
         if is_flat(entry):
             out[entry] = redraw_flat(entry, data, rs, errors)
             continue
@@ -478,14 +510,7 @@ def redraw(rows: list[Row]) -> dict[int, bytes]:
         t, pal = nitrogfx.Tiles(data), palette_of(entry, data)
         if t.is_screen:
             pic = Picture(t.screen(), pal, False)
-            for r in rs:
-                try:
-                    rect = r.rect or (0, 0, pic.px.shape[1], pic.px.shape[0])
-                    pic.erase(rect, r.style["erase"], r.style["tol"])
-                    if r.text != "\\N":
-                        pic.draw(rect, r.text, r.style)
-                except ValueError as err:
-                    errors.append(f"{r.src}: {err}")
+            draw_rows(pic, rs, errors)
             t.set_screen(pic.px)
         else:
             cells = t.cells()
@@ -548,8 +573,12 @@ def all_rows(groups=None) -> list[Row]:
     return [r for f in files for r in read_rows(f)]
 
 
-def pictures(entry: int, data: bytes):
-    """name -> RGB image of an entry, transparent pixels in green."""
+def pictures(entry: int, data: bytes, new=None):
+    """name -> RGB image of an entry, transparent pixels in green. new: redrawn entries, for a map's tile sheet."""
+    if entry in nitromap.SHEET_OF:
+        sheet = nitromap.SHEET_OF[entry]
+        bank = (new or {}).get(sheet) or load(sheet)
+        return {f"{entry}": gfx_survey.rgb(nitromap.read(data, bank)[:192], palette_of(sheet, bank))}
     if entry >= BK:
         return {name_of(entry): Image.fromarray(gfx_survey.tex4x4(data))}
     if is_flat(entry):
@@ -577,7 +606,7 @@ def compare(group: str, rows: list[Row], new: dict[int, bytes], zoom=2, width=12
     old_pics, new_pics = {}, {}
     for e in {r.entry for r in rows}:
         old_pics |= pictures(e, load(e))
-        new_pics |= pictures(e, new[e])
+        new_pics |= pictures(e, new[e], new)
     en = ROOT / "work/gfx/en"
     en.mkdir(parents=True, exist_ok=True)
     sheet, d, x, y, line, n = None, None, 0, 0, 0, 0

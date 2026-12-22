@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうやって本当のことを\\n言うことが、ボクには\\nどうしても出来なかった。\\nお父さんお母さんが\\n死んじゃったことを、\\nまだ認められなくて。\\n",
-   "en": "That was the truth, and I just couldn't say it. I still couldn't accept that Dad and Mom were dead.",
+   "en": "That was the truth, and I just couldn't bring myself to say it out loud. I still couldn't accept that Dad and Mom were dead.",
    "status": "done"
   },
   {
@@ -545,8 +545,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc125_0036",
@@ -560,8 +560,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc125_0037",
@@ -575,8 +575,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc125_0038",

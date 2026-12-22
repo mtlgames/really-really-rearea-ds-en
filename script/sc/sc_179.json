@@ -305,7 +305,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、なんか楓が\\n　来てくれるんじゃない\\n　かなあと思って……\\n　その後の期待をこめて」\\n",
-   "en": "\"Well, I sort of had a feeling you might come by, Kaede... and I was hoping we'd get to stay up and talk.\"",
+   "en": "\"Well, I sort of had a feeling you might come by, Kaede... so I left them off, hoping we could have a quiet talk.\"",
    "status": "done"
   },
   {
@@ -620,8 +620,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc179_0041",

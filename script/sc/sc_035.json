@@ -590,8 +590,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc035_0039",
@@ -605,8 +605,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc035_0040",
@@ -635,7 +635,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが楓のものだと\\n気付いて、俺は思わず\\n後ろに下がろうとするが、\\n背中は既にロッカーに\\n押し当てられており\\n不可能だった。\\n",
-   "en": "Realizing that I was standing on them, and that they were Kaede's, I tried to step back, but my back was already up against the wall of the locker, so that was impossible.",
+   "en": "Realizing this must be Kaede's locker—and that I was standing right on her gym shoes—I tried to step back, but I was already pressed flat against the metal wall, so that was impossible.",
    "status": "done"
   },
   {
@@ -680,8 +680,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc035_0045",
@@ -695,8 +695,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc035_0046",

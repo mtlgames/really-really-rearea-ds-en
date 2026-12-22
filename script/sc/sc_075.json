@@ -65,8 +65,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc075_0004",
@@ -80,8 +80,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc075_0005",
@@ -125,8 +125,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc075_0008",
@@ -140,8 +140,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc075_0009",
@@ -1445,7 +1445,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓も、稟ちゃんにだったら\\n　問題ない、と思ったん\\n　だけどなー。\\n　むしろ奥手っぽいし」\\n",
-   "en": "\"And I figured you wouldn't mind either, Kaede, as long as it's for Rin-chan. If anything, he'd probably be too shy to complain.\"",
+   "en": "\"And I figured you wouldn't mind either, Kaede, as long as it's for Rin-chan. If anything, you're a bit too shy to make the first move.\"",
    "status": "done"
   },
   {
@@ -1880,8 +1880,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc075_0125",

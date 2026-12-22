@@ -1265,7 +1265,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「やはりお嬢さんほどの\\n　レベルの高さともなれば\\n　中途半端は逆効果。思いっ\\n　きり厚みのない世界へと\\n　飛び込む萌え御用達か、\\n　厚みはあるけどちょっと\\n　大胆、な露出系か」\\n",
-   "en": "\"With a young lady of your caliber, half measures would only backfire. Will you dive headlong into the world of two dimensions with our cartoon-cute range? Or keep all three and go for the slightly daring, grandly dramatic range?\"",
+   "en": "\"With a young lady of your caliber, half measures would only backfire. Will you dive headlong into the world of two dimensions with our cartoon-cute range? Or keep all three and go for the slightly daring, flashy range?\"",
    "status": "done"
   },
   {
@@ -1295,7 +1295,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「露出系であるならば\\n　やはりその豊満な胸を\\n　最大の武器としつつも\\n　引き立て役に当店きっての\\n　洗濯板までお付け\\n　して……」\\n",
-   "en": "\"And should you choose the dramatic, your natural poise shall be your greatest weapon. To set it off, we'll even throw in the least poised girl in the entire shop as your sidekick...\"",
+   "en": "\"And should you choose the flashy side, your natural poise shall be your greatest weapon. To set it off, we'll even throw in the least poised girl in the entire shop as your sidekick...\"",
    "status": "done"
   },
   {
@@ -1310,7 +1310,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、あの、私は\\n　ちょっと露出系は……」\\n",
-   "en": "\"N-No, um, I'm not so sure about anything dramatic...\"",
+   "en": "\"N-No, um, I'm not so sure about anything flashy...\"",
    "status": "done"
   },
   {
@@ -1700,7 +1700,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ま、まあ、桜ちゃん。\\n　一応、露出系じゃないのも\\n　ありますから……」\\n",
-   "en": "\"W-Well, Sakura-chan, we do have some that aren't quite so dramatic...\"",
+   "en": "\"W-Well, Sakura-chan, we do have some that aren't quite so flashy...\"",
    "status": "done"
   },
   {
@@ -1760,8 +1760,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc095_0117",
@@ -1970,8 +1970,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…………。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc095_0131",
@@ -1985,8 +1985,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc095_0132",
@@ -2000,8 +2000,8 @@
    "term": "fffb",
    "box": "narration",
    "jp": "…。\\n",
-   "en": "",
-   "status": "todo"
+   "en": "...",
+   "status": "done"
   },
   {
    "id": "sc095_0133",
@@ -2075,8 +2075,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc095_0138",

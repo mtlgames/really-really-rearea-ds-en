@@ -94,3 +94,18 @@
 238.30	68,50,26,10	button;erase=row66	\N
 338	47,56,35,15	button;erase=row44	\N
 382	37,57,55,15	button;erase=row34	\N
+# boxes drawn through a tile map (nitromap.py) and the slot machine's bonus lamp, dim (113) and lit (311.26)
+%box	button;font=bold;size=12;fill=FFFFFF;line=;align=centre;erase=5A4A4A
+%saving	box;erase=5A524A
+%lamp	button;font=extra;size=12;fill=FFC541;line=B45210;w1=1.2;line2=FFFFFF;w2=0.8;minx=0.55
+114	56,64,144,32	box	Quit the game?
+114	64,96,48,32	box	Yes
+114	128,96,72,32	box	No
+152	40,80,176,32	saving	Saving...|Please wait a moment.
+113	221,111,35,20	lamp;fill=C5A429;line=8B3900;line2=ACB4AC;erase=5A4141	BONUS
+311.26	2,80,38,21	lamp;erase=5A4141	BONUS
+312.17-28	25,0,7,16	button;erase=5A524A	\N
+# picture puzzle: the best time and this one
+%best	button;font=extra;size=14;fill=F68331;line=FFFFFF;w1=1.8;erase=clear
+268.11	0,144,64,16	best	Record
+268.11	8,164,48,16	best	Time

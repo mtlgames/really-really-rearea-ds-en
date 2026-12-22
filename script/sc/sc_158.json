@@ -725,8 +725,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……？」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...?\"",
+   "status": "done"
   },
   {
    "id": "sc158_0048",
@@ -830,7 +830,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「次は……？」\\n",
-   "en": "\"What's next...?\"",
+   "en": "\"...Next?\"",
    "status": "done"
   },
   {
@@ -950,7 +950,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「次は……？」\\n",
-   "en": "\"What's next...?\"",
+   "en": "\"...Next?\"",
    "status": "done"
   },
   {
@@ -1010,8 +1010,8 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……」\\n",
-   "en": "",
-   "status": "todo"
+   "en": "\"...\"",
+   "status": "done"
   },
   {
    "id": "sc158_0067",

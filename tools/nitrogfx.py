@@ -34,7 +34,7 @@ def sections(entry: bytes) -> dict[str, int]:
     if entry[:4] != b"NCB\0":
         return {}
     out = {}
-    for k in range(6):
+    for k in range(10):
         off, _size = struct.unpack_from("<II", entry, 0x10 + k * 8)
         if off != 0xFFFFFFFF:
             out[entry[off:off + 4].decode("ascii")] = off

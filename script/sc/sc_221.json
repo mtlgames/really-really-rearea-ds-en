@@ -380,7 +380,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ずっと一緒にいてね」\\n",
-   "en": "\"Please stay together with me forever.\"",
+   "en": "\"Please, let's stay together forever.\"",
    "status": "done"
   },
   {
@@ -395,7 +395,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うん。\\n　ずっと一緒にいるよ」\\n",
-   "en": "\"Yeah. I'll stay together with you forever.\"",
+   "en": "\"Yeah. We'll stay together forever.\"",
    "status": "done"
   }
  ]
