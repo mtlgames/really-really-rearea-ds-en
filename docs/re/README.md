@@ -15,5 +15,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [rom-and-archives.md](rom-and-archives.md) | NDS header, ARM9/overlays, NitroFS, ARM9 archive offset/size tables, compression, free space | verified (`vss.bin` table guess) |
 | [text-and-encoding.md](text-and-encoding.md) | 16-bit JIS glyph encoding, `tbl/jp.tbl`, `sc.bin` VM opcodes & block layout, speaker names, ARM9/OV9 string tables | verified |
 | [font-and-renderer.md](font-and-renderer.md) | `LC12.bin`, `lt12.bin`, `ipl.bin`, ARM9 font renderer `0x02045994`, size presets, English text engine, reaching rare text boxes | verified |
-| [graphics.md](graphics.md) | Graphics-text survey of `pt.bin[0..152]`, `pt.bin[153..320]`, `pr.bin`, `bk.bin`, `sp.bin`, `.mods` | `pt[0..153]` + runtime menu verified; rest pending sweep |
+| [graphics.md](graphics.md) | Picture formats and tools, room in video memory; every picture with lettering is in [graphics.tsv](graphics.tsv) | verified |
+| [movies.md](movies.md) | `.mods` container, Mobiclip encoder, the damaged frame in the original credits | verified |
 | [app-and-save.md](app-and-save.md) | ARM9 app manager (15 slots), `AppAdventure` runtime, save layout & ITCM checksum | verified |

@@ -677,6 +677,8 @@ class Mods:
         if data[:8] != b"MODSN3\n\0":
             raise ValueError("not a .mods movie")
         self.count, self.w, self.h, self.fps = struct.unpack_from("<4I", data, 8)
+        if not (0 < self.w <= 256 and 0 < self.h <= 192) or self.w % 16 or self.h % 16:       # numba code doesn't check its indices
+            raise ValueError(f"{self.w} x {self.h}: not a DS movie")
         self.tail_at, self.keys_at, self.keys = struct.unpack_from("<3I", data, 36)
         at = struct.unpack_from("<I", data, self.keys_at + 4)[0]
         if self.keys != 1 or struct.unpack_from("<I", data, self.keys_at)[0]:

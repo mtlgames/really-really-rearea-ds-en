@@ -18,7 +18,8 @@ import pictures
 
 STEP = 32
 LEAST = 6       # tiles of one picture found again: fewer is chance (edges, plain fills)
-NAMES = ("data/pt.bin", "data/bk.bin", "data/pr.bin", "data/sp.bin")
+NAMES = ("data/pt.bin", "data/pr.bin", "data/sp.bin")       # not bk.bin: its photo textures only give chance hits
+HANDLED = {("data/pr.bin", 2)}      # pictures.pause_buttons
 
 
 def tile_data(entry: bytes) -> bytes:
@@ -45,7 +46,7 @@ def scan(job):
     for i in numbers:
         raw = gfx_survey.raw_entries(name)[i]
         data = archive.lz10_decompress(raw) if raw[0] & 0xF0 == 0x10 else raw
-        body = tile_data(data)
+        body = data             # all of it: pr[0..2] have two tile sections
         # tiles lie on a 4-byte grid at any phase
         found = {body[j:j + STEP] for j in range(0, len(body) - STEP + 1, 4)} & tiles
         if found:
@@ -54,7 +55,7 @@ def scan(job):
 
 
 def main():
-    new = {e: archive.lz10_decompress(b) for e, b in pictures.redrawn().items()}
+    new = {e: archive.lz10_decompress(b) for e, b in pictures.redrawn().items() if e < gfx.BK}
     owner = defaultdict(set)
     for e, data in new.items():
         for t in changed_tiles(e, data):
@@ -70,11 +71,10 @@ def main():
     with ProcessPoolExecutor(6) as pool:
         for part in pool.map(scan, jobs):
             for name, i, found in part:
-                here = i + gfx.BK if name == "data/bk.bin" else i
-                mine = here in new and name in ("data/pt.bin", "data/bk.bin")
+                mine = name == "data/pt.bin" and i in new or (name, i) in HANDLED
                 if mine and "--all" not in sys.argv:
                     continue
-                for e, n in Counter(o for t in found for o in owner[t] if not (mine and o == here)).items():
+                for e, n in Counter(o for t in found for o in owner[t] if not (name == "data/pt.bin" and o == i)).items():
                     if n >= LEAST:
                         bad += 1
                         print(f"{name}[{i}] holds {n} original tiles of {gfx.name_of(e)}")

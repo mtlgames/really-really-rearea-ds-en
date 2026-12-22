@@ -3,7 +3,7 @@
 pic_menu_story	tools/debug/warp.lua	SCENE='title'	1180	-	900 -;6 start;274 -
 pic_start_list	tools/debug/warp.lua	SCENE='title'	1750	1500	900 -;6 start;200 -;6 a;200 -;6 a;432 -
 pic_pause	tools/debug/warp.lua	SCENE='sc_001_magic'	820	-	700 -;6 start;114 -
-pic_options_voice	tools/debug/warp.lua	SCENE='options'	700	-	500 -;6 t128,142;194 -
+pic_options_voice	tools/debug/warp.lua	SCENE='options'	760	-	500 -;6 t128,142;150 -;6 t128,142;98 -
 pic_keyword	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_238_last';OWN_KEYWORDS=1	1300	1000,1100,1200	700 -;6 start;80 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;250 -;8 right;90 -;8 right;90 -;8 right;12 -
 pic_read_aloud	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_001_magic';OPS={0xff26,1,0,0,0}	1430	1410	1200 -;6 a;224 -
 pic_extras_cg	tools/debug/warp.lua	SCENE='omake'	900	700	500 -;6 a;300 -;6 a;88 -

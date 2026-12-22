@@ -42,7 +42,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/really-really-rearea-ds-en
 cd really-really-rearea-ds-en
-pip install ndspy pytest
+pip install ndspy pytest numpy numba pillow keystone-engine unicorn capstone
 # copy your dump to: rom/Really Really! - ReaRea DS (Japan).nds
 #   (268435456 bytes, SHA-1 e2c1a94ea7f15bc127091c22d8123e7a54bb42c6; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/rearea_en.nds

@@ -2,9 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (6, Translate, passed 2026-12-22). `tools/build.py` builds the ROM with the
-  English script; it passes the smoke run and `marker_check.py`. The redrawn graphics are not in the build yet.
-- **Done:** phases 0 to 6.
+- **Phase:** 8. QA in the emulator: not started (7, Insert, fit, check, passed 2026-12-22). `tools/build.py` builds the whole
+  translation: script, engine, redrawn pictures and the English credits movie.
+- **Done:** phases 0 to 7.
+  - Phase 7, insertion. `python -X utf8 tools/insert_check.py` proves it: it builds, compares the finished ROM with the dump
+    (only the listed files, code ranges and archive entries differ) and runs `check.py`, `translate_check.py`, `marker_check.py`.
+    - Pictures: `tools/pictures.py` draws `gfx/*.tsv` into the archives and stops when a sprite bank outgrows its room in video
+      memory. Patches in overlays 3 and 4 made room for the bigger banks: [re/graphics.md](re/graphics.md), "Room in video memory".
+    - The pause menu buttons exist twice in the game; both are English. `tools/gfx_copies.py` finds no other copies.
+    - Credits: `tools/credits.py` makes the English movie with our own encoder, [re/movies.md](re/movies.md). The original game
+      freezes 48 seconds into its credits in the emulator, because the movie is damaged in the released ROM. The English one
+      plays to the end.
+    - Seen in the game: `tools/shots.py build/rearea_en.nds OUT --recipes tools/qa/pictures.tsv` (27 screens), all town and
+      school map labels, the five memory cards, the credits to "fin".
   - Phase 6, translation. `python -X utf8 tools/translate_check.py` proves it.
     - Text: all 16,911 lines in English (`script/`), no lint problems. Every batch went through the review agent, and so did
       every one of the 36 chapters (numbered 03 to 38) as its text stands now: 33 without a Critical or Important finding,
@@ -16,7 +26,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - D9 lines (rewritten because the characters are minors): [adapted-lines.md](adapted-lines.md).
     - Graphics text: [re/graphics.tsv](re/graphics.tsv) lists every picture with Japanese; `gfx/<group>.tsv` redraws it,
       `tools/gfx.py render` shows it above the original. Notes: [re/graphics.md](re/graphics.md).
-    - Ending credits: `tools/credits.py render` writes the English frames to `work/movies/ed_0_en.mkv`.
   - Phase 5, engine and marker build. Notes: [font-and-renderer.md](re/font-and-renderer.md).
     - Proportional English in every text box (about 36 letters per dialogue row, 7 rows). No abbreviations needed.
     - `tools/build.py` puts `script/*.json` into the game: it wraps, centres, moves script offsets and finds room for longer
@@ -33,22 +42,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** phase 7.
-  1. Insert the graphics in `tools/build.py`: `gfx.redraw(gfx.all_rows())` gives entry -> decompressed bytes for `pt.bin`
-     (`bk.bin` pictures at 10000+); compress and repack like the script blocks.
-  2. Banks widened with `wide=` are bigger, and the game loads some of them at fixed offsets in video memory. One patch is
-     known (overlay 4, `0x0207D094`); the list of grown banks to look at in the game is in re/graphics.md, "Things that bite".
-  3. Credits movie: write a Mobiclip encoder (ffmpeg only decodes) for `ed_0.mods`, or decide it can't be done and say so.
-  4. `romdiff.py` with allowed ranges, and one check command that runs everything.
+- **Next:** phase 8. Tour every scene, then visual QA verdicts by the review agent. Start with the pictures under "Not checked yet".
 - **For phase 8:** compare the event pictures with the D9 scenes they stand behind (blocks 000, 011, 020-021, 038-040, 046-056,
   062, 075, 113, 134). sc211_0056-58 may be choice labels. The speaker labels of sc007_0087 and sc151_0012 are the original's.
   The ingredient card "MEET" is the original's spelling. `system_018`: the Japanese has wide gaps between Yes and No, the
-  English one space; look at it in the game. `312.16`, the slot machine's number plate, reads "101 Unit" if the game draws the
-  number left of it, as the Japanese suggests: look, then put the word first or choose another. The phase 6 review misread
+  English one space; look at it in the game. The phase 6 review misread
   two dish pictures (297.4, 297.50): "Shisa Salad" and "Kare Hare Fuyukai" are right, see re/graphics.md.
 - **Open bugs:** none.
-- **Not checked yet:** any redrawn picture in the game except three dish names; a real microphone cheer or voice prompt (their
-  boxes were opened by the debug tool), the result box of the puzzle and spot-the-difference games (same code and position as
+- **Not checked yet:** these redrawn pictures in the game: slot machine quiz (320), bonus lamp (113, 311.26), guide (149-151),
+  saving notice (152), demo cut-ins (763-917) and 351; cheering banners (223-228); cooking coach (235), success and failure
+  (238.29-30, 338, 382), the longest dish names (296, 297); "Touch the differences!"; Zone leaves (28, 175); help pages
+  (`bk` 435-439); blackboard (`bk` 307-309); the title menu's Options, Extras and Minigames; day cards (173, 174); most keyword
+  pages. Also a real microphone cheer or voice prompt (their boxes were opened by the debug tool), the result box of the puzzle and spot-the-difference games (same code and position as
   the two that were shot), real hardware.
 - **Waiting on the user:** nothing blocks. Good to know: decision D9 was made by the agent, not by you: lines that sexualise the
   school-age cast are harmless comedy in this version. The list is in adapted-lines.md.
