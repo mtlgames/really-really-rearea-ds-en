@@ -6,7 +6,7 @@ local AREAS = {
 }
 L.on_frame(function(n)
   if n ~= DUMP_AT then return end
-  for name, a in pairs(AREAS) do
+  for name, a in pairs(DUMP_ONLY and { [DUMP_ONLY] = AREAS[DUMP_ONLY] } or AREAS) do  -- one area when all are too slow
     local f = assert(io.open(ROOT .. DUMP_TO .."_" .. name .. ".bin", "wb"))
     for at = a[1], a[1] + a[2] - 1, 0x1000 do
       local size = math.min(0x1000, a[1] + a[2] - at)

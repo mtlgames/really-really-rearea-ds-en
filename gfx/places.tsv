@@ -118,7 +118,7 @@
 110	170,5,10,17	select;erase=tile18x17@86,5	\N
 110	76,5,104,17	select	Stage Select
 # leaves of the minigame screen, and their flash cells
-28	176,159,43,22	leaf	Really|Attack!
-28	216,153,30,20	leaf	Leave|Zone
-175.7	7,15,42,20	leaf_on	Really|Attack!
-175.6	13,14,33,20	leaf_on	Leave|Zone
+28	174,159,43,25	leaf	Really|Attack!
+28	216,149,34,24	leaf	Leave|Zone
+175.7	5,15,43,25	leaf_on	Really|Attack!
+175.6	15,10,33,26	leaf_on;dy=-1	Leave|Zone

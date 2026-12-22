@@ -97,8 +97,11 @@ ed_0.mods	ending credits	credits
 408-411	the same, striped for a wipe	keep: unreadable
 op.mods	logo; small kanji names under the English names	keep: the English names are in the picture
 st0.mods	name tags of the characters	keep: each name is shown in English letters just before
-bk265	祭 on the festival arch	keep: scenery
-bk289-290	posters on the festival corridor	keep: scenery, a few pixels high
+bk265	光陽祭 on the festival arch and poster, 文化祭 on the sign	extras
+bk289-290	バルーンアート on the festival corridor's banner	extras
+bk289-290	the other posters on the festival corridor	keep: scenery, a few pixels high
+233.4,6	RINkun Love, Nuigurumi, Oshitoyaka (Japanese in Latin letters, traits on Mad Dash's character select)	minigames
+234.3	MEET on the meat icon (the original's own mistake)	minigames
 bk162-163	class duty names on the blackboard	keep: scenery
 62-63	the same blackboard	keep: scenery
 sp322	失敗 under failure (Really! Zone)	notices

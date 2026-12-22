@@ -666,3 +666,23 @@ bk307	90,83,2,1	rental;erase=456962	\N
 351	110,80,1,7	itsuki	\N
 351	111,81,1,6	itsuki	\N
 351	6,79,116,17	itsuki;erase=none	Today's Itsuki
+
+# school festival: the arch, poster and sign at the gate (bk265), the balloon art banner in the hallway (bk289, bk290)
+%arch	start;font=extra;size=12;fill=DE2010;line=
+bk265	94,52,17,14	arch;erase=tile1x14@112,52	\N
+bk265	94,66,15,4	arch;erase=ink=DE2010+E64A29+D53918+EE7352+CD4120;tol=70	\N
+bk265	126,50,15,15	arch;erase=tile1x15@124,50	\N
+bk265	156,53,16,17	arch;erase=tile1x17@154,53	\N
+bk265	93,51,79,17	arch;erase=none;size=11	Koyo Festival
+%poster	start;font=bold;size=9;lead=8;fill=F6D539;line=
+bk265	34,145,35,12	poster;erase=tile1x12@33,145	\N
+bk265	32,142,39,18	poster;erase=none;minx=0.6	Koyo|Festival
+%festsign	start;font=extra;size=10;fill=733931;line=;rot=-90
+bk265	197,107,11,45	festsign;erase=tile11x1@197,105	\N
+bk265	207,110,4,28	festsign;erase=tile1x28@206,110	\N
+bk265	197,106,11,44	festsign;erase=none	Festival
+%banner	start;font=extra;size=10;line=;rot=-90;minx=0.7
+bk289	154,51,11,57	banner;erase=tile11x1@154,50	\N
+bk290	154,51,11,57	banner;erase=tile11x1@154,50	\N
+bk289	154,48,11,60	banner;fill=5AA4E6;erase=none	Balloon Art
+bk290	154,48,11,60	banner;fill=838BD5;erase=none	Balloon Art

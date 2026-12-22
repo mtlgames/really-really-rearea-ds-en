@@ -10,6 +10,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))  # first: PyPI has a "build" package too
 import archive
+import banner
 import build
 import check_rom
 import ndsrom
@@ -32,6 +33,18 @@ def test_dump_is_the_supported_one():
 def test_unedited_rom_saves_identical(orig_rom):
     orig, _, _ = orig_rom
     assert ndsrom.save(ndspy.rom.NintendoDSRom(orig), orig) == orig
+
+
+def test_banner_gets_the_english_title(orig_rom):
+    _, rom, _ = orig_rom
+    old = bytes(rom.iconBanner)
+    new = banner.english(old)
+    assert set(banner.titles(old)) == {"really?really!\nリアリアDS\n(c)KADOKAWA"}
+    assert banner.titles(new) == [banner.TITLE] * 6
+    assert new[0x20:banner.TITLES] == old[0x20:banner.TITLES]
+    assert int.from_bytes(new[2:4], "little") == banner.crc16(new[0x20:banner.END])
+    with pytest.raises(ValueError):
+        banner.english(new[:2] + b"\0\0" + new[4:])
 
 
 def test_whole_file_and_archive_checksums(orig_rom):

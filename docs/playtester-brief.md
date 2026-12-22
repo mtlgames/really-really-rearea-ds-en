@@ -64,9 +64,11 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   back, menu. The story is long (about 450 lines a chapter): read in batches (`a a a a --gap 150 --every 75`), and sample
   a long chapter instead of reading all of it: its start, its middle, every special screen, its end.
 - A picture that slides in over the scene is a notice: "New KeyWord", "New Memories".
-- **Really! Zone:** someone states 1 to 11 facts, page by page. One is false. On that page press the leaf "Really! Attack!"
-  and choose the keyword that disproves it. `--zones` in your dispatch gives the false statement and the keyword of every
-  zone; try a wrong answer once too. "Leave Zone" goes back.
+- **Really! Zone:** someone states 1 to 11 facts on pages (left/right turns them). One is false. On that page tap the leaf
+  "Really Attack!" (`T390,725`), then pick the keyword that disproves it (right moves along the keyword pictures; A
+  confirms) and watch the result (`a --wait 420 --every 60`). The zones file in your dispatch gives the number of the false
+  statement and the keyword; the keywords lie in the order of its list. Judge as a player would: does the English make the
+  answer findable? Try a wrong answer first in one zone. "Leave Zone" gives up.
 - The story also starts minigames (cooking with the stylus, spot the difference). Losing is fine, the story goes on.
 - Between scenes there's a map: choose a place with the D-pad and A, or tap it.
 - A state named `ch<NN>.dst` starts at the chapter's first line; `zone<BBB>.dst` starts just before a Really! Zone or

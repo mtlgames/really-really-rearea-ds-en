@@ -66,4 +66,5 @@ sp404-405	103,148,113,14	memget;size=9	From Now On, and Until Now
 sp322	116,189,26,6	button;erase=F6F6FF	\N
 sp322	116,195,26,10	button;erase=row114	\N
 sp323	106,167,48,8	button;erase=row104	\N
-sp323	106,175,48,9	button;erase=tile16x8@120,185	\N
+sp323	106,175,48,2	button;erase=94FFAC	\N
+sp323	143,177,2,1	button;erase=tile2x1@135,177	\N

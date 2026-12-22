@@ -285,7 +285,7 @@
    "speaker": "",
    "box": "system_x6",
    "jp": "　　　タイトルに戻ります",
-   "en": "Return to the title screen.",
+   "en": "Return to the title.",
    "status": "done"
   },
   {
@@ -381,7 +381,7 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "胸の無さなら世界に誇れる、樹\\nに並ぶバーベナ学園の名物娘。\\n日々を楽しく生きることが信条\\nで、赤点と補習の常習犯。\\n課題提出率三割未満は伊達じゃ\\nないっ！\\n",
-   "en": "Verbena's other local legend besides Itsuki, with a world-class lack of elegance. Her creed is to enjoy every day, and she's a serial flunker and an extra-lesson regular. Under 30% of homework handed in is no idle boast!",
+   "en": "Verbena's other local legend besides Itsuki, with a world-class lack of elegance. Her creed is to enjoy every day. A serial flunker and extra-lesson regular who really does hand in under 30% of her homework!",
    "status": "done"
   },
   {
@@ -633,7 +633,7 @@
    "speaker": "",
    "box": "profile_bio",
    "jp": "学園中で話題だったという、\\n文化祭での亜沙とカレハの姿。\\n見られなかったあなた、\\n残念です。\\n",
-   "en": "Asa and Kareha at the school festival, looking so good that the whole academy was talking about it. To those of you who missed it: our condolences.",
+   "en": "Asa and Kareha at the culture festival, looking so good that the whole academy was talking about it. Too bad for you if you missed it.",
    "status": "done"
   },
   {
@@ -1018,7 +1018,7 @@
    "speaker": "",
    "box": "chapter_desc",
    "jp": "ずっと隣にいてくれた人。\\nずっと守り続けてきた人。\\nそして……ずっと一緒に\\nいる人。すべてを許して、\\nすべてを受け入れて、\\n一緒に笑っていく人。\\n",
-   "en": "Someone who was always by your side. Someone you have always protected. And... someone to be with, together forever. Someone to forgive everything, accept everything, and go on laughing with.",
+   "en": "Someone who was always by your side. Someone you have always protected. And... someone who will be with you forever. Someone who will forgive everything, accept everything, and laugh along with you.",
    "status": "done"
   },
   {

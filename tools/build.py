@@ -13,6 +13,7 @@ import ndspy.code
 import ndspy.rom
 
 import archive
+import banner
 import check_rom
 import credits
 import engine
@@ -118,6 +119,7 @@ def _write_exports(sc_docs, speakers, exe_docs, exe_addrs):
 def build(orig, **kw):
     rom = ndspy.rom.NintendoDSRom(orig)
     report = apply(rom, **kw)
+    rom.iconBanner = banner.english(rom.iconBanner)
     return ndsrom.save(rom, orig), report
 
 

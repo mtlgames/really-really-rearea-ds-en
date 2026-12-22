@@ -64,6 +64,7 @@ def main() -> int:
     ap.add_argument("rom")
     ap.add_argument("--out", type=Path, default=ROOT / "work" / "playtest" / "start")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--only", nargs="+", default=[], help="just these: ch33 zone127 ..")
     ap.add_argument("--workers", type=int, default=3, help="emulators at once; each holds the whole 256 MB ROM in memory")
     a = ap.parse_args()
     found = list(games(a.rom))
@@ -76,6 +77,7 @@ def main() -> int:
     rows = [r.split("\t") for r in (ROOT / "docs" / "playtest.tsv").read_text(encoding="utf-8").splitlines()]
     jobs = [(f"ch{int(r[0]):02d}", int(r[1]), "STATE_AT_START") for r in rows if r[0].isdigit()]
     jobs += [(f"zone{b:03d}", b, "STATE_AT_GAME") for b in dict.fromkeys(g[0] for g in found)]
+    jobs = [j for j in jobs if not a.only or j[0] in a.only]
     kind = {"STATE_AT_START": "start", "STATE_AT_GAME": "game"}
     key = hashlib.sha1(Path(a.rom).read_bytes() + b"".join((ROOT / f).read_bytes() for f in LUA)).hexdigest()
 
@@ -88,11 +90,16 @@ def main() -> int:
         cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), a.rom, "--out", str(d),
                "--frames", "20000", "--timeout", "400", "--var", "SCENE='sc'", "--var", f"SC={block}", "--var", f"{what}=1"]
         if what == "STATE_AT_GAME":
-            cmd += ["--var", "FAST=1"]
+            cmd += ["--var", "FAST=1", "--var", "PARTS=1"]
+        else:
+            cmd += ["--var", "EVERY=1000000"]       # no presses: they run through a short block and into a new game
         for f in LUA:
             cmd += ["--script", f]
         subprocess.run(cmd, cwd=ROOT, capture_output=True)
         if not state.exists():
+            return 1
+        seen = [r.split()[1] for r in (d / "log.txt").read_text(encoding="utf-8").splitlines() if r.startswith("BLOCK ")]
+        if what == "STATE_AT_START" and (not seen or int(seen[-1]) != block):
             return 1
         state.replace(a.out / f"{name}.dst")
         return 0

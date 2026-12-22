@@ -16,6 +16,7 @@ from pathlib import Path
 import ndspy.rom
 
 import archive
+import banner
 import build
 import credits
 import extract
@@ -150,8 +151,10 @@ def rom_errors() -> list[str]:
     allowed = {old.filenames.idOf(n) for n in FILES} | {ov.fileID for n, ov in old.loadArm9Overlays().items() if n in OVERLAYS}
     out += [f"file {n} ({names(old.filenames).get(n, 'overlay')}): changed" for n in range(len(old.files))
             if old.files[n] != new.files[n] and n not in allowed]
-    out += [f"{key}: changed" for key in ("arm7", "arm7OverlayTable", "iconBanner", "rsaSignature", "name", "idCode", "developerCode")
+    out += [f"{key}: changed" for key in ("arm7", "arm7OverlayTable", "rsaSignature", "name", "idCode", "developerCode")
             if getattr(old, key) != getattr(new, key)]
+    if new.iconBanner != banner.english(old.iconBanner):
+        out.append("icon and title: not the dump's with the English title")
     return out + code_errors(old, new) + archive_errors(old, new) + movie_errors(old, new)
 
 

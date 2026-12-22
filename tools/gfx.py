@@ -42,6 +42,7 @@ Style keys
          label on a plate, and the plate grows along; without objs= the whole cell is text. The centre stays, shift moves
          it. Tiles shared with other cells are left alone, so this also frees a label from a shared piece.
          plate=keep: only the text grows, over a plate or picture that stays as it is
+  hard   0.45: no smooth edges, a pixel covered more than this is solid (palettes without in-between colours)
   rot    turn the text by this many degrees, counter-clockwise
   box    WxH: draw in a box of this size centred on the ink that erase=ink= found (text that moves from frame to frame)
   on     RRGGBB: this sprite text always lies on a plate of this colour, so its edges are blended with it (without on=, a
@@ -75,7 +76,7 @@ FONTS = {"regular": "MPLUSRounded1c-Medium-latin.ttf", "bold": "MPLUSRounded1c-B
          "extra": "MPLUSRounded1c-ExtraBold-latin.ttf"}
 SS = 8  # supersampling
 DEFAULTS = {"font": "bold", "size": 11, "lead": 0, "fill": "FFFFFF", "line": "", "line2": "", "w1": 1, "w2": 1,
-            "align": "centre", "valign": "middle", "dx": 0, "dy": 0, "slant": 0, "erase": "clear", "minx": 0.62, "tol": 60,
+            "align": "centre", "valign": "middle", "hard": 0, "dx": 0, "dy": 0, "slant": 0, "erase": "clear", "minx": 0.62, "tol": 60,
             "wave": 0, "track": 0, "use": 0, "order": "", "objs": "", "wide": 0, "shift": 0, "plate": "", "rot": 0, "box": "",
             "on": "", "fill_obj": ""}
 BK, SP = 10000, 20000   # entry numbers of bk[0] and sp[0] here: data/bk.bin pictures are written bk435, data/sp.bin's sp325
@@ -197,6 +198,8 @@ def down(mask: np.ndarray, w: int, h: int) -> np.ndarray:
 
 def layers(text: str, st: dict, w: int, h: int) -> list[tuple[np.ndarray, np.ndarray]]:
     """[(coverage 0..1, colour)] from the outside in."""
+    if abs(st["rot"]) == 90:    # a banner read from top to bottom (-90) or bottom to top: laid out along its long side
+        return [(np.rot90(cover, int(st["rot"]) // 90), colour) for cover, colour in layers(text, {**st, "rot": 0}, h, w)]
     pad = (st["w1"] if st["line"] else 0) + (st["w2"] if st["line2"] else 0)
     texts = text.split("|")
     lead = st["lead"] or st["size"] * 1.05
@@ -229,6 +232,8 @@ def layers(text: str, st: dict, w: int, h: int) -> list[tuple[np.ndarray, np.nda
     if st["line"]:
         out.append((down(grow(canvas, st["w1"]), w, h), rgb(st["line"])))
     out.append((down(canvas, w, h), rgb(st["fill"])))
+    if st["hard"]:
+        out = [((cover > st["hard"]).astype(cover.dtype), colour) for cover, colour in out]
     return out
 
 

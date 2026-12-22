@@ -16,30 +16,30 @@
 92	33,79,104,16	row;erase=tile22x16@140,79	Rin's score
 92	33,103,104,16	row;erase=tile22x16@140,103	Mikio's score
 92	24,131,104,16	row;erase=tile22x16@140,131	Overall rating
-92	214,131,20,16	unit;erase=tile22x16@140,131	pts
+92	214,131,23,16	unit;erase=tile22x16@140,131	pts
 92	24,156,104,16	row;erase=tile22x16@140,156	High score
-92	214,156,20,16	unit;erase=tile22x16@140,156	pts
+92	214,156,23,16	unit;erase=tile22x16@140,156	pts
 
 93	24,40,104,16	row;erase=tile22x16@140,40	1st stage
-93	214,40,20,16	unit;erase=tile22x16@140,40	sec
+93	214,40,23,16	unit;erase=tile22x16@140,40	\N
 93	24,67,104,16	row;erase=tile22x16@140,67	2nd stage
-93	214,67,20,16	unit;erase=tile22x16@140,67	sec
+93	214,67,23,16	unit;erase=tile22x16@140,67	\N
 93	24,95,104,16	row;erase=tile22x16@140,95	3rd stage
-93	214,95,20,16	unit;erase=tile22x16@140,95	sec
+93	214,95,23,16	unit;erase=tile22x16@140,95	\N
 93	24,131,104,16	row;erase=tile22x16@140,131	Total time
-93	214,131,20,16	unit;erase=tile22x16@140,131	sec
-93	24,156,104,16	row;erase=tile22x16@140,156	High score
-93	214,156,20,16	unit;erase=tile22x16@140,156	sec
+93	214,131,23,16	unit;erase=tile22x16@140,131	\N
+93	24,156,104,16	row;erase=tile22x16@140,156	Best time
+93	214,156,23,16	unit;erase=tile22x16@140,156	\N
 
 94	24,40,104,16	row;erase=tile22x16@140,40	Accuracy
 94	24,67,104,16	row;erase=tile22x16@140,67	Answer time
-94	214,67,20,16	unit;erase=tile22x16@140,67	sec
+94	214,67,23,16	unit;erase=tile22x16@140,67	sec
 94	24,95,104,16	row;erase=tile22x16@140,95	Wrong touches
 94	212,95,23,16	unit;erase=tile22x16@140,95	\N
 94	24,131,104,16	row;erase=tile22x16@140,131	Overall rating
-94	214,131,20,16	unit;erase=tile22x16@140,131	pts
+94	214,131,23,16	unit;erase=tile22x16@140,131	pts
 94	24,156,104,16	row;erase=tile22x16@140,156	High score
-94	214,156,20,16	unit;erase=tile22x16@140,156	pts
+94	214,156,23,16	unit;erase=tile22x16@140,156	pts
 
 # slot guide pages (the same layout on all three)
 %tip	button;font=bold;size=11;lead=13;fill=FFFFFF;line=;align=left;erase=ink=FFFFFF+FFF6F6+EED5CD+FFD5CD+E6BDAC;tol=95;minx=0.62
@@ -74,18 +74,33 @@
 226.1-8	*	cheer	Cheer her on!
 227.1-8	*	cheer	Cheer her on!
 228.1-8	*	cheer	Cheer her on!
-%aloud	read_wave;fill=F6C59C;line=525A6A;w1=0.6;line2=C5C5D5;w2=1.0;size=12
+%aloud	read_wave;size=12
 235.28-40	*	aloud	Read aloud!
-%look	read_wave;font=bold;fill=FFFFFF;line=FF7B5A;size=10;w1=1.0;minx=0.7
+%look	read_wave;font=bold;fill=FFFFFF;line=FF7B5A;size=9;w1=1.0;minx=0.7
 # cells 14-25 and 26-38 share four OBJ tiles: each headline takes two of them and switches the other two off
 237.14-25	*	look;order=0+1+2+3+5+6+7+8+4+9;use=8	Memorize this picture!
 237.26-38	*	look;order=0+1+2+3+4+5+6+7+10+8+9;use=9	Touch the differences!
 
 # coach call-outs (not bouncing)
-%coach	button;font=extra;size=13;fill=FF625A;line=B4947B;w1=1.5;erase=clear;track=0.5
+%coach	button;font=extra;size=13;fill=FFFFFF;line=312920;w1=1.5;erase=clear;track=0.5
 235.3	*	coach	Faster!
 235.5	*	coach	Slower!
-235.26	*	coach	Keep it up♪
+235.26	*	coach	Keep it up!
+
+# ReaRea Mad Dash, character select: traits that were Japanese in Latin letters (Nuigurumi, Oshitoyaka, RINkun Love)
+%trait	button;font=bold;size=12;fill=FFDE9C;line=522900;w1=1.0;erase=clear;align=left;minx=0.7
+233.4	0,0,80,16	trait;objs=3+4+5	Loves Rin-kun
+233.6	0,0,64,16	trait;objs=0+1	Plushies
+233.6	0,0,72,16	trait;objs=3+4+5	Graceful
+
+# cooking: the meat icon said MEET; its second E becomes an A, pixel by pixel
+%px	button;line=
+234.3	13,2,1,1	px;objs=1;erase=F6F6FF	\N
+234.3	16,2,1,1	px;objs=1;erase=F6F6FF	\N
+234.3	16,3,1,1	px;objs=1;erase=4A397B	\N
+234.3	16,4,1,1	px;objs=1;erase=4A397B	\N
+234.3	16,5,1,1	px;objs=1;erase=4A397B	\N
+234.3	14,6,2,1	px;objs=1;erase=F6F6FF	\N
 
 # the small Japanese word under Success! / failure: ribbon left plain
 238.29	90,55,48,8	button;erase=row88	\N
@@ -96,7 +111,7 @@
 382	37,57,55,15	button;erase=row34	\N
 # boxes drawn through a tile map (nitromap.py) and the slot machine's bonus lamp, dim (113) and lit (311.26)
 %box	button;font=bold;size=12;fill=FFFFFF;line=;align=centre;erase=5A4A4A
-%saving	box;erase=5A524A
+%saving	box;erase=5A524A;hard=0.45
 %lamp	button;font=extra;size=12;fill=FFC541;line=B45210;w1=1.2;line2=FFFFFF;w2=0.8;minx=0.55
 114	56,64,144,32	box	Quit the game?
 114	64,96,48,32	box	Yes

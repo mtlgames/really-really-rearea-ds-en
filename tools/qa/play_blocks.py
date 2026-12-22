@@ -39,7 +39,7 @@ def main() -> int:
         (d / "log.txt").unlink(missing_ok=True)
         cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), a.rom, "--out", str(d),
                "--frames", "60000", "--timeout", "300", "--var", "SCENE='sc'", "--var", f"SC={b}", "--var", f"LAST={b}",
-               "--var", "ONCE=1", "--var", "FAST=1", "--var", "STALL=1500", "--var", "SKIP=1"]
+               "--var", "ONCE=1", "--var", "FAST=1", "--var", "STALL=1500", "--var", "SKIP=1", "--var", "PARTS=1"]
         for f in LUA:
             cmd += ["--script", f]
         subprocess.run(cmd, cwd=ROOT, capture_output=True)
