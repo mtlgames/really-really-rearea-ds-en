@@ -101,3 +101,7 @@ bk265	祭 on the festival arch	keep: scenery
 bk289-290	posters on the festival corridor	keep: scenery, a few pixels high
 bk162-163	class duty names on the blackboard	keep: scenery
 62-63	the same blackboard	keep: scenery
+sp322	失敗 under failure (Really! Zone)	notices
+sp323	大成功 under Success! (Really! Zone)	notices
+sp325-353	New KeyWord notices: the keyword titles	notices
+sp354-405	New Memories notices: the memory card titles	notices

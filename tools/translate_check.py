@@ -75,7 +75,7 @@ def survey() -> list[tuple[str, str]]:
 
 def spans(target: str) -> list[tuple[int, list[int]]]:
     """`235.3,5,26` or `149-151` or `bk436` -> [(entry, cells)]"""
-    m = re.fullmatch(r"(bk)?(\d+)(?:-(\d+))?(?:\.([\d,-]+))?", target)
+    m = re.fullmatch(r"(bk|sp)?(\d+)(?:-(\d+))?(?:\.([\d,-]+))?", target)
     if not m:
         raise ValueError(f"graphics.tsv: target {target!r}")
     cells = []
@@ -83,7 +83,7 @@ def spans(target: str) -> list[tuple[int, list[int]]]:
         if part:
             a, _, b = part.partition("-")
             cells += range(int(a), int(b or a) + 1)
-    return [(e + gfx.BK * bool(m[1]), cells) for e in range(int(m[2]), int(m[3] or m[2]) + 1)]
+    return [(e + gfx.FIRST[m[1]], cells) for e in range(int(m[2]), int(m[3] or m[2]) + 1)]
 
 
 def graphics() -> list[str]:

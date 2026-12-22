@@ -3,6 +3,7 @@
   python -X utf8 tools/gfx_survey.py pt     work/gfx/jp/pt_NNN.png (screens), pt_NNN_cCC.png (sprite cells)
   python -X utf8 tools/gfx_survey.py cuts   work/gfx/jp/cut_NNNN.png (pt[321..1188]: palette + 8bpp rows)
   python -X utf8 tools/gfx_survey.py bk     work/gfx/jp/bk_NNN.png
+  python -X utf8 tools/gfx_survey.py sp     work/gfx/jp/sp_NNN.png (characters without faces; from 318 on the notices)
   python -X utf8 tools/gfx_survey.py sheets NAME GLOB [--cell WxH]   contact sheets work/gfx/sheets/NAME_N.png
 
 Sprite palettes live in separate entries that code picks; --pal N draws every sprite with pt[N] (default 1189).
@@ -88,7 +89,7 @@ def dump_cuts():
         rgb(body[:len(body) // w * w].reshape(-1, w), pal).save(OUT / f"cut_{i:04d}.png")
 
 
-def tex4x4(e: bytes, w: int = 256, h: int = 192) -> np.ndarray:
+def tex4x4(e: bytes, w: int = 256, h: int = 192, clear=(0, 0, 0)) -> np.ndarray:
     """RGB of a bk.bin entry. At 0x400: u32 count, then the offsets (from 0x400) of the colours, of one u16 per 4x4 block
     (mode, colour offset) and of the 2-bit pixels."""
     n = w * h // 16
@@ -103,8 +104,8 @@ def tex4x4(e: bytes, w: int = 256, h: int = 192) -> np.ndarray:
     c = np.stack([pal[base + k] for k in range(4)], 1)
     mode = info >> 14
     c[mode == 1, 2] = (c[mode == 1, 0] + c[mode == 1, 1]) // 2
-    c[mode == 1, 3] = 0
-    c[mode == 0, 3] = 0
+    c[mode == 1, 3] = clear
+    c[mode == 0, 3] = clear
     a, b = c[mode == 3, 0].copy(), c[mode == 3, 1].copy()
     c[mode == 3, 2], c[mode == 3, 3] = (a * 5 + b * 3) // 8, (a * 3 + b * 5) // 8
     px = np.stack([c[np.arange(n), bits >> 2 * k & 3] for k in range(16)], 1).reshape(h // 4, w // 4, 4, 4, 3)
@@ -114,6 +115,13 @@ def tex4x4(e: bytes, w: int = 256, h: int = 192) -> np.ndarray:
 def dump_bk():
     for i in range(len(raw_entries("data/bk.bin"))):
         Image.fromarray(tex4x4(entry("data/bk.bin", i))).save(OUT / f"bk_{i:03d}.png")
+
+
+def dump_sp():
+    """Characters without their faces (the second piece list), and the notices behind them."""
+    import gfx_sp       # it imports this module
+    for i in range(len(raw_entries("data/sp.bin"))):
+        Image.fromarray(gfx_sp.canvas(entry("data/sp.bin", i), faces=True)).save(OUT / f"sp_{i:03d}.png")
 
 
 def sheets(name: str, glob: str, cell: str):
@@ -138,7 +146,7 @@ def sheets(name: str, glob: str, cell: str):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=["pt", "cuts", "bk", "sheets"])
+    ap.add_argument("what", choices=["pt", "cuts", "bk", "sp", "sheets"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--pal", type=int)
     ap.add_argument("--cell", default="256x192")
@@ -150,6 +158,8 @@ def main():
         dump_cuts()
     elif a.what == "bk":
         dump_bk()
+    elif a.what == "sp":
+        dump_sp()
     else:
         sheets(*a.args, a.cell)
 

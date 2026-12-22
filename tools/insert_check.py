@@ -26,7 +26,8 @@ import nitromap
 import romdiff
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = {"data/bk.bin", "data/ed_0.mods", "data/LC12.bin", "data/lt12.bin", "data/pr.bin", "data/pt.bin", "data/sc.bin"}
+FILES = {"data/bk.bin", "data/ed_0.mods", "data/LC12.bin", "data/lt12.bin", "data/pr.bin", "data/pt.bin", "data/sc.bin",
+         "data/sp.bin"}
 OVERLAYS = {0, 1, 3, 4}
 # Patched code, address and bytes. What it is: tools/engine.py. Strings and archive tables are added by ranges().
 PATCHED = {
@@ -96,7 +97,8 @@ def archive_errors(old, new) -> list[str]:
     # entry -> the entry with its tiles: one of the two has to differ, both may
     sheets = {r.entry: nitromap.SHEET_OF.get(r.entry, r.entry) for r in gfx.all_rows()}
     drawn = {"data/pt.bin": {e: s for e, s in sheets.items() if e < gfx.BK},
-             "data/bk.bin": {e - gfx.BK: s - gfx.BK for e, s in sheets.items() if e >= gfx.BK},
+             "data/bk.bin": {e - gfx.BK: s - gfx.BK for e, s in sheets.items() if gfx.BK <= e < gfx.SP},
+             "data/sp.bin": {e - gfx.SP: s - gfx.SP for e, s in sheets.items() if e >= gfx.SP},
              "data/pr.bin": {2: 2}, "data/sc.bin": None}
     for name, want in drawn.items():
         spec = archive.ARCHIVES[name]

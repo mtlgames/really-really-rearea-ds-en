@@ -1,6 +1,6 @@
 # Really? Really! ReaRea DS English translation
 
-Unofficial English fan translation of **Really? Really! ReaRea DS** (Nintendo DS, Kadokawa, <year>): the source text
+Unofficial English fan translation of **Really? Really! ReaRea DS** (Nintendo DS, Kadokawa Shoten, 2009): the source text
 and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -13,13 +13,28 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, choices, memory cards, keywords | English |
+| Menus, options, save screens, profiles, minigames | English |
+| Pictures with text (title menu, maps, day cards, blackboards, help pages, notices) | English |
+| Ending credits | English |
+| Game and company logos | Japanese, as in the original |
+| Voices and songs | Japanese, no subtitles for songs |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Lines that sexualised the school-age cast were rewritten: [docs/adapted-lines.md](docs/adapted-lines.md) lists them.
+
+Known issues: see [Issues](../../issues) and [docs/bugs.md](docs/bugs.md). Tested in the DeSmuME emulator only, not on a
+real DS.
+
+## Base ROM
+
+`Really Really! - ReaRea DS (Japan)`, game code BRRJ. The patch works on this dump only:
+
+| | |
+|---|---|
+| Size | 268,435,456 bytes |
+| CRC32 | `66D6F3AD` |
+| MD5 | `490b46bf943f64c202615d88b05bc027` |
+| SHA-1 | `e2c1a94ea7f15bc127091c22d8123e7a54bb42c6` |
 
 ## What's here
 

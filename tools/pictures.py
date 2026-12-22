@@ -1,4 +1,4 @@
-"""pictures.py: put the redrawn pictures (gfx/*.tsv) into data/pt.bin and data/bk.bin (called by tools/build.py).
+"""pictures.py: put the redrawn pictures (gfx/*.tsv) into data/pt.bin, bk.bin and sp.bin (called by tools/build.py).
 
 gfx.redraw() draws them; this module spreads the entries over processes, checks that they fit the game's memory, compresses
 and signs them, and keeps the result in build/cache under a hash of everything the drawing depends on, so a build without a
@@ -23,8 +23,8 @@ import nitromap
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKERS = 6
-PT, BK, PR = (archive.ARCHIVES[f"data/{n}.bin"] for n in ("pt", "bk", "pr"))
-NAMES = (PT.name, BK.name, PR.name)
+PT, BK, PR, SP = (archive.ARCHIVES[f"data/{n}.bin"] for n in ("pt", "bk", "pr", "sp"))
+NAMES = (PT.name, BK.name, PR.name, SP.name)
 # what a picture depends on besides the dump
 SOURCES = ("gfx/*.tsv", "tools/gfx*.py", "tools/nitro*.py", "tools/archive.py", "tools/engine.py", "tools/pictures.py",
            "fonts/*.ttf")
@@ -105,7 +105,7 @@ def pause_buttons(bank: bytes, was: bytes, resident: bytes) -> bytes:
 
 
 def insert_pictures(img: engine.Image, blobs: dict[str, bytes]) -> tuple[dict[str, bytes], int]:
-    """blobs: the three archives of the dump. Writes their tables into the ARM9 image, returns the archives and a count."""
+    """blobs: the four archives of the dump. Writes their tables into the ARM9 image, returns the archives and a count."""
     new = redrawn()
     out = {}
     entries = archive.unpack_archive(bytes(img.data), blobs[PR.name], PR)
@@ -114,10 +114,10 @@ def insert_pictures(img: engine.Image, blobs: dict[str, bytes]) -> tuple[dict[st
     entries[2] = packed + bytes(-len(packed) % 4)       # pr[0..6] have no checksum of their own
     out[PR.name], table = archive.pack_archive(entries, PR)
     img.put(PR.table_va, table)
-    for spec, first in ((PT, 0), (BK, gfx.BK)):
+    for spec, first in ((PT, 0), (BK, gfx.BK), (SP, gfx.SP)):
         entries = archive.unpack_archive(bytes(img.data), blobs[spec.name], spec)
         for e, packed in new.items():
-            if (e >= gfx.BK) == (first > 0):
+            if e // gfx.BK == first // gfx.BK:
                 entries[e - first] = packed
         out[spec.name], table = archive.pack_archive(entries, spec)
         img.put(spec.table_va, table)

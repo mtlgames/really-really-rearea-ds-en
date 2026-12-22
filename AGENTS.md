@@ -9,7 +9,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - States:   `python -X utf8 tools/debug_check.py`  (regenerates `work/states/` and checks `work/saves/test_unlocked.dsv`)
 - Boxes:    `python -X utf8 tools/marker_check.py`  (marker build, every text box against `docs/boxes/`; run after engine, font or box edits)
 - Insert:   `python -X utf8 tools/insert_check.py`  (build, finished ROM against the dump, every check above except smoke and states)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet: phase 9, from the skill's `assets/release.py`; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (`--force` overwrites that version; build, all checks, patch, zip in `release/`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pytest numpy numba pillow keystone-engine unicorn capstone`, then `fetch_emu.py desmume --version qa-5` and `fetch_emu.py xdelta3 --version v3.1.0` (skill `scripts/`).
 

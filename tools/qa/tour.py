@@ -4,6 +4,7 @@ Runs every tour recipe on a ROM (EN build -> work/qa/tour, or original dump -> w
 using $SKILL/scripts/pool.py for parallelism, timeouts, and hash-based skip, then builds readable
 2x-zoomed sheets for qa_gate.py + vqa.py:
   - mode=dlg: bottom text-box screen (0,192,256,192) cropped at 2x zoom (512x384 per tile, 2 cols = 1024px)
+  - mode=band: rows 20..120 of the top screen at 2x zoom (the notices)
   - mode=full: full dual-screen (256x384) at 2x zoom (512x768 per tile, 2 cols = 1024px)
 
 Usage:
@@ -26,8 +27,16 @@ import pool  # noqa: E402
 
 EMU = Path(SKILL) / "scripts" / "emu.py"
 
+
+def notices(first: int, last: int) -> tuple[str, str, list[str], int, str, str]:
+    """Pictures first..last of data/sp.bin, shown one after the other by tools/debug/notices.lua from frame 501, 101 each"""
+    at = [591 + 101 * k for k in range(last - first + 1)]
+    return (f"sp{first}", "tools/debug/warp.lua+tools/debug/notices.lua", ["SCENE='sc'", "SC=2", f"FIRST={first}", f"LAST={last}"],
+            at[-1] + 60, ",".join(map(str, at)), "-")
+
+
 # Each sheet: id -> (mode, list of (sub_name, scripts, vars, frames, shots, route))
-# mode: "full" (256x384 @ 2x) or "dlg" (bottom 256x192 @ 2x)
+# mode: "full" (256x384 @ 2x), "dlg" (bottom 256x192 @ 2x) or "band" (rows 20..120 of the top screen @ 2x)
 SHEETS: dict[str, tuple[str, list[tuple[str, str, list[str], int, str, str]]]] = {
     "01_title_menu": ("full", [
         ("menu", "tools/debug/warp.lua", ["SCENE='title'", "SAV=work/saves/stress_widest.dsv"], 1620,
@@ -194,6 +203,12 @@ SHEETS: dict[str, tuple[str, list[tuple[str, str, list[str], int, str, str]]]] =
         ("cred", "tools/debug/warp.lua", ["SCENE='credits'"], 3900,
          "700,1300,2600,3800", "3900 -"),
     ]),
+    "34_notices_result": ("full", [notices(322, 323)]),
+    "35_notices_keywords_a": ("band", [notices(325, 339)]),
+    "36_notices_keywords_b": ("band", [notices(340, 353)]),
+    "37_notices_memories_a": ("band", [notices(354, 371)]),
+    "38_notices_memories_b": ("band", [notices(372, 389)]),
+    "39_notices_memories_c": ("band", [notices(390, 405)]),
 }
 
 
@@ -211,6 +226,8 @@ def build_sheet(sheet_id: str, mode: str, run_root: Path, out_dir: Path, subs: l
             im = Image.open(f).convert("RGB")
             if mode == "dlg":
                 im = im.crop((0, 192, 256, 384))
+            elif mode == "band":
+                im = im.crop((0, 20, 256, 120))
             im = im.resize((im.width * 2, im.height * 2), Image.NEAREST)
             label = f"{sub}" + ("" if f.stem == "final" else f" {f.stem.lstrip('f0')}")
             tiles.append((label, im))

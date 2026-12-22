@@ -13,7 +13,8 @@ every picture of the game was looked at (`tools/gfx_survey.py` dumps them, `shee
 | | 321..1188 | cuts: 256 colours, then 8-bit rows, 128 px wide (350: 256 px). Colour 0 = transparent. 513..1188 are the frames of the slot game's demo movie |
 | `data/bk.bin` | 0..444 | 256x192 textures, DS 4x4 compression. 0x400 zero bytes, u32 count 3, then the offsets of colours, block words (mode, colour offset), 2-bit pixels |
 | `data/pr.bin` | 0..13 | window frames and icons, always in memory. `pr[2]` cells 6-11 are a second copy of the pause menu buttons (`pt[166]` cells 32-37). `pr[0..2]` hold their tiles twice: section slot 3 in 8x8 tiles, slot 4 row by row |
-| `data/sp.bin` | | standing characters. No Japanese lettering |
+| `data/sp.bin` | 0..317 | standing characters. No Japanese lettering |
+| | 318..405 | notices that slide in over the story, drawn as textures: Rin pointing (318-321), failure and Success! (322, 323), Really Zone (324), New KeyWord (325-353), New Memories (354-405, two per memory: closed card, open card). Format: `tools/gfx_sp.py`. The archive loader's log doesn't show them: they are read by another routine. **Phase 1 missed these**, because it dumped every archive but this one |
 | `data/*.mods` | op, st0, ed_0 | Mobiclip movies, 256x192, 15 fps: [movies.md](movies.md) |
 
 ## Tools

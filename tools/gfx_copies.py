@@ -17,7 +17,8 @@ import nitrogfx
 import pictures
 
 STEP = 32
-LEAST = 6       # tiles of one picture found again: fewer is chance (edges, plain fills)
+LEAST = 6       # tiles of one picture found again: fewer is chance (edges, plain fills)...
+SHARE = 0.3     # ... unless they are this much of a small picture's changed tiles
 NAMES = ("data/pt.bin", "data/pr.bin", "data/sp.bin")       # not bk.bin: its photo textures only give chance hits
 HANDLED = {("data/pr.bin", 2)}      # pictures.pause_buttons
 
@@ -56,10 +57,16 @@ def scan(job):
 
 def main():
     new = {e: archive.lz10_decompress(b) for e, b in pictures.redrawn().items() if e < gfx.BK}
-    owner = defaultdict(set)
+    owner, total = defaultdict(set), {}
     for e, data in new.items():
-        for t in changed_tiles(e, data):
+        changed = set(changed_tiles(e, data))
+        total[e] = len(changed)
+        for t in changed:
             owner[t].add(e)
+
+    def many(e, n):
+        return n >= LEAST or n >= 2 and n >= SHARE * total[e]
+
     tiles = set(owner)
     jobs = []
     for name in NAMES:
@@ -75,13 +82,13 @@ def main():
                 if mine and "--all" not in sys.argv:
                     continue
                 for e, n in Counter(o for t in found for o in owner[t] if not (name == "data/pt.bin" and o == i)).items():
-                    if n >= LEAST:
+                    if many(e, n):
                         bad += 1
                         print(f"{name}[{i}] holds {n} original tiles of {gfx.name_of(e)}")
     for k, data in enumerate(code):
         found = {data[j:j + STEP] for j in range(0, len(data) - STEP + 1, 4)} & tiles
         for e, n in Counter(o for t in found for o in owner[t]).items():
-            if n >= LEAST:
+            if many(e, n):
                 bad += 1
                 print(f"code[{k}] holds {n} original tiles of {gfx.name_of(e)}")
     print(f"{len(tiles)} changed tiles of {len(new)} pictures looked up, {bad} copies")

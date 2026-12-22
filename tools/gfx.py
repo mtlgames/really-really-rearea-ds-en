@@ -7,7 +7,7 @@
 
 gfx/<group>.tsv, one row per piece of text (tab-separated, `#` comments):
   target   ENTRY.CELL (sprite cell, 166.32), ENTRY.CELL-CELL (animation frames, see wave) or ENTRY (screen).
-           338 or 762-788: cuts, pt[321..1188]. bk435: picture of data/bk.bin.
+           338 or 762-788: cuts, pt[321..1188]. bk435: picture of data/bk.bin. sp325: notice of data/sp.bin (gfx_sp.py).
            ENTRY.CELL+TWIN+TWIN: cells that show the same tiles in other colours, so they change along (166.32+38)
   rect     x,y,w,h inside the picture; `*` = the whole picture
   style    a name from STYLES, optionally with changes: menu;size=10;align=left
@@ -25,7 +25,7 @@ Style keys
                       rowX@C takes column X of the original cell C, when this cell has ink there
            cellC      copies the rect from the original cell C (a clean piece of a sister plate)
            tileWxH@X,Y   repeats the clean W x H pattern found at X,Y of the same picture
-           fromE      copies the rect from screen E
+           fromE      copies the rect from screen E; fromspN from the original notice spN (nothing transparent in the rect)
            behindN    this bk picture is bkN with figures in front: takes bkN as its rows redraw it, the figures (pixels
                       that differ from the original bkN by more than tol) stay
            RRGGBB     flat colour
@@ -62,6 +62,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 import gfx_flat
+import gfx_sp
 import gfx_survey
 import nitrocell
 import nitrogfx
@@ -77,7 +78,8 @@ DEFAULTS = {"font": "bold", "size": 11, "lead": 0, "fill": "FFFFFF", "line": "",
             "align": "centre", "valign": "middle", "dx": 0, "dy": 0, "slant": 0, "erase": "clear", "minx": 0.62, "tol": 60,
             "wave": 0, "track": 0, "use": 0, "order": "", "objs": "", "wide": 0, "shift": 0, "plate": "", "rot": 0, "box": "",
             "on": "", "fill_obj": ""}
-BK = 10000      # entry number of bk[0] here: data/bk.bin pictures are written bk435
+BK, SP = 10000, 20000   # entry numbers of bk[0] and sp[0] here: data/bk.bin pictures are written bk435, data/sp.bin's sp325
+FIRST = {None: 0, "bk": BK, "sp": SP}
 
 
 @dataclass(frozen=True)
@@ -116,9 +118,9 @@ def read_rows(path: Path) -> list[Row]:
             target, rect, spec, text = line.split("\t")
             style = parse_style(spec, styles)
             r = None if rect == "*" else tuple(map(int, rect.split(",")))
-            if m := re.fullmatch(r"(bk)?(\d+)(?:-(\d+))?", target):
+            if m := re.fullmatch(r"(bk|sp)?(\d+)(?:-(\d+))?", target):
                 for e in range(int(m[2]), int(m[3] or m[2]) + 1):
-                    rows.append(Row(src, e + BK * bool(m[1]), (), r, style, text))
+                    rows.append(Row(src, e + FIRST[m[1]], (), r, style, text))
                 continue
             m = re.fullmatch(r"(\d+)\.(\d+)(?:-(\d+))?((?:\+\d+)*)", target)
             cells = tuple(range(int(m[2]), int(m[3] or m[2]) + 1))
@@ -266,6 +268,8 @@ class Picture:
             tw, th, tx, ty = map(int, m.groups())
             yy, xx = np.mgrid[y:y + h, x:x + w]
             self.px[at] = self.px[ty + (yy - ty) % th, tx + (xx - tx) % tw]
+        elif m := re.fullmatch(r"fromsp(\d+)", how):
+            self.px[at] = self.nearest(gfx_sp.canvas(load(SP + int(m[1])))[at].astype(float))
         elif m := re.fullmatch(r"from(\d+)", how):
             e = gfx_survey.entry(PT, int(m[1]))
             other = nitrogfx.palette(e[nitrogfx.sections(e)["RLCN"]:]).astype(float)
@@ -425,6 +429,8 @@ def reorder(t: nitrogfx.Tiles, objs, order: list[int]):
 
 
 def load(entry: int) -> bytes:
+    if entry >= SP:
+        return gfx_survey.entry("data/sp.bin", entry - SP)
     return gfx_survey.entry("data/bk.bin", entry - BK) if entry >= BK else gfx_survey.entry(PT, entry)
 
 
@@ -435,6 +441,8 @@ def is_flat(entry: int) -> bool:
 def flat_picture(entry: int, data: bytes, rows=()) -> Picture:
     if entry >= BK:
         extra = [rgb(r.style[k]) for r in rows for k in ("fill", "line", "line2") if r.style[k]]
+        if entry >= SP:
+            return Picture(*gfx_sp.read(data, extra), True)
         px, pal = gfx_flat.read_bk(data, extra)
         return Picture(px, pal, False)
     px, pal = gfx_flat.read_cut(entry, data)
@@ -488,6 +496,8 @@ def redraw_flat(entry: int, data: bytes, rows: list[Row], errors: list[str]) -> 
         except ValueError as err:
             errors.append(f"{r.src} ({name_of(entry)}): {err}")
     try:
+        if entry >= SP:
+            return gfx_sp.write(data, pic.rgb().astype(np.uint8))
         if entry >= BK:
             return gfx_flat.write_bk(data, old, pic.rgb().astype(int))
         return gfx_flat.write_cut(data, pic.px)
@@ -525,7 +535,7 @@ def draw_rows(pic: Picture, rows: list[Row], errors: list[str]) -> None:
 
 
 def name_of(entry: int) -> str:
-    return f"bk{entry - BK}" if entry >= BK else str(entry)
+    return f"sp{entry - SP}" if entry >= SP else f"bk{entry - BK}" if entry >= BK else str(entry)
 
 
 def redraw(rows: list[Row]) -> dict[int, bytes]:
@@ -628,6 +638,8 @@ def pictures(entry: int, data: bytes, new=None):
         sheet = nitromap.SHEET_OF[entry]
         bank = (new or {}).get(sheet) or load(sheet)
         return {f"{entry}": gfx_survey.rgb(nitromap.read(data, bank)[:192], palette_of(sheet, bank))}
+    if entry >= SP:
+        return {name_of(entry): Image.fromarray(gfx_sp.canvas(data))}
     if entry >= BK:
         return {name_of(entry): Image.fromarray(gfx_survey.tex4x4(data))}
     if is_flat(entry):
@@ -687,8 +699,9 @@ def compare(group: str, rows: list[Row], new: dict[int, bytes], zoom=2, width=12
 
 def info(target: str):
     entry, _, cell = target.partition(".")
-    if entry.startswith("bk") or is_flat(int(entry)):
-        n = int(entry[2:]) + BK if entry.startswith("bk") else int(entry)
+    kind = entry[:2] if entry[:2] in FIRST else None
+    if kind or is_flat(int(entry)):
+        n = int(entry[2:] if kind else entry) + FIRST[kind]
         pic = flat_picture(n, load(n))
         print(target, "flat", pic.px.shape[::-1], "transparent colour 0" if pic.sprite else "")
         for i, k in Counter(pic.px.reshape(-1).tolist()).most_common(14):

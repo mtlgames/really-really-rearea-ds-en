@@ -1,0 +1,69 @@
+# Notices that slide in over the story: a new keyword, a new memory, the result of a Really! Zone (data/sp.bin, gfx_sp.py).
+# The names are those of the keyword list (170, names.tsv) and of the memory cards (176, memories.tsv).
+%kwget	button;font=bold;size=10;fill=FFFFFF;line=B83060;w1=1.0;minx=0.7;erase=none
+%memget	kwget;line=7A4818
+# the clean plate of a one-letter name (cat; lie), its middle from the checker beside it
+sp325-353	106,148,110,14	kwget;erase=fromsp331	\N
+sp325-353	154,147,16,15	kwget;erase=tile13x15@184,147	\N
+sp354-405	108,148,104,15	kwget;erase=fromsp386	\N
+sp354-405	151,147,18,17	kwget;erase=tile13x17@172,147	\N
+sp325	105,148,112,14	kwget	Itsuki Midoriba
+sp326	105,148,112,14	kwget	Mayumi Thyme
+sp327	105,148,112,14	kwget	Shopping
+sp328	105,148,112,14	kwget	Beloved Teacher
+sp329	105,148,112,14	kwget	Asa Shigure
+sp330	105,148,112,14	kwget	Fan Club
+sp331	105,148,112,14	kwget	Cats
+sp332	105,148,112,14	kwget	Ama Shigure
+sp333	105,148,112,14	kwget	Strelitzia Girls' Academy
+sp334	105,148,112,14	kwget	Plush Toys
+sp335	105,148,112,14	kwget	Housework
+sp336	105,148,112,14	kwget	The Past the Two Share
+sp337	105,148,112,14	kwget	Courteous to Everyone
+sp338	105,148,112,14	kwget	The Devil Princess
+sp339	105,148,112,14	kwget	Alone Together
+sp340	105,148,112,14	kwget	Resolve
+sp341	105,148,112,14	kwget	First Date
+sp342	105,148,112,14	kwget	Meeting Up
+sp343	105,148,112,14	kwget	Confession
+sp344	105,148,112,14	kwget	Embarrassing Parents
+sp345	105,148,112,14	kwget	Special Cake Recipe
+sp346	105,148,112,14	kwget	Party
+sp347	105,148,112,14	kwget	Festival Costumes
+sp348	105,148,112,14	kwget	Fireworks
+sp349	105,148,112,14	kwget	Name
+sp350	105,148,112,14	kwget	Atonement
+sp351	105,148,112,14	kwget	Emotions
+sp352	105,148,112,14	kwget	Lovers
+sp353	105,148,112,14	kwget	Kaede Fuyou
+sp354-355	107,148,105,14	memget	Verbena Academy
+sp356-357	107,148,105,14	memget	The Name Is K3
+sp358-359	107,148,105,14	memget	Thank You
+sp360-361	107,148,105,14	memget	Passing Each Other By
+sp362-363	107,148,105,14	memget	For Your Sake
+sp364-365	107,148,105,14	memget	The Beginning
+sp366-367	107,148,105,14	memget	To Gods and to Devils
+sp368-369	107,148,105,14	memget	Summer Vacation
+sp370-371	107,148,105,14	memget	The Picnic
+sp372-373	107,148,105,14	memget	The Promise
+sp374-375	107,148,105,14	memget	Senpai
+sp376-377	107,148,105,14	memget	See You Again
+sp378-379	107,148,105,14	memget	The Homework Front
+sp380-381	107,148,105,14	memget	The Koyo Festival Begins
+sp382-383	107,148,105,14	memget	A Wish and a New Grade
+sp384-385	107,148,105,14	memget	The Confession
+sp386-387	107,148,105,14	memget	The Lie
+sp388-389	107,148,105,14	memget	The Truth
+sp390-391	107,148,105,14	memget	Koyo Academy Graduation
+sp392-393	107,148,105,14	memget	Sakura
+sp394-395	107,148,105,14	memget	Happy Birthday
+sp396-397	107,148,105,14	memget	The Seaside
+sp398-399	103,148,113,14	memget;size=9	A New Member of the Family
+sp400-401	107,148,105,14	memget	Lovers
+sp402-403	107,148,105,14	memget	Kaede Fuyou
+sp404-405	103,148,113,14	memget;size=9	From Now On, and Until Now
+# the small Japanese word under failure / Success!: ribbon left plain, as in 238.29-30 (minigames.tsv)
+sp322	116,189,26,6	button;erase=F6F6FF	\N
+sp322	116,195,26,10	button;erase=row114	\N
+sp323	106,167,48,8	button;erase=row104	\N
+sp323	106,175,48,9	button;erase=tile16x8@120,185	\N

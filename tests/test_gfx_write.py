@@ -8,6 +8,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import gfx  # noqa: E402
 import gfx_flat  # noqa: E402
+import gfx_sp  # noqa: E402
 import gfx_survey  # noqa: E402
 import nitrocell  # noqa: E402
 import nitrogfx  # noqa: E402
@@ -65,6 +66,36 @@ def test_blackboard_lettering_stays_behind_the_people():
     assert not moved[81:92, 76:83].any()        # dark hair
     assert not moved[82:96, 93:103].any()       # blonde hair
     assert not moved[100:].any()
+
+
+@pytest.mark.parametrize("n", [322, 323, 325, 353, 354, 405])
+def test_notice_unchanged_looks_the_same(n):
+    e = gfx.load(gfx.SP + n)
+    old = gfx_sp.canvas(e)
+    back = gfx_sp.write(e, old)
+    assert len(back) <= len(e)
+    assert back[:gfx_sp.HEAD] == e[:gfx_sp.HEAD]
+    assert (gfx_sp.canvas(back) == old).all()
+
+
+def test_notice_changes_only_the_blocks_that_changed():
+    e = gfx.load(gfx.SP + 325)
+    old = gfx_sp.canvas(e)
+    new = old.copy()
+    new[150:158, 120:180] = (255, 255, 255)
+    back = gfx_sp.canvas(gfx_sp.write(e, new))
+    assert np.abs(back[150:158, 120:180].astype(int) - 255).max() < 9
+    far = np.ones((256, 256), bool)
+    far[148:160, 116:184] = False               # the 4x4 blocks around the change may move a little
+    assert (back[far] == old[far]).all()
+
+
+def test_notice_refuses_ink_outside_its_pieces():
+    e = gfx.load(gfx.SP + 325)
+    new = gfx_sp.canvas(e)
+    new[0, 0] = (255, 255, 255)
+    with pytest.raises(ValueError):
+        gfx_sp.write(e, new)
 
 
 def test_bk_changes_only_the_blocks_that_changed():
