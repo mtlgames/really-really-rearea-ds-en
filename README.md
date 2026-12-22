@@ -25,6 +25,15 @@ Lines that sexualised the school-age cast were rewritten: [docs/adapted-lines.md
 Known issues: see [Issues](../../issues) and [docs/bugs.md](docs/bugs.md). Tested in the DeSmuME emulator only, not on a
 real DS.
 
+## Playing
+
+- **Microphone:** three scenes ask you to say something aloud. The last one, the vow near the end of the story, repeats until
+  the game hears a voice, as in the Japanese game. In an emulator without a microphone, turn on its microphone noise.
+- **Minigames and Really! Zones in the story** must be won to go on. You can try as often as you like, but too many wrong
+  answers in one Zone end the game: save first.
+- **Nothing new at the marked place on the map?** The next scene is on another page of the map or in another memory: use the
+  buttons at the bottom of the map.
+
 ## Base ROM
 
 `Really Really! - ReaRea DS (Japan)`, game code BRRJ. The patch works on this dump only:

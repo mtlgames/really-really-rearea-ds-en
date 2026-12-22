@@ -13,7 +13,8 @@
 --                     owned, so for a natural run: a zone or game taken out counts as lost, and the story waits for a win
 --   --var PARTS=1     run on into the next part of the block where the game would go to the map (with SKIP or STATE_AT_GAME):
 --                     half the blocks have parts, and a warp can't choose a place on the map
---   --var STATE_AT_START=1   save start.dst when the block's first line is up, then stop
+--   --var KEEP=1      save b<block>.dst at every new block; to go on from one, --state-in it with FROM=2
+--   --var STATE_AT_START=1 save start.dst when the block's first line is up, then stop
 --   --var STATE_AT_GAME=1    save game.dst at the last line before the first Really! Zone or minigame, then stop
 --                            (both hand the player every keyword: a warp starts without any)
 -- Logs BLOCK <id> / APP <id> with the frame of each change, then DONE, or STALL with where it stood.
@@ -26,7 +27,11 @@ local WAIT = 0xfffc                             -- does nothing where it is put 
 local GOTO = 0xff7f                             -- goes to the label that follows
 local word = memory.readword
 local block, app, pc, moved, started, over, entered, zone
-local known, idle, leave = {}, 0, false         -- blocks played; maps seen since the last new one; leave this memory?
+local known, idle, leave = {}, 0, false         -- blocks played; maps seen since the last new one; button to tap first
+local cards = -1                                -- memories screens since the last map, from 0
+-- The next scene can wait on another page of the map or in another memory: the buttons at the bottom of the map, the last one
+-- "Leave the Memory World" (then a dome is chosen)
+local BUTTONS = { [0] = "t205,183", "t122,183", "t40,183" }
 local seen = 0          -- where look_ahead last looked from: it sees 0x1000 bytes
 
 local function finish(what, n)
@@ -39,6 +44,10 @@ local function wipe(at, words)
   for k = 0, words - 1 do memory.writeword(at + 2 * k, WAIT) end
 end
 
+local function owned(k)
+  return math.floor(memory.readbyte(KEYWORDS + math.floor(k / 8)) / 2 ^ (k % 8)) % 2 == 1
+end
+
 -- true when the run ends here
 local function look_ahead(p, n)
   for at = p, p + 0xffe, 2 do
@@ -47,17 +56,23 @@ local function look_ahead(p, n)
       wipe(at, 4)
       L.log(string.format("PART %08x frame %d", at, n))
     end
-    local words = GAMES[op]
+    local words = GAMES[op] or (SOLVE and op == 0xff26 and 5)      -- ff26: a voice prompt, some repeat until the microphone hears it
     if words and word(at + 2 * words) == WAIT and word(at + 2) < 35 then
       if STATE_AT_GAME then
         local lines = 0
         for back = p, at - 2, 2 do if word(back) == 0xfffb then lines = lines + 1 end end
         if lines <= 1 then L.save_state("game.dst") finish("DONE", n) return true end
       elseif not (SOLVE and op == 0xff2e) then
-        local won = word(at + 6)              -- ff27 game level won lost: the two labels it goes on to
+        local won = word(at + 6)              -- ff27 and ff26: game, level or time, won, lost (labels)
         wipe(at, words)
         if SOLVE then memory.writeword(at, GOTO) memory.writeword(at + 2, won) end
         L.log(string.format("SKIP %08x frame %d", at, n))
+      elseif not owned(word(at + 6)) then     -- its keyword is found in another memory: back to the map, as "Leave Zone" does
+        local lost = word(at + 12)
+        L.log(string.format("LEAVE zone %d, keyword %d not found yet, frame %d", word(at + 2), word(at + 6), n))
+        wipe(at, words)
+        memory.writeword(at, GOTO)
+        memory.writeword(at + 2, lost)
       end
     end
   end
@@ -68,7 +83,7 @@ end
 local function plan(at, n, tries)
   local turns, keyword, before = word(at + 4) - 1, word(at + 6), 0
   for k = 0, keyword - 1 do
-    if math.floor(memory.readbyte(KEYWORDS + math.floor(k / 8)) / 2 ^ (k % 8)) % 2 == 1 then before = before + 1 end
+    if owned(k) then before = before + 1 end
   end
   local keys, t = {}, 420
   for _ = 1, turns do keys[t] = "right" t = t + 60 end
@@ -89,10 +104,11 @@ L.on_frame(function(n)
     if ONCE and started and a == 1 then return finish("DONE", n) end
     app, moved, entered, seen = a, n, n, 0
     L.log("APP " .. a .. " frame " .. n)
+    if a == 14 then cards = cards + 1 end
     if a == 12 then
-      idle = idle + 1
+      cards, idle = -1, idle + 1
       seed = (seed * 25173 + 13849) % 65536
-      leave = idle > 1 and math.floor(seed / 4096) % 2 == 0
+      leave = idle > 1 and BUTTONS[math.floor(seed / 4096) % 4]
     end
   end
   if not started then
@@ -102,7 +118,10 @@ L.on_frame(function(n)
   if QUICK then memory.writebyte(PARAM_SC + 0x12, 0) end
   if b ~= block and b ~= 0xffff then
     block, moved, seen = b, n, 0
-    if not known[b] then known[b], idle = true, 0 end
+    if not known[b] then
+      known[b], idle = true, 0
+      if KEEP then L.save_state(string.format("b%03d.dst", b)) end
+    end
     L.log("BLOCK " .. b .. " frame " .. n)
     if STATE_AT_START or STATE_AT_GAME then
       for i = 0, 0x10 do memory.writebyte(KEYWORDS + i, i == 0x10 and 0x7f or 0xff) end
@@ -125,8 +144,8 @@ L.on_frame(function(n)
   if n - moved > stall then return finish("STALL", n) end
   if a == 12 then
     if (n - entered) % 24 ~= 0 then return end
-    if leave then      -- a scene can wait for something in another memory: "Leave the Memory World", then choose a dome
-      if n - entered == 96 then L.press("t205,183", 6) end
+    if leave then
+      if n - entered == 96 then L.press(leave, 6) end
       if n - entered > 280 then leave = false end
       return
     end
@@ -134,8 +153,11 @@ L.on_frame(function(n)
     L.press(math.floor(seed / 4096) % 4 == 0 and "a" or ({ "up", "down", "left", "right" })[math.floor(seed / 1024) % 4 + 1], 3)
     return
   end
-  if a == 14 then      -- the memories: a replays the card just earned, for ever; b leaves
-    if (n - entered) % 40 == 39 then L.press((n - entered) % 400 == 399 and "a" or "b", 3) end
+  if a == 14 then      -- the memories: b leaves once every closed card was opened: b first, then a on the next card
+    local step = (n - entered) / 40
+    if step == math.floor(step) and step > 0 then
+      L.press(step <= 5 and "b" or step <= 5 + cards % 8 and "right" or step == 6 + cards % 8 and "a" or "b", 3)
+    end
     return
   end
   if STATE_AT_START and a == 2 and memory.readbyte(STATE) == 7 then return end

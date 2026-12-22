@@ -11,6 +11,7 @@ Important finding, `fixed` when every one it has is ruled on (the note names the
 - a Critical or Important finding without a ruling: fix the line, which makes the chapter stale again, or give a reason.
 Only chapters whose verdict is missing or older than their report are written.
 """
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -51,8 +52,10 @@ def main():
         if not said or (said[1].lower() == "issue" and not found):
             open_.append(f"{path.stem}: read the report by hand, its assessment and its findings don't match")
         open_ += [f"{path.stem}: {i} has no ruling" for i in found if i not in kept]
-        note = "; ".join(f"{i} kept: {kept.get(i)}" for i in dict.fromkeys(found))
-        todo.append((out, f"{path.stem}\t{'fixed' if found else 'ok'}\t{note or 'no Critical or Important finding'}\n",
+        note = "; ".join(f"{i} kept: {kept.get(i)}" for i in dict.fromkeys(found)) or "no Critical or Important finding"
+        # the gate dates a verdict by its content: without the report's hash the same result again counts as the old one
+        note += f" (report {hashlib.sha1(report.read_bytes()).hexdigest()[:8]})"
+        todo.append((out, f"{path.stem}\t{'fixed' if found else 'ok'}\t{note}\n",
                      review.minors(text)))
     if open_:
         sys.exit("\n".join(open_))

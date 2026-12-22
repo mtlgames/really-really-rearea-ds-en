@@ -34,6 +34,7 @@ Phase 9: agent playtesters played every chapter on the release candidate. One li
 - [x] E/b106 0002, `sc106_0058`: "a smile served deviled" - fixed: a smile cooked up from some devil's recipe
 - [x] E/ch19 0004, `sc094`, `sc095`: "sensei" in small letters, "Sensei" everywhere else - fixed, 7 lines
 - [x] E/zone111 0006, keyword "Party" worded differently from its notice - fixed with the others, see chapters 7 to 10
+- [x] E/zone115 0003, "school festival" for the culture festival - fixed in the keyword and in `chapters_desc_013`; `sc_211` keeps it, the Japanese has another word there too
 - [x] E/zone115 0001, the page arrow touches the first letter of line 4 - ruled: see C/z063
 - [x] E/b107 0001, `sc107_0035`: Kaede says "a boy our age" to her father - fixed: a boy, after all
 - [x] E/b117 0001, `sc117_0020`: Mikio calls his late wife "Mother" - fixed: Momiji
@@ -47,9 +48,13 @@ Phase 9: agent playtesters played every chapter on the release candidate. One li
 ## Chapters 29 to 32
 - [x] G/z161 0002, keyword "Emotions" called "it" - fixed: them
 - [x] G/z164 0004, `sc165`: the line breaks between "Ms." and "Beni" - fixed: a title stays with its name wherever that needs no extra line
+- [x] G/z177 0003-0005, `sc178`, `sc179`: narration jumps between past and present - fixed: present throughout, `sc181` too (24 lines)
 
 ## Chapters 33 to 37
 - [x] H/ch34-209 0002, `sc209_0024`: the reply opens with "No," right after the answer - fixed
+- [x] H/ch37-237 0002, New Memories notice: "From Now On, and Until Now" touches the leaves - fixed: narrower, "A New Member of the Family" too
+- [x] H/ch35 0001, `sc212_0038`: "You're... ready..." reads as a statement - fixed: a question
+- [x] H/ch34-211 0003, the vow "Chikaimasu" is asked for again until the microphone hears a voice - ruled: the original does the same; README says so
 - [x] H/ch34-211 0002, `sc211_0049`: "Big brother, please escort Big Sister Kaede" - ruled: capitals only where a name follows, as in the rest of the game
 - [x] H/ch33-207 0002, "Rin...-kun..." looks like a typo - fixed here and in `sc_075`, `sc_175`
 

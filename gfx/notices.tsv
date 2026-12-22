@@ -58,10 +58,10 @@ sp390-391	107,148,105,14	memget	Koyo Academy Graduation
 sp392-393	107,148,105,14	memget	Sakura
 sp394-395	107,148,105,14	memget	Happy Birthday
 sp396-397	107,148,105,14	memget	The Seaside
-sp398-399	103,148,113,14	memget;size=9	A New Member of the Family
+sp398-399	107,148,105,14	memget;size=9;minx=0.7	A New Member of the Family
 sp400-401	107,148,105,14	memget	Lovers
 sp402-403	107,148,105,14	memget	Kaede Fuyou
-sp404-405	103,148,113,14	memget;size=9	From Now On, and Until Now
+sp404-405	107,148,105,14	memget;size=9;minx=0.7	From Now On, and Until Now
 # the small Japanese word under failure / Success!: ribbon left plain, as in 238.29-30 (minigames.tsv)
 sp322	116,189,26,6	button;erase=F6F6FF	\N
 sp322	116,195,26,10	button;erase=row114	\N
