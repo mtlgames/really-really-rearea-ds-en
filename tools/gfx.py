@@ -217,7 +217,8 @@ def layers(text: str, st: dict, w: int, h: int) -> list[tuple[np.ndarray, np.nda
         x = {"left": round(pad * SS), "right": w * SS - lw - round(pad * SS)}.get(st["align"], (w * SS - lw) // 2)
         # whole pixels keep the baseline of every label of a class sharp
         x += round(st["dx"] * SS)
-        y = round((top + i * lead * SS) / SS + st["dy"]) * SS + cap - asc
+        # (not round(): it sends .5 up and down in turn, which makes the gaps between lines uneven)
+        y = int(np.floor((top + i * lead * SS) / SS + st["dy"] + 0.5)) * SS + cap - asc
         y0, x0 = max(0, y), max(0, x)
         y1, x1 = min(canvas.shape[0], y + m.shape[0]), min(canvas.shape[1], x + lw)
         part = m[y0 - y:y1 - y, x0 - x:x1 - x]

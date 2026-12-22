@@ -64,7 +64,7 @@
 149-151	146,46,19,18	button;font=extra;size=8;lead=8;fill=FFFFFF;line=;erase=FF7300;minx=0.55	Full|guide
 149-151	167,44,78,23	button;font=extra;size=19;fill=FF7300;line=FFFFFF;w1=1.8;erase=none	ReaRea
 149-151	141,141,48,8	button;erase=000000	\N
-149-151	141,139,48,12	button;font=bold;size=8;fill=FFFFFF;line=;erase=none;minx=0.6	Specs and data
+149-151	143,139,44,12	button;font=bold;size=8;fill=FFFFFF;line=;erase=none;minx=0.5	Specs and data
 
 # bouncing call-outs
 %cheer	read_wave;font=bold;fill=FFFFFF;line=FF7B5A;size=10;w1=1.0;use=5;minx=0.7

@@ -9,8 +9,8 @@
 --   --var SEED=1      on the map between scenes it wanders: random directions, now and then A; this picks the walk
 -- Really! Zones (command ff2e) and minigames (ff27) can't be won by pressing A:
 --   --var SKIP=1      take the commands out of the script
---   --var SOLVE=1     solve the zones (the command holds the answer), take only the minigames out. Needs the keyword to be
---                     owned, so for a natural run: a zone taken out sends the story back to the map again and again
+--   --var SOLVE=1     solve the zones (the command holds the answer), count the minigames as won. Needs the keyword to be
+--                     owned, so for a natural run: a zone or game taken out counts as lost, and the story waits for a win
 --   --var PARTS=1     run on into the next part of the block where the game would go to the map (with SKIP or STATE_AT_GAME):
 --                     half the blocks have parts, and a warp can't choose a place on the map
 --   --var STATE_AT_START=1   save start.dst when the block's first line is up, then stop
@@ -23,8 +23,10 @@ local every, stall, seed = EVERY or 8, STALL or 3600, SEED or 1
 local KEYWORDS, STATE = 0x02068844, 0x020a64ec + 0x6e0      -- bit per keyword owned; 7 = the script is running
 local GAMES = { [0xff2e] = 7, [0xff27] = 5 }    -- start a Really! Zone, start a minigame: length of the command in words
 local WAIT = 0xfffc                             -- does nothing where it is put here
+local GOTO = 0xff7f                             -- goes to the label that follows
 local word = memory.readword
 local block, app, pc, moved, started, over, entered, zone
+local known, idle, leave = {}, 0, false         -- blocks played; maps seen since the last new one; leave this memory?
 local seen = 0          -- where look_ahead last looked from: it sees 0x1000 bytes
 
 local function finish(what, n)
@@ -52,7 +54,9 @@ local function look_ahead(p, n)
         for back = p, at - 2, 2 do if word(back) == 0xfffb then lines = lines + 1 end end
         if lines <= 1 then L.save_state("game.dst") finish("DONE", n) return true end
       elseif not (SOLVE and op == 0xff2e) then
+        local won = word(at + 6)              -- ff27 game level won lost: the two labels it goes on to
         wipe(at, words)
+        if SOLVE then memory.writeword(at, GOTO) memory.writeword(at + 2, won) end
         L.log(string.format("SKIP %08x frame %d", at, n))
       end
     end
@@ -85,6 +89,11 @@ L.on_frame(function(n)
     if ONCE and started and a == 1 then return finish("DONE", n) end
     app, moved, entered, seen = a, n, n, 0
     L.log("APP " .. a .. " frame " .. n)
+    if a == 12 then
+      idle = idle + 1
+      seed = (seed * 25173 + 13849) % 65536
+      leave = idle > 1 and math.floor(seed / 4096) % 2 == 0
+    end
   end
   if not started then
     if (a ~= 2 and a ~= 12) or n < 260 then return end
@@ -93,6 +102,7 @@ L.on_frame(function(n)
   if QUICK then memory.writebyte(PARAM_SC + 0x12, 0) end
   if b ~= block and b ~= 0xffff then
     block, moved, seen = b, n, 0
+    if not known[b] then known[b], idle = true, 0 end
     L.log("BLOCK " .. b .. " frame " .. n)
     if STATE_AT_START or STATE_AT_GAME then
       for i = 0, 0x10 do memory.writebyte(KEYWORDS + i, i == 0x10 and 0x7f or 0xff) end
@@ -115,8 +125,17 @@ L.on_frame(function(n)
   if n - moved > stall then return finish("STALL", n) end
   if a == 12 then
     if (n - entered) % 24 ~= 0 then return end
-    seed = (seed * 1103 + 12345) % 65536
-    L.press(math.floor(seed / 64) % 3 == 0 and "a" or ({ "up", "down", "left", "right" })[math.floor(seed / 256) % 4 + 1], 3)
+    if leave then      -- a scene can wait for something in another memory: "Leave the Memory World", then choose a dome
+      if n - entered == 96 then L.press("t205,183", 6) end
+      if n - entered > 280 then leave = false end
+      return
+    end
+    seed = (seed * 25173 + 13849) % 65536
+    L.press(math.floor(seed / 4096) % 4 == 0 and "a" or ({ "up", "down", "left", "right" })[math.floor(seed / 1024) % 4 + 1], 3)
+    return
+  end
+  if a == 14 then      -- the memories: a replays the card just earned, for ever; b leaves
+    if (n - entered) % 40 == 39 then L.press((n - entered) % 400 == 399 and "a" or "b", 3) end
     return
   end
   if STATE_AT_START and a == 2 and memory.readbyte(STATE) == 7 then return end

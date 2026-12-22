@@ -111,7 +111,8 @@
 # slot game: coins counter, bonus call, answer prompt
 320.15	0,0,48,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	Coins won
 320.15	96,0,16,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	\N
-320.29	*	button;size=17;fill=FF9C08;line=FFFFFF;w1=1.6;erase=clear;minx=0.6	Bonus Confirmed
+320.29	*	button;size=17;fill=FF9C08;line=FFFFFF;w1=1.6;erase=clear;minx=0.6	\N
+320.29	7,0,122,32	button;size=17;fill=FF9C08;line=FFFFFF;w1=1.6;erase=none;minx=0.6	Bonus Confirmed
 320.69	0,0,88,12	ans;objs=2+3+4+5;erase=5A524A	Pick the one you like
 # quiz questions: one text per cell over the top row's OBJs, left edge kept (shift=). wide= treats the circled numbers
 # as a plate: it moves one and doubles the other, so two order= rows put all of them back on the left edge

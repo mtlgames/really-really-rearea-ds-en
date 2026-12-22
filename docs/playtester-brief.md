@@ -69,7 +69,7 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   confirms) and watch the result (`a --wait 420 --every 60`). The zones file in your dispatch gives the number of the false
   statement and the keyword; the keywords lie in the order of its list. Judge as a player would: does the English make the
   answer findable? Try a wrong answer first in one zone. "Leave Zone" gives up.
-- The story also starts minigames (cooking with the stylus, spot the difference). Losing is fine, the story goes on.
+- The story also starts minigames (cooking with the stylus, spot the difference). A lost game is played again until it's won.
 - Between scenes there's a map: choose a place with the D-pad and A, or tap it.
 - A state named `ch<NN>.dst` starts at the chapter's first line; `zone<BBB>.dst` starts just before a Really! Zone or
   minigame. Both were made with a debug warp, so the first line's backdrop, music or people may be missing, the list of

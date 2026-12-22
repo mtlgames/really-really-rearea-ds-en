@@ -49,7 +49,7 @@ bk438	78,54,100,19	cheer	Go, Kaede!
 # running game call-outs
 bk439	104,33,40,13	call;erase=tile8x13@96,33	\N
 bk439	144,33,24,13	call;erase=tile8x13@176,33	\N
-bk439	104,33,64,13	call;erase=none	Player
+bk439	104,33,64,13	call;erase=none;dy=-1	Player
 bk439	57,146,43,13	call	Obstacle
 bk439	124,173,45,13	call	Rin Doll
 

@@ -81,6 +81,14 @@ def test_wrap_fits_and_keeps_spaces():
     assert entext.width(entext.blank(37)) == 37
 
 
+def test_wrap_keeps_a_title_with_its_name():
+    text = "If you'd listen after being told once, Ms. Beni's job would be easier"
+    limit = entext.width("If you'd listen after being told once, Ms.")
+    lines = entext.wrap(text, limit)
+    assert lines[0].endswith("once,") and lines[1].startswith("Ms. Beni's")
+    assert " ".join(lines) == text and all(entext.width(line) <= limit for line in lines)
+
+
 def test_layout_rejects_overflow():
     insert.layout("two short" + NL + "rows", BOX, "t", trailing_nl=False)
     with pytest.raises(ValueError, match="rows in a 3 row box"):

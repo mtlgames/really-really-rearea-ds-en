@@ -950,7 +950,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「おじさん、\\n　今日は随分早いですね」\\n",
-   "en": "\"You're home really early today, sir.\"",
+   "en": "\"You're home really early today, Mikio-san.\"",
    "status": "done"
   },
   {
@@ -965,7 +965,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、さすがに\\n　昨日の今日なんでね……\\n　気になってたんだよ。\\n　なんといっても焚きつけ\\n　たのは私だからねえ」\\n",
-   "en": "\"Well, after what happened yesterday, you know... it was on my mind. I'm the one who lit the fire under you both, after all.\"",
+   "en": "\"Well, after what happened yesterday, you know... it was on my mind. I'm the one who set all this off, after all.\"",
    "status": "done"
   },
   {
@@ -1235,7 +1235,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、はい……\\n　ごめんなさい……\\n　本当に、違うんです……」\\n",
-   "en": "\"Y-Yes... I'm sorry... It really isn't that...\"",
+   "en": "\"Y-Yes... I'm sorry... It's really not what you think...\"",
    "status": "done"
   },
   {
@@ -1250,7 +1250,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「違うのに……\\n　止まってくれなくて……」\\n",
-   "en": "\"It's not that, but... they just won't stop...\"",
+   "en": "\"It really isn't, but... the tears just won't stop...\"",
    "status": "done"
   },
   {
