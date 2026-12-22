@@ -1,0 +1,6 @@
+# Cold boot to the first text box. With no save the game skips the title: logos, then the question
+# "Recall the story of SHUFFLE!?" (~frame 1200). It ignores Start there; A advances.
+1500 -
+6 a
+# the two-choice box (yes / no)
+300 -
