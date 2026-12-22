@@ -1,0 +1,21 @@
+# group	wrap	line_max(px)	shot	rows	last(px)	cell	centre(px)	note
+# Measured in the game with tools/qa/box_lines.tsv; tools/insert.py load_boxes() explains the columns.
+dialogue	px	216	docs/boxes/dialogue.png	7	200	16	0	x 16..232; the page icon starts at x 218 beside row 7
+narration	px	216	docs/boxes/narration.png	7	200	16	0	same box, empty name plate
+speaker	px	128	docs/boxes/speaker.png	1	128	16	0	the engine centres it on the plate
+choice	px	204	docs/boxes/choice.png	1	204	16	0	x 24..228, up to 3 bars
+system	px	190	docs/boxes/system.png	1	190	12	190	x 32..222 in a 14..240 window, up to 4 strings per dialog
+system_x6	px	178	docs/boxes/system_x6.png	1	178	12	178	same window, text starts at x 38
+system_yesno	px	190	docs/boxes/torture12.png	1	190	12	60|126	two words; the cursor frames Yes x 64..118, No x 127..187
+profile_bio	px	224	docs/boxes/profile_bio.png	6	224	16	0	in-game keyword screen; Exit button below row 6
+chapter_desc	px	224	docs/boxes/chapter_desc.png	8	224	16	0	memories, top screen
+voice_prompt	px	216	docs/boxes/voice_prompt.png	2	216	16	0	dialogue box, read-aloud prompt (opcode 0xff26)
+slot_title	px	232	docs/boxes/slot_title.png	1	232	16	0	save/load slots, index = script block
+omake_profile	px	232	docs/boxes/omake_profile.png	8	232	16	0	x 8..240, Back/Next below row 8
+mg_result	px	216	docs/boxes/mg_result.png	2	216	16	0	x 16..232, same window in every minigame
+mg_cheer_dash	px	188	docs/boxes/mg_cheer_dash.png	2	188	16	0	x 32..220, a leaf covers x 222 on
+mg_cheer_cook	px	216	docs/boxes/mg_cheer_cook.png	2	216	16	0	x 16..232
+mg_prize_title	px	236	docs/boxes/mg_prize.png	1	236	16	0	x 8..244, top bar
+mg_prize_desc	px	236	docs/boxes/mg_prize.png	5	236	16	0	x 8..244; row 5 (the coin line) sits 16 px lower
+mg_prize_list	px	156	docs/boxes/mg_prize.png	1	156	16	0	x 16..172, dots at x 177
+mg_prize_confirm	px	126	docs/boxes/mg_prize_confirm.png	4	46	16	126,126,46,46	rows 1-2 x 64..190; the window shows row 3 (Yes) at x 72 and row 4 (No) at x 144

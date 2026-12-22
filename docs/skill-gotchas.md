@@ -6,3 +6,8 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/doctor.py`: `--smoke` goes through `cmd.exe` on Windows, so the template's `"$(python tools/skill.py)/scripts/emu.py"` smoke line can't be passed to it as is; use a repo wrapper (`tools/setup_check.py`).
 - `references/setup.md`: DeSmuME's GUI keyboard check: `PrintWindow` shots of the window come out blank. Run it with `--lua` and log `joypad.get(1)` changes instead: that proves the key reached the core.
 - `scripts/emu.py` / `references/emulator-qa.md`: On DeSmuME, `joypad.set` inside `L.on_frame` is cleared by the driver's `emu.registerbefore` callback before the frame runs; use `L.press(key, frames)` or `L.on_before(fn)`.
+- `references/platform-nds.md`: keystone 0.9.2 assembles a conditional `bl` to a label (`blhi label`) as a branch to itself, without an error. Write a plain branch around a `bl`, and read back every branch target after assembling.
+- `references/platform-nds.md`: Unicorn's lazy memory mapping makes pytest's faulthandler print "Windows fatal exception: access violation" on passing tests; `-p no:faulthandler` silences it. Add `--tb=short`, or a failure with a ROM-sized argument takes a minute to print.
+- `scripts/emu.py`: the driver has its own Lua global `KEYS`; a `--var KEYS=1` breaks it ("bad argument #1 to 'pairs'"). Give your own globals longer names.
+- `references/emulator-qa.md`: rare minigame boxes are quicker to reach by writing the game's phase, mode and state bytes at a set frame than by playing; find them from the jump tables whose targets call the string draw.
+- `references/pipeline.md` (marker build): a second marker build with a bar at the first and last allowed pixel of every row proves a box's size in one look; sample text alone doesn't.

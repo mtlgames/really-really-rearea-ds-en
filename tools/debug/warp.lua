@@ -10,6 +10,7 @@
 --   UNLOCK set system unlock bitfields (0x02068a40..0x0206933f) and clear flag
 --   GOD    unused (no HP/combat in this VN; reserved for template compatibility)
 --   NOENC  unused
+--   AT     list of {frame, address, byte}: RAM writes at those frames (jump a minigame to a state)
 --
 -- scene_states.py regen also passes SCENE_FLAG / SCENE_VAL: this logs
 -- "SCENE_OK <scene>" / "SCENE_FAIL <scene>" whenever that check flips.
@@ -153,6 +154,14 @@ L.on_frame(function(n)
       L.press(def.press, 10)
       L.log("PRESS " .. def.press .. " frame " .. n)
       pressed_done = true
+    end
+  end
+  if AT then
+    for _, e in ipairs(AT) do
+      if e[1] == n then
+        poke(e[2], e[3])
+        L.log(string.format("AT %d: %08x = %02x", n, e[2], e[3]))
+      end
     end
   end
   if SCENE_FLAG then

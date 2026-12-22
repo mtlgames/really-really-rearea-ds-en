@@ -2,52 +2,39 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (4, Extract, passed 2026-12-22). Last build: no edits, identical to the dump.
-- **Done:** Phase 0 (Setup), Phase 1 (Research and recon), Phase 2 (Debug tool), Phase 3 (Identity build), and Phase 4 (Extract).
-  - Phase 4 extraction (`tbl/jp.tbl`, `tools/extract.py`, `tests/test_extract.py`, `script/`):
-    - Built `tbl/jp.tbl` (3,544 unique 16-bit LE glyphs `0x0000..0x0dd7` + 4 controls; zero duplicates, zero roundtrip
-      escapes). Verified all 88 custom/L2 glyphs (`0x0d80..0x0dd7`) visually against `lt12.bin` and in script/overlay
-      context (caught and fixed `0x0d88=呟`, `0x0daf=祟`, `0x0dc5=贄`, `0x0dc6=贅`, `0x0dcb=躙`, `0x0dcc=辣`, `0x0dcd=逅`,
-      `0x0dce=逡`, `0x0dcf=迸`, `0x0dd0=邂`, `0x0dd1=遽`, `0x0dd7=穢`; `0x0d80=─` U+2500 distinct from `0x001c=―`).
-    - Disassembled OV9_0's script VM switch table at `0x02075e88` (`0xff26..0xffff`) and verified exact byte lengths of
-      all 49 used opcodes across all 240 `sc.bin` blocks: **1,390,304 / 1,390,304** body bytes covered, `0` unhandled,
-      `0` extra lines, `16,013 / 16,013` `line_ptrs`, `9 / 9` `sub_ptrs`.
-    - Clarified `voice_not_exist` (header placeholder in 6 blocks): only `sc[26]` and `sc[180]` are empty 0-line
-      dummies; `sc[28]`, `sc[31]`, `sc[192]` are voiced-off story blocks; `sc[238]`/`sc[239]` are dev test blocks.
-    - Extracted **238** `script/sc/sc_NNN.json` files (16,013 lines + 9 choices), `script/speakers.json` (83 unique
-      non-empty speakers), and **5** `script/exe/*.json` files covering **14** executable pointer tables / **806**
-      entries (ARM9 3 tables/84, OV9_0 5, OV9_1 243, OV9_3 57, OV9_4 8 tables/417). Swept ARM9 and OV9_0..8 for missed
-      unpointed strings: 0 found.
-    - Verified via `python -X utf8 -m pytest -q tests/test_extract.py` (5/5 passed). Updated
-      [text-and-encoding.md](re/text-and-encoding.md).
-  - Phase 3 identity build (`tools/archive.py`, `tests/test_build.py`):
-    - Discovered and verified the ITCM `0x01ff8000` file/entry checksum (called via ARM9 `0x020014dc` on archive
-      reads, font loads, and overlay loads; failure returns `-1`). Verified on all 5 whole files (`sc.bin`, `pr.bin`,
-      `LC12.bin`, `lt12.bin`, `ipl.bin`) and all 2,413 signed entries (`sc` 240/240, `pr[7..13]` 7/7, `pt` 1,315/1,315,
-      `bk` 445/445, `sp` 406/406), with exact padding rule `((len + 0x10) + 0x1ff) & ~0x1ff`.
-    - Implemented exact Nintendo `MI_CompressLZ` LZ10 codec (`disp >= 2`, earliest longest match) and archive
-      unpack/repack in [archive.py](../tools/archive.py).
-    - Verified via `python -X utf8 -m pytest -q tests/test_build.py` (7/7 passed: ROM save byte-identical, checksums,
-      `sc.bin` 240/240 and `pr.bin` 14/14 byte-identical LZ10 repack, `pt`/`bk`/`sp` repack + sampled LZ10, ARM9/OV9
-      BLZ roundtrip). See [rom-and-archives.md](re/rom-and-archives.md).
-  - Phase 2 debug tool (`tools/debug/`):
-    - [warp.lua](../tools/debug/warp.lua) + [scenes.tsv](../tools/debug/scenes.tsv): 19 cold-boot warp scenes covering
-      `title`, `proceed`, `sc_000..sc_238` (incl. choices & dev test block `238`), `pause_menu`, `backlog`, `options`,
-      `save_menu`, `load_menu`, `omake`, `memories`, `minigame`, `credits`.
-    - [string_viewer.lua](../tools/debug/string_viewer.lua): steps through any `sc.bin` block's `0xfff0` lines inside
-      the real dialogue box at full JIT speed by writing `AppAdventure` PC (`0x020a64ec + 4`).
-    - [save.py](../tools/debug/save.py) + [save_layout.md](../tools/debug/save_layout.md): verified `.dsv` layout and
-      ITCM checksum (`0x01ff8060`). Game-written `work/saves/base.dsv` and edited `work/saves/test_unlocked.dsv`
-      (gitignored) both load cleanly in-game.
-    - [app-and-save.md](re/app-and-save.md): ARM9 15-slot app table, `AppAdventure` runtime, save checksum.
-    - Verified via `python -X utf8 tools/debug_check.py` (20/20 ok: 19 scenes + 1 edited save).
-  - Phase 1 RE remains in [docs/re/](re/README.md).
-- **Next:** Phase 5: engine spike (VWF hook on ARM9 `0x020052e0` / `0x02005280`, verify `0x02045980` preset byte
-  order, verify whether `0x880` is hardcoded in OV9_0 before growing script blocks) and marker build + `boxes.py`
-  width gate across every box group (`dialogue`, `narration`, `speaker`, `choice`, `system`, `profile_bio`,
-  `chapter_desc`, `voice_prompt`, `keyword`, `omake_profile`, `mg_result`, `mg_cheer`, `mg_prize_ui`, `mg_prize_desc`).
-  Remember every modified archive entry, font file, and whole-signed archive (`sc.bin`, `pr.bin`) must be re-signed
-  with `tools/archive.py` `sign_block()` (ITCM `0x01ff8000` checksum), and `script/exe/ov4.json` has 4 separate
-  copies of `mg_result` in OV9_4.
+- **Phase:** 6. Translate, not started (5, Engine spike and marker build, passed 2026-12-22). Last build: English text
+  engine with the Japanese script; it passes the smoke run and looks like the original.
+- **Done:** phases 0 to 5.
+  - Phase 5, engine and marker build. Notes: [font-and-renderer.md](re/font-and-renderer.md).
+    - Proportional English in every text box (about 36 letters per dialogue row, 7 rows). No abbreviations needed.
+    - `tools/build.py` puts `script/*.json` into the game: it wraps, centres, moves script offsets and finds room for longer
+      strings. A string with an empty `en` stays Japanese. A line that doesn't fit stops the build with its id.
+    - `tools/build.py --marker` replaces every string by `[id] ...`; `--lines FILE.tsv` sets single strings.
+    - [boxes.tsv](boxes.tsv): 19 boxes measured in the game, each with a shot in `docs/boxes/`. Every script entry names
+      its box in its `box` field.
+    - `tools/marker_check.py` (25 s): width gate, marker ROM through all 19 warp scenes, 19 box shots against
+      `docs/boxes/`. After an intended change of engine, font or box: look at the sheet it leaves in
+      `work/qa/marker_check/boxes/`, then run it with `--update`.
+    - `tools/shots.py` runs any list of emulator recipes at once; `tools/qa/recipes.tsv` reaches every kind of text box.
+  - Phase 4, extraction: `script/sc/` (238 blocks, 16,013 lines, 9 choices), `script/speakers.json` (83), `script/exe/`
+    (806 strings, 14 tables). Notes: [text-and-encoding.md](re/text-and-encoding.md).
+  - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
+  - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
+  - Phase 1, recon: [docs/re/](re/README.md).
+- **Next:** phase 6. Copy the skill's `batches.py` into `tools/`, write the briefs, split the script into batches, translate,
+  review, story pass; redraw the graphics text beside it. What the text has to respect:
+  - A line break is `\n` in the JSON. Leave dialogue unbroken: the build wraps it. Break by hand only for effect.
+  - Dialogue: 216 px a row, 7 rows, the 7th only 200 px. `tools/entext.py` `width()` and `wrap()` measure text exactly.
+  - Letters: ASCII and `“ ” ‘ ’ — … é ♪ ★ ☆ ♥ × ° →`. Any other character must be in `tbl/jp.tbl` and draws 16 px wide.
+  - `system` strings are centred by the build, so drop the Japanese leading spaces. `system_018` must be two words
+    (`Yes No`). `mg_prize_ui_001` is two question rows, then `Yes`, then `No`.
+  - `mg_prize_desc`: 104 prizes x 3: description (its 5th row is the coin price), title, list name (156 px).
+  - `keywords_NNN` are the scene titles in the save slots, not keywords. The keyword texts are `profiles_bio_NNN`.
+  - `mg_result_a` to `_d` are four copies of the same three strings: translate them alike.
+  - `voice_prompts` are read aloud into the microphone, and the game listens for Japanese (`data/dic/`). Decide in phase 6
+    how to show them (romaji plus meaning fits: 2 rows of 216 px).
+  - A script block may grow to 0xc000 bytes. The marker text, 2.3 times the Japanese length, fits every block.
 - **Open bugs:** none.
+- **Not checked yet:** a real microphone cheer or voice prompt (their boxes were opened by the debug tool), the result box
+  of the puzzle and spot-the-difference games (same code and position as the two that were shot), real hardware.
 - **Waiting on the user:** nothing.

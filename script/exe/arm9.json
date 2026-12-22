@@ -151,7 +151,7 @@
    "ptr": "0x02064698",
    "addr": "0x020459bc",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　　　セーブしています",
    "en": "",
    "status": "todo"
@@ -163,7 +163,7 @@
    "ptr": "0x0206469c",
    "addr": "0x02045a1c",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　　　ロードしています",
    "en": "",
    "status": "todo"
@@ -199,7 +199,7 @@
    "ptr": "0x020646a8",
    "addr": "0x02045b9e",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　セーブデータを初期化します",
    "en": "",
    "status": "todo"
@@ -211,7 +211,7 @@
    "ptr": "0x020646ac",
    "addr": "0x020459ec",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　　　初期化しています",
    "en": "",
    "status": "todo"
@@ -247,7 +247,7 @@
    "ptr": "0x020646b8",
    "addr": "0x02045a4e",
    "speaker": "",
-   "box": "system",
+   "box": "system_yesno",
    "jp": "　　　　はい　　　いいえ",
    "en": "",
    "status": "todo"
@@ -283,7 +283,7 @@
    "ptr": "0x020646c4",
    "addr": "0x02045a68",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　　　タイトルに戻ります",
    "en": "",
    "status": "todo"
@@ -295,7 +295,7 @@
    "ptr": "0x020646c8",
    "addr": "0x02045c3c",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　セーブしてゲームを終了します",
    "en": "",
    "status": "todo"
@@ -307,7 +307,7 @@
    "ptr": "0x020646cc",
    "addr": "0x02045b0e",
    "speaker": "",
-   "box": "system",
+   "box": "system_x6",
    "jp": "　　これでよろしいですか？",
    "en": "",
    "status": "todo"

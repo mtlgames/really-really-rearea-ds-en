@@ -10,7 +10,7 @@
    },
    {
     "name": "mg_cheer_dash",
-    "box": "mg_cheer",
+    "box": "mg_cheer_dash",
     "ptr_va": "0x0209e9cc",
     "count": 70
    },
@@ -22,7 +22,7 @@
    },
    {
     "name": "mg_cheer_cook",
-    "box": "mg_cheer",
+    "box": "mg_cheer_cook",
     "ptr_va": "0x0209eb68",
     "count": 20
    },
@@ -97,7 +97,7 @@
    "ptr": "0x0209e9cc",
    "addr": "0x02097ab2",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "がんばれ楓！\\n",
    "en": "",
    "status": "todo"
@@ -109,7 +109,7 @@
    "ptr": "0x0209e9d0",
    "addr": "0x02097ea2",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "愛の力で走り抜けてくれ！\\n",
    "en": "",
    "status": "todo"
@@ -121,7 +121,7 @@
    "ptr": "0x0209e9d4",
    "addr": "0x02097fd8",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　楓！\\n",
    "en": "",
    "status": "todo"
@@ -133,7 +133,7 @@
    "ptr": "0x0209e9d8",
    "addr": "0x02097d26",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "楓を一番愛してるぞ〜！\\n",
    "en": "",
    "status": "todo"
@@ -145,7 +145,7 @@
    "ptr": "0x0209e9dc",
    "addr": "0x02097d74",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "光の速さで駆け抜けろ！\\n",
    "en": "",
    "status": "todo"
@@ -157,7 +157,7 @@
    "ptr": "0x0209e9e0",
    "addr": "0x0209825c",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -169,7 +169,7 @@
    "ptr": "0x0209e9e4",
    "addr": "0x02097b4e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "病んでても好きだ！\\n",
    "en": "",
    "status": "todo"
@@ -181,7 +181,7 @@
    "ptr": "0x0209e9e8",
    "addr": "0x02098280",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -193,7 +193,7 @@
    "ptr": "0x0209e9ec",
    "addr": "0x02097eda",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -205,7 +205,7 @@
    "ptr": "0x0209e9f0",
    "addr": "0x02097c4e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -217,7 +217,7 @@
    "ptr": "0x0209e9f4",
    "addr": "0x02097da8",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "亜沙先輩　大好きです！\\n",
    "en": "",
    "status": "todo"
@@ -229,7 +229,7 @@
    "ptr": "0x0209e9f8",
    "addr": "0x02097ffa",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "がんばってください\\n亜沙先輩！\\n",
    "en": "",
    "status": "todo"
@@ -241,7 +241,7 @@
    "ptr": "0x0209e9fc",
    "addr": "0x020982f0",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "今日は俺が\\n先輩を料理しちゃうぞ！\\n",
    "en": "",
    "status": "todo"
@@ -253,7 +253,7 @@
    "ptr": "0x0209ea00",
    "addr": "0x0209801c",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　先輩！\\n",
    "en": "",
    "status": "todo"
@@ -265,7 +265,7 @@
    "ptr": "0x0209ea04",
    "addr": "0x02098040",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "区役所に婚姻届を\\n出しに行こう！\\n",
    "en": "",
    "status": "todo"
@@ -277,7 +277,7 @@
    "ptr": "0x0209ea08",
    "addr": "0x02098088",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -289,7 +289,7 @@
    "ptr": "0x0209ea0c",
    "addr": "0x020980ac",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -301,7 +301,7 @@
    "ptr": "0x0209ea10",
    "addr": "0x02097b7a",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
    "en": "",
    "status": "todo"
@@ -313,7 +313,7 @@
    "ptr": "0x0209ea14",
    "addr": "0x02097dc2",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -325,7 +325,7 @@
    "ptr": "0x0209ea18",
    "addr": "0x02097bbe",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -337,7 +337,7 @@
    "ptr": "0x0209ea1c",
    "addr": "0x02097ae2",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "桜　愛してるよ！\\n",
    "en": "",
    "status": "todo"
@@ -349,7 +349,7 @@
    "ptr": "0x0209ea20",
    "addr": "0x02097f94",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　桜！\\n",
    "en": "",
    "status": "todo"
@@ -361,7 +361,7 @@
    "ptr": "0x0209ea24",
    "addr": "0x02097ac2",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "桜は俺の嫁！\\n",
    "en": "",
    "status": "todo"
@@ -373,7 +373,7 @@
    "ptr": "0x0209ea28",
    "addr": "0x020980f4",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -385,7 +385,7 @@
    "ptr": "0x0209ea2c",
    "addr": "0x02098316",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急ごう！俺たちの\\n未来はすぐそこだ！\\n",
    "en": "",
    "status": "todo"
@@ -397,7 +397,7 @@
    "ptr": "0x0209ea30",
    "addr": "0x02098392",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "走ってる桜の姿に\\nキュンキュンしちゃう♪\\n",
    "en": "",
    "status": "todo"
@@ -409,7 +409,7 @@
    "ptr": "0x0209ea34",
    "addr": "0x02098118",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -421,7 +421,7 @@
    "ptr": "0x0209ea38",
    "addr": "0x02097bee",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -433,7 +433,7 @@
    "ptr": "0x0209ea3c",
    "addr": "0x02097e16",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -445,7 +445,7 @@
    "ptr": "0x0209ea40",
    "addr": "0x02097af6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
    "en": "",
    "status": "todo"
@@ -457,7 +457,7 @@
    "ptr": "0x0209ea44",
    "addr": "0x02097d5a",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "亜沙先輩　大好きです！\\n",
    "en": "",
    "status": "todo"
@@ -469,7 +469,7 @@
    "ptr": "0x0209ea48",
    "addr": "0x02097fb6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "がんばってください\\n亜沙先輩！\\n",
    "en": "",
    "status": "todo"
@@ -481,7 +481,7 @@
    "ptr": "0x0209ea4c",
    "addr": "0x020982ca",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "今日は俺が\\n先輩を料理しちゃうぞ！\\n",
    "en": "",
    "status": "todo"
@@ -493,7 +493,7 @@
    "ptr": "0x0209ea50",
    "addr": "0x02098184",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "明日に向かって\\n走るんだ　先輩！\\n",
    "en": "",
    "status": "todo"
@@ -505,7 +505,7 @@
    "ptr": "0x0209ea54",
    "addr": "0x020981a8",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "区役所に婚姻届を\\n出しに行こう！\\n",
    "en": "",
    "status": "todo"
@@ -517,7 +517,7 @@
    "ptr": "0x0209ea58",
    "addr": "0x020981f0",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -529,7 +529,7 @@
    "ptr": "0x0209ea5c",
    "addr": "0x02098214",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -541,7 +541,7 @@
    "ptr": "0x0209ea60",
    "addr": "0x02097b90",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
    "en": "",
    "status": "todo"
@@ -553,7 +553,7 @@
    "ptr": "0x0209ea64",
    "addr": "0x02097e86",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -565,7 +565,7 @@
    "ptr": "0x0209ea68",
    "addr": "0x02097c96",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -577,7 +577,7 @@
    "ptr": "0x0209ea6c",
    "addr": "0x02097b22",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張れ、ネリネー！\\n",
    "en": "",
    "status": "todo"
@@ -589,7 +589,7 @@
    "ptr": "0x0209ea70",
    "addr": "0x02097cc6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急ぎすぎて転ぶなよー\\n",
    "en": "",
    "status": "todo"
@@ -601,7 +601,7 @@
    "ptr": "0x0209ea74",
    "addr": "0x02097d8e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
    "en": "",
    "status": "todo"
@@ -613,7 +613,7 @@
    "ptr": "0x0209ea78",
    "addr": "0x02097cae",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "その美声を響かせろ！\\n",
    "en": "",
    "status": "todo"
@@ -625,7 +625,7 @@
    "ptr": "0x0209ea7c",
    "addr": "0x02097d0e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "一緒に走っていこう！\\n",
    "en": "",
    "status": "todo"
@@ -637,7 +637,7 @@
    "ptr": "0x0209ea80",
    "addr": "0x02098064",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -649,7 +649,7 @@
    "ptr": "0x0209ea84",
    "addr": "0x020980d0",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -661,7 +661,7 @@
    "ptr": "0x0209ea88",
    "addr": "0x02097b0c",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
    "en": "",
    "status": "todo"
@@ -673,7 +673,7 @@
    "ptr": "0x0209ea8c",
    "addr": "0x02097dde",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -685,7 +685,7 @@
    "ptr": "0x0209ea90",
    "addr": "0x02097bd6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -697,7 +697,7 @@
    "ptr": "0x0209ea94",
    "addr": "0x02097c06",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "ファイト、ネリネー！\\n",
    "en": "",
    "status": "todo"
@@ -709,7 +709,7 @@
    "ptr": "0x0209ea98",
    "addr": "0x02097c1e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急ぎすぎて転ぶなよー\\n",
    "en": "",
    "status": "todo"
@@ -721,7 +721,7 @@
    "ptr": "0x0209ea9c",
    "addr": "0x02097d40",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "ネリネには俺がついてる\\n",
    "en": "",
    "status": "todo"
@@ -733,7 +733,7 @@
    "ptr": "0x0209eaa0",
    "addr": "0x02097b38",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "手加減してやれよー\\n",
    "en": "",
    "status": "todo"
@@ -745,7 +745,7 @@
    "ptr": "0x0209eaa4",
    "addr": "0x02097c66",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "一緒に走っていこう！\\n",
    "en": "",
    "status": "todo"
@@ -757,7 +757,7 @@
    "ptr": "0x0209eaa8",
    "addr": "0x020981cc",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺足の速い子が\\n好きなんだよね…\\n",
    "en": "",
    "status": "todo"
@@ -769,7 +769,7 @@
    "ptr": "0x0209eaac",
    "addr": "0x02098238",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "さあ俺の胸に\\n飛び込んでおいで！\\n",
    "en": "",
    "status": "todo"
@@ -781,7 +781,7 @@
    "ptr": "0x0209eab0",
    "addr": "0x02097b64",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "俺の思い君に届け！\\n",
    "en": "",
    "status": "todo"
@@ -793,7 +793,7 @@
    "ptr": "0x0209eab4",
    "addr": "0x02097ebe",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "頑張ったらキスしてあげる\\n",
    "en": "",
    "status": "todo"
@@ -805,7 +805,7 @@
    "ptr": "0x0209eab8",
    "addr": "0x02097cde",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "急がないと遅刻だぞ！\\n",
    "en": "",
    "status": "todo"
@@ -817,7 +817,7 @@
    "ptr": "0x0209eabc",
    "addr": "0x02097f74",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "あなたは絶対に\\n許しません…\\n",
    "en": "",
    "status": "todo"
@@ -829,7 +829,7 @@
    "ptr": "0x0209eac0",
    "addr": "0x02097f14",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "あなたは誰にも\\n渡しません…\\n",
    "en": "",
    "status": "todo"
@@ -841,7 +841,7 @@
    "ptr": "0x0209eac4",
    "addr": "0x02097ef6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "クケケケケケケケケケ！！！\\n",
    "en": "",
    "status": "todo"
@@ -853,7 +853,7 @@
    "ptr": "0x0209eac8",
    "addr": "0x02097f34",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "あははは\\n稟君が悪いんだよ？\\n",
    "en": "",
    "status": "todo"
@@ -865,7 +865,7 @@
    "ptr": "0x0209eacc",
    "addr": "0x020982a4",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "見せてください\\n最後の悪あがきを…\\n",
    "en": "",
    "status": "todo"
@@ -877,7 +877,7 @@
    "ptr": "0x0209ead0",
    "addr": "0x02097f54",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "もうゴールしても\\n良いよね？\\n",
    "en": "",
    "status": "todo"
@@ -889,7 +889,7 @@
    "ptr": "0x0209ead4",
    "addr": "0x020983ec",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "足りない足りない足りない\\nだからあなたが欲しい…\\n",
    "en": "",
    "status": "todo"
@@ -901,7 +901,7 @@
    "ptr": "0x0209ead8",
    "addr": "0x02097c7e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "あの女の匂いがする…\\n",
    "en": "",
    "status": "todo"
@@ -913,7 +913,7 @@
    "ptr": "0x0209eadc",
    "addr": "0x02098420",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "ごめんなさいごめんなさい\\nごめんなさいごめんなさい\\n",
    "en": "",
    "status": "todo"
@@ -925,7 +925,7 @@
    "ptr": "0x0209eae0",
    "addr": "0x02098366",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_dash",
    "jp": "走っても走っても\\n前進してない気がする…\\n",
    "en": "",
    "status": "todo"
@@ -973,7 +973,7 @@
    "ptr": "0x0209eb68",
    "addr": "0x020985ee",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "美味しくなーれ♪\\n",
    "en": "",
    "status": "todo"
@@ -985,7 +985,7 @@
    "ptr": "0x0209eb6c",
    "addr": "0x0209865e",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "稟くんへの愛を込めて！\\n",
    "en": "",
    "status": "todo"
@@ -997,7 +997,7 @@
    "ptr": "0x0209eb70",
    "addr": "0x020986cc",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "たくさん食べてくださいね♪\\n",
    "en": "",
    "status": "todo"
@@ -1009,7 +1009,7 @@
    "ptr": "0x0209eb74",
    "addr": "0x020986ea",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "お料理さん良い味出してね♪\\n",
    "en": "",
    "status": "todo"
@@ -1021,7 +1021,7 @@
    "ptr": "0x0209eb78",
    "addr": "0x020985de",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "美味し〜よ！\\n",
    "en": "",
    "status": "todo"
@@ -1033,7 +1033,7 @@
    "ptr": "0x0209eb7c",
    "addr": "0x02098602",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "うっうっうまうま！\\n",
    "en": "",
    "status": "todo"
@@ -1045,7 +1045,7 @@
    "ptr": "0x0209eb80",
    "addr": "0x02098728",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "これはきっと旨いぞぉぉ〜！！\\n",
    "en": "",
    "status": "todo"
@@ -1057,7 +1057,7 @@
    "ptr": "0x0209eb84",
    "addr": "0x02098678",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "もっと輝けぇぇぇ！！！\\n",
    "en": "",
    "status": "todo"
@@ -1069,7 +1069,7 @@
    "ptr": "0x0209eb88",
    "addr": "0x02098646",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "味の文明開化やぁ〜！\\n",
    "en": "",
    "status": "todo"
@@ -1081,7 +1081,7 @@
    "ptr": "0x0209eb8c",
    "addr": "0x02098748",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "リムちゃんもいっぱい食べて！\\n",
    "en": "",
    "status": "todo"
@@ -1093,7 +1093,7 @@
    "ptr": "0x0209eb90",
    "addr": "0x020987fe",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "こんなの食べれる人の\\n気が知れないわ…\\n",
    "en": "",
    "status": "todo"
@@ -1105,7 +1105,7 @@
    "ptr": "0x0209eb94",
    "addr": "0x02098768",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "これを食べる人\\n不幸になれ！！！\\n",
    "en": "",
    "status": "todo"
@@ -1117,7 +1117,7 @@
    "ptr": "0x0209eb98",
    "addr": "0x02098854",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "この料理名を\\n「絶望スープ」と名づけよう。\\n",
    "en": "",
    "status": "todo"
@@ -1129,7 +1129,7 @@
    "ptr": "0x0209eb9c",
    "addr": "0x020986ae",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "クケケケケケケケケケ！！！\\n",
    "en": "",
    "status": "todo"
@@ -1141,7 +1141,7 @@
    "ptr": "0x0209eba0",
    "addr": "0x0209878c",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "もしかしてこの鍋\\n空っぽですか？\\n",
    "en": "",
    "status": "todo"
@@ -1153,7 +1153,7 @@
    "ptr": "0x0209eba4",
    "addr": "0x02098708",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "お前から\\n挽き肉だぁぁぁ！！\\n",
    "en": "",
    "status": "todo"
@@ -1165,7 +1165,7 @@
    "ptr": "0x0209eba8",
    "addr": "0x020987d6",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "満月の夜はなんだか\\n胸騒ぎがします…\\n",
    "en": "",
    "status": "todo"
@@ -1177,7 +1177,7 @@
    "ptr": "0x0209ebac",
    "addr": "0x02098618",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "これが最後の晩餐…\\n",
    "en": "",
    "status": "todo"
@@ -1189,7 +1189,7 @@
    "ptr": "0x0209ebb0",
    "addr": "0x02098828",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "このお肉一体何の\\nお肉なのかしらねぇ…？\\n",
    "en": "",
    "status": "todo"
@@ -1201,7 +1201,7 @@
    "ptr": "0x0209ebb4",
    "addr": "0x020987b0",
    "speaker": "",
-   "box": "mg_cheer",
+   "box": "mg_cheer_cook",
    "jp": "見えないの？\\nこの鍋の中のものが。\\n",
    "en": "",
    "status": "todo"
@@ -1285,7 +1285,7 @@
    "ptr": "0x0209ecb8",
    "addr": "0x0209b75c",
    "speaker": "",
-   "box": "mg_prize_ui",
+   "box": "mg_prize_desc",
    "jp": "\\n\\n\\n\\n必要コイン　　…？？？？？？枚\\n",
    "en": "",
    "status": "todo"
@@ -1297,7 +1297,7 @@
    "ptr": "0x0209ecbc",
    "addr": "0x0209b786",
    "speaker": "",
-   "box": "mg_prize_ui",
+   "box": "mg_prize_confirm",
    "jp": "　　この景品と\\n　交換しますか？\\nはい\\nいいえ\\n",
    "en": "",
    "status": "todo"
@@ -1309,7 +1309,7 @@
    "ptr": "0x0209ecc0",
    "addr": "0x02099f84",
    "speaker": "",
-   "box": "mg_prize_ui",
+   "box": "mg_prize_list",
    "jp": "？？？？？？？？？？\\n",
    "en": "",
    "status": "todo"
@@ -2569,7 +2569,7 @@
    "ptr": "0x0209eea4",
    "addr": "0x0209b1bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０１　　　００１",
    "en": "",
    "status": "todo"
@@ -2581,7 +2581,7 @@
    "ptr": "0x0209eea8",
    "addr": "0x0209affc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０２　　　００２",
    "en": "",
    "status": "todo"
@@ -2593,7 +2593,7 @@
    "ptr": "0x0209eeac",
    "addr": "0x0209b41c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０３　　　００３",
    "en": "",
    "status": "todo"
@@ -2605,7 +2605,7 @@
    "ptr": "0x0209eeb0",
    "addr": "0x0209b01c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０４　　　００４",
    "en": "",
    "status": "todo"
@@ -2617,7 +2617,7 @@
    "ptr": "0x0209eeb4",
    "addr": "0x0209b4bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０５　　　００５",
    "en": "",
    "status": "todo"
@@ -2629,7 +2629,7 @@
    "ptr": "0x0209eeb8",
    "addr": "0x0209b07c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０６　　　００６",
    "en": "",
    "status": "todo"
@@ -2641,7 +2641,7 @@
    "ptr": "0x0209eebc",
    "addr": "0x0209b0bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０７　　　００７",
    "en": "",
    "status": "todo"
@@ -2653,7 +2653,7 @@
    "ptr": "0x0209eec0",
    "addr": "0x0209b09c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０８　　　００８",
    "en": "",
    "status": "todo"
@@ -2665,7 +2665,7 @@
    "ptr": "0x0209eec4",
    "addr": "0x0209b15c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　０９　　　００９",
    "en": "",
    "status": "todo"
@@ -2677,7 +2677,7 @@
    "ptr": "0x0209eec8",
    "addr": "0x0209b6fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１０　　　０１０",
    "en": "",
    "status": "todo"
@@ -2689,7 +2689,7 @@
    "ptr": "0x0209eecc",
    "addr": "0x0209b0dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１１　　　０１１",
    "en": "",
    "status": "todo"
@@ -2701,7 +2701,7 @@
    "ptr": "0x0209eed0",
    "addr": "0x0209b0fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１２　　　０１２",
    "en": "",
    "status": "todo"
@@ -2713,7 +2713,7 @@
    "ptr": "0x0209eed4",
    "addr": "0x0209b25c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１３　　　０１３",
    "en": "",
    "status": "todo"
@@ -2725,7 +2725,7 @@
    "ptr": "0x0209eed8",
    "addr": "0x0209b11c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１４　　　０１４",
    "en": "",
    "status": "todo"
@@ -2737,7 +2737,7 @@
    "ptr": "0x0209eedc",
    "addr": "0x0209af9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１５　　　０１５",
    "en": "",
    "status": "todo"
@@ -2749,7 +2749,7 @@
    "ptr": "0x0209eee0",
    "addr": "0x0209b13c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１６　　　０１６",
    "en": "",
    "status": "todo"
@@ -2761,7 +2761,7 @@
    "ptr": "0x0209eee4",
    "addr": "0x0209af5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１７　　　０１７",
    "en": "",
    "status": "todo"
@@ -2773,7 +2773,7 @@
    "ptr": "0x0209eee8",
    "addr": "0x0209b17c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１８　　　０１８",
    "en": "",
    "status": "todo"
@@ -2785,7 +2785,7 @@
    "ptr": "0x0209eeec",
    "addr": "0x0209b03c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　１９　　　０１９",
    "en": "",
    "status": "todo"
@@ -2797,7 +2797,7 @@
    "ptr": "0x0209eef0",
    "addr": "0x0209b19c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２０　　　０２０",
    "en": "",
    "status": "todo"
@@ -2809,7 +2809,7 @@
    "ptr": "0x0209eef4",
    "addr": "0x0209aa5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２１　　　０２１",
    "en": "",
    "status": "todo"
@@ -2821,7 +2821,7 @@
    "ptr": "0x0209eef8",
    "addr": "0x0209b21c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネーブルＣＧ　２２　　　０２２",
    "en": "",
    "status": "todo"
@@ -2833,7 +2833,7 @@
    "ptr": "0x0209eefc",
    "addr": "0x0209b61c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０１　　　０２３",
    "en": "",
    "status": "todo"
@@ -2845,7 +2845,7 @@
    "ptr": "0x0209ef00",
    "addr": "0x0209b23c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０２　　　０２４",
    "en": "",
    "status": "todo"
@@ -2857,7 +2857,7 @@
    "ptr": "0x0209ef04",
    "addr": "0x0209aabc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０３　　　０２５",
    "en": "",
    "status": "todo"
@@ -2869,7 +2869,7 @@
    "ptr": "0x0209ef08",
    "addr": "0x0209b27c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０４　　　０２６",
    "en": "",
    "status": "todo"
@@ -2881,7 +2881,7 @@
    "ptr": "0x0209ef0c",
    "addr": "0x0209b29c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０５　　　０２７",
    "en": "",
    "status": "todo"
@@ -2893,7 +2893,7 @@
    "ptr": "0x0209ef10",
    "addr": "0x0209b2bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０６　　　０２８",
    "en": "",
    "status": "todo"
@@ -2905,7 +2905,7 @@
    "ptr": "0x0209ef14",
    "addr": "0x0209afdc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０７　　　０２９",
    "en": "",
    "status": "todo"
@@ -2917,7 +2917,7 @@
    "ptr": "0x0209ef18",
    "addr": "0x0209b2dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０８　　　０３０",
    "en": "",
    "status": "todo"
@@ -2929,7 +2929,7 @@
    "ptr": "0x0209ef1c",
    "addr": "0x0209b2fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　０９　　　０３１",
    "en": "",
    "status": "todo"
@@ -2941,7 +2941,7 @@
    "ptr": "0x0209ef20",
    "addr": "0x0209b31c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　１０　　　０３２",
    "en": "",
    "status": "todo"
@@ -2953,7 +2953,7 @@
    "ptr": "0x0209ef24",
    "addr": "0x0209b39c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　１１　　　０３３",
    "en": "",
    "status": "todo"
@@ -2965,7 +2965,7 @@
    "ptr": "0x0209ef28",
    "addr": "0x0209b33c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット画像　１２　　　０３４",
    "en": "",
    "status": "todo"
@@ -2977,7 +2977,7 @@
    "ptr": "0x0209ef2c",
    "addr": "0x0209b35c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット新パネルＡ　　　０３５",
    "en": "",
    "status": "todo"
@@ -2989,7 +2989,7 @@
    "ptr": "0x0209ef30",
    "addr": "0x0209b37c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット新パネルＢ　　　０３６",
    "en": "",
    "status": "todo"
@@ -3001,7 +3001,7 @@
    "ptr": "0x0209ef34",
    "addr": "0x0209b53c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット新パネルＣ　　　０３７",
    "en": "",
    "status": "todo"
@@ -3013,7 +3013,7 @@
    "ptr": "0x0209ef38",
    "addr": "0x0209b3bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "スロット新パネルＤ　　　０３８",
    "en": "",
    "status": "todo"
@@ -3025,7 +3025,7 @@
    "ptr": "0x0209ef3c",
    "addr": "0x0209b3dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パズル　画像０１　　　　０３９",
    "en": "",
    "status": "todo"
@@ -3037,7 +3037,7 @@
    "ptr": "0x0209ef40",
    "addr": "0x0209b3fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パズル　画像０２　　　　０４０",
    "en": "",
    "status": "todo"
@@ -3049,7 +3049,7 @@
    "ptr": "0x0209ef44",
    "addr": "0x0209b1dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パズル　画像０３　　　　０４１",
    "en": "",
    "status": "todo"
@@ -3061,7 +3061,7 @@
    "ptr": "0x0209ef48",
    "addr": "0x0209b1fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パズル　画像０４　　　　０４２",
    "en": "",
    "status": "todo"
@@ -3073,7 +3073,7 @@
    "ptr": "0x0209ef4c",
    "addr": "0x0209b43c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱１　　　０４３",
    "en": "",
    "status": "todo"
@@ -3085,7 +3085,7 @@
    "ptr": "0x0209ef50",
    "addr": "0x0209b45c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱２　　　０４４",
    "en": "",
    "status": "todo"
@@ -3097,7 +3097,7 @@
    "ptr": "0x0209ef54",
    "addr": "0x0209b71c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ヤンデレの玉手箱３　　　０４５",
    "en": "",
    "status": "todo"
@@ -3109,7 +3109,7 @@
    "ptr": "0x0209ef58",
    "addr": "0x0209b47c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ヤンデレＣＤ　０１　　　０４６",
    "en": "",
    "status": "todo"
@@ -3121,7 +3121,7 @@
    "ptr": "0x0209ef5c",
    "addr": "0x0209ab3c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ヤンデレＣＤ　０２　　　０４７",
    "en": "",
    "status": "todo"
@@ -3133,7 +3133,7 @@
    "ptr": "0x0209ef60",
    "addr": "0x0209b49c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パチスロ攻略王０１　　　０４８",
    "en": "",
    "status": "todo"
@@ -3145,7 +3145,7 @@
    "ptr": "0x0209ef64",
    "addr": "0x0209b73c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パチスロ攻略王０２　　　０４９",
    "en": "",
    "status": "todo"
@@ -3157,7 +3157,7 @@
    "ptr": "0x0209ef68",
    "addr": "0x0209b4dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "パチスロ攻略王０３　　　０５０",
    "en": "",
    "status": "todo"
@@ -3169,7 +3169,7 @@
    "ptr": "0x0209ef6c",
    "addr": "0x0209b4fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "楓ＣＤ　０１　　　　　　０５１",
    "en": "",
    "status": "todo"
@@ -3181,7 +3181,7 @@
    "ptr": "0x0209ef70",
    "addr": "0x0209b51c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "楓ＣＤ　０２　　　　　　０５２",
    "en": "",
    "status": "todo"
@@ -3193,7 +3193,7 @@
    "ptr": "0x0209ef74",
    "addr": "0x0209aa9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "桜ＣＤ　０１　　　　　　０５３",
    "en": "",
    "status": "todo"
@@ -3205,7 +3205,7 @@
    "ptr": "0x0209ef78",
    "addr": "0x0209b55c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "桜ＣＤ　０２　　　　　　０５４",
    "en": "",
    "status": "todo"
@@ -3217,7 +3217,7 @@
    "ptr": "0x0209ef7c",
    "addr": "0x0209b57c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "亜沙ＣＤ　０１　　　　　０５５",
    "en": "",
    "status": "todo"
@@ -3229,7 +3229,7 @@
    "ptr": "0x0209ef80",
    "addr": "0x0209b59c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "亜沙ＣＤ　０２　　　　　０５６",
    "en": "",
    "status": "todo"
@@ -3241,7 +3241,7 @@
    "ptr": "0x0209ef84",
    "addr": "0x0209ad9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "プリムラＣＤ　０１　　　０５７",
    "en": "",
    "status": "todo"
@@ -3253,7 +3253,7 @@
    "ptr": "0x0209ef88",
    "addr": "0x0209b5bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "プリムラＣＤ　０２　　　０５８",
    "en": "",
    "status": "todo"
@@ -3265,7 +3265,7 @@
    "ptr": "0x0209ef8c",
    "addr": "0x0209b5dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "撫子ＣＤ　０１　　　　　０５９",
    "en": "",
    "status": "todo"
@@ -3277,7 +3277,7 @@
    "ptr": "0x0209ef90",
    "addr": "0x0209b5fc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "撫子ＣＤ　０２　　　　　０６０",
    "en": "",
    "status": "todo"
@@ -3289,7 +3289,7 @@
    "ptr": "0x0209ef94",
    "addr": "0x0209af7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "麻弓ＣＤ　０１　　　　　０６１",
    "en": "",
    "status": "todo"
@@ -3301,7 +3301,7 @@
    "ptr": "0x0209ef98",
    "addr": "0x0209b63c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "麻弓ＣＤ　０２　　　　　０６２",
    "en": "",
    "status": "todo"
@@ -3313,7 +3313,7 @@
    "ptr": "0x0209ef9c",
    "addr": "0x0209b65c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "樹ＣＤ　０１　　　　　　０６３",
    "en": "",
    "status": "todo"
@@ -3325,7 +3325,7 @@
    "ptr": "0x0209efa0",
    "addr": "0x0209b67c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "樹ＣＤ　０２　　　　　　０６４",
    "en": "",
    "status": "todo"
@@ -3337,7 +3337,7 @@
    "ptr": "0x0209efa4",
    "addr": "0x0209afbc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "シアＣＤ　０１　　　　　０６５",
    "en": "",
    "status": "todo"
@@ -3349,7 +3349,7 @@
    "ptr": "0x0209efa8",
    "addr": "0x0209b69c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "シアＣＤ　０２　　　　　０６６",
    "en": "",
    "status": "todo"
@@ -3361,7 +3361,7 @@
    "ptr": "0x0209efac",
    "addr": "0x0209b6bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネリネＣＤ　０１　　　　０６７",
    "en": "",
    "status": "todo"
@@ -3373,7 +3373,7 @@
    "ptr": "0x0209efb0",
    "addr": "0x0209b6dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ネリネＣＤ　０２　　　　０６８",
    "en": "",
    "status": "todo"
@@ -3385,7 +3385,7 @@
    "ptr": "0x0209efb4",
    "addr": "0x0209af1c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "カレハＣＤ　０１　　　　０６９",
    "en": "",
    "status": "todo"
@@ -3397,7 +3397,7 @@
    "ptr": "0x0209efb8",
    "addr": "0x0209ac1c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "カレハＣＤ　０２　　　　０７０",
    "en": "",
    "status": "todo"
@@ -3409,7 +3409,7 @@
    "ptr": "0x0209efbc",
    "addr": "0x0209aefc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "亜麻ＣＤ　０１　　　　　０７１",
    "en": "",
    "status": "todo"
@@ -3421,7 +3421,7 @@
    "ptr": "0x0209efc0",
    "addr": "0x0209abfc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "亜麻ＣＤ　０２　　　　　０７２",
    "en": "",
    "status": "todo"
@@ -3433,7 +3433,7 @@
    "ptr": "0x0209efc4",
    "addr": "0x0209af3c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "セージＣＤ　０１　　　　０７３",
    "en": "",
    "status": "todo"
@@ -3445,7 +3445,7 @@
    "ptr": "0x0209efc8",
    "addr": "0x0209abdc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "セージＣＤ　０２　　　　０７４",
    "en": "",
    "status": "todo"
@@ -3457,7 +3457,7 @@
    "ptr": "0x0209efcc",
    "addr": "0x0209abbc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "紅葉ＣＤ　０１　　　　　０７５",
    "en": "",
    "status": "todo"
@@ -3469,7 +3469,7 @@
    "ptr": "0x0209efd0",
    "addr": "0x0209aa7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "紅葉ＣＤ　０２　　　　　０７６",
    "en": "",
    "status": "todo"
@@ -3481,7 +3481,7 @@
    "ptr": "0x0209efd4",
    "addr": "0x0209b05c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "幹夫ＣＤ　０１　　　　　０７７",
    "en": "",
    "status": "todo"
@@ -3493,7 +3493,7 @@
    "ptr": "0x0209efd8",
    "addr": "0x0209ab9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "幹夫ＣＤ　０２　　　　　０７８",
    "en": "",
    "status": "todo"
@@ -3505,7 +3505,7 @@
    "ptr": "0x0209efdc",
    "addr": "0x0209aebc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "稟ＣＤ　０１　　　　　　０７９",
    "en": "",
    "status": "todo"
@@ -3517,7 +3517,7 @@
    "ptr": "0x0209efe0",
    "addr": "0x0209ab7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "稟ＣＤ　０２　　　　　　０８０",
    "en": "",
    "status": "todo"
@@ -3529,7 +3529,7 @@
    "ptr": "0x0209efe4",
    "addr": "0x0209aedc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "神王ＣＤ　０１　　　　　０８１",
    "en": "",
    "status": "todo"
@@ -3541,7 +3541,7 @@
    "ptr": "0x0209efe8",
    "addr": "0x0209aadc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "神王ＣＤ　０２　　　　　０８２",
    "en": "",
    "status": "todo"
@@ -3553,7 +3553,7 @@
    "ptr": "0x0209efec",
    "addr": "0x0209aafc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "魔王ＣＤ　０１　　　　　０８３",
    "en": "",
    "status": "todo"
@@ -3565,7 +3565,7 @@
    "ptr": "0x0209eff0",
    "addr": "0x0209ab1c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "魔王ＣＤ　０２　　　　　０８４",
    "en": "",
    "status": "todo"
@@ -3577,7 +3577,7 @@
    "ptr": "0x0209eff4",
    "addr": "0x0209ae9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ツボミＣＤ　０１　　　　０８５",
    "en": "",
    "status": "todo"
@@ -3589,7 +3589,7 @@
    "ptr": "0x0209eff8",
    "addr": "0x0209ab5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "ツボミＣＤ　０２　　　　０８６",
    "en": "",
    "status": "todo"
@@ -3601,7 +3601,7 @@
    "ptr": "0x0209effc",
    "addr": "0x0209ac3c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　楓　　　　　　０８７",
    "en": "",
    "status": "todo"
@@ -3613,7 +3613,7 @@
    "ptr": "0x0209f000",
    "addr": "0x0209ac5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　桜　　　　　　０８８",
    "en": "",
    "status": "todo"
@@ -3625,7 +3625,7 @@
    "ptr": "0x0209f004",
    "addr": "0x0209ae7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　亜沙　　　　　０８９",
    "en": "",
    "status": "todo"
@@ -3637,7 +3637,7 @@
    "ptr": "0x0209f008",
    "addr": "0x0209ac7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　プリムラ　　　０９０",
    "en": "",
    "status": "todo"
@@ -3649,7 +3649,7 @@
    "ptr": "0x0209f00c",
    "addr": "0x0209ac9c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　撫子　　　　　０９１",
    "en": "",
    "status": "todo"
@@ -3661,7 +3661,7 @@
    "ptr": "0x0209f010",
    "addr": "0x0209acbc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　麻弓　　　　　０９２",
    "en": "",
    "status": "todo"
@@ -3673,7 +3673,7 @@
    "ptr": "0x0209f014",
    "addr": "0x0209ae5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　樹　　　　　　０９３",
    "en": "",
    "status": "todo"
@@ -3685,7 +3685,7 @@
    "ptr": "0x0209f018",
    "addr": "0x0209acdc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　シア　　　　　０９４",
    "en": "",
    "status": "todo"
@@ -3697,7 +3697,7 @@
    "ptr": "0x0209f01c",
    "addr": "0x0209acfc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　ネリネ　　　　０９５",
    "en": "",
    "status": "todo"
@@ -3709,7 +3709,7 @@
    "ptr": "0x0209f020",
    "addr": "0x0209ad1c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　カレハ　　　　０９６",
    "en": "",
    "status": "todo"
@@ -3721,7 +3721,7 @@
    "ptr": "0x0209f024",
    "addr": "0x0209ae3c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　亜麻　　　　　０９７",
    "en": "",
    "status": "todo"
@@ -3733,7 +3733,7 @@
    "ptr": "0x0209f028",
    "addr": "0x0209ad3c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　セージ　　　　０９８",
    "en": "",
    "status": "todo"
@@ -3745,7 +3745,7 @@
    "ptr": "0x0209f02c",
    "addr": "0x0209ad5c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　紅葉　　　　　０９９",
    "en": "",
    "status": "todo"
@@ -3757,7 +3757,7 @@
    "ptr": "0x0209f030",
    "addr": "0x0209ad7c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　幹夫　　　　　１００",
    "en": "",
    "status": "todo"
@@ -3769,7 +3769,7 @@
    "ptr": "0x0209f034",
    "addr": "0x0209ae1c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　稟　　　　　　１０１",
    "en": "",
    "status": "todo"
@@ -3781,7 +3781,7 @@
    "ptr": "0x0209f038",
    "addr": "0x0209adbc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　神王　　　　　１０２",
    "en": "",
    "status": "todo"
@@ -3793,7 +3793,7 @@
    "ptr": "0x0209f03c",
    "addr": "0x0209addc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　魔王　　　　　１０３",
    "en": "",
    "status": "todo"
@@ -3805,7 +3805,7 @@
    "ptr": "0x0209f040",
    "addr": "0x0209adfc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_title",
    "jp": "目覚まし　ツボミ　　　　１０４",
    "en": "",
    "status": "todo"
@@ -3817,7 +3817,7 @@
    "ptr": "0x0209f044",
    "addr": "0x0209a4ac",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０１　　　",
    "en": "",
    "status": "todo"
@@ -3829,7 +3829,7 @@
    "ptr": "0x0209f048",
    "addr": "0x0209a5b0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０２　　　",
    "en": "",
    "status": "todo"
@@ -3841,7 +3841,7 @@
    "ptr": "0x0209f04c",
    "addr": "0x0209a4fa",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０３　　　",
    "en": "",
    "status": "todo"
@@ -3853,7 +3853,7 @@
    "ptr": "0x0209f050",
    "addr": "0x0209a9c0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０４　　　",
    "en": "",
    "status": "todo"
@@ -3865,7 +3865,7 @@
    "ptr": "0x0209f054",
    "addr": "0x0209a222",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０５　　　",
    "en": "",
    "status": "todo"
@@ -3877,7 +3877,7 @@
    "ptr": "0x0209f058",
    "addr": "0x0209a5ca",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０６　　　",
    "en": "",
    "status": "todo"
@@ -3889,7 +3889,7 @@
    "ptr": "0x0209f05c",
    "addr": "0x0209a972",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０７　　　",
    "en": "",
    "status": "todo"
@@ -3901,7 +3901,7 @@
    "ptr": "0x0209f060",
    "addr": "0x0209a784",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０８　　　",
    "en": "",
    "status": "todo"
@@ -3913,7 +3913,7 @@
    "ptr": "0x0209f064",
    "addr": "0x0209a270",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　０９　　　",
    "en": "",
    "status": "todo"
@@ -3925,7 +3925,7 @@
    "ptr": "0x0209f068",
    "addr": "0x02099fcc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１０　　　",
    "en": "",
    "status": "todo"
@@ -3937,7 +3937,7 @@
    "ptr": "0x0209f06c",
    "addr": "0x0209a28a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１１　　　",
    "en": "",
    "status": "todo"
@@ -3949,7 +3949,7 @@
    "ptr": "0x0209f070",
    "addr": "0x0209a618",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１２　　　",
    "en": "",
    "status": "todo"
@@ -3961,7 +3961,7 @@
    "ptr": "0x0209f074",
    "addr": "0x0209a1ba",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１３　　　",
    "en": "",
    "status": "todo"
@@ -3973,7 +3973,7 @@
    "ptr": "0x0209f078",
    "addr": "0x0209a256",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１４　　　",
    "en": "",
    "status": "todo"
@@ -3985,7 +3985,7 @@
    "ptr": "0x0209f07c",
    "addr": "0x0209a8bc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１５　　　",
    "en": "",
    "status": "todo"
@@ -3997,7 +3997,7 @@
    "ptr": "0x0209f080",
    "addr": "0x0209a492",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１６　　　",
    "en": "",
    "status": "todo"
@@ -4009,7 +4009,7 @@
    "ptr": "0x0209f084",
    "addr": "0x0209a666",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１７　　　",
    "en": "",
    "status": "todo"
@@ -4021,7 +4021,7 @@
    "ptr": "0x0209f088",
    "addr": "0x0209a186",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１８　　　",
    "en": "",
    "status": "todo"
@@ -4033,7 +4033,7 @@
    "ptr": "0x0209f08c",
    "addr": "0x0209aa28",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　１９　　　",
    "en": "",
    "status": "todo"
@@ -4045,7 +4045,7 @@
    "ptr": "0x0209f090",
    "addr": "0x0209a0b6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２０　　　",
    "en": "",
    "status": "todo"
@@ -4057,7 +4057,7 @@
    "ptr": "0x0209f094",
    "addr": "0x0209a23c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２１　　　",
    "en": "",
    "status": "todo"
@@ -4069,7 +4069,7 @@
    "ptr": "0x0209f098",
    "addr": "0x0209a152",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネーブルＣＧ　２２　　　",
    "en": "",
    "status": "todo"
@@ -4081,7 +4081,7 @@
    "ptr": "0x0209f09c",
    "addr": "0x0209a3c2",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０１　　　",
    "en": "",
    "status": "todo"
@@ -4093,7 +4093,7 @@
    "ptr": "0x0209f0a0",
    "addr": "0x0209a8a2",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０２　　　",
    "en": "",
    "status": "todo"
@@ -4105,7 +4105,7 @@
    "ptr": "0x0209f0a4",
    "addr": "0x0209a2d8",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０３　　　",
    "en": "",
    "status": "todo"
@@ -4117,7 +4117,7 @@
    "ptr": "0x0209f0a8",
    "addr": "0x0209a35a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０４　　　",
    "en": "",
    "status": "todo"
@@ -4129,7 +4129,7 @@
    "ptr": "0x0209f0ac",
    "addr": "0x0209a2f2",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０５　　　",
    "en": "",
    "status": "todo"
@@ -4141,7 +4141,7 @@
    "ptr": "0x0209f0b0",
    "addr": "0x0209a7b8",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０６　　　",
    "en": "",
    "status": "todo"
@@ -4153,7 +4153,7 @@
    "ptr": "0x0209f0b4",
    "addr": "0x0209a702",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０７　　　",
    "en": "",
    "status": "todo"
@@ -4165,7 +4165,7 @@
    "ptr": "0x0209f0b8",
    "addr": "0x0209a5e4",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０８　　　",
    "en": "",
    "status": "todo"
@@ -4177,7 +4177,7 @@
    "ptr": "0x0209f0bc",
    "addr": "0x0209a736",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　０９　　　",
    "en": "",
    "status": "todo"
@@ -4189,7 +4189,7 @@
    "ptr": "0x0209f0c0",
    "addr": "0x0209a09c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　１０　　　",
    "en": "",
    "status": "todo"
@@ -4201,7 +4201,7 @@
    "ptr": "0x0209f0c4",
    "addr": "0x0209a820",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　１１　　　",
    "en": "",
    "status": "todo"
@@ -4213,7 +4213,7 @@
    "ptr": "0x0209f0c8",
    "addr": "0x0209a7ec",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット画像　１２　　　",
    "en": "",
    "status": "todo"
@@ -4225,7 +4225,7 @@
    "ptr": "0x0209f0cc",
    "addr": "0x0209a138",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット新パネルＡ　　　",
    "en": "",
    "status": "todo"
@@ -4237,7 +4237,7 @@
    "ptr": "0x0209f0d0",
    "addr": "0x0209a3f6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット新パネルＢ　　　",
    "en": "",
    "status": "todo"
@@ -4249,7 +4249,7 @@
    "ptr": "0x0209f0d4",
    "addr": "0x0209a64c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット新パネルＣ　　　",
    "en": "",
    "status": "todo"
@@ -4261,7 +4261,7 @@
    "ptr": "0x0209f0d8",
    "addr": "0x0209a1d4",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "スロット新パネルＤ　　　",
    "en": "",
    "status": "todo"
@@ -4273,7 +4273,7 @@
    "ptr": "0x0209f0dc",
    "addr": "0x0209a888",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パズル　画像０１　　　　",
    "en": "",
    "status": "todo"
@@ -4285,7 +4285,7 @@
    "ptr": "0x0209f0e0",
    "addr": "0x0209a750",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パズル　画像０２　　　　",
    "en": "",
    "status": "todo"
@@ -4297,7 +4297,7 @@
    "ptr": "0x0209f0e4",
    "addr": "0x0209aa42",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パズル　画像０３　　　　",
    "en": "",
    "status": "todo"
@@ -4309,7 +4309,7 @@
    "ptr": "0x0209f0e8",
    "addr": "0x0209a596",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パズル　画像０４　　　　",
    "en": "",
    "status": "todo"
@@ -4321,7 +4321,7 @@
    "ptr": "0x0209f0ec",
    "addr": "0x0209aa0e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱１　　　",
    "en": "",
    "status": "todo"
@@ -4333,7 +4333,7 @@
    "ptr": "0x0209f0f0",
    "addr": "0x0209a374",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱２　　　",
    "en": "",
    "status": "todo"
@@ -4345,7 +4345,7 @@
    "ptr": "0x0209f0f4",
    "addr": "0x0209a11e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ヤンデレの玉手箱３　　　",
    "en": "",
    "status": "todo"
@@ -4357,7 +4357,7 @@
    "ptr": "0x0209f0f8",
    "addr": "0x0209a104",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ヤンデレＣＤ　０１　　　",
    "en": "",
    "status": "todo"
@@ -4369,7 +4369,7 @@
    "ptr": "0x0209f0fc",
    "addr": "0x0209a3dc",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ヤンデレＣＤ　０２　　　",
    "en": "",
    "status": "todo"
@@ -4381,7 +4381,7 @@
    "ptr": "0x0209f100",
    "addr": "0x0209a71c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パチスロ攻略王０１　　　",
    "en": "",
    "status": "todo"
@@ -4393,7 +4393,7 @@
    "ptr": "0x0209f104",
    "addr": "0x0209a8f0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パチスロ攻略王０２　　　",
    "en": "",
    "status": "todo"
@@ -4405,7 +4405,7 @@
    "ptr": "0x0209f108",
    "addr": "0x0209a93e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "パチスロ攻略王０３　　　",
    "en": "",
    "status": "todo"
@@ -4417,7 +4417,7 @@
    "ptr": "0x0209f10c",
    "addr": "0x0209a958",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "楓ＣＤ　０１　　　　　　",
    "en": "",
    "status": "todo"
@@ -4429,7 +4429,7 @@
    "ptr": "0x0209f110",
    "addr": "0x0209a9a6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "楓ＣＤ　０２　　　　　　",
    "en": "",
    "status": "todo"
@@ -4441,7 +4441,7 @@
    "ptr": "0x0209f114",
    "addr": "0x0209a9da",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "桜ＣＤ　０１　　　　　　",
    "en": "",
    "status": "todo"
@@ -4453,7 +4453,7 @@
    "ptr": "0x0209f118",
    "addr": "0x0209a478",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "桜ＣＤ　０２　　　　　　",
    "en": "",
    "status": "todo"
@@ -4465,7 +4465,7 @@
    "ptr": "0x0209f11c",
    "addr": "0x0209a034",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "亜沙ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4477,7 +4477,7 @@
    "ptr": "0x0209f120",
    "addr": "0x0209a42a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "亜沙ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4489,7 +4489,7 @@
    "ptr": "0x0209f124",
    "addr": "0x0209a57c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "プリムラＣＤ　０１　　　",
    "en": "",
    "status": "todo"
@@ -4501,7 +4501,7 @@
    "ptr": "0x0209f128",
    "addr": "0x0209a52e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "プリムラＣＤ　０２　　　",
    "en": "",
    "status": "todo"
@@ -4513,7 +4513,7 @@
    "ptr": "0x0209f12c",
    "addr": "0x0209a548",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "撫子ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4525,7 +4525,7 @@
    "ptr": "0x0209f130",
    "addr": "0x0209a082",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "撫子ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4537,7 +4537,7 @@
    "ptr": "0x0209f134",
    "addr": "0x0209a000",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "麻弓ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4549,7 +4549,7 @@
    "ptr": "0x0209f138",
    "addr": "0x0209a632",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "麻弓ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4561,7 +4561,7 @@
    "ptr": "0x0209f13c",
    "addr": "0x0209a2a4",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "樹ＣＤ　０１　　　　　　",
    "en": "",
    "status": "todo"
@@ -4573,7 +4573,7 @@
    "ptr": "0x0209f140",
    "addr": "0x0209a0ea",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "樹ＣＤ　０２　　　　　　",
    "en": "",
    "status": "todo"
@@ -4585,7 +4585,7 @@
    "ptr": "0x0209f144",
    "addr": "0x0209a680",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "シアＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4597,7 +4597,7 @@
    "ptr": "0x0209f148",
    "addr": "0x0209a01a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "シアＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4609,7 +4609,7 @@
    "ptr": "0x0209f14c",
    "addr": "0x0209a6ce",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネリネＣＤ　０１　　　　",
    "en": "",
    "status": "todo"
@@ -4621,7 +4621,7 @@
    "ptr": "0x0209f150",
    "addr": "0x0209a6e8",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ネリネＣＤ　０２　　　　",
    "en": "",
    "status": "todo"
@@ -4633,7 +4633,7 @@
    "ptr": "0x0209f154",
    "addr": "0x0209a0d0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "カレハＣＤ　０１　　　　",
    "en": "",
    "status": "todo"
@@ -4645,7 +4645,7 @@
    "ptr": "0x0209f158",
    "addr": "0x0209a30c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "カレハＣＤ　０２　　　　",
    "en": "",
    "status": "todo"
@@ -4657,7 +4657,7 @@
    "ptr": "0x0209f15c",
    "addr": "0x0209a562",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "亜麻ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4669,7 +4669,7 @@
    "ptr": "0x0209f160",
    "addr": "0x0209a86e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "亜麻ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4681,7 +4681,7 @@
    "ptr": "0x0209f164",
    "addr": "0x0209a76a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "セージＣＤ　０１　　　　",
    "en": "",
    "status": "todo"
@@ -4693,7 +4693,7 @@
    "ptr": "0x0209f168",
    "addr": "0x02099fe6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "セージＣＤ　０２　　　　",
    "en": "",
    "status": "todo"
@@ -4705,7 +4705,7 @@
    "ptr": "0x0209f16c",
    "addr": "0x0209a326",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "紅葉ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4717,7 +4717,7 @@
    "ptr": "0x0209f170",
    "addr": "0x0209a6b4",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "紅葉ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4729,7 +4729,7 @@
    "ptr": "0x0209f174",
    "addr": "0x0209a514",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "幹夫ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4741,7 +4741,7 @@
    "ptr": "0x0209f178",
    "addr": "0x0209a38e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "幹夫ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4753,7 +4753,7 @@
    "ptr": "0x0209f17c",
    "addr": "0x0209a3a8",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "稟ＣＤ　０１　　　　　　",
    "en": "",
    "status": "todo"
@@ -4765,7 +4765,7 @@
    "ptr": "0x0209f180",
    "addr": "0x0209a90a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "稟ＣＤ　０２　　　　　　",
    "en": "",
    "status": "todo"
@@ -4777,7 +4777,7 @@
    "ptr": "0x0209f184",
    "addr": "0x0209a410",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "神王ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4789,7 +4789,7 @@
    "ptr": "0x0209f188",
    "addr": "0x0209a45e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "神王ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4801,7 +4801,7 @@
    "ptr": "0x0209f18c",
    "addr": "0x0209a068",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "魔王ＣＤ　０１　　　　　",
    "en": "",
    "status": "todo"
@@ -4813,7 +4813,7 @@
    "ptr": "0x0209f190",
    "addr": "0x0209a98c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "魔王ＣＤ　０２　　　　　",
    "en": "",
    "status": "todo"
@@ -4825,7 +4825,7 @@
    "ptr": "0x0209f194",
    "addr": "0x0209a924",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ツボミＣＤ　０１　　　　",
    "en": "",
    "status": "todo"
@@ -4837,7 +4837,7 @@
    "ptr": "0x0209f198",
    "addr": "0x0209a16c",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "ツボミＣＤ　０２　　　　",
    "en": "",
    "status": "todo"
@@ -4849,7 +4849,7 @@
    "ptr": "0x0209f19c",
    "addr": "0x0209a854",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　楓　　　　　　",
    "en": "",
    "status": "todo"
@@ -4861,7 +4861,7 @@
    "ptr": "0x0209f1a0",
    "addr": "0x0209a83a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　桜　　　　　　",
    "en": "",
    "status": "todo"
@@ -4873,7 +4873,7 @@
    "ptr": "0x0209f1a4",
    "addr": "0x0209a340",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　亜沙　　　　　",
    "en": "",
    "status": "todo"
@@ -4885,7 +4885,7 @@
    "ptr": "0x0209f1a8",
    "addr": "0x0209a8d6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　プリムラ　　　",
    "en": "",
    "status": "todo"
@@ -4897,7 +4897,7 @@
    "ptr": "0x0209f1ac",
    "addr": "0x0209a79e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　撫子　　　　　",
    "en": "",
    "status": "todo"
@@ -4909,7 +4909,7 @@
    "ptr": "0x0209f1b0",
    "addr": "0x0209a1a0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　麻弓　　　　　",
    "en": "",
    "status": "todo"
@@ -4921,7 +4921,7 @@
    "ptr": "0x0209f1b4",
    "addr": "0x0209a4e0",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　樹　　　　　　",
    "en": "",
    "status": "todo"
@@ -4933,7 +4933,7 @@
    "ptr": "0x0209f1b8",
    "addr": "0x0209a7d2",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　シア　　　　　",
    "en": "",
    "status": "todo"
@@ -4945,7 +4945,7 @@
    "ptr": "0x0209f1bc",
    "addr": "0x0209a4c6",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　ネリネ　　　　",
    "en": "",
    "status": "todo"
@@ -4957,7 +4957,7 @@
    "ptr": "0x0209f1c0",
    "addr": "0x0209a1ee",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　カレハ　　　　",
    "en": "",
    "status": "todo"
@@ -4969,7 +4969,7 @@
    "ptr": "0x0209f1c4",
    "addr": "0x0209a9f4",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　亜麻　　　　　",
    "en": "",
    "status": "todo"
@@ -4981,7 +4981,7 @@
    "ptr": "0x0209f1c8",
    "addr": "0x0209a04e",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　セージ　　　　",
    "en": "",
    "status": "todo"
@@ -4993,7 +4993,7 @@
    "ptr": "0x0209f1cc",
    "addr": "0x0209a69a",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　紅葉　　　　　",
    "en": "",
    "status": "todo"
@@ -5005,7 +5005,7 @@
    "ptr": "0x0209f1d0",
    "addr": "0x0209a2be",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　幹夫　　　　　",
    "en": "",
    "status": "todo"
@@ -5017,7 +5017,7 @@
    "ptr": "0x0209f1d4",
    "addr": "0x0209a5fe",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　稟　　　　　　",
    "en": "",
    "status": "todo"
@@ -5029,7 +5029,7 @@
    "ptr": "0x0209f1d8",
    "addr": "0x0209a806",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　神王　　　　　",
    "en": "",
    "status": "todo"
@@ -5041,7 +5041,7 @@
    "ptr": "0x0209f1dc",
    "addr": "0x0209a444",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　魔王　　　　　",
    "en": "",
    "status": "todo"
@@ -5053,7 +5053,7 @@
    "ptr": "0x0209f1e0",
    "addr": "0x0209a208",
    "speaker": "",
-   "box": "mg_prize_desc",
+   "box": "mg_prize_list",
    "jp": "目覚まし　ツボミ　　　　",
    "en": "",
    "status": "todo"

@@ -28,13 +28,17 @@ Each of the 240 entries is LZ10-compressed.
   - `0x0090..0x0090 + 4*line_count`: `u32` offsets for each line, relative to **`0x880`**.
   - `0x0080 + sub_off`: `n_sub` choice sub-tables (`0x20`-byte stride: `u32 line_ref` + `u32` offsets relative to **`0x880`**, zero-padded).
   - **`0x0880..EOF`**: starts with a label offset table (`h0 = u32[0x880]`, `hdrs = u32[0x880..0x880+h0]`, offsets relative to `0x880`), followed by the bytecode/text stream.
+  - `0x880` is hardcoded in OV9_0 (buffer + `0x80` + `0x800`), so it stays put and blocks grow after it. All 480 labels fall
+    on a segment boundary; the `u32` after a choice is a label index `<< 16`, not an offset (`tests/test_insert.py`).
+  - Blocks are unpacked into one fixed buffer, allocated at OV9_0 `0x020734a4`: `0x8800` bytes (largest Japanese block:
+    `sc[1]`, 33,474), raised to `0xc000` by `tools/engine.py`. The build fails if a block outgrows it.
 
 ### Verified Line Structure & OV9_0 Script VM Opcodes
 Every line starts at `0x880 + line_ptr[i]` with:
 `0xfff0 <line_id> <speaker_glyphs...> 0xffff <text_and_newlines...> <0xfffb | 0xfffd>`
 - `15,885` lines end with `0xfffb` (normal page wait) + `128` end with `0xfffd` (choice prompt) = **`16,013`** exact match.
 - Inside a line's body text, **`0xfffe`** (newline, 49,964 occurrences) is the **only** control code; all other `0xffxx` opcodes sit outside lines.
-- OV9_0 dispatches `0xff26..0xffff` via a jump table at **`0x02075e88`** (`add pc, pc, r0, lsl #2`, `r0 = op - 0xff26`, `cmp r0, #0xd9`). Default branch (`0x020787d4`) draws a glyph (with special handling for `0x0d80`).
+- OV9_0 dispatches `0xff26..0xffff` via a jump table whose entries start at **`0x02075e90`** (branch at `0x02075e88`: `add pc, pc, r0, lsl #2`, `r0 = op - 0xff26`, `cmp r0, #0xd9`). Default branch (`0x020787d4`) draws a glyph (with special handling for `0x0d80`).
 - Exact byte lengths of all 49 used opcodes (incl. opcode word, verified by `tools/extract.py` `check_sc_coverage()` with 0 unhandled bytes across 1,390,304 B):
   - Variable (`0xffff`-terminated): `0xff2b`, `0xffde`; line record: `0xfff0`.
   - 2 B (1 w): `0xffb4`, `0xffda`, `0xffed`, `0xffee`, `0xfffb`, `0xfffc`, `0xfffd`, `0xfffe`, `0xffff`.
@@ -58,12 +62,16 @@ All encoded in the same 16-bit JIS glyph index format, terminated by `0xffff`:
 - **OV9_0** (`script/exe/ov0.json`, 5 entries):
   - `voice_prompts` @ `0x020a59a8` (5): voice-recognition prompt strings.
 - **OV9_1** (`script/exe/ov1.json`, 243 entries):
-  - `keywords` @ `0x020ab998` (243): Keyword / Really! Zone strings.
+  - `keywords` @ `0x020ab998` (243): scene titles in the save and load slots, index = `sc.bin` block (**verified**:
+    a save in block 10 shows entry 10). When the slot's byte `+0xe` is `0xc`, the title is entry
+    238 + byte `+0x12` instead (`0x020a9938`; **guess**: a save made between days, in app 12). The table name is historic.
 - **OV9_3** (`script/exe/ov3.json`, 57 entries):
   - `omake_profiles` @ `0x02096cac` (57): character profiles (stats & bios).
 - **OV9_4** (`script/exe/ov4.json`, 417 entries):
   - `mg_result_a/b/c/d` @ `0x0209e960`, `0x0209eb04`, `0x0209ebd8`, `0x0209ec60` (3 each, 4 separate copies).
   - `mg_cheer_dash` @ `0x0209e9cc` (70), `mg_cheer_cook` @ `0x0209eb68` (20): minigame cheering lines.
-  - `mg_prize_ui` @ `0x0209ecb8` (3), `mg_prize_desc` @ `0x0209ed04` (312): prize exchange UI & descriptions.
+  - `mg_prize_ui` @ `0x0209ecb8` (3): locked description, exchange question with yes/no rows, locked name.
+  - `mg_prize_desc` @ `0x0209ed04` (312 = 104 prizes x 3): `000..103` descriptions, `104..207` names in the title bar,
+    `208..311` the same names in the shop list.
 - **OV9_2, 5, 6, 7, 8**: 0 glyph strings found.
 - **Note**: `data/dic/dic_*.txt` (10 files) are Shift-JIS hiragana speech-recognition phrases for the DS mic minigames (leave untranslated / JP acoustic models in `data/lang/`).

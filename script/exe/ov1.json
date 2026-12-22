@@ -4,7 +4,7 @@
   "tables": [
    {
     "name": "keywords",
-    "box": "keyword",
+    "box": "slot_title",
     "ptr_va": "0x020ab998",
     "count": 243
    }
@@ -19,7 +19,7 @@
    "ptr": "0x020ab998",
    "addr": "0x020aabe6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "夏の終わりの桜",
    "en": "",
    "status": "todo"
@@ -31,7 +31,7 @@
    "ptr": "0x020ab99c",
    "addr": "0x020aaaf6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "魔力制御実験",
    "en": "",
    "status": "todo"
@@ -43,7 +43,7 @@
    "ptr": "0x020ab9a0",
    "addr": "0x020ab042",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界へようこそ",
    "en": "",
    "status": "todo"
@@ -55,7 +55,7 @@
    "ptr": "0x020ab9a4",
    "addr": "0x020aa93a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "入学式の朝",
    "en": "",
    "status": "todo"
@@ -67,7 +67,7 @@
    "ptr": "0x020ab9a8",
    "addr": "0x020ab262",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "嘘だと言ってよハニー",
    "en": "",
    "status": "todo"
@@ -79,7 +79,7 @@
    "ptr": "0x020ab9ac",
    "addr": "0x020ab2fc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "リアリーにも程がある",
    "en": "",
    "status": "todo"
@@ -91,7 +91,7 @@
    "ptr": "0x020ab9b0",
    "addr": "0x020ab44c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "人類失格なのですよー！",
    "en": "",
    "status": "todo"
@@ -103,7 +103,7 @@
    "ptr": "0x020ab9b4",
    "addr": "0x020aae90",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "再会はバーベナで",
    "en": "",
    "status": "todo"
@@ -115,7 +115,7 @@
    "ptr": "0x020ab9b8",
    "addr": "0x020aa8fe",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "亜沙降臨",
    "en": "",
    "status": "todo"
@@ -127,7 +127,7 @@
    "ptr": "0x020ab9bc",
    "addr": "0x020ab278",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "その一言が聞きたくて",
    "en": "",
    "status": "todo"
@@ -139,7 +139,7 @@
    "ptr": "0x020ab9c0",
    "addr": "0x020aa98e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "Ｋ３登場！",
    "en": "",
    "status": "todo"
@@ -151,7 +151,7 @@
    "ptr": "0x020ab9c4",
    "addr": "0x020aae12",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "世にも幸せな衝突",
    "en": "",
    "status": "todo"
@@ -163,7 +163,7 @@
    "ptr": "0x020ab9c8",
    "addr": "0x020aacd6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "遊びに行こうよ",
    "en": "",
    "status": "todo"
@@ -175,7 +175,7 @@
    "ptr": "0x020ab9cc",
    "addr": "0x020aaaa2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "美女＜美少女",
    "en": "",
    "status": "todo"
@@ -187,7 +187,7 @@
    "ptr": "0x020ab9d0",
    "addr": "0x020ab720",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "中継地点はゲームセンター",
    "en": "",
    "status": "todo"
@@ -199,7 +199,7 @@
    "ptr": "0x020ab9d4",
    "addr": "0x020aaa6a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ＶＳ・Ｋ３？",
    "en": "",
    "status": "todo"
@@ -211,7 +211,7 @@
    "ptr": "0x020ab9d8",
    "addr": "0x020ab2a4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "彼ら、潜入工作同好会",
    "en": "",
    "status": "todo"
@@ -223,7 +223,7 @@
    "ptr": "0x020ab9dc",
    "addr": "0x020aa8c2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜の記憶",
    "en": "",
    "status": "todo"
@@ -235,7 +235,7 @@
    "ptr": "0x020ab9e0",
    "addr": "0x020aa926",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜の再会",
    "en": "",
    "status": "todo"
@@ -247,7 +247,7 @@
    "ptr": "0x020ab9e4",
    "addr": "0x020ab2ba",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "きっといっぱいの幸せ",
    "en": "",
    "status": "todo"
@@ -259,7 +259,7 @@
    "ptr": "0x020ab9e8",
    "addr": "0x020ab73a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "プリムラブラブララブ騒動",
    "en": "",
    "status": "todo"
@@ -271,7 +271,7 @@
    "ptr": "0x020ab9ec",
    "addr": "0x020aaa78",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "紫色の少女達",
    "en": "",
    "status": "todo"
@@ -283,7 +283,7 @@
    "ptr": "0x020ab9f0",
    "addr": "0x020aaa1e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "子猫の来訪",
    "en": "",
    "status": "todo"
@@ -295,7 +295,7 @@
    "ptr": "0x020ab9f4",
    "addr": "0x020aae36",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "黒玉を探せっ！！",
    "en": "",
    "status": "todo"
@@ -307,7 +307,7 @@
    "ptr": "0x020ab9f8",
    "addr": "0x020aaa42",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ありがとう",
    "en": "",
    "status": "todo"
@@ -319,7 +319,7 @@
    "ptr": "0x020ab9fc",
    "addr": "0x020aa9d6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "膝枕注意報",
    "en": "",
    "status": "todo"
@@ -331,7 +331,7 @@
    "ptr": "0x020aba00",
    "addr": "0x020ab87a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "プリムラ〜記憶の中で目覚めて",
    "en": "",
    "status": "todo"
@@ -343,7 +343,7 @@
    "ptr": "0x020aba04",
    "addr": "0x020aa96a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "好きの意味",
    "en": "",
    "status": "todo"
@@ -355,7 +355,7 @@
    "ptr": "0x020aba08",
    "addr": "0x020aa912",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "一人の朝",
    "en": "",
    "status": "todo"
@@ -367,7 +367,7 @@
    "ptr": "0x020aba0c",
    "addr": "0x020aaacc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜に守られて",
    "en": "",
    "status": "todo"
@@ -379,7 +379,7 @@
    "ptr": "0x020aba10",
    "addr": "0x020ab056",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "光陽学園料理クラブ",
    "en": "",
    "status": "todo"
@@ -391,7 +391,7 @@
    "ptr": "0x020aba14",
    "addr": "0x020aacf6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "アイドルを捜せ",
    "en": "",
    "status": "todo"
@@ -403,7 +403,7 @@
    "ptr": "0x020aba18",
    "addr": "0x020aabc8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "幼馴染の関係",
    "en": "",
    "status": "todo"
@@ -415,7 +415,7 @@
    "ptr": "0x020aba1c",
    "addr": "0x020aa854",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "階段",
    "en": "",
    "status": "todo"
@@ -427,7 +427,7 @@
    "ptr": "0x020aba20",
    "addr": "0x020aae7e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "悪人としての結末",
    "en": "",
    "status": "todo"
@@ -439,7 +439,7 @@
    "ptr": "0x020aba24",
    "addr": "0x020aac46",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "二人きりの暗闇",
    "en": "",
    "status": "todo"
@@ -451,7 +451,7 @@
    "ptr": "0x020aba28",
    "addr": "0x020aa9ee",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "慣れない朝",
    "en": "",
    "status": "todo"
@@ -463,7 +463,7 @@
    "ptr": "0x020aba2c",
    "addr": "0x020aa8e0",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "洗濯日和",
    "en": "",
    "status": "todo"
@@ -475,7 +475,7 @@
    "ptr": "0x020aba30",
    "addr": "0x020aae6c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "とある休日の一幕",
    "en": "",
    "status": "todo"
@@ -487,7 +487,7 @@
    "ptr": "0x020aba34",
    "addr": "0x020aa91c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓の責任",
    "en": "",
    "status": "todo"
@@ -499,7 +499,7 @@
    "ptr": "0x020aba38",
    "addr": "0x020ab06a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "天国と地獄の境界線",
    "en": "",
    "status": "todo"
@@ -511,7 +511,7 @@
    "ptr": "0x020aba3c",
    "addr": "0x020aaa86",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓との出会い",
    "en": "",
    "status": "todo"
@@ -523,7 +523,7 @@
    "ptr": "0x020aba40",
    "addr": "0x020aa8cc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓とりん",
    "en": "",
    "status": "todo"
@@ -535,7 +535,7 @@
    "ptr": "0x020aba44",
    "addr": "0x020aaa94",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜との出会い",
    "en": "",
    "status": "todo"
@@ -547,7 +547,7 @@
    "ptr": "0x020aba48",
    "addr": "0x020ab524",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "リアリーにも限度がある",
    "en": "",
    "status": "todo"
@@ -559,7 +559,7 @@
    "ptr": "0x020aba4c",
    "addr": "0x020ab554",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "Ｎｅｒｉｎｅは積極的に",
    "en": "",
    "status": "todo"
@@ -571,7 +571,7 @@
    "ptr": "0x020aba50",
    "addr": "0x020ab092",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "朱に染まる紅い薔薇",
    "en": "",
    "status": "todo"
@@ -583,7 +583,7 @@
    "ptr": "0x020aba54",
    "addr": "0x020aaddc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "撫子先生との関係",
    "en": "",
    "status": "todo"
@@ -595,7 +595,7 @@
    "ptr": "0x020aba58",
    "addr": "0x020aaea2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "お隣はプリンセス",
    "en": "",
    "status": "todo"
@@ -607,7 +607,7 @@
    "ptr": "0x020aba5c",
    "addr": "0x020ab0a6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "転校生はプリンセス",
    "en": "",
    "status": "todo"
@@ -619,7 +619,7 @@
    "ptr": "0x020aba60",
    "addr": "0x020aa860",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "撫子",
    "en": "",
    "status": "todo"
@@ -631,7 +631,7 @@
    "ptr": "0x020aba64",
    "addr": "0x020ab0ba",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "紅薔薇はここにあり",
    "en": "",
    "status": "todo"
@@ -643,7 +643,7 @@
    "ptr": "0x020aba68",
    "addr": "0x020aaeb4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "目覚ましプリムラ",
    "en": "",
    "status": "todo"
@@ -655,7 +655,7 @@
    "ptr": "0x020aba6c",
    "addr": "0x020ab0e2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "おねがい☆撫子先生",
    "en": "",
    "status": "todo"
@@ -667,7 +667,7 @@
    "ptr": "0x020aba70",
    "addr": "0x020aab04",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "純愛の教科書",
    "en": "",
    "status": "todo"
@@ -679,7 +679,7 @@
    "ptr": "0x020aba74",
    "addr": "0x020aa9e2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "授業の後に",
    "en": "",
    "status": "todo"
@@ -691,7 +691,7 @@
    "ptr": "0x020aba78",
    "addr": "0x020ab312",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "恋人同士の最終ライン",
    "en": "",
    "status": "todo"
@@ -703,7 +703,7 @@
    "ptr": "0x020aba7c",
    "addr": "0x020aac76",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "添い寝プリムラ",
    "en": "",
    "status": "todo"
@@ -715,7 +715,7 @@
    "ptr": "0x020aba80",
    "addr": "0x020aa946",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "時雨邸にて",
    "en": "",
    "status": "todo"
@@ -727,7 +727,7 @@
    "ptr": "0x020aba84",
    "addr": "0x020aaada",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "亜沙とのキス",
    "en": "",
    "status": "todo"
@@ -739,7 +739,7 @@
    "ptr": "0x020aba88",
    "addr": "0x020aaec6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "プリムラのいる夏",
    "en": "",
    "status": "todo"
@@ -751,7 +751,7 @@
    "ptr": "0x020aba8c",
    "addr": "0x020aa8ea",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "キス……",
    "en": "",
    "status": "todo"
@@ -763,7 +763,7 @@
    "ptr": "0x020aba90",
    "addr": "0x020aaed8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "早朝ファンタジー",
    "en": "",
    "status": "todo"
@@ -775,7 +775,7 @@
    "ptr": "0x020aba94",
    "addr": "0x020aaeea",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "愛あるピクニック",
    "en": "",
    "status": "todo"
@@ -787,7 +787,7 @@
    "ptr": "0x020aba98",
    "addr": "0x020ab0f6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ピクニックは大騒ぎ",
    "en": "",
    "status": "todo"
@@ -799,7 +799,7 @@
    "ptr": "0x020aba9c",
    "addr": "0x020aa95e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "神王Ｘ魔王",
    "en": "",
    "status": "todo"
@@ -811,7 +811,7 @@
    "ptr": "0x020abaa0",
    "addr": "0x020aaefc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "料理特訓戦争勃発",
    "en": "",
    "status": "todo"
@@ -823,7 +823,7 @@
    "ptr": "0x020abaa4",
    "addr": "0x020aadb8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "稟と桜と楓と紅葉",
    "en": "",
    "status": "todo"
@@ -835,7 +835,7 @@
    "ptr": "0x020abaa8",
    "addr": "0x020aaf0e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楽しみにしてるよ",
    "en": "",
    "status": "todo"
@@ -847,7 +847,7 @@
    "ptr": "0x020abaac",
    "addr": "0x020aa844",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "雨",
    "en": "",
    "status": "todo"
@@ -859,7 +859,7 @@
    "ptr": "0x020abab0",
    "addr": "0x020aa848",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "約束",
    "en": "",
    "status": "todo"
@@ -871,7 +871,7 @@
    "ptr": "0x020abab4",
    "addr": "0x020aac86",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓・アタック！",
    "en": "",
    "status": "todo"
@@ -883,7 +883,7 @@
    "ptr": "0x020abab8",
    "addr": "0x020ab614",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "二人きりで行きましょう",
    "en": "",
    "status": "todo"
@@ -895,7 +895,7 @@
    "ptr": "0x020ababc",
    "addr": "0x020aad36",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "衝撃の時雨亜沙",
    "en": "",
    "status": "todo"
@@ -907,7 +907,7 @@
    "ptr": "0x020abac0",
    "addr": "0x020aac96",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "芙蓉楓は逃走中",
    "en": "",
    "status": "todo"
@@ -919,7 +919,7 @@
    "ptr": "0x020abac4",
    "addr": "0x020ab33e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "我は料理クラブ部長！",
    "en": "",
    "status": "todo"
@@ -931,7 +931,7 @@
    "ptr": "0x020abac8",
    "addr": "0x020aab20",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "意味深桜さん",
    "en": "",
    "status": "todo"
@@ -943,7 +943,7 @@
    "ptr": "0x020abacc",
    "addr": "0x020aad26",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "あの人のために",
    "en": "",
    "status": "todo"
@@ -955,7 +955,7 @@
    "ptr": "0x020abad0",
    "addr": "0x020ab146",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "さようなら亜沙先輩",
    "en": "",
    "status": "todo"
@@ -967,7 +967,7 @@
    "ptr": "0x020abad4",
    "addr": "0x020aacc6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "卒業式の帰り道",
    "en": "",
    "status": "todo"
@@ -979,7 +979,7 @@
    "ptr": "0x020abad8",
    "addr": "0x020ab354",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "卒業式の終わるころに",
    "en": "",
    "status": "todo"
@@ -991,7 +991,7 @@
    "ptr": "0x020abadc",
    "addr": "0x020aaca6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "夕方の光陽学園",
    "en": "",
    "status": "todo"
@@ -1003,7 +1003,7 @@
    "ptr": "0x020abae0",
    "addr": "0x020aad06",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "逃亡者・八重桜",
    "en": "",
    "status": "todo"
@@ -1015,7 +1015,7 @@
    "ptr": "0x020abae4",
    "addr": "0x020ab15a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "行方不明人・八重桜",
    "en": "",
    "status": "todo"
@@ -1027,7 +1027,7 @@
    "ptr": "0x020abae8",
    "addr": "0x020ab674",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "家庭科室で会いましょう",
    "en": "",
    "status": "todo"
@@ -1039,7 +1039,7 @@
    "ptr": "0x020abaec",
    "addr": "0x020aa866",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "告白",
    "en": "",
    "status": "todo"
@@ -1051,7 +1051,7 @@
    "ptr": "0x020abaf0",
    "addr": "0x020aab2e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "クロスロード",
    "en": "",
    "status": "todo"
@@ -1063,7 +1063,7 @@
    "ptr": "0x020abaf4",
    "addr": "0x020aa85a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "約束",
    "en": "",
    "status": "todo"
@@ -1075,7 +1075,7 @@
    "ptr": "0x020abaf8",
    "addr": "0x020aaf44",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "課題戦線異常有り",
    "en": "",
    "status": "todo"
@@ -1087,7 +1087,7 @@
    "ptr": "0x020abafc",
    "addr": "0x020ab182",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "麻弓・サマーデイズ",
    "en": "",
    "status": "todo"
@@ -1099,7 +1099,7 @@
    "ptr": "0x020abb00",
    "addr": "0x020aaf56",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "麻弓〜二色の瞳に",
    "en": "",
    "status": "todo"
@@ -1111,7 +1111,7 @@
    "ptr": "0x020abb04",
    "addr": "0x020aaf68",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "夕暮れのわがまま",
    "en": "",
    "status": "todo"
@@ -1123,7 +1123,7 @@
    "ptr": "0x020abb08",
    "addr": "0x020aa976",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "勝利の余韻",
    "en": "",
    "status": "todo"
@@ -1135,7 +1135,7 @@
    "ptr": "0x020abb0c",
    "addr": "0x020ab196",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "課題戦線ヘルプ有り",
    "en": "",
    "status": "todo"
@@ -1147,7 +1147,7 @@
    "ptr": "0x020abb10",
    "addr": "0x020ab1aa",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "光陽祭が始まるよっ",
    "en": "",
    "status": "todo"
@@ -1159,7 +1159,7 @@
    "ptr": "0x020abb14",
    "addr": "0x020ab396",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "薔薇の雄叫び・桜の舞",
    "en": "",
    "status": "todo"
@@ -1171,7 +1171,7 @@
    "ptr": "0x020abb18",
    "addr": "0x020aaf8c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "麻弓・休憩ＣＨＵ",
    "en": "",
    "status": "todo"
@@ -1183,7 +1183,7 @@
    "ptr": "0x020abb1c",
    "addr": "0x020aafb0",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ハンバーガーキス",
    "en": "",
    "status": "todo"
@@ -1195,7 +1195,7 @@
    "ptr": "0x020abb20",
    "addr": "0x020aafc2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "麻弓〜夢見る少女",
    "en": "",
    "status": "todo"
@@ -1207,7 +1207,7 @@
    "ptr": "0x020abb24",
    "addr": "0x020ab1d2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ハッピーパーティー",
    "en": "",
    "status": "todo"
@@ -1219,7 +1219,7 @@
    "ptr": "0x020abb28",
    "addr": "0x020aad46",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "休憩はお一人で",
    "en": "",
    "status": "todo"
@@ -1231,7 +1231,7 @@
    "ptr": "0x020abb2c",
    "addr": "0x020ab8b6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "そう見せかけてやっぱり二人で",
    "en": "",
    "status": "todo"
@@ -1243,7 +1243,7 @@
    "ptr": "0x020abb30",
    "addr": "0x020aab82",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "二人の指導室",
    "en": "",
    "status": "todo"
@@ -1255,7 +1255,7 @@
    "ptr": "0x020abb34",
    "addr": "0x020aafd4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "亜沙〜裸足の女神",
    "en": "",
    "status": "todo"
@@ -1267,7 +1267,7 @@
    "ptr": "0x020abb38",
    "addr": "0x020aad66",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "夜の帳の光陽際",
    "en": "",
    "status": "todo"
@@ -1279,7 +1279,7 @@
    "ptr": "0x020abb3c",
    "addr": "0x020aad76",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "光陽祭を二人で",
    "en": "",
    "status": "todo"
@@ -1291,7 +1291,7 @@
    "ptr": "0x020abb40",
    "addr": "0x020aaff8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ミス・バーベナ！",
    "en": "",
    "status": "todo"
@@ -1303,7 +1303,7 @@
    "ptr": "0x020abb44",
    "addr": "0x020aa9fa",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "終業式の朝",
    "en": "",
    "status": "todo"
@@ -1315,7 +1315,7 @@
    "ptr": "0x020abb48",
    "addr": "0x020aab9e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "終業式の学園",
    "en": "",
    "status": "todo"
@@ -1327,7 +1327,7 @@
    "ptr": "0x020abb4c",
    "addr": "0x020ab01c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "今だけ同じ学年で",
    "en": "",
    "status": "todo"
@@ -1339,7 +1339,7 @@
    "ptr": "0x020abb50",
    "addr": "0x020ab20e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "亜沙〜二人のお祝い",
    "en": "",
    "status": "todo"
@@ -1351,7 +1351,7 @@
    "ptr": "0x020abb54",
    "addr": "0x020aa8d6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "選手交代",
    "en": "",
    "status": "todo"
@@ -1363,7 +1363,7 @@
    "ptr": "0x020abb58",
    "addr": "0x020ab3c2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "パーティーやろうぜっ",
    "en": "",
    "status": "todo"
@@ -1375,7 +1375,7 @@
    "ptr": "0x020abb5c",
    "addr": "0x020ab222",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜ちゃん大パニック",
    "en": "",
    "status": "todo"
@@ -1387,7 +1387,7 @@
    "ptr": "0x020abb60",
    "addr": "0x020ab85e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "木漏れ日通りのケーキ屋さん",
    "en": "",
    "status": "todo"
@@ -1399,7 +1399,7 @@
    "ptr": "0x020abb64",
    "addr": "0x020ab3ee",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "パーティーが始まるっ",
    "en": "",
    "status": "todo"
@@ -1411,7 +1411,7 @@
    "ptr": "0x020abb68",
    "addr": "0x020ab6d4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "パーティー・パーティー",
    "en": "",
    "status": "todo"
@@ -1423,7 +1423,7 @@
    "ptr": "0x020abb6c",
    "addr": "0x020aa982",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "二年目の朝",
    "en": "",
    "status": "todo"
@@ -1435,7 +1435,7 @@
    "ptr": "0x020abb70",
    "addr": "0x020aada6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "問題児集まるっ！",
    "en": "",
    "status": "todo"
@@ -1447,7 +1447,7 @@
    "ptr": "0x020abb74",
    "addr": "0x020aaabe",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "子猫の子守唄",
    "en": "",
    "status": "todo"
@@ -1459,7 +1459,7 @@
    "ptr": "0x020abb78",
    "addr": "0x020aabd6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "エールに応えて",
    "en": "",
    "status": "todo"
@@ -1471,7 +1471,7 @@
    "ptr": "0x020abb7c",
    "addr": "0x020ab80a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "私を好きにならないで下さい",
    "en": "",
    "status": "todo"
@@ -1483,7 +1483,7 @@
    "ptr": "0x020abb80",
    "addr": "0x020aa892",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "幼馴染",
    "en": "",
    "status": "todo"
@@ -1495,7 +1495,7 @@
    "ptr": "0x020abb84",
    "addr": "0x020aaa12",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "出発・暗転",
    "en": "",
    "status": "todo"
@@ -1507,7 +1507,7 @@
    "ptr": "0x020abb88",
    "addr": "0x020aa8b2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "眠り姫",
    "en": "",
    "status": "todo"
@@ -1519,7 +1519,7 @@
    "ptr": "0x020abb8c",
    "addr": "0x020aa882",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "嘘つき",
    "en": "",
    "status": "todo"
@@ -1531,7 +1531,7 @@
    "ptr": "0x020abb90",
    "addr": "0x020ab706",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "死んじゃえばいいんだっ！",
    "en": "",
    "status": "todo"
@@ -1543,7 +1543,7 @@
    "ptr": "0x020abb94",
    "addr": "0x020aa9b2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "疑惑の鼓動",
    "en": "",
    "status": "todo"
@@ -1555,7 +1555,7 @@
    "ptr": "0x020abb98",
    "addr": "0x020aa9a6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "空っぽの夢",
    "en": "",
    "status": "todo"
@@ -1567,7 +1567,7 @@
    "ptr": "0x020abb9c",
    "addr": "0x020aa86c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "真実",
    "en": "",
    "status": "todo"
@@ -1579,7 +1579,7 @@
    "ptr": "0x020abba0",
    "addr": "0x020aadca",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ごめんなさい……",
    "en": "",
    "status": "todo"
@@ -1591,7 +1591,7 @@
    "ptr": "0x020abba4",
    "addr": "0x020aaa5c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "はじまりの日",
    "en": "",
    "status": "todo"
@@ -1603,7 +1603,7 @@
    "ptr": "0x020abba8",
    "addr": "0x020aa930",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "黄昏の父",
    "en": "",
    "status": "todo"
@@ -1615,7 +1615,7 @@
    "ptr": "0x020abbac",
    "addr": "0x020aa8f4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "卒業前日",
    "en": "",
    "status": "todo"
@@ -1627,7 +1627,7 @@
    "ptr": "0x020abbb0",
    "addr": "0x020aa952",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "始まりの風",
    "en": "",
    "status": "todo"
@@ -1639,7 +1639,7 @@
    "ptr": "0x020abbb4",
    "addr": "0x020ab2d0",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "時雨邸へ向かって進め",
    "en": "",
    "status": "todo"
@@ -1651,7 +1651,7 @@
    "ptr": "0x020abbb8",
    "addr": "0x020ab2e6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "幹夫くんと亜麻ちゃん",
    "en": "",
    "status": "todo"
@@ -1663,7 +1663,7 @@
    "ptr": "0x020abbbc",
    "addr": "0x020aac26",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "カップルフェア",
    "en": "",
    "status": "todo"
@@ -1675,7 +1675,7 @@
    "ptr": "0x020abbc0",
    "addr": "0x020aac36",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜のラブぐるみ",
    "en": "",
    "status": "todo"
@@ -1687,7 +1687,7 @@
    "ptr": "0x020abbc4",
    "addr": "0x020aae48",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "でっかいりんくん",
    "en": "",
    "status": "todo"
@@ -1699,7 +1699,7 @@
    "ptr": "0x020abbc8",
    "addr": "0x020aab58",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "いざバーベナ",
    "en": "",
    "status": "todo"
@@ -1711,7 +1711,7 @@
    "ptr": "0x020abbcc",
    "addr": "0x020aac16",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出の理想郷",
    "en": "",
    "status": "todo"
@@ -1723,7 +1723,7 @@
    "ptr": "0x020abbd0",
    "addr": "0x020aac66",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "校内見学前進中",
    "en": "",
    "status": "todo"
@@ -1735,7 +1735,7 @@
    "ptr": "0x020abbd4",
    "addr": "0x020ab754",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "保健室には危険がまったく",
    "en": "",
    "status": "todo"
@@ -1747,7 +1747,7 @@
    "ptr": "0x020abbd8",
    "addr": "0x020ab826",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "バーベナからストレリチアへ",
    "en": "",
    "status": "todo"
@@ -1759,7 +1759,7 @@
    "ptr": "0x020abbdc",
    "addr": "0x020aabf6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜〜思い出作り",
    "en": "",
    "status": "todo"
@@ -1771,7 +1771,7 @@
    "ptr": "0x020abbe0",
    "addr": "0x020aac06",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "恋人関係の終端",
    "en": "",
    "status": "todo"
@@ -1783,7 +1783,7 @@
    "ptr": "0x020abbe4",
    "addr": "0x020aa8a2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "桜と楓",
    "en": "",
    "status": "todo"
@@ -1795,7 +1795,7 @@
    "ptr": "0x020abbe8",
    "addr": "0x020aa872",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "八重桜",
    "en": "",
    "status": "todo"
@@ -1807,7 +1807,7 @@
    "ptr": "0x020abbec",
    "addr": "0x020ab898",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "土見稟限定ファッションショー",
    "en": "",
    "status": "todo"
@@ -1819,7 +1819,7 @@
    "ptr": "0x020abbf0",
    "addr": "0x020aa9ca",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "十一月十日",
    "en": "",
    "status": "todo"
@@ -1831,7 +1831,7 @@
    "ptr": "0x020abbf4",
    "addr": "0x020aa908",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "狂乱の宴",
    "en": "",
    "status": "todo"
@@ -1843,7 +1843,7 @@
    "ptr": "0x020abbf8",
    "addr": "0x020aa84e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓〜",
    "en": "",
    "status": "todo"
@@ -1855,7 +1855,7 @@
    "ptr": "0x020abbfc",
    "addr": "0x020aaab0",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "想い、穢れて",
    "en": "",
    "status": "todo"
@@ -1867,7 +1867,7 @@
    "ptr": "0x020abc00",
    "addr": "0x020ab8d4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ハッピーバースディ・ディア・楓",
    "en": "",
    "status": "todo"
@@ -1879,7 +1879,7 @@
    "ptr": "0x020abc04",
    "addr": "0x020aaa2a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "輝ける神魔",
    "en": "",
    "status": "todo"
@@ -1891,7 +1891,7 @@
    "ptr": "0x020abc08",
    "addr": "0x020ab10a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "光ヶ浜ナンパ倶楽部",
    "en": "",
    "status": "todo"
@@ -1903,7 +1903,7 @@
    "ptr": "0x020abc0c",
    "addr": "0x020ab76e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "プリムラ〜教えてほしくて",
    "en": "",
    "status": "todo"
@@ -1915,7 +1915,7 @@
    "ptr": "0x020abc10",
    "addr": "0x020aab12",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "一緒にいたい",
    "en": "",
    "status": "todo"
@@ -1927,7 +1927,7 @@
    "ptr": "0x020abc14",
    "addr": "0x020ab62c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "家族として・恋人として",
    "en": "",
    "status": "todo"
@@ -1939,7 +1939,7 @@
    "ptr": "0x020abc18",
    "addr": "0x020ab132",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "少女の来ない光陽町",
    "en": "",
    "status": "todo"
@@ -1951,7 +1951,7 @@
    "ptr": "0x020abc1c",
    "addr": "0x020aab74",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "お兄ちゃん♪",
    "en": "",
    "status": "todo"
@@ -1963,7 +1963,7 @@
    "ptr": "0x020abc20",
    "addr": "0x020ab36a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "少女が街にやってきた",
    "en": "",
    "status": "todo"
@@ -1975,7 +1975,7 @@
    "ptr": "0x020abc24",
    "addr": "0x020aace6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "プリムラ行進曲",
    "en": "",
    "status": "todo"
@@ -1987,7 +1987,7 @@
    "ptr": "0x020abc28",
    "addr": "0x020aab3c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "寂しき芙蓉家",
    "en": "",
    "status": "todo"
@@ -1999,7 +1999,7 @@
    "ptr": "0x020abc2c",
    "addr": "0x020aad16",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "芙蓉家の四人目",
    "en": "",
    "status": "todo"
@@ -2011,7 +2011,7 @@
    "ptr": "0x020abc30",
    "addr": "0x020ab788",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "麻弓、ネバーギブアップ！",
    "en": "",
    "status": "todo"
@@ -2023,7 +2023,7 @@
    "ptr": "0x020abc34",
    "addr": "0x020aa99a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "嵐の前の夜",
    "en": "",
    "status": "todo"
@@ -2035,7 +2035,7 @@
    "ptr": "0x020abc38",
    "addr": "0x020aaf7a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "神王邸にようこそ",
    "en": "",
    "status": "todo"
@@ -2047,7 +2047,7 @@
    "ptr": "0x020abc3c",
    "addr": "0x020ab380",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "魔王邸にいらっしゃい",
    "en": "",
    "status": "todo"
@@ -2059,7 +2059,7 @@
    "ptr": "0x020abc40",
    "addr": "0x020aae24",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "時雨家かもーん！",
    "en": "",
    "status": "todo"
@@ -2071,7 +2071,7 @@
    "ptr": "0x020abc44",
    "addr": "0x020ab1be",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "亜沙〜二人でお風呂",
    "en": "",
    "status": "todo"
@@ -2083,7 +2083,7 @@
    "ptr": "0x020abc48",
    "addr": "0x020ab3ac",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "誘惑の夜・されど……",
    "en": "",
    "status": "todo"
@@ -2095,7 +2095,7 @@
    "ptr": "0x020abc4c",
    "addr": "0x020ab1fa",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "いつもと違う通学路",
    "en": "",
    "status": "todo"
@@ -2107,7 +2107,7 @@
    "ptr": "0x020abc50",
    "addr": "0x020aafe6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "いつもと同じ風景",
    "en": "",
    "status": "todo"
@@ -2119,7 +2119,7 @@
    "ptr": "0x020abc54",
    "addr": "0x020aad86",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "もう一度約束を",
    "en": "",
    "status": "todo"
@@ -2131,7 +2131,7 @@
    "ptr": "0x020abc58",
    "addr": "0x020aad96",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "楓〜恋人として",
    "en": "",
    "status": "todo"
@@ -2143,7 +2143,7 @@
    "ptr": "0x020abc5c",
    "addr": "0x020ab7d6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "僕と同じ思い出を持つ君に",
    "en": "",
    "status": "todo"
@@ -2155,7 +2155,7 @@
    "ptr": "0x020abc60",
    "addr": "0x020ab7f0",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "君と同じ思い出を持つ僕へ",
    "en": "",
    "status": "todo"
@@ -2167,7 +2167,7 @@
    "ptr": "0x020abc64",
    "addr": "0x020aabac",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "隣にいる君に",
    "en": "",
    "status": "todo"
@@ -2179,7 +2179,7 @@
    "ptr": "0x020abc68",
    "addr": "0x020aabba",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ふたりの誓い",
    "en": "",
    "status": "todo"
@@ -2191,7 +2191,7 @@
    "ptr": "0x020abc6c",
    "addr": "0x020ab236",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "家族が一人増えました",
    "en": "",
    "status": "todo"
@@ -2203,7 +2203,7 @@
    "ptr": "0x020abc70",
    "addr": "0x020ab404",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
    "en": "",
    "status": "todo"
@@ -2215,7 +2215,7 @@
    "ptr": "0x020abc74",
    "addr": "0x020ab41c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
    "en": "",
    "status": "todo"
@@ -2227,7 +2227,7 @@
    "ptr": "0x020abc78",
    "addr": "0x020ab434",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
    "en": "",
    "status": "todo"
@@ -2239,7 +2239,7 @@
    "ptr": "0x020abc7c",
    "addr": "0x020ab464",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・一日目",
    "en": "",
    "status": "todo"
@@ -2251,7 +2251,7 @@
    "ptr": "0x020abc80",
    "addr": "0x020aae00",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "現実世界・一日目",
    "en": "",
    "status": "todo"
@@ -2263,7 +2263,7 @@
    "ptr": "0x020abc84",
    "addr": "0x020ab47c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
    "en": "",
    "status": "todo"
@@ -2275,7 +2275,7 @@
    "ptr": "0x020abc88",
    "addr": "0x020ab494",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
    "en": "",
    "status": "todo"
@@ -2287,7 +2287,7 @@
    "ptr": "0x020abc8c",
    "addr": "0x020ab4c4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
    "en": "",
    "status": "todo"
@@ -2299,7 +2299,7 @@
    "ptr": "0x020abc90",
    "addr": "0x020ab4dc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
    "en": "",
    "status": "todo"
@@ -2311,7 +2311,7 @@
    "ptr": "0x020abc94",
    "addr": "0x020ab4f4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・二日目",
    "en": "",
    "status": "todo"
@@ -2323,7 +2323,7 @@
    "ptr": "0x020abc98",
    "addr": "0x020aae5a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "現実世界・二日目",
    "en": "",
    "status": "todo"
@@ -2335,7 +2335,7 @@
    "ptr": "0x020abc9c",
    "addr": "0x020ab07e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ツーテールの眠り姫",
    "en": "",
    "status": "todo"
@@ -2347,7 +2347,7 @@
    "ptr": "0x020abca0",
    "addr": "0x020ab53c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2359,7 +2359,7 @@
    "ptr": "0x020abca4",
    "addr": "0x020ab56c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2371,7 +2371,7 @@
    "ptr": "0x020abca8",
    "addr": "0x020ab584",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2383,7 +2383,7 @@
    "ptr": "0x020abcac",
    "addr": "0x020ab59c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2395,7 +2395,7 @@
    "ptr": "0x020abcb0",
    "addr": "0x020ab5b4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2407,7 +2407,7 @@
    "ptr": "0x020abcb4",
    "addr": "0x020ab5cc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2419,7 +2419,7 @@
    "ptr": "0x020abcb8",
    "addr": "0x020ab5e4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・三日目",
    "en": "",
    "status": "todo"
@@ -2431,7 +2431,7 @@
    "ptr": "0x020abcbc",
    "addr": "0x020ab5fc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2443,7 +2443,7 @@
    "ptr": "0x020abcc0",
    "addr": "0x020ab644",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2455,7 +2455,7 @@
    "ptr": "0x020abcc4",
    "addr": "0x020ab65c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2467,7 +2467,7 @@
    "ptr": "0x020abcc8",
    "addr": "0x020ab68c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2479,7 +2479,7 @@
    "ptr": "0x020abccc",
    "addr": "0x020ab6a4",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2491,7 +2491,7 @@
    "ptr": "0x020abcd0",
    "addr": "0x020ab6bc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・四日目",
    "en": "",
    "status": "todo"
@@ -2503,7 +2503,7 @@
    "ptr": "0x020abcd4",
    "addr": "0x020ab7a2",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "記憶世界入り口・最終記憶",
    "en": "",
    "status": "todo"
@@ -2515,7 +2515,7 @@
    "ptr": "0x020abcd8",
    "addr": "0x020ab7bc",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "その隣にいてあげるからさ",
    "en": "",
    "status": "todo"
@@ -2527,7 +2527,7 @@
    "ptr": "0x020abcdc",
    "addr": "0x020aab4a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "私からの誓い",
    "en": "",
    "status": "todo"
@@ -2539,7 +2539,7 @@
    "ptr": "0x020abce0",
    "addr": "0x020ab00a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "ＳＨＵＦＦＬＥ！",
    "en": "",
    "status": "todo"
@@ -2551,7 +2551,7 @@
    "ptr": "0x020abce4",
    "addr": "0x020aaa36",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "笑顔の中で",
    "en": "",
    "status": "todo"
@@ -2563,7 +2563,7 @@
    "ptr": "0x020abce8",
    "addr": "0x020ab3d8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・バーベナ学園",
    "en": "",
    "status": "todo"
@@ -2575,7 +2575,7 @@
    "ptr": "0x020abcec",
    "addr": "0x020ab24c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・その名はＫ３",
    "en": "",
    "status": "todo"
@@ -2587,7 +2587,7 @@
    "ptr": "0x020abcf0",
    "addr": "0x020ab02e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・ありがとう",
    "en": "",
    "status": "todo"
@@ -2599,7 +2599,7 @@
    "ptr": "0x020abcf4",
    "addr": "0x020aadee",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・すれ違い",
    "en": "",
    "status": "todo"
@@ -2611,7 +2611,7 @@
    "ptr": "0x020abcf8",
    "addr": "0x020ab4ac",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・あなたのために",
    "en": "",
    "status": "todo"
@@ -2623,7 +2623,7 @@
    "ptr": "0x020abcfc",
    "addr": "0x020aacb6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・始まり",
    "en": "",
    "status": "todo"
@@ -2635,7 +2635,7 @@
    "ptr": "0x020abd00",
    "addr": "0x020ab50c",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・神にも悪魔にも",
    "en": "",
    "status": "todo"
@@ -2647,7 +2647,7 @@
    "ptr": "0x020abd04",
    "addr": "0x020aac56",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・夏休み",
    "en": "",
    "status": "todo"
@@ -2659,7 +2659,7 @@
    "ptr": "0x020abd08",
    "addr": "0x020ab0ce",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・ピクニック",
    "en": "",
    "status": "todo"
@@ -2671,7 +2671,7 @@
    "ptr": "0x020abd0c",
    "addr": "0x020aab66",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・約束",
    "en": "",
    "status": "todo"
@@ -2683,7 +2683,7 @@
    "ptr": "0x020abd10",
    "addr": "0x020aaae8",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・先輩",
    "en": "",
    "status": "todo"
@@ -2695,7 +2695,7 @@
    "ptr": "0x020abd14",
    "addr": "0x020ab328",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・また会おうね",
    "en": "",
    "status": "todo"
@@ -2707,7 +2707,7 @@
    "ptr": "0x020abd18",
    "addr": "0x020aaf32",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・課題戦線",
    "en": "",
    "status": "todo"
@@ -2719,7 +2719,7 @@
    "ptr": "0x020abd1c",
    "addr": "0x020ab16e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・光陽際開催",
    "en": "",
    "status": "todo"
@@ -2731,7 +2731,7 @@
    "ptr": "0x020abd20",
    "addr": "0x020ab1e6",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・願いと進級",
    "en": "",
    "status": "todo"
@@ -2743,7 +2743,7 @@
    "ptr": "0x020abd24",
    "addr": "0x020aab90",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・告白",
    "en": "",
    "status": "todo"
@@ -2755,7 +2755,7 @@
    "ptr": "0x020abd28",
    "addr": "0x020aa9be",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・嘘",
    "en": "",
    "status": "todo"
@@ -2767,7 +2767,7 @@
    "ptr": "0x020abd2c",
    "addr": "0x020aaa4e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・真実",
    "en": "",
    "status": "todo"
@@ -2779,7 +2779,7 @@
    "ptr": "0x020abd30",
    "addr": "0x020ab28e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・光陽学園卒業",
    "en": "",
    "status": "todo"
@@ -2791,7 +2791,7 @@
    "ptr": "0x020abd34",
    "addr": "0x020aaa06",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・桜",
    "en": "",
    "status": "todo"
@@ -2803,7 +2803,7 @@
    "ptr": "0x020abd38",
    "addr": "0x020ab842",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・はっぴーばーすでい",
    "en": "",
    "status": "todo"
@@ -2815,7 +2815,7 @@
    "ptr": "0x020abd3c",
    "addr": "0x020aaf20",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・うーみー",
    "en": "",
    "status": "todo"
@@ -2827,7 +2827,7 @@
    "ptr": "0x020abd40",
    "addr": "0x020ab11e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・新しい家族",
    "en": "",
    "status": "todo"
@@ -2839,7 +2839,7 @@
    "ptr": "0x020abd44",
    "addr": "0x020aaf9e",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・恋人同士",
    "en": "",
    "status": "todo"
@@ -2851,7 +2851,7 @@
    "ptr": "0x020abd48",
    "addr": "0x020aad56",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・芙蓉楓",
    "en": "",
    "status": "todo"
@@ -2863,7 +2863,7 @@
    "ptr": "0x020abd4c",
    "addr": "0x020ab6ec",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "思い出・これからと今まで",
    "en": "",
    "status": "todo"
@@ -2875,7 +2875,7 @@
    "ptr": "0x020abd50",
    "addr": "0x020aa87a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "一日目",
    "en": "",
    "status": "todo"
@@ -2887,7 +2887,7 @@
    "ptr": "0x020abd54",
    "addr": "0x020aa89a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "二日目",
    "en": "",
    "status": "todo"
@@ -2899,7 +2899,7 @@
    "ptr": "0x020abd58",
    "addr": "0x020aa88a",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "三日目",
    "en": "",
    "status": "todo"
@@ -2911,7 +2911,7 @@
    "ptr": "0x020abd5c",
    "addr": "0x020aa8ba",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "四日目",
    "en": "",
    "status": "todo"
@@ -2923,7 +2923,7 @@
    "ptr": "0x020abd60",
    "addr": "0x020aa8aa",
    "speaker": "",
-   "box": "keyword",
+   "box": "slot_title",
    "jp": "四日目",
    "en": "",
    "status": "todo"

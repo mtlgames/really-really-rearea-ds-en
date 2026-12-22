@@ -131,17 +131,30 @@ EXE_TABLES: tuple[ExeTableSpec, ...] = (
     ExeTableSpec("ARM9", "profiles_bio", "profile_bio", 0x02064A68, 30),
     ExeTableSpec("ARM9", "chapters_desc", "chapter_desc", 0x02064B2C, 26),
     ExeTableSpec("OV9_0", "voice_prompts", "voice_prompt", 0x020A59A8, 5),
-    ExeTableSpec("OV9_1", "keywords", "keyword", 0x020AB998, 243),
+    ExeTableSpec("OV9_1", "keywords", "slot_title", 0x020AB998, 243),   # scene titles in the save/load slots
     ExeTableSpec("OV9_3", "omake_profiles", "omake_profile", 0x02096CAC, 57),
     ExeTableSpec("OV9_4", "mg_result_a", "mg_result", 0x0209E960, 3),
-    ExeTableSpec("OV9_4", "mg_cheer_dash", "mg_cheer", 0x0209E9CC, 70),
+    ExeTableSpec("OV9_4", "mg_cheer_dash", "mg_cheer_dash",0x0209E9CC, 70),
     ExeTableSpec("OV9_4", "mg_result_b", "mg_result", 0x0209EB04, 3),
-    ExeTableSpec("OV9_4", "mg_cheer_cook", "mg_cheer", 0x0209EB68, 20),
+    ExeTableSpec("OV9_4", "mg_cheer_cook", "mg_cheer_cook",0x0209EB68, 20),
     ExeTableSpec("OV9_4", "mg_result_c", "mg_result", 0x0209EBD8, 3),
     ExeTableSpec("OV9_4", "mg_result_d", "mg_result", 0x0209EC60, 3),
     ExeTableSpec("OV9_4", "mg_prize_ui", "mg_prize_ui", 0x0209ECB8, 3),
     ExeTableSpec("OV9_4", "mg_prize_desc", "mg_prize_desc", 0x0209ED04, 312),
 )
+
+def exe_box(spec: ExeTableSpec, i: int) -> str:
+    """Layout (row of docs/boxes.tsv) of one table entry: some tables mix strings that are drawn in different boxes."""
+    if spec.name == "system" and i == 18:
+        return "system_yesno"               # yes/no line, cursor at fixed positions
+    if spec.name == "system" and i in (10, 11, 14, 15, 21, 22, 23):
+        return "system_x6"                  # the dialog code (0x02005998) starts these 6 px further right
+    if spec.name == "mg_prize_ui":
+        return ("mg_prize_desc", "mg_prize_confirm", "mg_prize_list")[i]
+    if spec.name == "mg_prize_desc":        # 104 prizes: description, title bar, shop list row
+        return ("mg_prize_desc", "mg_prize_title", "mg_prize_list")[i // 104]
+    return spec.box
+
 
 EXE_NOTES: dict[tuple[str, str, int], str] = {
     ("ARM9", "profiles_bio", 29): "debug/unused (reads: if this displays, that is a bug)",
@@ -479,7 +492,7 @@ def extract_exe_tables(rom: ndspy.rom.NintendoDSRom, arm9_dec: bytes, table: tbl
                 "ptr": f"0x{slot_va:08x}",
                 "addr": f"0x{str_va:08x}",
                 "speaker": "",
-                "box": spec.box,
+                "box": exe_box(spec, i),
                 "jp": jp,
                 "en": "",
                 "status": "todo",

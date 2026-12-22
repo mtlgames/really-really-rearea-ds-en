@@ -1,0 +1,22 @@
+# One recipe per text box of docs/boxes.tsv (tools/shots.py says how to read this). Frames count from a cold boot.
+# The strings they show are the ones tools/qa/box_lines.tsv replaces with measuring and torture lines.
+# name	script	vars	frames	shots	route
+dialogue	tools/debug/warp.lua	SCENE='sc_001_magic'	1300	-	1300 -
+narration	tools/debug/warp.lua	SCENE='sc_153_late'	1300	-	1300 -
+speaker	tools/debug/warp.lua	SCENE='sc_003_choice'	800	-	800 -
+choice	tools/debug/warp.lua	SCENE='sc_238_last'	900	-	700 -;6 a;194 -
+system	tools/debug/warp.lua	SCENE='sc_238_last'	1060	-	700 -;6 start;80 -;6 a;200 -;6 a;62 -
+system_x6	tools/debug/warp.lua	SCENE='sc_238_last'	1100	-	700 -;6 start;80 -;6 a;200 -;6 a;50 -;6 left;10 -;6 a;30 -
+mg_result_dash	tools/debug/warp.lua	SCENE='minigame';AT={{1500,0x0206936C,255},{1500,0x0206936D,255},{1500,0x0209F531,0},{1500,0x0209F530,0},{1500,0x0209F442,4}}	2200	-	500 -;6 down;12 -;6 down;12 -;6 a;200 -;6 a;200 -;6 a;1270 -
+torture12	tools/debug/warp.lua	SCENE='load_menu';SAV=work/saves/test_block10.dsv	760	-	700 -;6 a;54 -
+profile_bio	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_238_last';OWN_KEYWORDS=1	1000	-	700 -;6 start;80 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;154 -
+chapter_desc	tools/debug/warp.lua	SCENE='memories'	620	-	620 -
+voice_prompt	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_001_magic';OPS={0xff26,1,0,0,0}	1400	-	1200 -;6 a;194 -
+slot_title	tools/debug/warp.lua	SCENE='load_menu';SAV=work/saves/test_block10.dsv	700	-	700 -
+omake_profile	tools/debug/warp.lua	SCENE='omake'	1300	-	500 -;6 down;20 -;6 down;20 -;6 a;300 -;6 t30,40;60 -;6 t30,40;200 -;6 x;160 -
+mg_result	tools/debug/warp.lua	SCENE='minigame';AT={{1500,0x0209F8B6,9},{1500,0x0209F8DE,120},{1500,0x0209F8DD,0}}	3000	-	500 -;6 down;12 -;6 a;200 -;6 a;30 -;6 right;20 -;6 a;30 -;6 right;20 -;6 a;60 -;6 t30,184;2100 -
+mg_cheer_dash	tools/debug/warp.lua	SCENE='minigame';AT={{1500,0x0209F53C,0},{1500,0x0209F57A,4}}	1560	-	500 -;6 down;12 -;6 down;12 -;6 a;200 -;6 a;200 -;6 a;606 -
+mg_cheer_cook	tools/debug/warp.lua	SCENE='minigame';AT={{1500,0x0209F8B6,9},{1500,0x0209F8DE,120},{1500,0x0209F8DD,0}}	1650	-	500 -;6 down;12 -;6 a;200 -;6 a;30 -;6 right;20 -;6 a;30 -;6 right;20 -;6 a;60 -;6 t30,184;750 -
+mg_prize	tools/debug/warp.lua	SCENE='minigame'	900	-	500 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;300 -
+mg_prize_confirm	tools/debug/warp.lua	SCENE='minigame';AT={{900,0x020A0121,0},{900,0x020A0120,3}}	1000	-	500 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;400 -
+torture	tools/debug/warp.lua	SCENE='sc_053_mid'	1100	-	1100 -

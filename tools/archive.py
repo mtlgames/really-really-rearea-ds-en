@@ -75,6 +75,13 @@ def sign_block(payload: bytes, *, align: int = 0x200, min_gap: int = 0x10) -> by
     return bytes(out)
 
 
+def resign(blob: bytes) -> bytes:
+    """Recompute the trailing checksum of a file whose size stays the same (the fonts)."""
+    out = bytearray(blob)
+    struct.pack_into("<I", out, len(out) - 4, file_checksum(out))
+    return bytes(out)
+
+
 def lz10_stream_len(buf: bytes) -> int:
     """Return exact encoded byte length of an LZ10 stream (ignoring trailing padding/checksum)."""
     if not buf or (buf[0] & 0xF0) != 0x10:

@@ -26,16 +26,34 @@ Both ARM9 UI dialogs and `OV9_0` (`CAdvFont`, vtable `0x020a58c0`) call the shar
 - `[5]` `0x02005580` — helper
 
 ### Font Size Presets Table (`0x02045980`, **verified**)
-5 entries, 4 bytes each `(char_w, char_h, advance_x, line_h)`:
-- Preset 0: `16, 16, 16, 16`
-- Preset 1: `16, 16, 16, 16`
+5 entries, 4 bytes each `(advance_x, line_h, char_w, char_h)`:
+- Presets 0 and 1: `16, 16, 16, 16`
 - Preset 2: `8, 8, 8, 8`
-- Preset 3: `12, 14, 12, 12` (note byte order: `0x02045980..83` = `[w, h, adv, lh]` **guess** — verify in Phase 5)
-- Preset 4: `12, 14, 12, 12`
+- Presets 3 and 4: `12, 14, 12, 12` (12 px advance, 14 px lines)
 
-## In-Game Box Measurements (preliminary, from `work/qa/msg.png` & `boot_a/sheet.png`)
-- Dialogue box is on the bottom screen (256×192), book-shaped frame, ~220 px usable width × ~110 px usable height.
-- Original Japanese draws ~10–11 fullwidth characters/line at ~16 px advance (`『ＳＨＵＦＦＬＥ！』`).
-- Name plate sits above the box (top-left), centered speaker name.
-- Choice bars are full-width boxed bars below top edge of the box.
-- **Engine plan for Phase 5**: hook `0x020052e0` / `0x02005280` (with a small VWF width table indexed by glyph ID) so ASCII/Latin characters in `LC12.bin` and `lt12.bin` render proportionally (4–8 px wide instead of 16 px), fitting ~30–40 chars/line across 5–6 lines with zero abbreviation. Check name-plate centering routine separately.
+Context: `+0` buffer, `+4` width, `+6` height, `+8` size and flags (bit 31 = linear, else 4bpp tiles), `+0xc` x, `+0xe` y,
+then the preset bytes at `+0x10..0x13`, `+0x16` bytes per glyph. Pixel = value + colour * 3. The original blitters only
+draw at an even x.
+
+## English text engine (**verified**: `tests/test_engine.py`, `tools/marker_check.py`; code in `tools/engine.py`)
+- **Encoding:** one 16-bit word = two letters, low byte first, each `0x20..0x91` (`tools/font.py` `CHARS`; `0x7f` = pad,
+  `0x91` = one blank pixel). As a glyph number such a word is above `0x0dd8`, so Japanese and English mix freely.
+- **Glyphs:** letter `c` lives in slot `0x179 + (c - 0x20)` of `lt12.bin` and `LC12.bin` (Greek and Cyrillic, used by no
+  string). Widths are a table in ARM9.
+- **Code:** `0x02004fbc..0x020053a0`, over the old blitters and draw functions; the vtable at `0x02045994` points to it.
+  With Japanese text the screens equal the original's pixel for pixel, except the name plate: it is now centred by
+  pixels, 8 px right of the original's column maths.
+- **Dialogue (ARM9 state `0x020684a4`: `+4` column, `+5` row, `+6/+7` limits, `+8` next word, `+0xc` timer):**
+  `0x0200dd78` draws one word per typewriter tick, `0x0200de0c` a whole page (backlog, instant text), `0x0200dab4` the name
+  plate. The column is now a pixel. A tick draws one word, so English types two letters at a time.
+- **OV9_0:** the typewriter at `0x020788b4` counted columns itself; it now copies the ARM9 cursor. `0x0207b8f8` draws up to
+  3 choice bars, each up to 32 words (64 letters).
+- **System dialogs (`0x02005910`):** up to 4 strings per dialog from the table at `0x02045d34`, `LC12.bin`, x 0 or 6.
+- **Boxes:** sizes are in `docs/boxes.tsv`, proven by the shots in `docs/boxes/`; `tools/insert.py` wraps and centres to
+  them at build time and rejects what doesn't fit. The game never has to wrap a line itself.
+
+### Reaching rare boxes (`tools/qa/recipes.tsv`)
+- Voice prompt: opcode `0xff26 <index>` written at the script PC (`tools/debug/force_box.lua`).
+- Keyword texts (`profiles_bio`): own the keywords, 0x87 bits at `0x02068844`.
+- Minigames: phase byte `0x0209f442` (2 select, 3 play, 4 result), then a mode and a state byte per game: race
+  `0x0209f530/1` (its cheer state is `0x0209f57a`), cooking `0x0209f8a0/1`, prize shop `0x020a0120/1` (mode 3 = confirm).

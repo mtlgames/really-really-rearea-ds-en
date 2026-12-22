@@ -82,5 +82,10 @@ ARM9 `0x020014dc(unused, buf, len)` tail-calls ITCM `0x01ff8000(buf, len)` (call
 - ARM9: `ndspy.codeCompression.compress(arm9_dec, isArm9=True)` is **byte-identical** to `rom.arm9`.
 - OV9: 9/9 decompress identically and keep the exact compressed size; 6/9 are byte-identical. `OV9_1`, `OV9_3`, and `OV9_7` differ by 1 byte in the BLZ footer (`-8`, compressed-size byte covering trailing `0xFF` padding).
 
+## Room for longer strings (**verified**: marker build boots and runs every scene)
+- The overlays end at `0x020d7a20`, which is also the start of the main arena; the literal is at ARM9 `0x0202b000`.
+- `tools/insert.py` puts English executable strings into the Japanese strings' space first. The rest goes into an extra
+  ARM9 autoload section at `0x020d7a20` (at most `0x8000` bytes), and the arena literal moves up behind it.
+
 ## Identity Build Verification (**verified**)
 `tests/test_build.py` (Phase 3 check) asserts byte-identical unedited ROM save (`ndsrom.save`), ITCM checksums across all 5 whole files and 2,413 entries, byte-identical LZ10 unpack/repack of `sc.bin` (240/240) and `pr.bin` (14/14), `pt`/`bk`/`sp` archive repack + sampled LZ10 byte-exact roundtrips, and ARM9/OV9 BLZ roundtrips.

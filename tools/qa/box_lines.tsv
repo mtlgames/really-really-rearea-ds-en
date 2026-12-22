@@ -1,0 +1,25 @@
+# id	text: measuring lines ({box}) and torture lines for `build.py --marker --lines tools/qa/box_lines.tsv`
+# The recipes in tools/qa/recipes.tsv show each of them.
+sc001_0000	{box}
+sc153_0000	{box}
+spk_000	Nadeshiko Benibara
+spk_022	{box}
+sc238_ch00_0	{box}
+sc238_ch00_1	{box}
+system_019	{box}
+system_010	{box}
+mg_result_a_000	{box}
+profiles_bio_000	{box}
+chapters_desc_000	{box}
+voice_prompts_001	{box}
+keywords_010	{box}
+omake_profiles_034	{box}
+mg_result_b_000	{box}
+mg_cheer_dash_004	{box}
+mg_cheer_cook_007	{box}
+mg_prize_desc_000	{box}
+mg_prize_desc_104	{box}
+mg_prize_desc_208	{box}
+mg_prize_ui_001	Trade coins for\nthis prize?\nYes\nNo
+sc053_0000	!"#$%&'()*+,-./0123456789:;<=>?@\nABCDEFGHIJKLMNOPQRSTUVWXYZ\n[\]^_`abcdefghijklmnopqrstuvwxyz{|}~\n“ ” ‘ ’ — … é ♪ ★ ☆ ♥ × ° →\nTwo  spaces,   three   more. To AV\niiiiiiii llllllll MMMM WWWW Mr. Mrs.\nThe last line ends mid-wor
+system_020	Load? AaBbGgQq “jp” 0189 &!
