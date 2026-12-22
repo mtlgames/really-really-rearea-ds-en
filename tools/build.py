@@ -14,11 +14,13 @@ import ndspy.rom
 
 import archive
 import check_rom
+import credits
 import engine
 import font
 import insert
 import marker
 import ndsrom
+import pictures
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Really Really! - ReaRea DS (Japan).nds"
@@ -61,6 +63,15 @@ def apply(rom, markers=False, overrides=None):
 
     set_file(rom, "data/sc.bin", insert.build_sc(arm9, bytes(rom.getFileByName("data/sc.bin")), sc_docs, speakers, boxes))
     resident, overflow = insert.insert_exe(images, exe_docs, boxes)
+    drawn = 0
+    if not markers:         # the marker build measures text boxes: it keeps the original pictures
+        engine.patch_ov3(images["OV9_3"])
+        engine.patch_ov4(images["OV9_4"])
+        blobs = {name: bytes(rom.getFileByName(name)) for name in pictures.NAMES}
+        blobs, drawn = pictures.insert_pictures(arm9, blobs)
+        for name, data in blobs.items():
+            set_file(rom, name, data)
+        set_file(rom, credits.NAME, credits.movie(bytes(rom.getFileByName(credits.NAME))))
 
     if resident:
         arm9.word(insert.ARENA_LO_LITERAL, insert.RESIDENT + len(resident), insert.RESIDENT)
@@ -74,7 +85,7 @@ def apply(rom, markers=False, overrides=None):
         ov.compressed, ov.compressedSize = True, len(packed)
         rom.files[ov.fileID] = packed
     rom.arm9OverlayTable = ndspy.code.saveOverlayTable(overlays)
-    return f"resident text {len(resident):#x} bytes, overflow {overflow or 'none'}"
+    return f"resident text {len(resident):#x} bytes, overflow {overflow or 'none'}, {drawn} pictures drawn"
 
 
 def build(orig, **kw):

@@ -2949,7 +2949,8 @@
 27	37,91,66,16	day;size=10;fill=ACACFF;line2=625AB4;erase=tile66x1@37,89	Memories
 27	22,135,97,16	day;size=10;fill=ACACFF;line2=625AB4;erase=tile97x1@22,133	Keywords Collected
 29	82,9,93,32	button;size=22;fill=FFBDC5;line=E66A8B;w1=1.5;erase=row80	Memories
-98	170,6,58,16	button;font=bold;size=11;fill=FFFFFF;w1=0;erase=ink=FFFFFF+BDB4A4;align=left	Completion
+# the game draws the number ("100%") from x = 212 on
+98	170,6,41,16	button;font=bold;size=11;fill=FFFFFF;w1=0;erase=ink=FFFFFF+BDB4A4;align=left	Owned
 100	19,4,104,19	button;size=11;erase=tile10x10@142,9	\N
 100	20,4,1,19	button;size=11;erase=tile1x10@149,9	\N
 100	30,4,1,19	button;size=11;erase=tile1x10@149,9	\N

@@ -44,6 +44,8 @@ Style keys
          plate=keep: only the text grows, over a plate or picture that stays as it is
   rot    turn the text by this many degrees, counter-clockwise
   box    WxH: draw in a box of this size centred on the ink that erase=ink= found (text that moves from frame to frame)
+  on     RRGGBB: this sprite text always lies on a plate of this colour, so its edges are blended with it (without on=, a
+         transparent pixel becomes solid or stays clear, and thin letters get uneven)
   use    wave: draw into the first N OBJs only and switch the others off (they show tiles another label owns)
 The result only uses colours the picture's own palette has.
 """
@@ -73,7 +75,8 @@ FONTS = {"regular": "MPLUSRounded1c-Medium-latin.ttf", "bold": "MPLUSRounded1c-B
 SS = 8  # supersampling
 DEFAULTS = {"font": "bold", "size": 11, "lead": 0, "fill": "FFFFFF", "line": "", "line2": "", "w1": 1, "w2": 1,
             "align": "centre", "valign": "middle", "dx": 0, "dy": 0, "slant": 0, "erase": "clear", "minx": 0.62, "tol": 60,
-            "wave": 0, "track": 0, "use": 0, "order": "", "objs": "", "wide": 0, "shift": 0, "plate": "", "rot": 0, "box": ""}
+            "wave": 0, "track": 0, "use": 0, "order": "", "objs": "", "wide": 0, "shift": 0, "plate": "", "rot": 0, "box": "",
+            "on": ""}
 BK = 10000      # entry number of bk[0] here: data/bk.bin pictures are written bk435
 
 
@@ -317,10 +320,13 @@ class Picture:
         px = self.px[at]
         cols = self.pal[px]
         seen = px != 0 if self.sprite else np.ones(px.shape, bool)
+        if st["on"]:
+            cols = np.where(seen[..., None], cols, rgb(st["on"]))
+            seen = np.ones(px.shape, bool)
         changed = np.zeros(px.shape, bool)
         for cover, colour in layers(text, st, w, h):
             solid = np.where(seen, cover, np.where(cover >= 0.5, 1.0, 0.0))  # a sprite edge is there or not
-            hit = solid > 0.02
+            hit = solid > (0.12 if st["on"] else 0.02)
             cols = np.where(hit[..., None], cols * (1 - solid[..., None]) + colour * solid[..., None], cols)
             seen |= hit
             changed |= hit
@@ -361,6 +367,7 @@ def draw_wave(t: nitrogfx.Tiles, frames, row: Row, pal: np.ndarray):
     base = sorted(frames[0], key=lambda o: o.x)
     if not all(sorted(o.tile for o in f) == sorted(o.tile for o in base) for f in frames):
         raise ValueError(f"{row.src}: the frames don't share their tiles")
+    middle = (min(o.x for o in base) + max(o.x + o.w for o in base)) / 2     # of the original label, also with use=
     if st["use"]:       # the rest of the OBJs show tiles that another label owns: switch them off
         spare = {o.tile for o in base[int(st["use"]):]}
         base = base[:int(st["use"])]
@@ -379,9 +386,10 @@ def draw_wave(t: nitrogfx.Tiles, frames, row: Row, pal: np.ndarray):
             pic.draw((0, 0, o.w, o.h), g.strip(), st | {"align": "left"})
         t.write(o.tile * 128, pic.px)
         where[o.tile] = pen
-        pen += f.getlength(g) / SS + (st["track"] * len(g))
-    total = pen + 2 * pad
-    left = (min(o.x for o in base) + max(o.x + o.w for o in base) - total) / 2
+        width = (f.getlength(g.strip()) / SS) or 1
+        squeeze = min(1, (o.w - 2 * pad) / width)      # draw() narrows a group that is wider than its OBJ
+        pen += f.getlength(g) / SS * squeeze + (st["track"] * len(g))
+    left = middle - (pen + 2 * pad) / 2
     for objs in frames:
         for o in objs:
             t.move(o, round(left + where[o.tile]) if groups[[b.tile for b in base].index(o.tile)].strip() else o.x)

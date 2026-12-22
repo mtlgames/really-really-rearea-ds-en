@@ -1,0 +1,29 @@
+# Screens with redrawn pictures (tools/shots.py ROM OUT --recipes tools/qa/pictures.tsv [NAME..]; half_sheet.py to look).
+# name	script	vars	frames	shots	route
+pic_menu_story	tools/debug/warp.lua	SCENE='title'	1180	-	900 -;6 start;274 -
+pic_start_list	tools/debug/warp.lua	SCENE='title'	1750	1500	900 -;6 start;200 -;6 a;200 -;6 a;432 -
+pic_pause	tools/debug/warp.lua	SCENE='sc_001_magic'	820	-	700 -;6 start;114 -
+pic_options_voice	tools/debug/warp.lua	SCENE='options'	700	-	500 -;6 t128,142;194 -
+pic_keyword	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_238_last';OWN_KEYWORDS=1	1300	1000,1100,1200	700 -;6 start;80 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;250 -;8 right;90 -;8 right;90 -;8 right;12 -
+pic_read_aloud	tools/debug/warp.lua+tools/debug/force_box.lua	SCENE='sc_001_magic';OPS={0xff26,1,0,0,0}	1430	1410	1200 -;6 a;224 -
+pic_extras_cg	tools/debug/warp.lua	SCENE='omake'	900	700	500 -;6 a;300 -;6 a;88 -
+pic_extras_profiles	tools/debug/warp.lua	SCENE='omake'	1100	900	500 -;6 down;20 -;6 down;20 -;6 a;300 -;6 t30,40;60 -;6 t30,40;160 -
+pic_memories	tools/debug/warp.lua	SCENE='memories'	620	-	620 -
+pic_map_town	tools/debug/warp.lua	SCENE='between';STATE=3;PLACE=60	420	-	420 -
+pic_map_town_c	tools/debug/warp.lua	SCENE='between';STATE=3;PLACE=18	420	-	420 -
+pic_map_block	tools/debug/warp.lua	SCENE='between';STATE=3;PLACE=6	420	-	420 -
+pic_map_verbena	tools/debug/warp.lua	SCENE='between';STATE=3;PLACE=50	420	-	420 -
+pic_map_koyo	tools/debug/warp.lua	SCENE='between';STATE=3;PLACE=30	420	-	420 -
+pic_card0	tools/debug/warp.lua	SCENE='between';STATE=2;DOME=0	420	-	420 -
+pic_card1	tools/debug/warp.lua	SCENE='between';STATE=2;DOME=1	420	-	420 -
+pic_card2	tools/debug/warp.lua	SCENE='between';STATE=2;DOME=2	420	-	420 -
+pic_card3	tools/debug/warp.lua	SCENE='between';STATE=2;DOME=3	420	-	420 -
+pic_minigames	tools/debug/warp.lua	SCENE='minigame'	500	-	500 -
+pic_spot	tools/debug/warp.lua	SCENE='minigame'	1200	650	500 -;6 a;200 -;6 a;200 -;6 a;200 -;6 a;80 -
+pic_cooking	tools/debug/warp.lua	SCENE='minigame'	800	-	500 -;6 down;12 -;6 a;276 -
+pic_dash	tools/debug/warp.lua	SCENE='minigame'	900	-	500 -;6 down;12 -;6 down;12 -;6 a;364 -
+pic_puzzle	tools/debug/warp.lua	SCENE='minigame'	750	-	500 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;196 -
+pic_slot	tools/debug/warp.lua	SCENE='minigame'	1150	800,1050	500 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;300 -;6 a;200 -;6 t225,185;60 -
+pic_prize	tools/debug/warp.lua	SCENE='minigame'	900	-	500 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 down;12 -;6 a;300 -
+pic_result_cook	tools/debug/warp.lua	SCENE='minigame';AT={{1500,0x0209F8B6,9},{1500,0x0209F8DE,120},{1500,0x0209F8DD,0}}	3000	-	500 -;6 down;12 -;6 a;200 -;6 a;30 -;6 right;20 -;6 a;30 -;6 right;20 -;6 a;60 -;6 t30,184;2100 -
+pic_credits	tools/debug/warp.lua	SCENE='credits'	1600	700,1000,1300	1600 -

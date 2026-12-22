@@ -1,6 +1,6 @@
 # Place labels and map banners (group places)
-%pin	place;size=10;minx=0.6;erase=clear
-%pop	place;size=10;minx=0.9;erase=clear;wide=80;plate=keep
+%pin	place;size=10;minx=0.6;erase=clear;on=FFE6E6;dy=-1
+%pop	place;size=10;minx=0.9;erase=clear;wide=80;plate=keep;on=FFE6E6;dy=-1
 %esc	place;font=bold;size=8;fill=F6F6E6;line=736239;w1=1.0;minx=0.8;erase=clear
 %esc_on	esc;line=DEA441
 %block	esc;font=extra;size=10

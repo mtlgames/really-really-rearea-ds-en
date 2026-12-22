@@ -330,6 +330,25 @@ def patch_arm9(img: Image) -> dict[str, int]:
     return sym
 
 
+# Tile bytes the game has room for, per sprite bank that grew (docs/re/graphics.md, "Room in video memory"). A bank at a
+# fixed place ends where the next one starts, or at 0x20000 (the 128 KB of an engine); the build checks every bank it adds.
+_SUB = 0x20000 - 0x1480
+BANK_ROOM = {168: _SUB, 170: 0x20000 - 0x1B400, 176: 0x20000 - 0x10780, 296: 0xED00 - 0x4000, 297: 0x20000 - 0xED00,
+             299: _SUB, 300: _SUB, 301: _SUB, 302: _SUB, 303: _SUB, 304: _SUB, 305: _SUB, 306: _SUB,
+             307: 0x20000 - 0x8D80, 309: 0x20000 - 0x8D80, 310: 0x20000 - 0x8D80, 319: 0x3280, 320: 0xFF00}
+
+
+def patch_ov3(img: Image) -> None:
+    """Profiles: texture memory for the name plates (bank 319)."""
+    img.asm(0x020772C0, f"mov r1, #{BANK_ROOM[319]:#x}", "mov r1, #0x2700")
+
+
+def patch_ov4(img: Image) -> None:
+    """Dish names: 297 is loaded behind the longer 296. Slot machine: texture memory for its quiz (bank 320)."""
+    img.asm(0x0207D094, "mov r3, #0xed00", "mov r3, #0xd500")
+    img.asm(0x02094D20, f"mov r1, #{BANK_ROOM[320]:#x}", "mov r1, #0x8200")
+
+
 def patch_ov0(img: Image) -> None:
     img.asm(0x020734A4, f"mov r2, #{SCRIPT_BUFFER:#x}", "mov r2, #0x8800")
     # Cursor limit of the live page, of an instantly drawn page and of the backlog.

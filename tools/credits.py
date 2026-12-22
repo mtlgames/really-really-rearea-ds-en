@@ -1,15 +1,14 @@
 """credits.py: the ending credits (data/ed_0.mods): what the original shows, and the same frames with English text.
 
   python -X utf8 tools/credits.py strip      work/movies/credits_N.png: the scrolling text of the original as one long strip,
-                                             with its y in the strip (offsets per frame go to work/movies/scroll.json)
-  python -X utf8 tools/credits.py render     frames with the text of gfx/credits.tsv: work/movies/ed_0_en.mkv (lossless) and
-                                             the sheet credits_en.png. Run strip first. Encoding it back is the build's job.
+                                             with its y in the strip
+  python -X utf8 tools/credits.py render     the movie with the text of gfx/credits.tsv, as the build makes it:
+                                             work/movies/ed_0_en.mods and the sheet credits_en.png
 
 gfx/credits.tsv: y<TAB>x (or `centre`)<TAB>English. y and x: where the original line starts on the strip.
 The text part of a frame is black behind the letters, so a frame = original with x >= TEXT_X blanked + the strip at its offset.
 """
-import json
-import subprocess
+import hashlib
 import sys
 from pathlib import Path
 
@@ -18,9 +17,18 @@ from PIL import Image, ImageDraw
 
 import gfx
 import gfx_survey
+import mobiclip
+import mobiclip_enc
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/movies"
+CACHE = ROOT / "build/cache"
+NAME = "data/ed_0.mods"
+# The original stream is damaged, also in the dump No-Intro lists: from ROM offset 0xC10010 on, frame 723 is noise up to its
+# sound, and the original game freezes there. Only macroblocks of the text are lost (the last row, from the seventh on).
+BAD_FRAME, BAD_BLOCK, BAD_SOUND = 723, 183, 2062
+QUANT = 18      # the original's is 22: finer, so that coding the pictures a second time costs nothing visible
+BIGGEST = 6016  # bytes of the original's biggest packet
 W, H = 256, 192
 TEXT_X = 84     # the pictures on the left are 84 px wide
 GAP = 24        # frames between two measurements of the scroll
@@ -31,18 +39,25 @@ TITLE_GONE = 280    # the first line stands alone, screen wide; the pictures com
 LAST = 3600     # strip y after the last line
 
 
-def frames(whole=False) -> np.ndarray:
-    """Luma of every frame, decoded with ffmpeg; whole: each frame's yuv420p bytes."""
-    src = OUT / "ed_0.mods"
-    if not src.exists():
-        OUT.mkdir(parents=True, exist_ok=True)
-        src.write_bytes(bytes(gfx_survey.rom()[0].getFileByName("data/ed_0.mods")))
-    raw = subprocess.run(["ffmpeg", "-v", "quiet", "-i", str(src), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
-                         capture_output=True).stdout
-    size = W * H * 3 // 2
-    n = len(raw) // size
-    data = np.frombuffer(raw, np.uint8, n * size).reshape(n, size)
-    return data if whole else data[:, :W * H].reshape(n, H, W)
+def original() -> bytes:
+    return bytes(gfx_survey.rom()[0].getFileByName(NAME))
+
+
+def decoded(mods: mobiclip.Mods) -> tuple[np.ndarray, list[int]]:
+    """Every frame of the original as yuv420p bytes, and where the sound starts in each packet."""
+    data, ends, _ = mobiclip.decode(mods, {BAD_FRAME: BAD_BLOCK})
+    starts = [(end + 15) // 16 * 2 for end in ends]
+    starts[BAD_FRAME] = BAD_SOUND
+    left = {mobiclip.after_sound(p, at, n) for (p, n), at in zip(mods.packets[1:], starts[1:])}
+    if not left <= {0, 2}:
+        raise ValueError(f"the sound of {NAME} is not where it should be: {left}")
+    return data, starts
+
+
+def frames() -> np.ndarray:
+    """Luma of every frame."""
+    data, _ = decoded(mobiclip.Mods(original()))
+    return data[:, :W * H].reshape(-1, H, W)
 
 
 def offsets(y: np.ndarray) -> list[int]:
@@ -75,7 +90,7 @@ def strip():
         acc[o + 8:o + H - 8] += y[k][8:H - 8, TEXT_X:]
         n[o + 8:o + H - 8] += 1
     img = np.clip(acc / np.maximum(n, 1), 0, 255).astype(np.uint8)
-    (OUT / "scroll.json").write_text(json.dumps(off))
+    OUT.mkdir(parents=True, exist_ok=True)
     print(len(y), "frames, strip height", total)
     ink = np.flatnonzero((img > 90).sum(1) > 0)
     print("text rows", ink.min(), ink.max())
@@ -121,32 +136,63 @@ def english(total: int) -> np.ndarray:
     return out
 
 
-def render():
-    data = frames(whole=True)
-    off = json.loads((OUT / "scroll.json").read_text())
+def translated(data: np.ndarray, off: list[int]) -> np.ndarray:
+    """The frames with the English text."""
     text = english(off[-1] + H)
-    sheet = Image.new("L", (6 * (W + 4), 4 * (H + 4)), 60)
-    shown = np.linspace(60, len(data) - 60, 24).round().astype(int).tolist()
-    path = OUT / "ed_0_en.mkv"
-    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", "15",
-                           "-i", "-", "-c:v", "ffv1", str(path)], stdin=subprocess.PIPE)
-    for k, o in enumerate(off):
-        frame = data[k].copy()
+    out = data.copy()
+    for frame, o in zip(out, off):
         luma = frame[:W * H].reshape(H, W)
         end = min(H, max(0, LAST - o))      # `fin` below the last line stays
         left = 0 if o < TITLE_GONE else TEXT_X
         luma[:end, left:] = text[o:o + end, left:]
         for plane in frame[W * H:].reshape(2, H // 2, W // 2):
             plane[:end // 2, left // 2:] = 128
-        ff.stdin.write(frame.tobytes())
-        if k in shown:
-            n = shown.index(k)
-            sheet.paste(Image.fromarray(luma), (n % 6 * (W + 4), n // 6 * (H + 4)))
-    ff.stdin.close()
-    if ff.wait():
-        sys.exit("ffmpeg failed")
+    return out
+
+
+def make(data: bytes) -> tuple[bytes, str]:
+    """data/ed_0.mods in English, and a line about it."""
+    mods = mobiclip.Mods(data)
+    was, starts = decoded(mods)
+    off = offsets(was[:, :W * H].reshape(-1, H, W))
+    want = translated(was, off)
+    if np.abs(want[0].astype(int) - was[0]).max() > 24:
+        raise ValueError("the first frame has text: it can't stay the original's")
+    packets, shown, used = mobiclip_enc.encode(mods, want, np.diff(off, prepend=0), starts, QUANT, BIGGEST)
+    new = mods.with_packets(packets)
+    error = ((want.astype(np.int32) - shown) ** 2).mean(1)
+    return new, (f"{NAME}: {len(data)} -> {len(new)} bytes, worst frame {10 * np.log10(255 ** 2 / max(error.max(), 1e-9)):.1f} dB "
+                 f"({int(error.argmax())}), {sum(q > QUANT for q in used[1:])} frames with a coarser quantizer")
+
+
+def movie(data: bytes) -> bytes:
+    """make(), kept in build/cache under a hash of everything it depends on."""
+    key = hashlib.sha1(data)
+    for path in [TSV, *(ROOT / "tools" / n for n in ("credits.py", "mobiclip.py", "mobiclip_enc.py", "gfx.py")),
+                 *sorted((ROOT / "fonts").glob("*"))]:
+        if path.is_file():
+            key.update(path.read_bytes())
+    path = CACHE / f"credits-{key.hexdigest()[:16]}.mods"
+    if not path.exists():
+        new, line = make(data)
+        print(line)
+        CACHE.mkdir(parents=True, exist_ok=True)
+        for old in CACHE.glob("credits-*.mods"):
+            old.unlink()
+        path.write_bytes(new)
+    return path.read_bytes()
+
+
+def render():
+    path = OUT / "ed_0_en.mods"
+    OUT.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(movie(original()))
+    data, _, _ = mobiclip.decode(mobiclip.Mods(path.read_bytes()))
+    sheet = Image.new("L", (6 * (W + 4), 4 * (H + 4)), 60)
+    for n, k in enumerate(np.linspace(60, len(data) - 60, 24).round().astype(int).tolist()):
+        sheet.paste(Image.fromarray(data[k][:W * H].reshape(H, W)), (n % 6 * (W + 4), n // 6 * (H + 4)))
     sheet.save(OUT / "credits_en.png")
-    print(len(off), "frames ->", path.relative_to(ROOT).as_posix(), "and credits_en.png")
+    print(len(data), "frames ->", path.relative_to(ROOT).as_posix(), "and credits_en.png")
 
 
 if __name__ == "__main__":

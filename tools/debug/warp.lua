@@ -42,6 +42,7 @@ local PARAM_SC   = 0x02068774 -- u16 sc.bin block id (0..239)
 local SAVE_RUN   = 0x020687fc
 local SYS_SAVE   = 0x02068a40
 local PROC_MODE  = 0x02068600
+local PROC_FIRST = 0x02011f68   -- `mov r1, #10` in AppProceed's init: its first state in mode 1
 local ADV_ST     = 0x020a64ec + 0x6e0
 
 -- PROJECT 1: RAM byte that equals SAFE_VAL once AppTitle is initialized and ready for switches.
@@ -77,6 +78,12 @@ end
 local SCENES = {
   title         = { app = 1, unlock = true },
   proceed       = { app = 12, ret = 1, dwords = { [PROC_MODE] = 0 } },
+  -- the cards and maps between two script blocks; --var STATE (2 memory card, 3 map), MODE (3 = credits),
+  -- PLACE (row of the map table 0x02046834), DOME (memory, 0..4)
+  between       = {
+    app = 12, ret = 1, dwords = { [PROC_MODE] = MODE or 1 },
+    bytes = { [SAVE_RUN + 0x35] = PLACE or 0, [SAVE_RUN + 0x12] = DOME or 0, [PROC_FIRST] = STATE or 10 },
+  },
   sc_000_recap  = adv(0),
   sc_001_magic  = adv(1),
   sc_003_choice = adv(3),

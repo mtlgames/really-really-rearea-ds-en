@@ -35,7 +35,8 @@ bk444	176,69,36,14	tag	\N
 bk444	176,93,36,14	tag	\N
 bk444	176,117,36,14	tag	\N
 bk444	176,141,36,14	tag	\N
-bk444	160,69,68,14	tag;erase=none	Expression
+# the game draws arrows at both ends: 40 pixels between them
+bk444	160,69,68,14	tag;erase=none	Face
 bk444	160,93,68,14	tag;erase=none	Outfit
 bk444	160,117,68,14	tag;erase=none	Pose
 bk444	160,141,68,14	tag;erase=none	Age

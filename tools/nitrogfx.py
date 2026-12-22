@@ -50,11 +50,11 @@ def palette(rlcn: bytes) -> np.ndarray:
 
 
 class Tiles:
-    """The RGCN of an entry, writable in place."""
+    """The RGCN of an entry, writable in place. slot: which section, for entries with two (pr[0..2]: 3 tiled, 4 linear)."""
 
-    def __init__(self, entry: bytes):
+    def __init__(self, entry: bytes, slot: int | None = None):
         self.entry = bytearray(entry)
-        at = sections(entry)["RGCN"]
+        at = sections(entry)["RGCN"] if slot is None else struct.unpack_from("<I", entry, 0x10 + slot * 8)[0]
         self.h, self.w, fmt = struct.unpack_from("<HHI", entry, at + 0x18)
         self.bpp = 8 if fmt == 4 else 4
         linear, self.size = struct.unpack_from("<II", entry, at + 0x24)

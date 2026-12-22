@@ -105,7 +105,8 @@
 10	162,28,92,21	rec;fill=A41829;line=EEC5CD	Nadeshiko Benibara
 12	174,28,70,21	rec;fill=416AC5;line=CDD5EE;erase=tile12x21@244,28	Background
 # machine number plate
-312.16	40,8,24,16	q;size=10;erase=5A524A	Unit
+# 番台 behind the machine's number: "101" on its plate says it all
+312.16	40,8,24,16	q;size=10;erase=5A524A	\N
 # slot game: coins counter, bonus call, answer prompt
 320.15	0,0,48,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	Coins won
 320.15	96,0,16,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	\N
