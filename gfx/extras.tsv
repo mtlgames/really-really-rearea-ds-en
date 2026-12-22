@@ -36,10 +36,10 @@ bk444	176,93,36,14	tag	\N
 bk444	176,117,36,14	tag	\N
 bk444	176,141,36,14	tag	\N
 # the game draws arrows at both ends: x=175..216 (centre 195.5); 162..230 centres on 196 with clean arrow margins
-bk444	162,69,68,14	tag;size=10;erase=none	Face
-bk444	162,93,68,14	tag;size=10;erase=none	Outfit
-bk444	162,117,68,14	tag;size=10;erase=none	Pose
-bk444	162,141,68,14	tag;size=10;erase=none	Age
+bk444	160,69,68,14	tag;size=10;erase=none	Face
+bk444	160,93,68,14	tag;size=10;erase=none	Outfit
+bk444	160,117,68,14	tag;size=10;erase=none	Pose
+bk444	160,141,68,14	tag;size=10;erase=none	Age
 
 # captions
 bk435	51,78,160,21	memorize	Memorize this picture!

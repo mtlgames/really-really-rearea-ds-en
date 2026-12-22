@@ -28,7 +28,8 @@ local GOTO = 0xff7f                             -- goes to the label that follow
 local word = memory.readword
 local block, app, pc, moved, started, over, entered, zone
 local known, idle, leave = {}, 0, false         -- blocks played; maps seen since the last new one; button to tap first
-local cards = -1                                -- memories screens since the last map, from 0
+local CARDS = 0x020695b0                        -- memories screen: +2 first row shown, +3 column, +4 row on the screen
+local HAVE, VIEWED, LAST_CARD = 0x1d, 0x37, 24  -- memory n is owned when flag HAVE + n is set, viewed when VIEWED + n is
 -- The next scene can wait on another page of the map or in another memory: the buttons at the bottom of the map, the last one
 -- "Leave the Memory World" (then a dome is chosen)
 local BUTTONS = { [0] = "t205,183", "t122,183", "t40,183" }
@@ -46,6 +47,22 @@ end
 
 local function owned(k)
   return math.floor(memory.readbyte(KEYWORDS + math.floor(k / 8)) / 2 ^ (k % 8)) % 2 == 1
+end
+
+-- Next button on the memories screen: to the first memory that hasn't been viewed (it may be rows below the ones shown);
+-- b leaves only when there is none.
+local function memory_key()
+  for k = 0, LAST_CARD do
+    if owned(HAVE + k) and not owned(VIEWED + k) then
+      local row = memory.readbyte(CARDS + 2) + memory.readbyte(CARDS + 4)
+      local col = memory.readbyte(CARDS + 3)
+      local to_row, to_col = math.floor(k / 4), k % 4
+      if row ~= to_row then return row < to_row and "down" or "up" end
+      if col ~= to_col then return col < to_col and "right" or "left" end
+      return "a"
+    end
+  end
+  return "b"
 end
 
 -- true when the run ends here
@@ -104,9 +121,8 @@ L.on_frame(function(n)
     if ONCE and started and a == 1 then return finish("DONE", n) end
     app, moved, entered, seen = a, n, n, 0
     L.log("APP " .. a .. " frame " .. n)
-    if a == 14 then cards = cards + 1 end
     if a == 12 then
-      cards, idle = -1, idle + 1
+      idle = idle + 1
       seed = (seed * 25173 + 13849) % 65536
       leave = idle > 1 and BUTTONS[math.floor(seed / 4096) % 4]
     end
@@ -153,11 +169,8 @@ L.on_frame(function(n)
     L.press(math.floor(seed / 4096) % 4 == 0 and "a" or ({ "up", "down", "left", "right" })[math.floor(seed / 1024) % 4 + 1], 3)
     return
   end
-  if a == 14 then      -- the memories: b leaves once every closed card was opened: b first, then a on the next card
-    local step = (n - entered) / 40
-    if step == math.floor(step) and step > 0 then
-      L.press(step <= 5 and "b" or step <= 5 + cards % 8 and "right" or step == 6 + cards % 8 and "a" or "b", 3)
-    end
+  if a == 14 then
+    if n > entered and (n - entered) % 40 == 0 then L.press(memory_key(), 3) end
     return
   end
   if STATE_AT_START and a == 2 and memory.readbyte(STATE) == 7 then return end

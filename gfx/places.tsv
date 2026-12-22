@@ -10,22 +10,24 @@
 %leaf	place;font=extra;size=10;lead=9;fill=FFB4B4;line=732929;w1=1.2;minx=0.65;tol=24;erase=ink=732929+FFB4B4+944A4A+7B3131+DE9494+A45A5A+B46A6A+833939+F6ACAC+C57B7B+8B4141+9C5252+EEA4A4+E69C9C+AC6262+CD8383+D58B8B
 %leaf_on	leaf;fill=FFFFFF;line=FFC5C5;tol=14;erase=ink=FFFFFF+FFC5C5+FFDED5+FFF6E6+FFDECD+FFDEDE
 # town map: pink labels, unselected + selected
-307.5+26	*	pin;objs=0+1;wide=56	Side Street
-307.6+27	*	pin;objs=0+1;wide=104;shift=16	King of Devils' House
-307.7+28	*	pin;objs=0+1;wide=64	Fuyou House
+307.5+26	*	pin;objs=0+1;wide=56;size=9	Side Street
+307.6+27	*	pin;objs=0+1;wide=104;shift=16	\N
+307.6+27	4,0,96,16	pin;objs=0+1+2+3;erase=none	King of Devils' House
+307.7+28	*	pin;objs=0+1;wide=64;size=9	Fuyou House
 307.8+29	*	pin;objs=0+1;wide=104;shift=-16	King of Gods' House
-307.9+30	*	pin;objs=0+1;wide=56;shift=-16	Yukari Park
-307.10+31	*	pin;objs=0+1+2;wide=88	Verbena Academy
+307.9+30	*	pin;objs=0+1;wide=56;shift=-16;size=9	Yukari Park
+307.10+31	*	pin;objs=0+1+2;wide=88;size=9	Verbena Academy
 307.11+32	*	pin;objs=0+1+2;wide=56	Koyo Park
-307.12+33	*	pin;objs=0+1+2;wide=72	Koyo Academy
-307.13+34	*	pin;objs=0+1+2;wide=120;shift=8	Koyo Academy Elementary
-307.14+35	*	pin;objs=0+1;wide=72	Shigure House
-307.15+36	*	pin;objs=0+1;wide=80;shift=-4;dx=-4	Koyo Station
+307.12+33	*	pin;objs=0+1+2;wide=72;size=9	Koyo Academy
+307.13+34	*	pin;objs=0+1+2;wide=120;shift=8	\N
+307.13+34	4,0,112,16	pin;objs=0+1+2+3+4;erase=none	Koyo Academy Elementary
+307.14+35	*	pin;objs=0+1;wide=72;size=9	Shigure House
+307.15+36	*	pin;objs=0+1;wide=80;shift=-4;dx=-4;size=9	Koyo Station
 307.16+37	*	pin;objs=0+1+2;wide=56	Arcade
 307.17+38	*	pin;objs=0+1+2;wide=88	Komorebi Street
-307.18+39	*	pin;objs=0+1+2;wide=56	Cafe Flora
-307.19+40	*	pop;objs=0+1	To the Beach
-307.20+41	4,0,72,16	pop;objs=0+1	To the Hospital
+307.18+39	*	pin;objs=0+1+2;wide=56;size=9	Cafe Flora
+307.19+40	*	pop;objs=0+1;size=9	To the Beach
+307.20+41	*	pop;objs=0+1;size=8	To the Hospital
 # gold buttons: leave 152..256 on screen, block 88..152; each gets its own tiles
 307.0	4,0,82,16	esc;objs=0+1;wide=96;shift=-16	Leave the Memory World
 307.21	4,0,82,16	esc_on;objs=0+1;wide=96;shift=-16	Leave the Memory World
@@ -35,49 +37,49 @@
 310.5	4,0,82,16	esc_on;objs=0+1;wide=96;shift=-16	Leave the Memory World
 307.1	*	block;objs=0+1;wide=40;shift=-24	\N
 307.1	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.1	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
-307.1	31,0,9,16	block;objs=0+1;align=left;erase=none	A
+307.1	2,0,27,16	block;objs=0+1;align=right;erase=none	Block
+307.1	31,0,8,16	block;objs=0+1;align=left;erase=none	A
 307.22	*	block_on;objs=0+1;wide=40;shift=-24	\N
 307.22	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.22	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
-307.22	31,0,9,16	block_on;objs=0+1;align=left;erase=none	A
+307.22	2,0,27,16	block_on;objs=0+1;align=right;erase=none	Block
+307.22	31,0,8,16	block_on;objs=0+1;align=left;erase=none	A
 307.2	*	block;objs=0+1;wide=40;shift=-24	\N
 307.2	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.2	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
-307.2	31,0,9,16	block;objs=0+1;align=left;erase=none	B
+307.2	2,0,27,16	block;objs=0+1;align=right;erase=none	Block
+307.2	31,0,8,16	block;objs=0+1;align=left;erase=none	B
 307.23	*	block_on;objs=0+1;wide=40;shift=-24	\N
 307.23	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.23	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
-307.23	31,0,9,16	block_on;objs=0+1;align=left;erase=none	B
+307.23	2,0,27,16	block_on;objs=0+1;align=right;erase=none	Block
+307.23	31,0,8,16	block_on;objs=0+1;align=left;erase=none	B
 307.3	*	block;objs=0+1;wide=40;shift=-24	\N
 307.3	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.3	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
-307.3	31,0,9,16	block;objs=0+1;align=left;erase=none	C
+307.3	2,0,27,16	block;objs=0+1;align=right;erase=none	Block
+307.3	31,0,8,16	block;objs=0+1;align=left;erase=none	C
 307.24	*	block_on;objs=0+1;wide=40;shift=-24	\N
 307.24	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.24	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
-307.24	31,0,9,16	block_on;objs=0+1;align=left;erase=none	C
+307.24	2,0,27,16	block_on;objs=0+1;align=right;erase=none	Block
+307.24	31,0,8,16	block_on;objs=0+1;align=left;erase=none	C
 307.4	*	block;objs=0+1;wide=40;shift=-24	\N
 307.4	*	block;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.4	0,0,29,16	block;objs=0+1;align=right;erase=none	Block
-307.4	31,0,9,16	block;objs=0+1;align=left;erase=none	D
+307.4	2,0,27,16	block;objs=0+1;align=right;erase=none	Block
+307.4	31,0,8,16	block;objs=0+1;align=left;erase=none	D
 307.25	*	block_on;objs=0+1;wide=40;shift=-24	\N
 307.25	*	block_on;objs=0+1;wide=40;shift=-4;plate=keep	\N
-307.25	0,0,29,16	block_on;objs=0+1;align=right;erase=none	Block
-307.25	31,0,9,16	block_on;objs=0+1;align=left;erase=none	D
+307.25	2,0,27,16	block_on;objs=0+1;align=right;erase=none	Block
+307.25	31,0,8,16	block_on;objs=0+1;align=left;erase=none	D
 # school maps: popups; only the text OBJs grow (80 px), over the plate and picture
 309.1+11	*	pop;objs=4	Grounds
 309.2+12	*	pop;objs=3	Roof
-309.3+13	*	pop;objs=3+4	1st-Year Class
-309.4+14	*	pop;objs=3+4	2nd-Year Class
-309.5+15	*	pop;objs=3+4	3rd-Year Class
+309.3+13	*	pop;objs=3+4;size=9	1st-Year Class
+309.4+14	*	pop;objs=3+4;size=9	2nd-Year Class
+309.5+15	*	pop;objs=3+4;size=9	3rd-Year Class
 309.6+16	*	pop;objs=3	Hallway
-309.7+17	4,0,72,16	pop;objs=3+4	Guidance Room
+309.7+17	*	pop;objs=3+4;size=9	Guidance Room
 309.8+18	*	pop;objs=3+4	Infirmary
 309.9+19	*	pop;objs=3	Main Gate
-310.1+6	*	pop;objs=3+4	2nd-Year Class
+310.1+6	*	pop;objs=3+4;size=9	2nd-Year Class
 310.2+7	*	pop;objs=3	Hallway
-310.3+8	*	pop;objs=3+4	Home Ec Room
+310.3+8	*	pop;objs=3+4;size=9	Home Ec Room
 310.4+9	*	pop;objs=3	Main Gate
 # map banners: take the right end from the slot screen (111), tile its clean checks over the lettering
 103	96,3,40,18	banner;erase=from111	\N

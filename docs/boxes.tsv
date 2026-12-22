@@ -10,7 +10,7 @@ system_yesno	px	190	docs/boxes/torture12.png	1	190	12	60|126	two words; the curs
 profile_bio	px	224	docs/boxes/profile_bio.png	6	224	16	0	in-game keyword screen; Exit button below row 6
 chapter_desc	px	224	docs/boxes/chapter_desc.png	8	224	16	0	memories, top screen
 voice_prompt	px	216	docs/boxes/voice_prompt.png	2	216	16	0	dialogue box, read-aloud prompt (opcode 0xff26)
-slot_title	px	232	docs/boxes/slot_title.png	1	232	16	0	save/load slots, index = script block
+slot_title	px	229	docs/boxes/slot_title.png	1	229	16	+3	save/load slots, index = script block
 omake_profile	px	232	docs/boxes/omake_profile.png	8	232	16	0	x 8..240, Back/Next below row 8
 mg_result	px	216	docs/boxes/mg_result.png	2	216	16	0	x 16..232, same window in every minigame
 mg_cheer_dash	px	188	docs/boxes/mg_cheer_dash.png	2	188	16	0	x 32..220, a leaf covers x 222 on

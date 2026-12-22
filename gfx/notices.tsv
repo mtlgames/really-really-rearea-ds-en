@@ -39,29 +39,29 @@ sp353	105,148,112,14	kwget	Kaede Fuyou
 sp354-355	107,148,105,14	memget	Verbena Academy
 sp356-357	107,148,105,14	memget	The Name Is K3
 sp358-359	107,148,105,14	memget	Thank You
-sp360-361	107,148,105,14	memget	Passing Each Other By
+sp360-361	111,148,97,14	memget;size=9;minx=0.62	Passing Each Other By
 sp362-363	107,148,105,14	memget	For Your Sake
 sp364-365	107,148,105,14	memget	The Beginning
-sp366-367	107,148,105,14	memget	To Gods and to Devils
+sp366-367	111,148,97,14	memget;size=9;minx=0.62	To Gods and to Devils
 sp368-369	107,148,105,14	memget	Summer Vacation
 sp370-371	107,148,105,14	memget	The Picnic
 sp372-373	107,148,105,14	memget	The Promise
 sp374-375	107,148,105,14	memget	Senpai
 sp376-377	107,148,105,14	memget	See You Again
-sp378-379	107,148,105,14	memget	The Homework Front
-sp380-381	107,148,105,14	memget	The Koyo Festival Begins
-sp382-383	107,148,105,14	memget	A Wish and a New Grade
+sp378-379	111,148,97,14	memget;size=9;minx=0.62	The Homework Front
+sp380-381	111,148,97,14	memget;size=9;minx=0.62	The Koyo Festival Begins
+sp382-383	111,148,97,14	memget;size=9;minx=0.62	A Wish and a New Grade
 sp384-385	107,148,105,14	memget	The Confession
 sp386-387	107,148,105,14	memget	The Lie
 sp388-389	107,148,105,14	memget	The Truth
-sp390-391	107,148,105,14	memget	Koyo Academy Graduation
+sp390-391	111,148,97,14	memget;size=9;minx=0.62	Koyo Academy Graduation
 sp392-393	107,148,105,14	memget	Sakura
 sp394-395	107,148,105,14	memget	Happy Birthday
 sp396-397	107,148,105,14	memget	The Seaside
-sp398-399	107,148,105,14	memget;size=9;minx=0.7	A New Member of the Family
+sp398-399	111,148,97,14	memget;size=9;minx=0.62	A New Member of the Family
 sp400-401	107,148,105,14	memget	Lovers
 sp402-403	107,148,105,14	memget	Kaede Fuyou
-sp404-405	107,148,105,14	memget;size=9;minx=0.7	From Now On, and Until Now
+sp404-405	111,148,97,14	memget;size=9;minx=0.62	From Now On, and Until Now
 # the small Japanese word under failure / Success!: ribbon left plain, as in 238.29-30 (minigames.tsv)
 sp322	116,189,26,6	button;erase=F6F6FF	\N
 sp322	116,195,26,10	button;erase=row114	\N

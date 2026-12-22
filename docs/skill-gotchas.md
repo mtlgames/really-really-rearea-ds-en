@@ -43,3 +43,7 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md (survey): romaji drawn by the original artists ("Nuigurumi", "Oshitoyaka") passes every Japanese scan and OCR. A playtester who reads the screens finds it.
 - graphics.md (typesetting): Python's `round()` rounds halves to even, which gives uneven gaps between lines of the same block. Use `floor(x + 0.5)`.
 - translation.md (review): a stronger review model finds more in text an earlier one passed: 36 Critical or Important findings in 22 chapters that were all `ok`, most of them seams beside rewritten lines.
+- emulator-qa.md (playtest): when an autoplayer circles on one menu, read the game's own exit condition in the code before guessing buttons. Here B left only when every owned card was viewed, and the unviewed one sat in a row below the screen. Two flag reads replaced three rounds of button guesses (`tools/qa/play_through.lua`, `memory_key`).
+- emulator-qa.md (playtest): save a state at every new scene of a long natural run (`KEEP=1`). When the walker gets stuck after 300,000 frames, the fix is tried from the last state instead of from the title.
+- emulator-qa.md (visual QA): `qa_gate.py` dates a verdict by when its content first appeared, so a re-review that writes the same words again still counts as old. Put something that changes in the note (a hash of the report).
+- emulator-qa.md (tours): exit 124 on a few runs of a tour, or `MemoryError` in half the tests, means other projects are using the machine. Look at free memory first, then repeat only those runs.

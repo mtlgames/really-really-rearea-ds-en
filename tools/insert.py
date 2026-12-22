@@ -37,7 +37,7 @@ def load_boxes() -> dict[str, dict]:
     """docs/boxes.tsv by group.
 
     px = widest line, last = widest line on the box's bottom row (an icon may sit there), cell = 16 (lt12.bin) or 12
-    (LC12.bin). centre = 0 (left-aligned), "N" (every row centred in N px), "N,M,.." (one width per row), or
+    (LC12.bin). centre = 0 (left-aligned), "+N" (left-aligned, N px in: a Japanese glyph has that margin built in), "N" (every row centred in N px), "N,M,.." (one width per row), or
     "A|B" (one row of words, centred on A and B px: a yes/no line under a cursor with fixed positions).
     """
     out = {}
@@ -45,8 +45,11 @@ def load_boxes() -> dict[str, dict]:
         if not line.strip() or line.startswith("#"):
             continue
         group, _wrap, px, _shot, rows, last, cell, centre, *_ = line.split("\t")
-        box = {"px": int(px), "rows": int(rows), "last": int(last), "cell": int(cell), "centre": None, "columns": None}
-        if "|" in centre:
+        box = {"px": int(px), "rows": int(rows), "last": int(last), "cell": int(cell), "centre": None, "columns": None,
+               "indent": 0}
+        if centre.startswith("+"):
+            box["indent"] = int(centre)
+        elif "|" in centre:
             box["columns"] = [int(c) for c in centre.split("|")]
         elif centre != "0":
             widths = [int(c) for c in centre.split(",")]
@@ -93,7 +96,7 @@ def layout(text: str, box: dict, id_: str, *, trailing_nl: bool) -> list[int]:
             line = line.strip()
             words += entext.encode(line, indent=max(0, (width - entext.width(line, box["cell"])) // 2))
     else:
-        words = entext.encode(NL.join(lines))
+        words = entext.encode(NL.join(entext.blank(box.get("indent", 0)) + line for line in lines))
     return words + [entext.NL_WORD] if trailing_nl else words
 
 

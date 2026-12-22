@@ -50,6 +50,7 @@ Standing non-bugs, `ok`:
 - in D9-adapted scenes (`docs/adapted-lines.md`), lines that originally sexualised school-age characters were intentionally adapted to harmless comedy;
 - the original game's credits movie (`tour_jp` `credits`) freezes/blacks out after 48s due to a damaged frame in the retail ROM; the English credits movie plays cleanly to "fin";
 - "Shisa Salad" (297.4) and "Kare Hare Fuyukai" (297.50) are intentional verified readings of シーサーサラダ and カレハレフユカイ;
+- the yellow buttons along the bottom of the map ("Block A" to "Block D", "Leave the Memory World") are redrawn in other widths, and the "Block" ones sit further left than in Japanese, because "Leave the Memory World" beside them needs the room. Judge their lettering at full size: open the raw frame when the sheet is too small;
 - English voice read-aloud prompts intentionally include romaji pronunciation plus English gloss in parentheses (e.g. `"Niatteru yo na, seifuku" (That uniform suits you)`) because the DS microphone recognizer listens for the Japanese phrase.
 
 ## Verdicts

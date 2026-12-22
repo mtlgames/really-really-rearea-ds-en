@@ -115,7 +115,7 @@
 %lamp	button;font=extra;size=12;fill=FFC541;line=B45210;w1=1.2;line2=FFFFFF;w2=0.8;minx=0.55
 114	56,64,144,32	box	Quit the game?
 114	64,96,48,32	box	Yes
-114	128,96,72,32	box	No
+114	128,96,72,32	box;dx=4	No
 152	40,80,176,32	saving	Saving...|Please wait a moment.
 113	221,111,35,20	lamp;fill=C5A429;line=8B3900;line2=ACB4AC;erase=5A4141	BONUS
 311.26	2,80,38,21	lamp;erase=5A4141	BONUS
