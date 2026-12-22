@@ -20,6 +20,34 @@ def put_x(words, x: int):
     return a0, a1 & ~0x1FF | x & 0x1FF, a2
 
 
+def shift(entry: bytes, cells: list[int], dx: int) -> bytes:
+    """Move every OBJ of `cells` horizontally by dx pixels in place (0 extra tile bytes)."""
+    e = bytearray(entry)
+    all_cells = nitrogfx.Tiles(entry).cells()
+    for c in cells:
+        for o in all_cells[c]:
+            a0, a1, a2 = put_x(oam_words(entry, o), o.x + dx)
+            struct.pack_into("<HHH", e, o.at, a0, a1, a2)
+    return bytes(e)
+
+
+def add_solid(entry: bytes, cells: list[int], x: int, y: int, w: int, h: int, idx: int) -> bytes:
+    """Append one solid w x h (h=16) 8bpp tile of palette index `idx` and add its OBJ at (x, y) behind `cells`."""
+    t = nitrogfx.Tiles(entry)
+    tile = t.size // STEP
+    all_cells = t.cells()
+    shape, size = WIDTHS[w]
+    new_cells = {}
+    for c in cells:
+        objs = all_cells[c]
+        a0, a1, a2 = oam_words(entry, objs[0])
+        na0 = (a0 & ~0xC0FF) | (shape << 14) | (y & 0xFF)
+        na1 = (a1 & ~0xC1FF) | (size << 14) | (x & 0x1FF)
+        na2 = (a2 & ~0x03FF) | tile
+        new_cells[c] = [oam_words(entry, o) for o in objs] + [(na0, na1, na2)]
+    return rebuild(entry, new_cells, bytes([idx]) * (w * h))
+
+
 def rebuild(entry: bytes, cells: dict[int, list[tuple[int, int, int]]], tiles: bytes = b"") -> bytes:
     """cells: number -> OAM words in drawing order (first = front). Their lists go to the end of the pool."""
     e = bytearray(entry)

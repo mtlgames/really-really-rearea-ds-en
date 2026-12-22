@@ -56,7 +56,7 @@ Each engine has 0x20000 bytes for sprite tiles. The loader `0x02003C48(obj, arch
 | 299-302, 303-306 | sub 1480, main 1480 | tables `0x020463EC`, `0x02046400` |
 | 308, then 307 / 309 / 310 | sub 1480, 8D80 | table `0x02046414` |
 | 295, 296, 297 | main 1480, 4000, D500 -> **ED00** | overlay 4; patched at `0x0207D094` |
-| 311 / 312 | sub 18200 / 10000 | overlay 4 |
+| 311 / 312 | sub 18200 / 10000 | overlay 4 (`312` alone on stage select: `0x10000` room) |
 | 314-320 | textures, taken from the top while running | the size is a constant in the code: 319 2700 -> **3280** (`0x020772C0`, overlay 3), 320 8200 -> **FF00** (`0x02094D20`, overlay 4) |
 
 Every entry is unpacked into one buffer of 0x20000 bytes (pointer at `0x02068760`).

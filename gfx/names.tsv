@@ -9,15 +9,15 @@
 # option values: one text per cell (wide= gives each its own tiles), centred
 168.1	*	opt	Options
 168.2	*	opt	Voice Output
-168.3	*	opt	Sound
+168.3	*	opt;align=left	Sound
 168.4	*	opt	Stereo
 168.5	*	opt	Surround
 168.6	*	opt	Headphones
-168.7	*	opt	BGM Volume
+168.7	*	opt;align=left	BGM Volume
 168.8	*	opt	None
 168.9	*	opt;wide=48	Low
 168.11	*	opt;wide=48	High
-168.12	*	opt	Message Speed
+168.12	*	opt;align=left	Message Speed
 168.13	*	opt;wide=48	Slow
 168.15	*	opt;wide=48	Fast
 168.16	*	opt	Voice Output
@@ -30,23 +30,23 @@
 168.22	*	opt;wide=32	On
 168.23	*	opt;wide=32	Off
 168.24	*	opt;wide=32	On
-# voice option names: widened where the name would be squeezed
-168.33	*	opt;wide=80;minx=0.9	Kaede Fuyou
-168.34	*	opt;wide=72;minx=0.9	Sakura Yae
-168.35	*	opt;wide=72;minx=0.9	Asa Shigure
-168.36	*	opt	Primula
-168.37	*	opt;wide=120;minx=0.9	Nadeshiko Benibara
-168.38	*	opt	Mayumi Thyme
-168.39	*	opt;wide=96;minx=0.9	Itsuki Midoriba
-168.40	*	opt	Lisianthus
-168.41	*	opt	Nerine
-168.42	*	opt	Kareha
-168.43	*	opt;wide=80;minx=0.9	Ama Shigure
-168.44	*	opt	Sage
-168.45	*	opt;wide=80;minx=0.9	Momiji Fuyou
-168.46	*	opt;wide=72;minx=0.9	Mikio Fuyou
-168.47	*	opt;wide=80;minx=0.9	Rin Tsuchimi
-168.48	*	opt	Others
+# voice option names: left-aligned at x=-72 like the original; shift=(wide-orig_w)/2 keeps left edge fixed
+168.33	*	opt;align=left;wide=80;shift=12;minx=0.9	Kaede Fuyou
+168.34	*	opt;align=left;wide=72;shift=8;minx=0.9	Sakura Yae
+168.35	*	opt;align=left;minx=0.9	Asa Shigure
+168.36	*	opt;align=left	Primula
+168.37	*	opt;align=left;wide=120;shift=16;minx=0.9	Nadeshiko Benibara
+168.38	*	opt;align=left	Mayumi Thyme
+168.39	*	opt;align=left;wide=96;shift=20;minx=0.9	Itsuki Midoriba
+168.40	*	opt;align=left	Lisianthus
+168.41	*	opt;align=left	Nerine
+168.42	*	opt;align=left	Kareha
+168.43	*	opt;align=left;wide=80;shift=4;minx=0.9	Ama Shigure
+168.44	*	opt;align=left	Sage
+168.45	*	opt;align=left;wide=80;shift=4;minx=0.9	Momiji Fuyou
+168.46	*	opt;align=left;minx=0.9	Mikio Fuyou
+168.47	*	opt;align=left;wide=80;shift=12;minx=0.9	Rin Tsuchimi
+168.48	*	opt;align=left	Others
 # keyword titles (.29 is already "Exit")
 170.0	*	key;wide=72;minx=0.95	Itsuki Midoriba
 170.1	*	key	Mayumi Thyme
@@ -104,9 +104,9 @@
 9	164,28,88,21	rec;fill=7B8B83;line=FFFFFF	Mayumi Thyme
 10	162,28,92,21	rec;fill=A41829;line=EEC5CD	Nadeshiko Benibara
 12	174,28,70,21	rec;fill=416AC5;line=CDD5EE;erase=tile12x21@244,28	Background
-# machine number plate
-# 番台 behind the machine's number: "101" on its plate says it all
-312.16	40,8,24,16	q;size=10;erase=5A524A	\N
+# machine number plate: fill left gap (8,8,16,16) in 5A524A (index 24), open (40,8,16,16) so shifted 101..112 shows through
+312.16	40,8,16,16	q;size=10;erase=clear;fill_obj=8,8,16,16,24	\N
+312.16	56,8,8,16	q;size=10;erase=5A524A	\N
 # slot game: coins counter, bonus call, answer prompt
 320.15	0,0,48,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	Coins won
 320.15	96,0,16,16	button;size=10;fill=F6E6D5;line=9C5A00;w1=1.2;erase=clear;minx=0.6	\N

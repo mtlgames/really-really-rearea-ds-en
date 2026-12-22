@@ -3246,7 +3246,7 @@
 299.1+6	22,15,1,1	dome;objs=0+1+2;erase=FFDE8B	\N
 299.1+6	23,15,1,1	dome;objs=0+1+2;erase=FFDE8B	\N
 299.1+6	20,15,32,1	dome;objs=0+1+2;erase=tile4x1@20,15	\N
-299.1+6	0,3,71,12	dome;objs=0+1+2;minx=0.85	Verbena Academy
+299.1+6	5,3,62,12	dome;objs=0+1+2;size=8;minx=0.65	Verbena Academy
 299.4+9	*	dome;objs=0+1;wide=72;plate=keep;erase=clear	\N
 299.4+9	20,0,1,1	dome;objs=0+1+2;erase=D5AC6A	\N
 299.4+9	21,0,1,1	dome;objs=0+1+2;erase=D5AC6A	\N

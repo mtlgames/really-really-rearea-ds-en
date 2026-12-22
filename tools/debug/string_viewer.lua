@@ -75,6 +75,7 @@ local function do_jump(n)
 end
 
 L.on_frame(function(n)
+  if FAST then memory.writebyte(PARAMS + 0x16, 0) end
   local cur_app = memory.readword(APP_CUR)
 
   if not warped and cur_app == 1 and n >= 200 then

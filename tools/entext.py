@@ -71,19 +71,31 @@ def encode(text: str, *, indent: int = 0) -> list[int]:
     return out
 
 
-def wrap(text: str, limit: int, cell: int = 16) -> list[str]:
-    """Break text at spaces so that every line fits limit pixels; existing breaks stay."""
+def wrap(text: str, limit: int, cell: int = 16, *, last: int | None = None, rows: int | None = None) -> list[str]:
+    """Break text at spaces so that every line fits limit pixels; existing breaks stay.
+
+    When a wrapped paragraph ends in a single orphan word, pull the last word of the preceding line
+    down if it still fits without adding a row.
+    """
     lines = []
     space = word_width(" ", cell)
     for para in text.split(extract.JSON_NL):
+        plines: list[list[str]] = []
         cur: list[str] = []
         used = 0
         for word in para.split(" "):
             w = word_width(word, cell)
             if cur and used + space + w > limit:
-                lines.append(" ".join(cur))
+                plines.append(cur)
                 cur, used = [], 0
             used += w + (space if cur else 0)
             cur.append(word)
-        lines.append(" ".join(cur))
+        plines.append(cur)
+        if len(plines) >= 2 and len(plines[-1]) == 1 and len(plines[-2]) >= 3 and "" not in plines[-2]:
+            cand = [plines[-2][-1], plines[-1][0]]
+            row_lim = last if (last is not None and rows is not None and len(lines) + len(plines) == rows) else limit
+            if width(" ".join(cand), cell) <= row_lim:
+                plines[-2] = plines[-2][:-1]
+                plines[-1] = cand
+        lines.extend(" ".join(r) for r in plines)
     return lines

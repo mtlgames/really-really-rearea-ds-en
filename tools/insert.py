@@ -78,7 +78,7 @@ def layout(text: str, box: dict, id_: str, *, trailing_nl: bool) -> list[int]:
     if box["columns"]:
         words = columns_line(text, box, id_)
         return words + [entext.NL_WORD] if trailing_nl else words
-    lines = entext.wrap(text, box["px"], box["cell"])
+    lines = entext.wrap(text, box["px"], box["cell"], last=box["last"], rows=box["rows"])
     if len(lines) > box["rows"]:
         raise ValueError(f"{id_}: {len(lines)} rows in a {box['rows']} row box: {NL.join(lines)!r}")
     for i, line in enumerate(lines, 1):
@@ -90,6 +90,7 @@ def layout(text: str, box: dict, id_: str, *, trailing_nl: bool) -> list[int]:
         for i, (line, width) in enumerate(zip(lines, box["centre"])):
             if i:
                 words.append(entext.NL_WORD)
+            line = line.strip()
             words += entext.encode(line, indent=max(0, (width - entext.width(line, box["cell"])) // 2))
     else:
         words = entext.encode(NL.join(lines))
@@ -250,7 +251,12 @@ class Pool:
         return None
 
 
-def insert_exe(images: dict[str, engine.Image], exe_docs: dict[str, dict], boxes: dict) -> tuple[bytes, dict[str, int]]:
+def insert_exe(
+    images: dict[str, engine.Image],
+    exe_docs: dict[str, dict],
+    boxes: dict,
+    addrs: dict[str, int] | None = None,
+) -> tuple[bytes, dict[str, int]]:
     """Write the English executable strings. Returns the resident block and per-binary overflow byte counts."""
     resident = bytearray()
     overflow: dict[str, int] = {}
@@ -260,6 +266,8 @@ def insert_exe(images: dict[str, engine.Image], exe_docs: dict[str, dict], boxes
         spans, todo = [], []
         for e in doc["entries"]:
             if not e["en"]:
+                if addrs is not None:
+                    addrs[e["id"]] = int(e["addr"], 16)
                 continue
             a = int(e["addr"], 16)
             spans.append((a, a + len(extract.encode_slice(table, e["jp"])) + 2))
@@ -281,6 +289,8 @@ def insert_exe(images: dict[str, engine.Image], exe_docs: dict[str, dict], boxes
                     img.put(va, raw)
                 placed[raw] = va
             img.word(int(e["ptr"], 16), va, int(e["addr"], 16))
+            if addrs is not None:
+                addrs[e["id"]] = va
     resident += bytes(-len(resident) % 0x20)
     if len(resident) > RESIDENT_MAX:
         raise ValueError(f"resident text is {len(resident):#x} bytes, limit {RESIDENT_MAX:#x}")

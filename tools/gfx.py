@@ -76,7 +76,7 @@ SS = 8  # supersampling
 DEFAULTS = {"font": "bold", "size": 11, "lead": 0, "fill": "FFFFFF", "line": "", "line2": "", "w1": 1, "w2": 1,
             "align": "centre", "valign": "middle", "dx": 0, "dy": 0, "slant": 0, "erase": "clear", "minx": 0.62, "tol": 60,
             "wave": 0, "track": 0, "use": 0, "order": "", "objs": "", "wide": 0, "shift": 0, "plate": "", "rot": 0, "box": "",
-            "on": ""}
+            "on": "", "fill_obj": ""}
 BK = 10000      # entry number of bk[0] here: data/bk.bin pictures are written bk435
 
 
@@ -551,6 +551,11 @@ def redraw(rows: list[Row]) -> dict[int, bytes]:
                                            r.style["plate"] == "keep")
                 except ValueError as err:
                     errors.append(f"{r.src}: {err}")
+            elif r.style["shift"] and r.cells:
+                data = nitrocell.shift(data, [*r.cells, *r.twins], int(r.style["shift"]))
+            if r.style["fill_obj"] and r.cells:
+                fx, fy, fw, fh, fidx = map(int, r.style["fill_obj"].split(","))
+                data = nitrocell.add_solid(data, [*r.cells, *r.twins], fx, fy, fw, fh, fidx)
         t, pal = nitrogfx.Tiles(data), palette_of(entry, data)
         if t.is_screen:
             pic = Picture(t.screen(), pal, False)

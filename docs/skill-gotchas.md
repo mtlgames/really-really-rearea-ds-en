@@ -28,3 +28,5 @@ One line each: the reference file it belongs in, then the fact.
 - pipeline.md (identity): a dump that matches No-Intro can still hold damaged data. ffmpeg dropped the bad movie frame without an error at `-v quiet`: count decoded frames against the header.
 - pipeline.md (tools): numba 0.68.1 on Python 3.14 corrupted memory in code with array slices, recursion or small arrays made in loops. One flat state array and plain indices were stable.
 - graphics.md (survey): find second copies of redrawn lettering by looking up the original's changed tiles in every unpacked entry (`tools/gfx_copies.py`): the pause menu was stored twice.
+- emulator-qa.md (DeSmuME string viewer): saving a single state at the title screen with `L.save_state` and calling `L.load_state` between blocks switches all 238 script blocks cleanly in one run without app-teardown hangs.
+- emulator-qa.md (centring): `batches.py lint` enforces matching leading blanks against JP; strip leading/trailing spaces inside the builder when centring a box so lint stays green and `inkbox.py` stays dead-centre.

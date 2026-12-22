@@ -92,6 +92,7 @@ local SCENES = {
   sc_153_late   = adv(153),
   sc_205_end    = adv(205),
   sc_238_last   = adv(238),
+  sc            = adv(SC or 0),
   pause_menu    = adv(1, { press = "start", press_delay = 280 }),
   backlog       = adv(1, { press = "x", press_delay = 280 }),
   options       = { app = 5, ret = 1, bytes = { [PARAMS + 0x3d] = 0 } },
@@ -101,6 +102,11 @@ local SCENES = {
   memories      = { app = 14, ret = 10, unlock = true, bytes = { [PARAMS + 0x7a] = 1, [PARAMS + 0x12] = 1 } },
   minigame      = {
     app = 13, ret = 1, unlock = true,
+    bytes = { [PARAMS + 0x80] = 0xff, [PARAMS + 0x81] = 0xff },
+    words = { [PARAMS + 0x82] = 0xffff, [PARAMS + 0x84] = 0xffff },
+  },
+  minigame_raw  = {
+    app = 13, ret = 1,
     bytes = { [PARAMS + 0x80] = 0xff, [PARAMS + 0x81] = 0xff },
     words = { [PARAMS + 0x82] = 0xffff, [PARAMS + 0x84] = 0xffff },
   },
