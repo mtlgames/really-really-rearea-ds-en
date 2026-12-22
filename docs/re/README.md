@@ -16,3 +16,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text-and-encoding.md](text-and-encoding.md) | 16-bit JIS glyph encoding, `sc.bin` block layout, control codes, speaker names, ARM9/OV9 string tables | verified (inline code arg counts pending Phase 4) |
 | [font-and-renderer.md](font-and-renderer.md) | `LC12.bin`, `lt12.bin`, `ipl.bin`, ARM9 font renderer `0x02045994`, size presets, VWF hook plan | verified (`0x02045980` byte order guess) |
 | [graphics.md](graphics.md) | Graphics-text survey of `pt.bin[0..152]`, `pt.bin[153..320]`, `pr.bin`, `bk.bin`, `sp.bin`, `.mods` | `pt[0..153]` + runtime menu verified; rest pending sweep |
+| [app-and-save.md](app-and-save.md) | ARM9 app manager (15 slots), `AppAdventure` runtime, save layout & ITCM checksum | verified |

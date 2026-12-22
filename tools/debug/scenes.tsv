@@ -1,0 +1,24 @@
+# scene<TAB>flag_addr=val<TAB>frames
+# Verified RAM flag: 0x0206556e (current app_id byte, low byte of s16 at 0x0206556e).
+#   1 = AppTitle, 2 = AppAdventure, 3 = Save, 4 = Load, 5 = AppOption,
+#   10 = AppOmake, 11 = AppRoll (credits), 12 = AppProceed, 13 = AppMinigame, 14 = AppMemories.
+# For AppAdventure scenes we check 0x0206556e=0x02 (and frames give fade-in headroom).
+title	0x0206556e=0x01	1050
+proceed	0x0206556e=0x02	650
+sc_000_recap	0x0206556e=0x02	600
+sc_001_magic	0x0206556e=0x02	600
+sc_003_choice	0x0206556e=0x02	800
+sc_053_mid	0x0206556e=0x02	600
+sc_103_mid2	0x0206556e=0x02	600
+sc_153_late	0x0206556e=0x02	600
+sc_205_end	0x0206556e=0x02	600
+sc_238_last	0x0206556e=0x02	600
+pause_menu	0x0206556e=0x02	650
+backlog	0x0206556e=0x02	650
+options	0x0206556e=0x05	600
+save_menu	0x0206556e=0x03	500
+load_menu	0x0206556e=0x04	500
+omake	0x0206556e=0x0a	500
+memories	0x0206556e=0x0e	500
+minigame	0x0206556e=0x0d	500
+credits	0x0206556e=0x0b	600

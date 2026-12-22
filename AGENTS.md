@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> build/rearea_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/rearea_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- States:   `python -X utf8 tools/debug_check.py`  (regenerates `work/states/` and checks `work/saves/test_unlocked.dsv`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not written yet: phase 9, from the skill's `assets/release.py`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, `pip install ndspy pytest`, then `fetch_emu.py desmume --version qa-5` and `fetch_emu.py xdelta3 --version v3.1.0` (skill `scripts/`).
