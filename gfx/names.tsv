@@ -155,9 +155,9 @@
 # hobbies (64 and 65 share their "making" piece)
 320.63	*	ans	Housework
 320.64+65	*	ans;objs=0+1;align=right	making
-320.64	*	ans;objs=2+3;align=right	Plush toy
+320.64	*	ans;objs=2+3;align=right;size=9;dx=-3	Plush toy
 320.65	*	ans;erase=none;order=0+1+2	\N
-320.65	*	ans;objs=2;align=right	Cake
+320.65	*	ans;objs=2;align=right;size=9;dx=-3	Cake
 320.66	*	ans;align=left	Basking in the sun
 320.67	*	ans;align=left	Bath tours
 320.68	*	ans;align=left	Scoops, walking

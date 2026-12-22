@@ -26,6 +26,8 @@ Style keys
            cellC      copies the rect from the original cell C (a clean piece of a sister plate)
            tileWxH@X,Y   repeats the clean W x H pattern found at X,Y of the same picture
            fromE      copies the rect from screen E
+           behindN    this bk picture is bkN with figures in front: takes bkN as its rows redraw it, the figures (pixels
+                      that differ from the original bkN by more than tol) stay
            RRGGBB     flat colour
            ink=RRGGBB+RRGGBB..   only pixels near these colours (tolerance tol) are filled in from their neighbours
            none
@@ -431,6 +433,37 @@ def flat_picture(entry: int, data: bytes, rows=()) -> Picture:
     return Picture(px, pal, tuple(pal[0]) == (0, 255, 0))
 
 
+def redraw_behind(pic: Picture, rect, base: int, row: Row, errors: list[str]) -> None:
+    """erase=behindN: pic is bkN with figures standing in front. Take bkN's redrawn pixels, except where a figure stands."""
+    x, y, w, h = rect
+    at = np.s_[y:y + h, x:x + w]
+    data = load(base)
+    rows = [r for r in read_rows(ROOT / "gfx" / row.src.split(":")[0]) if r.entry == base]
+    was = flat_picture(base, data).rgb().astype(int)
+    now = flat_picture(base, redraw_flat(base, data, rows, errors)).rgb().astype(int)
+    figure = np.abs(pic.rgb().astype(int) - was).max(2) > row.style["tol"]
+    figure = without_holes(figure)[at]
+    put = (now != was).any(2)[at] & ~figure
+    px = pic.px[at]
+    px[put] = pic.nearest(now[at][put].astype(float)[None])[0]
+
+
+def without_holes(mask: np.ndarray) -> np.ndarray:
+    """mask with its holes filled in: what can't be reached from the top edge, going up, down, left and right."""
+    out = np.zeros_like(mask)
+    out[0] = ~mask[0]
+    while True:
+        grown = out.copy()
+        grown[1:] |= out[:-1]
+        grown[:-1] |= out[1:]
+        grown[:, 1:] |= out[:, :-1]
+        grown[:, :-1] |= out[:, 1:]
+        grown &= ~mask
+        if (grown == out).all():
+            return ~out
+        out = grown
+
+
 def redraw_flat(entry: int, data: bytes, rows: list[Row], errors: list[str]) -> bytes:
     pic = flat_picture(entry, data, rows)
     old = pic.rgb().astype(int)
@@ -438,7 +471,10 @@ def redraw_flat(entry: int, data: bytes, rows: list[Row], errors: list[str]) -> 
         try:
             rect = r.rect or (0, 0, pic.px.shape[1], pic.px.shape[0])
             pic.ink_centre = None
-            pic.erase(rect, r.style["erase"], r.style["tol"])
+            if m := re.fullmatch(r"behind(\d+)", r.style["erase"]):
+                redraw_behind(pic, rect, BK + int(m[1]), r, errors)
+            else:
+                pic.erase(rect, r.style["erase"], r.style["tol"])
             if r.text != "\\N":
                 pic.draw(rect, r.text, r.style)
         except ValueError as err:
@@ -565,7 +601,7 @@ def redraw(rows: list[Row]) -> dict[int, bytes]:
 
 
 def all_rows(groups=None) -> list[Row]:
-    files = sorted((ROOT / "gfx").glob("*.tsv"))
+    files = [f for f in sorted((ROOT / "gfx").glob("*.tsv")) if f.stem != "credits"]    # tools/credits.py reads that one
     if groups:
         files = [f for f in files if f.stem in groups]
         if len(files) != len(groups):

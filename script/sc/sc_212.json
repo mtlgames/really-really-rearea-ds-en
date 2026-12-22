@@ -545,7 +545,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それじゃあ、\\n　行って来ますね」\\n",
-   "en": "\"Well then, we're off.\"",
+   "en": "\"Well then, I'm off.\"",
    "status": "done"
   },
   {
@@ -575,7 +575,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "お父さんに見送られながら、\\nドアを開ける。\\n",
-   "en": "With Dad there to see us off, I opened the door.",
+   "en": "With Dad seeing me off, I opened the door.",
    "status": "done"
   },
   {
@@ -695,7 +695,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なんでもない。行くか」\\n",
-   "en": "\"It's nothing. Shall we go?\"",
+   "en": "\"It's nothing. Let's go.\"",
    "status": "done"
   },
   {

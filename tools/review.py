@@ -2,7 +2,8 @@
 
   python -X utf8 tools/review.py batch b010 b011 ...   work/review/bNNN.txt (pairs) -> work/review/bNNN.md
   python -X utf8 tools/review.py story c01 c02 ...     work/qa/story/chapters/cNN*.txt -> work/review/story_cNN.md
-  python -X utf8 tools/review.py issues b010 ...       print the Critical and Important lines of finished reports
+  python -X utf8 tools/review.py story stale           every chapter whose text changed since its last report
+  python -X utf8 tools/review.py issues b010 ...     print the Critical and Important lines of finished reports
   python -X utf8 tools/review.py fixes b010 ...        their suggested lines as work/review/fix_bNNN.tsv (read them, edit,
                                                        then `batches.py fix`), and the Minors into docs/polish.md
 
@@ -21,7 +22,7 @@ from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
-AGENT = "antigravity:gemini-helium-high"
+AGENT = "antigravity:gemini-4-neon-high"
 WORKERS = 8
 
 
@@ -63,6 +64,18 @@ def run(kind: str, name: str) -> tuple[str, bool]:
     stamp.write_text(key)
     report = out.read_text(encoding="utf-8")
     return f"{name}: {len(report)} chars, {len(issues(report))} critical/important", True
+
+
+def stale() -> list[str]:
+    """Numbers of the chapter files (batches.py chapters) that no finished report has read as they are now."""
+    out = []
+    for path in sorted((ROOT / "work/qa/story/chapters").glob("*.txt")):
+        n = path.name[:2]
+        stamp = OUT / f"story_{n}.sha"
+        key = hashlib.sha1(path.read_text(encoding="utf-8").encode()).hexdigest()
+        if not (OUT / f"story_{n}.md").exists() or not stamp.exists() or stamp.read_text() != key:
+            out.append(n)
+    return out
 
 
 def issues(report: str) -> list[str]:
@@ -133,6 +146,9 @@ def main():
         for n in names:
             print(f"== {n}", *issues((OUT / f"{n}.md").read_text(encoding="utf-8")), sep="\n")
         return
+    if kind == "story" and names == ["stale"]:
+        names = stale()
+        print(len(names), "chapters changed since their last review:", *names, flush=True)
     bad = 0
     with ThreadPoolExecutor(WORKERS) as pool:
         for msg, ok in pool.map(lambda n: run(kind, n), names):

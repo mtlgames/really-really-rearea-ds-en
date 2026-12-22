@@ -26,6 +26,9 @@ every picture of the game was looked at (`tools/gfx_survey.py` dumps them, `shee
 
 ## Things that bite
 
+- **Read small lettering from the pixels, not from a contact sheet.** The phase 6 review took 297.4 for シーザーサラダ and
+  297.50 for カレハレユカイ. Zoomed, they are シーサーサラダ (its サ is the サ of サムシング, 297.39; ダ in the same picture shows
+  what a dakuten looks like) and カレハレフユカイ. "Shisa Salad" and "Kare Hare Fuyukai" are right.
 - A highlighted copy of a label is usually a second cell with the same tiles and another palette: name it with `+TWIN`.
 - Cells share tiles in unexpected places (the start list's 2/3/4日目から share 日目から). The tool reports it.
 - The palette of bank 165 in `PALETTE_OF` still looks wrong; it only matters for previews.
@@ -33,7 +36,7 @@ every picture of the game was looked at (`tools/gfx_survey.py` dumps them, `shee
   other, so a grown bank can be overwritten. Known case: overlay 4 loads 297 right behind 296. At `0x0207D094` change
   `mov r3,#0xD500` to `mov r3,#0xED00` (`ed 3c a0 e3`): tested, holds while 296 stays under 0xAD00 bytes. Banks that grew
   (old -> new bytes), each to be looked at in the game: 168 4780 -> 5B00, 170 3300 -> 4700, 176 4400 -> 5E80,
-  296 9500 -> AC80, 297 8F00 -> B600, 299 B200 -> BC00, 300 9780 -> A580, 301 D480 -> E080, 302 11580 -> 13380,
+  296 9500 -> AC80, 297 8F00 -> B700, 299 B200 -> BC00, 300 9780 -> A580, 301 D480 -> E080, 302 11580 -> 13380,
   305 2900 -> 2A80, 307 5800 -> 7180, 309 6380 -> 7080, 310 4280 -> 4900, 319 2700 -> 3280, 320 8200 -> FE80 (hex; the
   banner banks 303-306 grew a little too).
 - Some screens are drawn through a tile map (`tools/nitromap.py`): 113 and 114 over the tiles of 112, 152 over its own. A

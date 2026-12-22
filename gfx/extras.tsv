@@ -42,7 +42,7 @@ bk444	160,141,68,14	tag;erase=none	Age
 
 # captions
 bk435	51,78,160,21	memorize	Memorize this picture!
-bk437	66,87,124,19	keepup	Keep it up ♪
+bk437	66,87,124,19	keepup	Keep it up♪
 bk438	78,54,100,19	cheer	Go, Kaede!
 
 # running game call-outs
@@ -52,25 +52,24 @@ bk439	104,33,64,13	call;erase=none	Player
 bk439	57,146,43,13	call	Obstacle
 bk439	124,173,45,13	call	Rin Doll
 
-# costume blackboard: the chalk and paint colours are filled in from the board around them
-%chalk	rental;erase=ink=FFFFFF+D5E6E6+B4CDCD;tol=34
-%paint	rental;erase=ink=FFFFFF+D5E6E6+B4CDCD+D5BDDE+AC94B4+8BACBD+5A94AC+316A83+8B6A94;tol=40
+# costume blackboard
 bk308-309	4,65,19,18	rental;erase=tile19x1@4,83	\N
 bk308-309	23,65,22,11	rental;erase=tile22x1@23,74	\N
 bk308-309	22,76,90,19	rental;erase=tile90x1@22,74	\N
 # the one column of the copied row that had chalk in it
 bk308-309	26,65,5,30	rental;erase=tile5x1@26,96	\N
-# 307: only what shows between the people
-bk307	4,65,8,18	rental;erase=tile8x1@4,83	\N
-bk307	12,65,33,10	chalk	\N
-bk307	28,75,16,6	chalk	\N
-bk307	29,76,43,19	rental;erase=tile43x1@29,74	\N
-bk307	72,75,12,5	paint	\N
-bk307	84,76,5,19	paint	\N
-bk307	104,76,7,19	paint	\N
-bk307-309	2,61,34,16	rental;size=9	Rental
-bk307-309	32,66,58,18	cosplay	Cosplay
-bk307-309	87,69,31,14	outfits	Outfits
+bk308-309	2,61,34,16	rental;size=9	Rental
+bk308-309	32,66,58,18	cosplay	Cosplay
+bk308-309	87,69,31,14	outfits	Outfits
+# 307 is the board of 308 with people standing in front of it: they stay in front of the English too
+bk307	0,56,124,44	rental;erase=behind308;tol=20	\N
+# chalk left between and beside the two heads
+bk307	72,80,1,8	rental;erase=tile1x1@71,80	\N
+bk307	84,83,1,1	rental;erase=456962	\N
+bk307	86,84,2,8	rental;erase=456962	\N
+bk307	88,85,1,4	rental;erase=456962	\N
+bk307	88,90,2,2	rental;erase=456962	\N
+bk307	90,83,2,1	rental;erase=456962	\N
 
 # slot demo movie: stray letters sliding in from outside the arrow
 827	123,70,5,11	white;erase=row121	\N

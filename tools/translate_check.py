@@ -3,7 +3,7 @@
 1. text      batches.py lint: every line has English and breaks no rule.
 2. story     qa_gate.py check: every chapter, as the script stands now, has an ok/fixed story-pass verdict.
              The chapters are written afresh into work/ and compared with docs/story/verdicts.tsv, so a script edit after
-             the review shows up, also in a fresh clone.
+             the review shows up, also in a fresh clone. No line of docs/polish.md is left unticked.
 3. graphics  every row of docs/re/graphics.tsv is redrawn by its gfx/<group>.tsv or marked `keep: reason`, and every group
              renders without an error.
 
@@ -25,6 +25,7 @@ from skill import SKILL
 ROOT = Path(__file__).resolve().parents[1]
 SURVEY = ROOT / "docs/re/graphics.tsv"
 VERDICTS = ROOT / "docs/story/verdicts.tsv"
+POLISH = ROOT / "docs/polish.md"
 PY = [sys.executable, "-X", "utf8"]
 
 
@@ -58,6 +59,9 @@ def story() -> list[str]:
     have = {r[0]: r for r in rows}
     bad = [f"story: {name} has no verdict" for name in now if name not in have]
     bad += [f"story: {name} changed since its verdict" for name in now if name in have and have[name][2] != now[name]]
+    bad += [f"story: {name} is no chapter any more" for name in have if name not in now]
+    open_ = [line for line in POLISH.read_text(encoding="utf-8").splitlines() if line.lstrip().startswith("- [ ]")]
+    bad += [f"story: docs/polish.md: not ticked: {line[:90]}" for line in open_]
     return bad + [f"story: {r[0]} is {r[1]}" for r in rows if r[1] not in ("ok", "fixed")]
 
 

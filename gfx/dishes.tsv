@@ -65,7 +65,7 @@ bk436	87,5,82,16	head	Choose Ingredients
 296.53	*	dish	Egg Rice
 296.54	*	dish;wide=88;shift=-4	Matsutake Rice
 296.55	*	dish;wide=88;shift=-4	My, My, My Rice
-296.56	*	dish	Kya Kya Kya Rice
+296.56	*	dish	Eek, Eek, Eek Rice
 296.57	*	dish;wide=88;shift=-4	Mii Mii Mii Rice
 296.58	*	dish	Miso Rice
 296.59	*	dish	I'll Miso You Up!
@@ -73,6 +73,8 @@ bk436	87,5,82,16	head	Choose Ingredients
 297.1	*	dish;wide=88;shift=-8	Poor Man's Rice
 297.2	*	dish	Whi~te Rice
 297.3	*	dish;wide=120;shift=-12	Butter Rom-Com Rice
+# the picture reads シーサーサラダ, no dakuten on the third kana (same pixels as the サ of サムシング, 297.39): the
+# Okinawan shisa, as a pun on シーザーサラダ, Caesar salad
 297.4	*	dish	Shisa Salad
 297.5	*	dish	Shrimp Gratin
 297.6	*	dish;wide=64;shift=-4	Miso Pickle
@@ -119,8 +121,9 @@ bk436	87,5,82,16	head	Choose Ingredients
 297.47	*	dish	Giant Omelet
 297.48	*	dish	Scrambled Eggs
 297.49	*	dish	Special Cake
+# the picture reads カレハレフユカイ, with フ: the Haruhi song title turned into fuyukai, "unpleasant"
 297.50	*	dish	Kare Hare Fuyukai
-297.51	*	dish;wide=112;shift=-8	Artificial Life No. 2
+297.51	*	dish;wide=144;shift=-24	Artificial Life Form No. 2
 297.52	*	dish	Nadestew
 297.53	*	dish;wide=112;shift=-28	Taste of First Love
 297.54	*	dish	Magic Mushroom

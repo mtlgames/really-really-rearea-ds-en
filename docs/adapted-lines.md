@@ -19,12 +19,12 @@ beat. Plot facts and romance are unchanged. This list is what the translators re
 - sc007_0123, 0141, 0152, 0170, 0175: Itsuki's lines are vain rather than lewd; Nadeshiko's "sheer presence".
 - sc008_0022-0107, sc012_0022, 0053-0057, 0071: Asa's hug is a bone-crusher with a noogie; "a kitty yowling at the moon".
 - sc011_0029-0066: Rin's head lands in Nadeshiko's cloth bag, which hides a red frilly apron with a giant smiling kitten.
-- sc014_0018-0033: Animal Impression Mahjong.
+- sc014_0018-0033: Love-Confession Mahjong.
 - sc015_0060: the fan club wants to go "Oh, you big silly!" with them.
 - sc020_0005-0104, sc021_0001-0126: the shopping trip is for Primula's pajamas; Asa strikes a cat pose; Ama's bag hides lollipops.
 - sc023_0122-0124, 0151: a loose thread of Primula's dress; Rin fears being made to model matching outfits.
 - sc038_0046-0106: the thing Rin pulls out of the laundry basket is Kaede's fluffy cat pajamas.
-- sc039_0001: "Lives May Slip Out!"; sc040_0001-0091: Rin pops open Sakura's apron clasp; big apron bows.
+- sc039_0001: "With Accidental Loss of Life!"; sc040_0001-0091: Rin pops open Sakura's apron clasp; big apron bows.
 - sc044_0033, 0048, 0148: "nice to me"; "elegance"; "bulls that have just spotted a red cape".
 - sc058_0006-0082: hidden mushy romance manga; she blows on his burnt fingers. sc059_0003-0014: light kisses, an hour hand in hand.
 - sc061_0021-0031: "Surprise Concert in the Changing Room". sc062_0003-0059: Kaede cooks in bear pajamas.

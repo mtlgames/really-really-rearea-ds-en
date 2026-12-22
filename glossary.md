@@ -155,7 +155,7 @@ Share"; 『丁寧対応』 "Courteous to Everyone"; 『文化祭衣装』 "Festi
 
 Memory titles too long for the drawn domes have a short form there (the list has the full title): Passing Each Other By ->
 Passing By, To Gods and to Devils -> Gods and Devils (dome only), The Homework Front -> Homework Front (dome only), The Koyo
-Festival Begins -> Festival Begins, A Wish and a New Year -> Wish, New Year (dome only), Koyo Academy Graduation -> Koyo
+Festival Begins -> Festival Begins, A Wish and a New Grade -> Wish, New Grade (dome only), Koyo Academy Graduation -> Koyo
 Graduation (dome only), A New Member of the Family -> A New Family. Dish names: `gfx/dishes.tsv`.
 | 魔族の王女 | Devil Princess | | keyword title "The Devil Princess" | |
 | パパラッチ | paparazzo | | Mayumi | |

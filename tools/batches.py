@@ -561,6 +561,8 @@ def chapters(synopsis, out):
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
+        if not entries:
+            continue  # a heading of prose alone is no chapter; the others keep their number
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {speaker_names().get(e.get('speaker'), '') or '-'} | {joined(e)}\n   {e.get('en', '')}\n"

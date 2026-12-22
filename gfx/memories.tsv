@@ -152,7 +152,7 @@
 301.5+12	0,12,64,1	dome;objs=0+1;erase=tile4x1@0,4	\N
 301.5+12	0,13,64,1	dome;objs=0+1;erase=tile4x1@0,5	\N
 301.5+12	0,14,64,1	dome;objs=0+1;erase=tile4x1@0,6	\N
-301.5+12	0,3,64,12	dome;objs=0+1	Wish, New Year
+301.5+12	0,3,64,12	dome;objs=0+1	Wish, New Grade
 302.4+12	4,3,71,1	dome;objs=0+1+2;erase=tile4x1@31,11	\N
 302.4+12	4,4,71,1	dome;objs=0+1+2;erase=tile4x1@13,4	\N
 302.4+12	4,5,71,1	dome;objs=0+1+2;erase=tile4x1@13,5	\N
@@ -2208,7 +2208,7 @@
 305.5	0,25,99,1	banner;erase=tile17x1@0,25	\N
 305.5	0,26,99,1	banner;erase=tile17x1@23,26	\N
 305.5	0,27,99,1	banner;erase=tile99x1@0,25	\N
-305.5	0,0,96,16	banner	A Wish and a New Year
+305.5	0,0,96,16	banner	A Wish and a New Grade
 305.5	0,16,99,12	era	~ Verbena Student Days ~
 305.6	0,16,97,1	banner;erase=tile17x1@0,16	\N
 305.6	0,17,97,1	banner;erase=tile17x1@0,17	\N
@@ -2988,7 +2988,7 @@
 176.18	*	memname;minx=0.95;wide=64	See You Again
 176.19	*	memname;minx=0.95;wide=96	The Homework Front
 176.20	*	memname;minx=0.95;wide=120	The Koyo Festival Begins
-176.21	*	memname;minx=0.95;wide=104	A Wish and a New Year
+176.21	*	memname;minx=0.95;wide=112	A Wish and a New Grade
 176.22	*	memname;minx=0.95;wide=72	The Confession
 176.23	*	memname;minx=0.95;wide=40	The Lie
 176.24	*	memname;minx=0.95;wide=48	The Truth

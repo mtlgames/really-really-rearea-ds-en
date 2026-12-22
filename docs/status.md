@@ -6,13 +6,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   English script; it passes the smoke run and `marker_check.py`. The redrawn graphics are not in the build yet.
 - **Done:** phases 0 to 6.
   - Phase 6, translation. `python -X utf8 tools/translate_check.py` proves it.
-    - Text: all 16,911 lines in English (`script/`), no lint problems. Every batch and every one of the 36 chapters with script (01 and 02 are empty sheets) went
-      through the review agent. The story pass ran three times (100, 55, 27 Critical and Important findings, then stopped);
-      they are fixed or kept on purpose (reasons in `docs/story/verdicts.tsv`), the Minors ruled on (`docs/polish.md`).
-      The nine chapters that got polish edits after round three were reviewed a fourth time. A `fixed` chapter's last
-      fixes were not reviewed again.
-    - After any script edit the chapter's verdict is stale: `batches.py chapters`, `qa_gate.py init`,
-      `tools/review.py story NN`, a verdict in `work/qa/story/verdicts/`, then `translate_check.py record`.
+    - Text: all 16,911 lines in English (`script/`), no lint problems. Every batch went through the review agent, and so did
+      every one of the 36 chapters (numbered 03 to 38) as its text stands now: 33 without a Critical or Important finding,
+      3 with one finding kept on purpose (`docs/story/rulings.tsv`). The Minors are ruled on in `docs/polish.md`.
+    - After any script edit the chapter's verdict is stale. In this order: `batches.py chapters --synopsis docs/synopsis.md`,
+      `review.py story stale` (reviews what changed), fix or add a line to `docs/story/rulings.tsv`, `qa_gate.py init
+      work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `verdicts.py docs/story/rulings.tsv`,
+      `translate_check.py record`. Never write a verdict by hand. `work/` is not in git: a fresh clone reviews all 36.
     - D9 lines (rewritten because the characters are minors): [adapted-lines.md](adapted-lines.md).
     - Graphics text: [re/graphics.tsv](re/graphics.tsv) lists every picture with Japanese; `gfx/<group>.tsv` redraws it,
       `tools/gfx.py render` shows it above the original. Notes: [re/graphics.md](re/graphics.md).
@@ -43,7 +43,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **For phase 8:** compare the event pictures with the D9 scenes they stand behind (blocks 000, 011, 020-021, 038-040, 046-056,
   062, 075, 113, 134). sc211_0056-58 may be choice labels. The speaker labels of sc007_0087 and sc151_0012 are the original's.
   The ingredient card "MEET" is the original's spelling. `system_018`: the Japanese has wide gaps between Yes and No, the
-  English one space; look at it in the game.
+  English one space; look at it in the game. `312.16`, the slot machine's number plate, reads "101 Unit" if the game draws the
+  number left of it, as the Japanese suggests: look, then put the word first or choose another. The phase 6 review misread
+  two dish pictures (297.4, 297.50): "Shisa Salad" and "Kare Hare Fuyukai" are right, see re/graphics.md.
 - **Open bugs:** none.
 - **Not checked yet:** any redrawn picture in the game except three dish names; a real microphone cheer or voice prompt (their
   boxes were opened by the debug tool), the result box of the puzzle and spot-the-difference games (same code and position as

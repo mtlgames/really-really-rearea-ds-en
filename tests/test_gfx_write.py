@@ -52,6 +52,21 @@ def test_cut_roundtrip(i):
     assert gfx_flat.write_cut(e, px) == e
 
 
+def test_all_rows_reads_every_group():
+    assert {r.src.split(":")[0] for r in gfx.all_rows()} == {f.name for f in (gfx.ROOT / "gfx").glob("*.tsv")} - {"credits.tsv"}
+
+
+def test_blackboard_lettering_stays_behind_the_people():
+    e = gfx.BK + 307
+    old = gfx.flat_picture(e, gfx.load(e)).rgb().astype(int)
+    new = gfx.redraw([r for r in gfx.all_rows(["extras"]) if r.entry == e])[e]
+    moved = np.abs(gfx.flat_picture(e, new).rgb().astype(int) - old).max(2) > 24
+    assert moved[62:78, 34:84].any()            # the English is there
+    assert not moved[81:92, 76:83].any()        # dark hair
+    assert not moved[82:96, 93:103].any()       # blonde hair
+    assert not moved[100:].any()
+
+
 def test_bk_changes_only_the_blocks_that_changed():
     e = gfx.load(gfx.BK + 437)
     old = gfx.flat_picture(gfx.BK + 437, e).rgb()
