@@ -1475,7 +1475,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まったくよね。\\n　芸術品と呼んでも\\n　差し支えのない輝きが\\n　あるのですよ……」\\n",
-   "en": "\"Couldn't agree more. They have a radiance you could rightly call a work of art, you know...\"",
+   "en": "\"Couldn't agree more. They have a radiance you could rightly call a work of art...\"",
    "status": "done"
   },
   {
@@ -1865,7 +1865,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "俺は楓の返事を聞くことも\\nせず、とりあえず全力で\\n校舎に走って行った。\\n",
-   "en": "I didn't even wait to hear Kaede's answer. I just ran off through the school building as fast as my legs would carry me.",
+   "en": "I didn't even wait to hear Kaede's answer. I just ran off into the school building as fast as my legs would carry me.",
    "status": "done"
   }
  ]

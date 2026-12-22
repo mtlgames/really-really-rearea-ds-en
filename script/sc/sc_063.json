@@ -1040,7 +1040,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だ、だめですよっ。\\n　稟くんが最初に呼んで\\n　くれる名前は、\\n　私なんですからっ」\\n",
-   "en": "\"Y-You can't! The first name Rin-kun calls has to be mine!\"",
+   "en": "\"Y-You can't! The name Rin-kun calls first has to be mine!\"",
    "status": "done"
   },
   {
@@ -1445,7 +1445,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「まあ、そんな注意が\\n　あっても、抜いてどこかに\\n　捨てちゃうのですよ〜」\\n",
-   "en": "\"Well, even if there was a sign, I'd just pull it up and toss it away somewhere, you know!\"",
+   "en": "\"Well, even if there was a sign, I'd just pull it up and toss it away somewhere!\"",
    "status": "done"
   },
   {

@@ -18,3 +18,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-nds.md`: more tiles in a sprite bank can be overwritten by the next bank, which the game loads at a fixed offset. A preview can't show it: look in the game.
 - `references/graphics.md` (survey): list what a second look at every *unlisted* bank shows; the first pass missed a lamp, a record screen and half letters beside numbers.
 - `references/translation.md` (story pass): one check script that hashes the chapters as the script makes them now works in a fresh clone, where `work/` is missing.
+- translation.md (story pass): polish edits after the last review make chapters stale; `qa_gate.py check` sees it by file time, a script that re-hashes the chapters hides it. Record verdicts only after the gate exits 0.
+- translation.md (story pass): the review agent never runs dry. Findings fell 100, 55, 27 over three full rounds, and by the third polish round only 12 of 238 Minors were real faults: stop there.

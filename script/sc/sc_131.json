@@ -875,7 +875,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　晩ご飯出来たので……\\n　その……た、食べて\\n　もらえますか……？」\\n",
-   "en": "\"U-Um... dinner's ready, so... well... w-would you eat it for me...?\"",
+   "en": "\"U-Um... dinner's ready, so... well... w-would you like to have some...?\"",
    "status": "done"
   },
   {
@@ -1280,7 +1280,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓がこんな顔を\\n見せてくれた。\\nそれが何よりも嬉しくて、\\nもっと笑顔が見たくて、\\n俺は次々と料理に\\n手を伸ばす。\\n",
-   "en": "Kaede had shown me a face like that. It made me happier than anything, and because I wanted to see her smile even more, I reached for one dish after another.",
+   "en": "Kaede had let me see that smile. It made me happier than anything, and because I wanted to see it even more, I reached for one dish after another.",
    "status": "done"
   },
   {

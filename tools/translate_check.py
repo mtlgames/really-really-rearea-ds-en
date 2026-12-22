@@ -20,6 +20,7 @@ from pathlib import Path
 
 import credits
 import gfx
+from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
 SURVEY = ROOT / "docs/re/graphics.tsv"
@@ -113,8 +114,17 @@ def graphics() -> list[str]:
 
 
 def record():
-    """Keep the verdicts with the hash of the chapter text they judge."""
+    """Keep the verdicts with the hash of the chapter text they judge. Refuses when a chapter was edited after its verdict:
+    the gate knows (file times), the fresh hash written here would hide it."""
     now = chapters()
+    work = ROOT / "work/qa/story"
+    old = [n for n in now if not (p := work / f"chapters/{n}.txt").exists()
+           or hashlib.sha1(p.read_bytes()).hexdigest() != now[n]]
+    if old:
+        sys.exit(f"work/qa/story/chapters is behind the script (batches.py chapters, qa_gate.py init): {old}")
+    code, out = run(f"{SKILL}/scripts/qa_gate.py", "check", str(work / "manifest.tsv"), str(work / "verdicts"))
+    if code:
+        sys.exit(f"qa_gate.py check fails, nothing recorded:\n{out[-2000:]}")
     seen = {}
     for path in sorted((ROOT / "work/qa/story/verdicts").glob("*.tsv"), key=lambda p: p.stat().st_mtime):
         for line in path.read_text(encoding="utf-8").splitlines():

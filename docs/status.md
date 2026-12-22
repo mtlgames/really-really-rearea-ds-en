@@ -2,9 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started (5, Engine spike and marker build, passed 2026-12-22). Last build: English text
-  engine with the Japanese script; it passes the smoke run and looks like the original.
-- **Done:** phases 0 to 5.
+- **Phase:** 7. Insert, fit, check: not started (6, Translate, passed 2026-12-22). `tools/build.py` builds the ROM with the
+  English script; it passes the smoke run and `marker_check.py`. The redrawn graphics are not in the build yet.
+- **Done:** phases 0 to 6.
+  - Phase 6, translation. `python -X utf8 tools/translate_check.py` proves it.
+    - Text: all 16,911 lines in English (`script/`), no lint problems. Every batch and every one of the 36 chapters with script (01 and 02 are empty sheets) went
+      through the review agent. The story pass ran three times (100, 55, 27 Critical and Important findings, then stopped);
+      they are fixed or kept on purpose (reasons in `docs/story/verdicts.tsv`), the Minors ruled on (`docs/polish.md`).
+      The nine chapters that got polish edits after round three were reviewed a fourth time. A `fixed` chapter's last
+      fixes were not reviewed again.
+    - After any script edit the chapter's verdict is stale: `batches.py chapters`, `qa_gate.py init`,
+      `tools/review.py story NN`, a verdict in `work/qa/story/verdicts/`, then `translate_check.py record`.
+    - D9 lines (rewritten because the characters are minors): [adapted-lines.md](adapted-lines.md).
+    - Graphics text: [re/graphics.tsv](re/graphics.tsv) lists every picture with Japanese; `gfx/<group>.tsv` redraws it,
+      `tools/gfx.py render` shows it above the original. Notes: [re/graphics.md](re/graphics.md).
+    - Ending credits: `tools/credits.py render` writes the English frames to `work/movies/ed_0_en.mkv`.
   - Phase 5, engine and marker build. Notes: [font-and-renderer.md](re/font-and-renderer.md).
     - Proportional English in every text box (about 36 letters per dialogue row, 7 rows). No abbreviations needed.
     - `tools/build.py` puts `script/*.json` into the game: it wraps, centres, moves script offsets and finds room for longer
@@ -21,20 +33,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** phase 6. Copy the skill's `batches.py` into `tools/`, write the briefs, split the script into batches, translate,
-  review, story pass; redraw the graphics text beside it. What the text has to respect:
-  - A line break is `\n` in the JSON. Leave dialogue unbroken: the build wraps it. Break by hand only for effect.
-  - Dialogue: 216 px a row, 7 rows, the 7th only 200 px. `tools/entext.py` `width()` and `wrap()` measure text exactly.
-  - Letters: ASCII and `“ ” ‘ ’ — … é ♪ ★ ☆ ♥ × ° →`. Any other character must be in `tbl/jp.tbl` and draws 16 px wide.
-  - `system` strings are centred by the build, so drop the Japanese leading spaces. `system_018` must be two words
-    (`Yes No`). `mg_prize_ui_001` is two question rows, then `Yes`, then `No`.
-  - `mg_prize_desc`: 104 prizes x 3: description (its 5th row is the coin price), title, list name (156 px).
-  - `keywords_NNN` are the scene titles in the save slots, not keywords. The keyword texts are `profiles_bio_NNN`.
-  - `mg_result_a` to `_d` are four copies of the same three strings: translate them alike.
-  - `voice_prompts` are read aloud into the microphone, and the game listens for Japanese (`data/dic/`). Decide in phase 6
-    how to show them (romaji plus meaning fits: 2 rows of 216 px).
-  - A script block may grow to 0xc000 bytes. The marker text, 2.3 times the Japanese length, fits every block.
+- **Next:** phase 7.
+  1. Insert the graphics in `tools/build.py`: `gfx.redraw(gfx.all_rows())` gives entry -> decompressed bytes for `pt.bin`
+     (`bk.bin` pictures at 10000+); compress and repack like the script blocks.
+  2. Banks widened with `wide=` are bigger, and the game loads some of them at fixed offsets in video memory. One patch is
+     known (overlay 4, `0x0207D094`); the list of grown banks to look at in the game is in re/graphics.md, "Things that bite".
+  3. Credits movie: write a Mobiclip encoder (ffmpeg only decodes) for `ed_0.mods`, or decide it can't be done and say so.
+  4. `romdiff.py` with allowed ranges, and one check command that runs everything.
+- **For phase 8:** compare the event pictures with the D9 scenes they stand behind (blocks 000, 011, 020-021, 038-040, 046-056,
+  062, 075, 113, 134). sc211_0056-58 may be choice labels. The speaker labels of sc007_0087 and sc151_0012 are the original's.
+  The ingredient card "MEET" is the original's spelling. `system_018`: the Japanese has wide gaps between Yes and No, the
+  English one space; look at it in the game.
 - **Open bugs:** none.
-- **Not checked yet:** a real microphone cheer or voice prompt (their boxes were opened by the debug tool), the result box
-  of the puzzle and spot-the-difference games (same code and position as the two that were shot), real hardware.
-- **Waiting on the user:** nothing.
+- **Not checked yet:** any redrawn picture in the game except three dish names; a real microphone cheer or voice prompt (their
+  boxes were opened by the debug tool), the result box of the puzzle and spot-the-difference games (same code and position as
+  the two that were shot), real hardware.
+- **Waiting on the user:** nothing blocks. Good to know: decision D9 was made by the agent, not by you: lines that sexualise the
+  school-age cast are harmless comedy in this version. The list is in adapted-lines.md.

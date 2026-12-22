@@ -30,7 +30,7 @@ simple words.
 | Nerine | 私; 稟さま, very formal | Refined, long polite sentences, "Rin-sama". False versions in 044, 045, 048, 063: あたし, casual, loud, "Rin!" |
 | Kareha | 私; ですわ, ですの; まままあ♪ | Elegant young lady, then swept away: "My, my, my♪" |
 | Tsubomi | あたし; doubled words: とってもとっても; おにーさん | Breathless: "It's so, so, so unfair!", "Mister Rin" is wrong: "Rin-oniisan". |
-| Nadeshiko | 私; blunt だ, ぞ, 貴様; gentle underneath | Brisk teacher who talks like a sergeant: "First offence, so I'll let it slide." Stammers when embarrassed. |
+| Nadeshiko | 私; blunt だ, ぞ, 貴様; gentle underneath | Brisk teacher who talks like a sergeant: "First offense, so I'll let it slide." Stammers when embarrassed. |
 | Mikio | 私; hearty, theatrical doting father; grave in 123 to 130 and 229 | Booming, melodramatic: "K-Kaedeee!" Quiet and plain when it matters. |
 | King of Gods | 俺; べらんめえ: すまねえ, おう, 誰でい; 稟殿, 嬢ちゃん | Rough old-school boss: "ain't", "dammit", "Yo, who goes there?" "Rin-dono", "little lady". |
 | King of Devils | 私; だよ, かい; 稟ちゃん, ママ | Urbane, airy house-husband: "My dear Rin-chan, do call me Papa." |

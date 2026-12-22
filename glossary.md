@@ -133,6 +133,7 @@ House, King of Devils' House, Grounds, Roof, Main Gate, Guidance Room, Infirmary
 | 膝枕 | lap pillow / lap | | | |
 | 魔法ハウス | Magic House | | | |
 | 登校日 | attendance day / School Day | | | |
+| 後輩 | | | "underclassman"; 先輩 stays "senpai" | kouhai |
 | 甘酒 | amazake | | | |
 | クレーンゲーム | crane game / crane machine | | | UFO catcher |
 | ラジオ体操 | Radio Calisthenics | | No. 1, No. 2, No. 3 | |

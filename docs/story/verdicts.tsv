@@ -1,0 +1,39 @@
+# Story pass (docs/story-reviewer-brief.md): chapter, verdict, sha1 of the chapter text it judged, note
+01_the_whole_story_in_short	ok	687f5a7ad0dd5d54831a7320961c8420ffed0562	round 3: 0 findings
+02_who_is_who_and_how_old	ok	687f5a7ad0dd5d54831a7320961c8420ffed0562	round 3: 0 findings
+03_recap_of_shuffle	fixed	94f148f62bd9c9b7dacb484965264fe4be700af6	round 3: 1 findings, fixed: sc000_0197
+04_the_experiment_and_the_memory_world	ok	ce318b55e093f37e11d0e2585ec53b19cf13845e	round 3: 0 findings
+05_first_spring_itsuki_is_a_girl	fixed	a030b0303304f6e786956170fef3d8c18d9800ed	round 3: 1 findings, fixed: sc006_0056
+06_first_spring_reunion_at_verbena	ok	62eefdd9186d7e1805d7d94f36f97a5b7bd96c0b	round 3: 0 findings
+07_k3_appears	fixed	4116b192be1666e4c37122a749def3e758bddce1	round 3: 1 findings, fixed: sc011_0046
+08_sakura_again_and_primula_in_summer	ok	ff1ac3535ef7daad5ba32145766efc77806155c5	round 4: 0 findings
+09_the_kitten	fixed	7e9a3188189ce0973a4124d83d15d85ac4495391	round 4: 1 findings, fixed: sc023_0122
+10_the_hatred	ok	de25ed598d040117fdbc856d7fa45546d54114d5	round 3: 0 findings
+11_after_the_hatred_and_the_first_meeting	fixed	d803d065959a0220335e85ca6a3649de41aebd53	round 4: 5 findings, fixed: sc038_0093 sc040_0040 sc040_0078 sc040_0080 sc040_0086
+12_the_princesses_transfer_in	ok	3e3f7c805731526bb263d320689f767d76e94231	round 3: 0 findings
+13_nadeshiko_s_lesson_asa_s_summer	ok	f60abfe53d6b10581c7789d68fda8c89226b2787	round 3: 0 findings
+14_the_kiss_and_the_picnic	ok	607c6025d2777bbe05feb5e989a40d335fb1849a	round 3: 0 findings
+15_the_promise_and_the_first_date	ok	f16131d4cb862c30056b974bf24a0881e0d951db	round 3: 0 findings
+16_asa_s_cooking_club_and_graduation	fixed	b1dc882e78d818188801faef93249f532cc53ece	round 4: 0 findings
+17_sakura_s_confession	ok	73d0951c33ffd25fd1164f60aeb0f620b4ac83c3	round 3: 0 findings
+18_the_homework_front	fixed	49686b67e758d5aafda06f090b12496b541efaf6	round 3: 3 findings, fixed: sc089_0076 sc093_0056, kept on purpose: sc093_0030
+19_the_koyo_festival_with_mayumi	fixed	3ed0b1e03ab8e05f21f23bcb29d0981e7d6ae1a3	round 4: 1 findings, fixed: sc096_0094
+20_the_koyo_festival_with_asa_and_the_truth	fixed	739fca2aa0db15e66994419e578c1938dc53618c	round 3: 1 findings, fixed: sc102_0034
+21_closing_day_with_asa	fixed	3ae5430f0899e7c6b4353009ddbe6041afe98830	round 4: 2 findings, fixed: sc107_0018 sc109_0043
+22_the_class_party	fixed	8e0fbd40d4df9d0751adcb02a460df460e5cc7db	round 3: 1 findings, fixed: sc113_0046
+23_second_year_and_rin_s_confession	ok	01d314916de2682e5e060b7758ec25747b62df88	round 4: 0 findings
+24_the_accident_and_the_lie	fixed	cd3e073860bc1605ee94529a203a7918795fb688	round 3: 1 findings, fixed: sc125_0007
+25_the_truth	ok	fdd47a2ec8a72fd269e5ac98b8a7308b48d0178f	round 3: 0 findings
+26_middle_school_graduation	fixed	a5afb92430ef770be7316e11ec8d569f9f4c5de9	round 3: 1 findings, fixed: sc134_0085
+27_a_day_with_sakura	fixed	0305fae69f566b0b1eb0cb963a5b77dbf41acc58	round 3: 2 findings, fixed: sc143_0013 sc143_0017
+28_kaede_s_birthday	fixed	88795bd2ae45bd13199f3fe8c37cc8dfe136cd16	round 3: 1 findings, kept on purpose: sc151_0012
+29_the_beach	fixed	d249704905dde82c1819420977f51aaf05e79c1c	round 3: 2 findings, fixed: sc155_0054 sc155_0090
+30_primula_arrives	ok	2504ad57acc371676f96fef484b034541ed8f0d1	round 3: 0 findings
+31_three_houses	ok	408517eae2dc043f88c2abe897c84c1f147561e6	round 3: 0 findings
+32_kaede_s_promise_and_the_awakening	fixed	3f5bd14951b54abdd1e4203cb802c9beba73c0fc	round 4: 2 findings, fixed: sc177_0038 sc177_0039
+33_the_park_between_the_memories	fixed	deaaae1e400193703a131ff6519746990c9d0d57	round 3: 2 findings, fixed later as asked: sc207_0026 sc207_0027
+34_endings	ok	765ff8483447e48f47e9de6809366c78a7f00f09	round 3: 0 findings
+35_memory_cards_narrated_by_kaede_1	fixed	df21f37b36e35f14326bf0340c40340e2fdb732d	round 3: 1 findings, fixed: sc212_0038
+36_memory_cards_narrated_by_kaede_2	ok	90c3302c69d0cf63e6cbd52d86d43a650a085f09	round 3: 0 findings
+37_memory_cards_narrated_by_kaede_3	fixed	953070cdb5d366209ba0d23b941aa58500ea32ce	round 4: 0 findings
+38_menus_profiles_and_minigames	ok	2561fac380911080ac1c41aa8f9424dab9f715f0	round 3: 0 findings

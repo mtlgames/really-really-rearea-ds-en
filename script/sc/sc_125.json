@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ボクのお父さん、\\n　お母さんと一緒に\\n　死んじゃった」\\n",
-   "en": "\"She died, together with my dad and mom.\"",
+   "en": "(She died, together with my dad and mom.)",
    "status": "done"
   },
   {
@@ -140,7 +140,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そうやって本当のことを\\n言うことが、ボクには\\nどうしても出来なかった。\\nお父さんお母さんが\\n死んじゃったことを、\\nまだ認められなくて。\\n",
-   "en": "That was the truth, and I just couldn't bring myself to say it out loud. I still couldn't accept that Dad and Mom were dead.",
+   "en": "Those words—the truth—I just couldn't bring myself to say them out loud. I still couldn't accept that Dad and Mom were dead.",
    "status": "done"
   },
   {

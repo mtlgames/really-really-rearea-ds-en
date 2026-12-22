@@ -515,7 +515,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「たそがれる顔が\\n　ご所望でしたらどうぞ\\n　存分にご覧下さい。\\n　ほら、麻弓」\\n",
-   "en": "\"If it's a wistful face you're after, please, look all you like. Go on, Mayumi, show her.\"",
+   "en": "\"If it's a brooding face you're after, please, look all you like. Go on, Mayumi, show her.\"",
    "status": "done"
   },
   {
@@ -1340,7 +1340,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……なんでもない」\\n",
-   "en": "\"...It's nothing.\"",
+   "en": "\"...Nothing.\"",
    "status": "done"
   },
   {

@@ -110,7 +110,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、やっぱり\\n　分かっちゃうんだね。\\n　まあ、当事者だし、\\n　仕方ないのかな」\\n",
-   "en": "\"Oh, so you can tell. Well, you're one of the people involved, so I guess it's only natural.\"",
+   "en": "\"Oh, so you can tell. Well, you're right in the middle of it, so I guess it's only natural.\"",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「当事者？」\\n",
-   "en": "\"One of the people involved?\"",
+   "en": "\"In the middle of what?\"",
    "status": "done"
   },
   {
@@ -890,7 +890,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの、こういう時って\\n　何言えばいいのかなあ……\\n　だ、だからね……\\n　う、うん。お礼なんて\\n　いいよ。私はいつでも、\\n　稟くんと楓ちゃん、\\n　両方の味方だから」\\n",
-   "en": "\"Um, what am I supposed to say at a time like this...? S-So, you see... Y-Yeah. You don't have to thank me. I'm always on your side, both yours and Kaede-chan's, Rin-kun.\"",
+   "en": "\"Um, what am I supposed to say at a time like this...? S-So, you see... Y-Yeah. You don't have to thank me. I'm always on both your sides, Rin-kun, yours and Kaede-chan's.\"",
    "status": "done"
   },
   {
