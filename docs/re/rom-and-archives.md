@@ -64,7 +64,23 @@ Lookup dispatcher `0x02013b4c(arch_id, entry_id, field)` jumps via `0x020649d0` 
 | 5 | `sc.bin` | `0x02046ebc` | 240 | All `0x10` (LZ10), `0x200`-aligned (`0x00000..0xec800`; `0xec800..0xed000` has dummy/pad) |
 
 Archive loader `0x0200c74c` supports three compression headers (`byte[0] & 0xf0`):
-- `0x10`: LZ10 (`0x0202c3e4`)
+- `0x10`: LZ10 (`0x0202c3e4`) — greedy earliest longest match, `disp >= 2` (overlapping allowed). Implemented in `tools/archive.py` (`lz10_compress`), verified **byte-identical** on `sc.bin` (240/240), `pr.bin` (8/8), and sampled `pt.bin`/`bk.bin`/`sp.bin`.
 - `0x20`: Huffman (`0x0202c4e4`)
 - `0x30`: RLE (`0x0202c5dc`)
 - Otherwise: uncompressed.
+
+## File & Archive Checksum (`0x01ff8000`, **verified**)
+ARM9 `0x020014dc(unused, buf, len)` tail-calls ITCM `0x01ff8000(buf, len)` (called from `0x0200c578` on every archive entry read, `0x0200c974` on font files, `0x0200c540`, `0x020084ec`, `0x0200fac8`, `0x0200fb84`, `OV9_0 0x02088fd4`, and `OV9_3 0x0207a3d4`). If it returns `0`, loading fails with `-1`.
+- Formula: `s = 0x11111111`; while `len - 16 - pos > 0`, add the four `<I` words at `pos..pos+16` mod `2^32` and advance `pos += 16`; compare against `<I` at `data[len - 4]`.
+- Padding rule (0 mismatches across all 2,280 LZ10 entries in `sc`/`pt`/`bk`/`sp`): zero-pad to `((len(payload) + 0x10) + 0x1ff) & ~0x1ff`, then write the `<I` checksum in the last 4 bytes.
+- Verified matches:
+  - Whole files: `sc.bin`, `pr.bin`, `LC12.bin`, `lt12.bin`, `ipl.bin` (5/5). `sc.bin` also has an extra `0x200` zero sector before the file checksum (`0xecc00..0xed000`).
+  - Entries: `sc.bin` (240/240), `pt.bin` (1,315/1,315), `bk.bin` (445/445), `sp.bin` (406/406), `pr.bin[7..13]` (7/7; `pr.bin[0..6]` are 4-byte zero-padded with no per-entry trailer).
+- Helpers: `tools/archive.py` (`file_checksum`, `verify_checksum`, `sign_block`, `unpack_archive`, `pack_archive`).
+
+## BLZ Roundtrip (ARM9 & OV9, **verified**)
+- ARM9: `ndspy.codeCompression.compress(arm9_dec, isArm9=True)` is **byte-identical** to `rom.arm9`.
+- OV9: 9/9 decompress identically and keep the exact compressed size; 6/9 are byte-identical. `OV9_1`, `OV9_3`, and `OV9_7` differ by 1 byte in the BLZ footer (`-8`, compressed-size byte covering trailing `0xFF` padding).
+
+## Identity Build Verification (**verified**)
+`tests/test_build.py` (Phase 3 check) asserts byte-identical unedited ROM save (`ndsrom.save`), ITCM checksums across all 5 whole files and 2,413 entries, byte-identical LZ10 unpack/repack of `sc.bin` (240/240) and `pr.bin` (14/14), `pt`/`bk`/`sp` archive repack + sampled LZ10 byte-exact roundtrips, and ARM9/OV9 BLZ roundtrips.
