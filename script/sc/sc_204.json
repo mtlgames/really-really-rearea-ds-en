@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 204,
+  "line_count": 1,
+  "sub_count": 0,
+  "decompressed_size": 2356,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc204_0000",
+   "kind": "line",
+   "block": 204,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x2c",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffd",
+   "box": "dialogue",
+   "jp": "「これで、今入れる\\n　記憶世界はすべて\\n　解放出来たみたいですね。\\n　思い出も、そろそろ\\n　解放しておきませんか」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

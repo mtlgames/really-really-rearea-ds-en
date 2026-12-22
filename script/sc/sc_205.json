@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 205,
+  "line_count": 6,
+  "sub_count": 0,
+  "decompressed_size": 2646,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc205_0000",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x34",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「新しい記憶世界への扉が\\n　出現したみたいですね。\\n　しかもこれは……」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc205_0001",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0x8a",
+   "ptr": "0x94",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「なんだ、\\n　特別な記憶なのか？」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc205_0002",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 2,
+   "line_id": 2,
+   "off": "0xc4",
+   "ptr": "0x98",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「以前、途中でロックを\\n　されていて消えてしまった\\n　記憶世界みたいです。\\n　どうやら解除された\\n　みたいですね」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc205_0003",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 3,
+   "line_id": 3,
+   "off": "0x144",
+   "ptr": "0x9c",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「なら、今なら？」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc205_0004",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 4,
+   "line_id": 4,
+   "off": "0x16e",
+   "ptr": "0xa0",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「はい。入れるはずです」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc205_0005",
+   "kind": "line",
+   "block": 205,
+   "line_idx": 5,
+   "line_id": 5,
+   "off": "0x194",
+   "ptr": "0xa4",
+   "speaker": "稟",
+   "term": "fffd",
+   "box": "dialogue",
+   "jp": "「よーし、このチャンスを\\n　逃さず行こうかっ」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,756 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "kind": "speakers",
+  "count": 83
+ },
+ "entries": [
+  {
+   "id": "spk_000",
+   "speaker": "稟",
+   "box": "speaker",
+   "count": 3289,
+   "jp": "稟",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_001",
+   "speaker": "楓",
+   "box": "speaker",
+   "count": 2024,
+   "jp": "楓",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_002",
+   "speaker": "亜沙",
+   "box": "speaker",
+   "count": 815,
+   "jp": "亜沙",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_003",
+   "speaker": "桜",
+   "box": "speaker",
+   "count": 779,
+   "jp": "桜",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_004",
+   "speaker": "麻弓",
+   "box": "speaker",
+   "count": 550,
+   "jp": "麻弓",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_005",
+   "speaker": "樹",
+   "box": "speaker",
+   "count": 403,
+   "jp": "樹",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_006",
+   "speaker": "プリムラ",
+   "box": "speaker",
+   "count": 375,
+   "jp": "プリムラ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_007",
+   "speaker": "幹夫",
+   "box": "speaker",
+   "count": 241,
+   "jp": "幹夫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_008",
+   "speaker": "撫子",
+   "box": "speaker",
+   "count": 202,
+   "jp": "撫子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_009",
+   "speaker": "紅葉",
+   "box": "speaker",
+   "count": 149,
+   "jp": "紅葉",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_010",
+   "speaker": "リシアンサス",
+   "box": "speaker",
+   "count": 147,
+   "jp": "リシアンサス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_011",
+   "speaker": "ネリネ",
+   "box": "speaker",
+   "count": 145,
+   "jp": "ネリネ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_012",
+   "speaker": "魔王",
+   "box": "speaker",
+   "count": 117,
+   "jp": "魔王",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_013",
+   "speaker": "カレハ",
+   "box": "speaker",
+   "count": 112,
+   "jp": "カレハ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_014",
+   "speaker": "亜麻",
+   "box": "speaker",
+   "count": 94,
+   "jp": "亜麻",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_015",
+   "speaker": "神王",
+   "box": "speaker",
+   "count": 89,
+   "jp": "神王",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_016",
+   "speaker": "セージ",
+   "box": "speaker",
+   "count": 64,
+   "jp": "セージ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_017",
+   "speaker": "？",
+   "box": "speaker",
+   "count": 47,
+   "jp": "？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_018",
+   "speaker": "男子生徒Ａ",
+   "box": "speaker",
+   "count": 34,
+   "jp": "男子生徒Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_019",
+   "speaker": "ツボミ",
+   "box": "speaker",
+   "count": 23,
+   "jp": "ツボミ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_020",
+   "speaker": "男子生徒Ｂ",
+   "box": "speaker",
+   "count": 22,
+   "jp": "男子生徒Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_021",
+   "speaker": "医師",
+   "box": "speaker",
+   "count": 16,
+   "jp": "医師",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_022",
+   "speaker": "少女",
+   "box": "speaker",
+   "count": 15,
+   "jp": "少女",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_023",
+   "speaker": "女子生徒Ａ",
+   "box": "speaker",
+   "count": 11,
+   "jp": "女子生徒Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_024",
+   "speaker": "男子生徒Ｃ",
+   "box": "speaker",
+   "count": 11,
+   "jp": "男子生徒Ｃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_025",
+   "speaker": "テスト",
+   "box": "speaker",
+   "count": 10,
+   "jp": "テスト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_026",
+   "speaker": "女子生徒Ｂ",
+   "box": "speaker",
+   "count": 10,
+   "jp": "女子生徒Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_027",
+   "speaker": "楓？",
+   "box": "speaker",
+   "count": 9,
+   "jp": "楓？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_028",
+   "speaker": "ナンパ師Ａ",
+   "box": "speaker",
+   "count": 6,
+   "jp": "ナンパ師Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_029",
+   "speaker": "女生徒",
+   "box": "speaker",
+   "count": 6,
+   "jp": "女生徒",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_030",
+   "speaker": "子供",
+   "box": "speaker",
+   "count": 5,
+   "jp": "子供",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_031",
+   "speaker": "母親",
+   "box": "speaker",
+   "count": 5,
+   "jp": "母親",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_032",
+   "speaker": "Ｋ３",
+   "box": "speaker",
+   "count": 5,
+   "jp": "Ｋ３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_033",
+   "speaker": "ナンパ師",
+   "box": "speaker",
+   "count": 4,
+   "jp": "ナンパ師",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_034",
+   "speaker": "ナンパ師Ｄ",
+   "box": "speaker",
+   "count": 4,
+   "jp": "ナンパ師Ｄ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_035",
+   "speaker": "ナンパ師Ｅ",
+   "box": "speaker",
+   "count": 4,
+   "jp": "ナンパ師Ｅ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_036",
+   "speaker": "筋肉男",
+   "box": "speaker",
+   "count": 4,
+   "jp": "筋肉男",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_037",
+   "speaker": "色男",
+   "box": "speaker",
+   "count": 4,
+   "jp": "色男",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_038",
+   "speaker": "花菖蒲",
+   "box": "speaker",
+   "count": 4,
+   "jp": "花菖蒲",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_039",
+   "speaker": "二世界の王",
+   "box": "speaker",
+   "count": 3,
+   "jp": "二世界の王",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_040",
+   "speaker": "二人",
+   "box": "speaker",
+   "count": 3,
+   "jp": "二人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_041",
+   "speaker": "女の子",
+   "box": "speaker",
+   "count": 3,
+   "jp": "女の子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_042",
+   "speaker": "女子生徒Ｃ",
+   "box": "speaker",
+   "count": 3,
+   "jp": "女子生徒Ｃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_043",
+   "speaker": "お嬢さん",
+   "box": "speaker",
+   "count": 2,
+   "jp": "お嬢さん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_044",
+   "speaker": "その他全員",
+   "box": "speaker",
+   "count": 2,
+   "jp": "その他全員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_045",
+   "speaker": "どこかのオヤジ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "どこかのオヤジ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_046",
+   "speaker": "ナンパ師Ｂ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "ナンパ師Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_047",
+   "speaker": "ナンパ師Ｃ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "ナンパ師Ｃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_048",
+   "speaker": "亜沙？",
+   "box": "speaker",
+   "count": 2,
+   "jp": "亜沙？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_049",
+   "speaker": "全校生徒",
+   "box": "speaker",
+   "count": 2,
+   "jp": "全校生徒",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_050",
+   "speaker": "女子クラブ員Ａ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "女子クラブ員Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_051",
+   "speaker": "女子クラブ員Ｂ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "女子クラブ員Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_052",
+   "speaker": "女子クラブ員Ｃ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "女子クラブ員Ｃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_053",
+   "speaker": "女子生徒",
+   "box": "speaker",
+   "count": 2,
+   "jp": "女子生徒",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_054",
+   "speaker": "嫉妬に狂う男達",
+   "box": "speaker",
+   "count": 2,
+   "jp": "嫉妬に狂う男達",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_055",
+   "speaker": "王二人",
+   "box": "speaker",
+   "count": 2,
+   "jp": "王二人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_056",
+   "speaker": "親衛隊Ａ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "親衛隊Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_057",
+   "speaker": "親衛隊Ｂ",
+   "box": "speaker",
+   "count": 2,
+   "jp": "親衛隊Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_058",
+   "speaker": "ウェイトレス",
+   "box": "speaker",
+   "count": 1,
+   "jp": "ウェイトレス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_059",
+   "speaker": "クラスメイト",
+   "box": "speaker",
+   "count": 1,
+   "jp": "クラスメイト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_060",
+   "speaker": "バーベナ連中",
+   "box": "speaker",
+   "count": 1,
+   "jp": "バーベナ連中",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_061",
+   "speaker": "パパＸ２",
+   "box": "speaker",
+   "count": 1,
+   "jp": "パパＸ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_062",
+   "speaker": "俺達",
+   "box": "speaker",
+   "count": 1,
+   "jp": "俺達",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_063",
+   "speaker": "全員",
+   "box": "speaker",
+   "count": 1,
+   "jp": "全員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_064",
+   "speaker": "土見夫妻",
+   "box": "speaker",
+   "count": 1,
+   "jp": "土見夫妻",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_065",
+   "speaker": "夢見る乙女",
+   "box": "speaker",
+   "count": 1,
+   "jp": "夢見る乙女",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_066",
+   "speaker": "女性客Ａ",
+   "box": "speaker",
+   "count": 1,
+   "jp": "女性客Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_067",
+   "speaker": "女Ａ",
+   "box": "speaker",
+   "count": 1,
+   "jp": "女Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_068",
+   "speaker": "少女Ｘ２",
+   "box": "speaker",
+   "count": 1,
+   "jp": "少女Ｘ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_069",
+   "speaker": "店員",
+   "box": "speaker",
+   "count": 1,
+   "jp": "店員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_070",
+   "speaker": "悪魔二人",
+   "box": "speaker",
+   "count": 1,
+   "jp": "悪魔二人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_071",
+   "speaker": "日直",
+   "box": "speaker",
+   "count": 1,
+   "jp": "日直",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_072",
+   "speaker": "満場一致",
+   "box": "speaker",
+   "count": 1,
+   "jp": "満場一致",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_073",
+   "speaker": "男子生徒Ｄ",
+   "box": "speaker",
+   "count": 1,
+   "jp": "男子生徒Ｄ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_074",
+   "speaker": "男達",
+   "box": "speaker",
+   "count": 1,
+   "jp": "男達",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_075",
+   "speaker": "男Ａ",
+   "box": "speaker",
+   "count": 1,
+   "jp": "男Ａ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_076",
+   "speaker": "男Ｂ",
+   "box": "speaker",
+   "count": 1,
+   "jp": "男Ｂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_077",
+   "speaker": "登校日な二人",
+   "box": "speaker",
+   "count": 1,
+   "jp": "登校日な二人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_078",
+   "speaker": "神界美少女",
+   "box": "speaker",
+   "count": 1,
+   "jp": "神界美少女",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_079",
+   "speaker": "立場＜娘",
+   "box": "speaker",
+   "count": 1,
+   "jp": "立場＜娘",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_080",
+   "speaker": "苦労してきた二人",
+   "box": "speaker",
+   "count": 1,
+   "jp": "苦労してきた二人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_081",
+   "speaker": "魔女ッこ？",
+   "box": "speaker",
+   "count": 1,
+   "jp": "魔女ッこ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "spk_082",
+   "speaker": "魔界美少女",
+   "box": "speaker",
+   "count": 1,
+   "jp": "魔界美少女",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

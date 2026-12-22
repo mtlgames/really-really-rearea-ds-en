@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "source": "OV9_0",
+  "tables": [
+   {
+    "name": "voice_prompts",
+    "box": "voice_prompt",
+    "ptr_va": "0x020a59a8",
+    "count": 5
+   }
+  ],
+  "count": 5
+ },
+ "entries": [
+  {
+   "id": "voice_prompts_000",
+   "table": "voice_prompts",
+   "index": 0,
+   "ptr": "0x020a59a8",
+   "addr": "0x0208c6b4",
+   "speaker": "",
+   "box": "voice_prompt",
+   "jp": "『誓います』\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "voice_prompts_001",
+   "table": "voice_prompts",
+   "index": 1,
+   "ptr": "0x020a59ac",
+   "addr": "0x0208c6c4",
+   "speaker": "",
+   "box": "voice_prompt",
+   "jp": "『似合ってるよな制服』\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "voice_prompts_002",
+   "table": "voice_prompts",
+   "index": 2,
+   "ptr": "0x020a59b0",
+   "addr": "0x0208c6a4",
+   "speaker": "",
+   "box": "voice_prompt",
+   "jp": "『おーい楓』\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "voice_prompts_003",
+   "table": "voice_prompts",
+   "index": 3,
+   "ptr": "0x020a59b4",
+   "addr": "0x0208c6de",
+   "speaker": "",
+   "box": "voice_prompt",
+   "jp": "『おーいプリムラさーん？』\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "voice_prompts_004",
+   "table": "voice_prompts",
+   "index": 4,
+   "ptr": "0x020a59b8",
+   "addr": "0x0208c696",
+   "speaker": "",
+   "box": "voice_prompt",
+   "jp": "なにぬねの\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

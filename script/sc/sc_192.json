@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 192,
+  "line_count": 5,
+  "sub_count": 0,
+  "decompressed_size": 2740,
+  "voice_not_exist": true,
+  "notes": "voice_not_exist header (voiced-off story block)"
+ },
+ "entries": [
+  {
+   "id": "sc192_0000",
+   "kind": "line",
+   "block": 192,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x2e",
+   "ptr": "0x90",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「プリムラ、\\n　何してるかな……」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc192_0001",
+   "kind": "line",
+   "block": 192,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0x5c",
+   "ptr": "0x94",
+   "speaker": "",
+   "term": "fffb",
+   "box": "narration",
+   "jp": "楓がいるときは話をしたり、\\n面倒を見てくれていたけど。\\nその役割を、今は俺が担う\\n必要がある。\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc192_0002",
+   "kind": "line",
+   "block": 192,
+   "line_idx": 2,
+   "line_id": 2,
+   "off": "0xc4",
+   "ptr": "0x98",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「とりあえず、\\n　プリムラ相手に会話を\\n　するんだったら、\\n　まずはケーキだ」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc192_0003",
+   "kind": "line",
+   "block": 192,
+   "line_idx": 3,
+   "line_id": 3,
+   "off": "0x134",
+   "ptr": "0x9c",
+   "speaker": "",
+   "term": "fffb",
+   "box": "narration",
+   "jp": "しかし、よく考えれば\\n時間も時間なわけで、\\nプリムラの奴もう寝てる\\n可能性もあるんだよな。\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc192_0004",
+   "kind": "line",
+   "block": 192,
+   "line_idx": 4,
+   "line_id": 4,
+   "off": "0x1a2",
+   "ptr": "0xa0",
+   "speaker": "",
+   "term": "fffb",
+   "box": "narration",
+   "jp": "俺はプリムラの部屋の前へ\\n着くと、そっとノブを握り、\\nもし寝ていたとしても\\n起こさないですむよう、\\n静かに扉を開けた。\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

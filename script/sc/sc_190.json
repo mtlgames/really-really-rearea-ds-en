@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 190,
+  "line_count": 2,
+  "sub_count": 0,
+  "decompressed_size": 2490,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc190_0000",
+   "kind": "line",
+   "block": 190,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x2c",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「稟くん、みなさん、\\n　お疲れ様でした。\\n　思い出の方もかなり順調に\\n　入手出来ました」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc190_0001",
+   "kind": "line",
+   "block": 190,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0x9e",
+   "ptr": "0x94",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「今日もそろそろ日付が\\n　変わってしまう時間\\n　ですので、今のうちに\\n　まだ見ていない思い出を\\n　見て解放してしまいま\\n　しょう」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

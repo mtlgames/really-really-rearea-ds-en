@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 199,
+  "line_count": 1,
+  "sub_count": 0,
+  "decompressed_size": 2384,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc199_0000",
+   "kind": "line",
+   "block": 199,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x2c",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffd",
+   "box": "dialogue",
+   "jp": "「稟くん、みなさん\\n　お疲れ様でした。\\n　えー、今日もそろそろ\\n　終わりになってしまい\\n　そうなので、\\n　思い出の解放、\\n　しちゃいませんか」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

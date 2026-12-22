@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 194,
+  "line_count": 4,
+  "sub_count": 0,
+  "decompressed_size": 2752,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc194_0000",
+   "kind": "line",
+   "block": 194,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x8c",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「みなさん、おはよう\\n　ございま……す？」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc194_0001",
+   "kind": "line",
+   "block": 194,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0xd2",
+   "ptr": "0x94",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「あの、稟くん？\\n　リムちゃん、\\n　何か機嫌悪くないですか？\\n　あの表情……」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc194_0002",
+   "kind": "line",
+   "block": 194,
+   "line_idx": 2,
+   "line_id": 2,
+   "off": "0x12e",
+   "ptr": "0x98",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「昨日の疲れがまだ\\n　取れてないのかもな。\\n　まだ眠たそうだが……\\n　大丈夫、記憶を取り戻す\\n　までは疲れたなんて\\n　言ってられないさ。\\n　だから気にするな」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc194_0003",
+   "kind": "line",
+   "block": 194,
+   "line_idx": 3,
+   "line_id": 3,
+   "off": "0x1e6",
+   "ptr": "0x9c",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「分かりました。\\n　それじゃあ、今日も\\n　よろしくお願いします」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

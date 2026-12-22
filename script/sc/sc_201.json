@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 201,
+  "line_count": 2,
+  "sub_count": 0,
+  "decompressed_size": 2510,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc201_0000",
+   "kind": "line",
+   "block": 201,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x9e",
+   "ptr": "0x90",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「おはようございます、\\n　みなさん。\\n　おかげさまで、思い出の\\n　方も大分解放出来ました」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc201_0001",
+   "kind": "line",
+   "block": 201,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0x112",
+   "ptr": "0x94",
+   "speaker": "紅葉",
+   "term": "fffd",
+   "box": "dialogue",
+   "jp": "「あと少し、\\n　よろしくお願いします」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

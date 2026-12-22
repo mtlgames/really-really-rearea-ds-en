@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "source": "data/sc.bin",
+  "block": 191,
+  "line_count": 4,
+  "sub_count": 0,
+  "decompressed_size": 2730,
+  "voice_not_exist": false
+ },
+ "entries": [
+  {
+   "id": "sc191_0000",
+   "kind": "line",
+   "block": 191,
+   "line_idx": 0,
+   "line_id": 0,
+   "off": "0x20",
+   "ptr": "0x90",
+   "speaker": "稟",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「くそ、結構いい調子\\n　だったんだがなあ」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc191_0001",
+   "kind": "line",
+   "block": 191,
+   "line_idx": 1,
+   "line_id": 1,
+   "off": "0x62",
+   "ptr": "0x94",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「はい。実際かなり\\n　いい調子で進んでると\\n　思います。\\n　これなら、わた……\\n　楓さんを解放出来る日も\\n　そう遠くはないですね。\\n　ありがとうございます」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc191_0002",
+   "kind": "line",
+   "block": 191,
+   "line_idx": 2,
+   "line_id": 2,
+   "off": "0x118",
+   "ptr": "0x98",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「それから、今持ってる\\n　キーワードの中で、今後\\n　間違いなく不必要と思わ\\n　れるものを、少しですが\\n　整理しておきますので、\\n　明日になったらまた\\n　確認してみて下さい」\\n",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sc191_0003",
+   "kind": "line",
+   "block": 191,
+   "line_idx": 3,
+   "line_id": 3,
+   "off": "0x1de",
+   "ptr": "0x9c",
+   "speaker": "紅葉",
+   "term": "fffb",
+   "box": "dialogue",
+   "jp": "「稟くん、みなさん、\\n　お疲れ様でした」\\n",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}
