@@ -81,3 +81,13 @@ Phase 9: agent playtesters played every chapter on the release candidate. One li
 - [x] The DS menu showed the game's title in Japanese - fixed: `tools/banner.py`
 - [x] The dots of the "New KeyWord" button were broken after erasing - fixed: `gfx/notices.tsv` sp323
 - [x] The meat icon of the cooking game says MEET (the original's own mistake) - fixed: MEAT
+
+## Two automatic plays of the whole story
+From a new game to the title after the last chapter, with different choices and walks on the map (`tools/qa/play_through.lua`): no
+freeze, no dead end, 233 of the 238 blocks played. Not met: 26 and 180 (empty), 208 (the bad ending), 236 and 237 (the last two
+memories). All five are covered by warps.
+- [x] The walk circled between the opened memories on the second day - ruled: not the game. A memory still closed was in a row below
+  the screen, and B leaves only when every memory found has been watched. The walker now looks for it.
+- [x] The walk circled in block 177 - ruled: not the game. The keyword of the last Really! Zone is handed over just before the Zone;
+  the walker looked too early.
+- [x] No credits after the last chapter - ruled: the original does the same, frame for frame (`docs/re/movies.md`).

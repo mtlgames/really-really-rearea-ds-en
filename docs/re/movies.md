@@ -24,7 +24,12 @@ the No-Intro entry, so this is no fault of our copy. **The original game freezes
 picture and all; on a real DS it is untested. The other 6,461 frames of the three movies decode.
 
 Only macroblocks of the scrolling text are lost (the last row, from the seventh on). The English movie replaces that text, so it is
-whole, and the game goes on after the credits: with the English build the ending can be watched to the end.
+whole and plays to "fin".
+
+**The released game never shows this movie** (tested 2026-12-23 on the dump and on the English build, same frames). The story's last
+command (`ff70 1`, end of block 211) sets the dispatcher's mode `0x02068600` to 1: app 12 goes to state 10, sets the "cleared" flag,
+saves and returns to the title. The credits (app 11) start only from state 9, which needs mode 3 or more, and no script command and no
+code we found sets that. The debug tool shows the movie with `warp.lua SCENE='credits'`. We left it that way, as in the original.
 
 ffmpeg drops frame 723 without a word at `-v quiet`, and every later frame is then one too early.
 

@@ -2,11 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (8, QA in the emulator, passed 2026-12-22). `tools/build.py` builds the whole
-  translation (`build/rearea_en.nds`, plus `build/strings.tsv` and `build/text.tsv` for coverage and `qa_gate.py`).
-- **Done:** phases 0 to 8.
+- **Phase:** 9. Release: passed. `python -X utf8 tools/release.py --version 1.0 --force` proves it. The zip is
+  `release/` (not in git): patch and README only. Publishing it is the user's decision: never run `gh release create`.
+- **Done:** phases 0 to 9.
+  - Phase 9, release.
+    - Agent playtesters played the menus, minigames and every chapter; their coverage of chapters 24 to 37 was partial. Every
+      line of their reports is fixed or ruled on in [bugs.md](bugs.md).
+    - Two automatic plays of the whole story, from a new game to the end, with the choices and the map walked differently
+      (`tools/qa/play_through.lua`; Really! Zones solved, minigames and voice prompts counted as won): no freeze, no dead end,
+      233 of 238 blocks met; the other five (two are empty) by warps. Details at the end of [bugs.md](bugs.md).
+    - Every chapter was reviewed again by `claude:claude-opus-5-6:high` (36 Critical or Important findings fixed), and so was every
+      screen: 39 visual-QA sheets (`tools/qa/tour.py`), all `ok`.
+    - After a change: `tools/build.py`, `tools/qa/tour.py build/rearea_en.nds work/qa/tour`, `qa_gate.py init` and `todo`, `vqa.py`.
+      Only sheets whose pixels changed need a new verdict. Text changes also need `tools/qa/cover.py` and the story review below.
   - Phase 8, QA in the emulator. `python -X utf8 tools/qa_check.py` proves it: cold-boot smoke, `qa_gate.py check`
-    (33/33 EN|JP paired visual-QA sheets `ok` by independent review agent `antigravity:gemini-4-neon-high`, 0 stale,
+    (all EN|JP paired visual-QA sheets `ok`, 0 stale,
     `qa_gate.py scope` 0 scenes to re-tour, 0 unticked `docs/polish.md` lines), `textcover.py` (**16,911/16,911**
     strings shown, 0 waived, 0 failing via `tools/qa/cover.py`), `tools/qa/inkbox_check.py` (all 5 centred boxes
     verified: `speaker`, `system`, `system_x6`, `torture12`, `mg_prize_confirm`), and verified stress saves
@@ -67,16 +77,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** phase 9. Write `tools/release.py` (from `$SKILL/assets/release.py`), run agent playtesters across every
-  chapter on the release candidate (`references/emulator-qa.md` §Agent playtest), fix or rule every report line in
-  `docs/bugs.md`, run `--passes 2` final visual-QA check if the RC changes, add base ROM hashes to `README.md`, and
-  build + verify the release zip (never run `gh release create`).
+- **Next:** nothing is left to do before a release. Publishing (making the repo public, `gh release create`) is the user's decision.
+  After that: player reports, as in AGENTS.md.
 - **Open bugs:** none.
-- **Not checked yet:** these redrawn pictures were verified offline (`gfx.py render`, `insert_check.py`) rather than
-  triggered live in the emulator: slot machine quiz (320), lit bonus lamp (311.26), slot guide (149-151), saving
-  notice (152), demo cut-ins (763-917) and 351; cooking coach (235), success/failure cut-ins (238.29-30, 338, 382),
-  longest dish names (296, 297); minigame help pages (`bk` 435-439). Also a real microphone cheer or voice prompt
-  (their boxes were opened by the debug tool), the result box of the puzzle and spot-the-difference games (same code
-  and position as the two that were shot), Phase 9 agent playthroughs, and real DS hardware.
-- **Waiting on the user:** nothing blocks. Good to know: decision D9 was made by the agent, not by you: lines that sexualise the
-  school-age cast are harmless comedy in this version. The list is in adapted-lines.md.
+- **Not checked:** a real microphone (cheering and voice prompts were counted as won, or opened with the debug tool) and a real DS.
+  The slot machine's rare cut-in pictures (763-917) were checked as drawings only.
+- **Waiting on the user:** nothing blocks. Good to know, both decided by the agent and not by you (`docs/decisions.md`):
+  - D9: lines that sexualise the school-age cast are harmless comedy in this version. The list is in adapted-lines.md.
+  - D10: the credits movie is in English, but the original game never plays it, and neither does this version.

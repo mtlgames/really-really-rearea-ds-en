@@ -67,8 +67,10 @@ end
 
 -- true when the run ends here
 local function look_ahead(p, n)
+  local given = {}       -- keywords the script hands out before the zone
   for at = p, p + 0xffe, 2 do
     local op = word(at)
+    if op == 0xff73 then given[word(at + 2)] = true end
     if PARTS and op == 0xff70 and word(at + 4) == WAIT and word(at + 6) == 0xffff and word(at + 8) == WAIT then
       wipe(at, 4)
       L.log(string.format("PART %08x frame %d", at, n))
@@ -84,7 +86,7 @@ local function look_ahead(p, n)
         wipe(at, words)
         if SOLVE then memory.writeword(at, GOTO) memory.writeword(at + 2, won) end
         L.log(string.format("SKIP %08x frame %d", at, n))
-      elseif not owned(word(at + 6)) then     -- its keyword is found in another memory: back to the map, as "Leave Zone" does
+      elseif not (owned(word(at + 6)) or given[word(at + 6)]) then    -- its keyword is found in another memory: back to the map, as "Leave Zone" does
         local lost = word(at + 12)
         L.log(string.format("LEAVE zone %d, keyword %d not found yet, frame %d", word(at + 2), word(at + 6), n))
         wipe(at, words)

@@ -25,7 +25,8 @@ import insert
 ROOT = Path(__file__).resolve().parents[1]
 KNOWN = ROOT / "docs" / "jp_kept.txt"
 END, NL = 0xFFFF, 0xFFFE
-LONGEST = 400       # glyphs; the longest string in the dump has fewer
+NITRO_CODE = bytes.fromhex("2106c0de")     # ends the module parameters, after the code's end address and the SDK version
+LONGEST = 400      # glyphs; the longest string in the dump has fewer
 
 
 def is_japanese(ch: str) -> bool:
@@ -50,6 +51,15 @@ def script_strings(arm9: bytes, blob: bytes, glyphs):
                     continue                # numbers
                 words = words[1:]
             yield f"sc{b:03d}+{start:#x}", text_of(words[2:] if kind == "line" else words, glyphs)
+
+
+def without_code_end(arm9: bytes) -> bytes:
+    """The module parameters hold the end address of the compressed code. It moves with every build and can fall on a
+    number table that reads as kana: it is no pointer to a string."""
+    at = arm9.find(NITRO_CODE) - 8
+    if at < 0:
+        raise ValueError("no module parameters in the ARM9")
+    return arm9[:at] + bytes(4) + arm9[at + 4:]
 
 
 def pointed_strings(sections: list[tuple[str, int, bytes]], glyphs):
@@ -86,6 +96,7 @@ def main() -> int:
     glyphs |= {a | b << 8: letters[a] + letters[b] for a in letters for b in letters}
     main_code = rom.loadArm9().sections
     sections = [("arm9" if k == 0 else f"autoload{k}", s.ramAddress, bytes(s.data)) for k, s in enumerate(main_code)]
+    sections[0] = (*sections[0][:2], without_code_end(sections[0][2]))
     sections += [(f"overlay{n}", o.ramAddress, bytes(o.data)) for n, o in sorted(rom.loadArm9Overlays().items())]
     kept = set()
     if KNOWN.exists():

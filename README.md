@@ -16,7 +16,7 @@ helps most.
 | Story, choices, memory cards, keywords | English |
 | Menus, options, save screens, profiles, minigames | English |
 | Pictures with text (title menu, maps, day cards, blackboards, help pages, notices) | English |
-| Ending credits | English |
+| Ending credits movie | English, but the game never plays it: like the original, it returns to the title after the last chapter |
 | Game and company logos | Japanese, as in the original |
 | Voices and songs | Japanese, no subtitles for songs |
 
