@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed. `python -X utf8 tools/release.py --version 1.0 --force` proves it. The zip is
-  `release/` (not in git): patch and README only. Published 2026-12-24 as `v1.0` (D12). A later version again needs the user's word.
+- **Phase:** 9. Release: passed (`v1.0` published 2026-12-24, D12; `v1.1` published 2026-12-25, D14). On 2026-12-25, **D13 replaced D9** with a faithful
+  re-translation of all D9-adapted scenes, profiles, bios, titles, and minigame lines (944 entries across 127 story blocks +
+  `script/exe/`). All 36 story chapters re-reviewed (`ok`, 0 Critical/Important), ROM rebuilt (`build/rearea_en.nds`,
+  SHA-1 `ef9b91f1d43a23385044bd68c9e5a21902ed761d`), and `insert_check.py` + `cover.py` + `tour.py` + `qa_check.py` +
+  `release.py --version 1.1` verified. A later version again needs the user's word (D6, D14).
 - **Done:** phases 0 to 9.
   - Phase 9, release.
     - Agent playtesters played the menus, minigames and every chapter; their coverage of chapters 24 to 37 was partial. Every
@@ -52,13 +55,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
       school map labels, the five memory cards, the credits to "fin".
   - Phase 6, translation. `python -X utf8 tools/translate_check.py` proves it.
     - Text: all 16,911 lines in English (`script/`), no lint problems. Every batch went through the review agent, and so did
-      every one of the 36 chapters (numbered 03 to 38) as its text stands now: 33 without a Critical or Important finding,
-      3 with one finding kept on purpose (`docs/story/rulings.tsv`). The Minors are ruled on in `docs/polish.md`.
+      every one of the 36 chapters (numbered 03 to 38) as its text stands now after D13: all 36 `ok` without a Critical or
+      Important finding (`docs/story/verdicts.tsv`). The Minors are ruled on in `docs/polish.md`.
     - After any script edit the chapter's verdict is stale. In this order: `batches.py chapters --synopsis docs/synopsis.md`,
       `review.py story stale` (reviews what changed), fix or add a line to `docs/story/rulings.tsv`, `qa_gate.py init
       work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `verdicts.py docs/story/rulings.tsv`,
       `translate_check.py record`. Never write a verdict by hand. `work/` is not in git: a fresh clone reviews all 36.
-    - D9 lines (rewritten because the characters are minors): [adapted-lines.md](adapted-lines.md).
+    - Adapted lines (D9 superseded by D13): [adapted-lines.md](adapted-lines.md) (no dialogue or profile rows intentionally altered).
     - Graphics text: [re/graphics.tsv](re/graphics.tsv) lists every picture with Japanese; `gfx/<group>.tsv` redraws it,
       `tools/gfx.py render` shows it above the original. Notes: [re/graphics.md](re/graphics.md).
   - Phase 5, engine and marker build. Notes: [font-and-renderer.md](re/font-and-renderer.md).
@@ -77,13 +80,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** player reports, as in AGENTS.md. Most of `build/` and `work/` was cleaned after the release (the playable
-  build, saves, states, reviews and QA verdicts stay). `tools/qa_check.py` needs `tools/qa/cover.py` run again first.
+- **Next:** player reports, or building/publishing a new release version if the user asks (D6, D12).
 - **Human QA:** one session on 2026-12-24, about 2.5 minutes, no reports. It skipped through blocks 0 to 3, so it says little about
   the text. `tools/qa/human_text.lua` names the story line in each report (not menus, choices, speakers or minigames).
 - **Open bugs:** none.
 - **Not checked:** a real microphone (cheering and voice prompts were counted as won, or opened with the debug tool) and a real DS.
   The slot machine's rare cut-in pictures (763-917) were checked as drawings only.
-- **Waiting on the user:** nothing blocks. Good to know, both decided by the agent and not by you (`docs/decisions.md`):
-  - D9: lines that sexualise the school-age cast are harmless comedy in this version. The list is in adapted-lines.md.
-  - D10: the credits movie is in English, but the original game never plays it, and neither does this version.
+- **Waiting on the user:** nothing blocks. Good to know (`docs/decisions.md`):
+  - D10 (decided by the agent, not the user): the credits movie is in English, but the original game never plays it, and neither does this version.
+  - D13 (user decision, 2026-12-25): replaced D9; all dialogue, comedy gags, and character profiles are now translated faithfully.

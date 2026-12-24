@@ -710,7 +710,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "抜き取った布を開いて\\n凍りつく。この手の中で\\n広げられた柔らかな布地。\\nそれはもう……\\n誰がどう見たって……。\\n",
-   "en": "I unfolded the thing I'd pulled out, and froze. Soft, fluffy fabric, spread wide in my hands. And there on top of it, no matter who looked at it or how... were two ears.",
+   "en": "I unfolded the piece of cloth I'd pulled out, and froze. Soft fabric, spread out in my hands. No matter who looked at it, or from what angle, it was unmistakably...",
    "status": "done"
   },
   {
@@ -725,7 +725,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「な、なんか温いん\\n　ですけど、これ」\\n",
-   "en": "\"E-Er, this thing seems to have a tail.\"",
+   "en": "\"U-Um, this is still kind of warm, though...\"",
    "status": "done"
   },
   {
@@ -740,7 +740,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、あの……\\n　さっきシャワーを浴びて、\\n　その時に替えたばかり\\n　ですから……」\\n",
-   "en": "\"U-Um, those are... my pajamas... I only just put them in the wash this morning...\"",
+   "en": "\"N-No, um... I just took a shower a moment ago, and I only just changed...\"",
    "status": "done"
   },
   {
@@ -755,7 +755,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぬ、脱ぎたてみたいな\\n　もんですか……」\\n",
-   "en": "\"S-So these are what you'd call cat pajamas...\"",
+   "en": "\"S-So they're what you'd call freshly worn...?\"",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ぬ、脱ぎたてみたいな\\n　ものです……」\\n",
-   "en": "\"Th-They are what you'd call cat pajamas...\"",
+   "en": "\"Th-They're what you'd call freshly worn...\"",
    "status": "done"
   },
   {
@@ -950,7 +950,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、そうですよ……ね……\\n　私も稟くんの下着洗って\\n　るんですし……稟くんに\\n　だってその権利……」\\n",
-   "en": "\"Th-That's right... isn't it...? I wash your pajamas too, Rin-kun... so you have just as much right to...\"",
+   "en": "\"Th-That's right... isn't it...? I wash your underwear too, Rin-kun... so you have just as much right to...\"",
    "status": "done"
   },
   {
@@ -965,7 +965,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「そ、それに！\\n　稟くんだって男の子ですし\\n　そ、その……\\n　わ、私にもそういう\\n　知識ありますし……」\\n",
-   "en": "\"A-And besides! You're a boy, Rin-kun, so, um... I-I do know you might not just want to wash them, if you've ever wanted to be a kitty...\"",
+   "en": "\"A-And besides! You're a boy, Rin-kun, so, um... I-I do know about that sort of thing too...\"",
    "status": "done"
   },
   {
@@ -980,7 +980,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、ですから、\\n　その……私の…………で\\n　お役に立てるん\\n　でしたら……」\\n",
-   "en": "\"S-So, um... if my... kitty pajamas... can be of any use to you...\"",
+   "en": "\"S-So, um... if my... if mine can be of any use to you...\"",
    "status": "done"
   },
   {
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、あの……\\n　ど、どんなことに使っても\\n　構わないです……けど……\\n　わ、私のいないところで、\\n　その、お願い、しますね」\\n",
-   "en": "\"U-Um... y-you may meow in them as much as you like... but... p-please, um, do it when I'm not around, all right?\"",
+   "en": "\"U-Um... I-I don't mind what you use them for... but... p-please, um, do it when I'm not around, all right?\"",
    "status": "done"
   },
   {
@@ -1010,7 +1010,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いやいやいやいや\\n　待て待て待て待って下さい\\n　楓さんっ。ここここれは\\n　ちょっとした偶然からの\\n　少しばかり幸福に満ち\\n　溢れた突発事故だったり\\n　するわけでしてっ」\\n",
-   "en": "\"N-No, no, no, no, wait, wait, please wait, Kaede-san! Th-Th-This is just a sudden little accident that came about by pure chance and happens to be overflowing with fluffiness!\"",
+   "en": "\"N-No, no, no, no, wait, wait, please wait, Kaede-san! Th-Th-This is just a sudden little accident that came about by pure chance and happens to be slightly overflowing with bliss!\"",
    "status": "done"
   },
   {
@@ -1190,7 +1190,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嬉しかったでしょ？\\n　稟ちゃんだって\\n　男の子だもんね」\\n",
-   "en": "\"But it made you happy, didn't it? You're a boy too, after all, so of course you've got a soft spot for kitties, Rin-chan.\"",
+   "en": "\"But it made you happy, didn't it? You're a boy too, after all, Rin-chan.\"",
    "status": "done"
   },
   {
@@ -1220,7 +1220,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「すみません……\\n　私、そういうの疎くて……\\n　今まで考えた事とか\\n　なかったから……」\\n",
-   "en": "\"I'm sorry... I had no idea boys liked kitties so much... I'd never even thought about it before...\"",
+   "en": "\"I'm sorry... I'm really clueless about that sort of thing... I'd never even thought about it before...\"",
    "status": "done"
   },
   {
@@ -1235,7 +1235,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いい楓。\\n　人間には三大欲求っていう\\n　ものがあってね」\\n",
-   "en": "\"Listen, Kaede. Human beings have what we call the three basic needs: food, sleep and fluffy things.\"",
+   "en": "\"Listen, Kaede. Human beings have what we call the three basic desires, you see.\"",
    "status": "done"
   },
   {
@@ -1250,7 +1250,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「その欲求の中に\\n　破壊欲がないのが\\n　今心底恨めしいですよ」\\n",
-   "en": "\"Right now, I resent from the bottom of my heart that the need to destroy isn't one of them.\"",
+   "en": "\"Right now, I resent from the bottom of my heart that the desire to destroy isn't one of them.\"",
    "status": "done"
   },
   {
@@ -1385,7 +1385,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「それはまた意味深な\\n　回答で……。\\n　まあ、普通はやっぱり\\n　気にしちゃって\\n　無理よねえ、さすがに」\\n",
-   "en": "\"Now there's an answer that says a lot... Well, even if he did, normally you'd be way too embarrassed to keep them after that.\"",
+   "en": "\"Now there's a suggestive answer... Well, normally, you'd be way too self-conscious to actually go through with it, right?\"",
    "status": "done"
   },
   {
@@ -1415,7 +1415,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「で、でも、せっかく\\n　稟くんが洗ってくれた\\n　下着ですからっ」\\n",
-   "en": "\"B-But Rin-kun went to all the trouble of washing those pajamas for me, so I wanted to keep them close!\"",
+   "en": "\"B-But Rin-kun went to all the trouble of washing my underwear for me!\"",
    "status": "done"
   },
   {
@@ -1505,7 +1505,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……楓、まさかとは\\n　思うけど……\\n　今身に着けて……？」\\n",
-   "en": "\"...Wait, Kaede, don't tell me... you actually brought them with you to school today...?\"",
+   "en": "\"...Wait, Kaede, don't tell me... you're wearing them right now...?\"",
    "status": "done"
   },
   {
@@ -1565,7 +1565,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「い、いえ、\\n　決してそんな、\\n　ことは……」\\n",
-   "en": "\"N-No, I'd certainly never... bring them to...\"",
+   "en": "\"N-No, it's certainly nothing like... that...\"",
    "status": "done"
   },
   {
@@ -1610,7 +1610,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "顔を赤らめると\\n視線をそらした。\\n",
-   "en": "...then hugged her school bag tight, turned red and looked away.",
+   "en": "...then turned red and looked away.",
    "status": "done"
   },
   {

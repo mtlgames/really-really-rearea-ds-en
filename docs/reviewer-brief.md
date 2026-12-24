@@ -19,9 +19,7 @@ Everything you need is in this prompt. Return the report as your final message; 
 
 Not errors:
 - False memories contradict the rest of the story on purpose.
-- Decision D9: the characters are school pupils, so lines that sexualise them were deliberately rewritten as harmless comedy. Do
-  not ask for the original meaning back, and do not describe it. Do report, as Important, a line that still sexualises a
-  character, or a rewritten line that no longer fits its neighbours.
+- Decision D13 (replacing D9): the Japanese DS script is translated faithfully without censoring romcom/ecchi gags or profile measurements. Report any leftover D9 rewrite/euphemism as Important.
 
 ## Report
 ### Issues

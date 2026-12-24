@@ -16,10 +16,7 @@ your final message.
 - Voice: each character sounds like the same person all chapter and matches their style-reference row. Name the line where a
   voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
-- Accuracy only where a line breaks one of the above.
-- Decision D9: the characters are school pupils, so lines that sexualise them were deliberately rewritten as harmless comedy. Do
-  not ask for the original back, and do not describe it. Do report a line that still sexualises a character, or a rewritten line
-  that breaks the scene around it.
+- Accuracy: report any line that drifts from the Japanese meaning, omits details, or carries leftover D9 bowdlerization (D13 replaced D9: the DS script is translated faithfully without censoring romcom/ecchi gags).
 
 ## Report
 ### Issues

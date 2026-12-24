@@ -1235,7 +1235,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「お風呂にですか？」\\n",
-   "en": "\"Matching twin tails, you say?\"",
+   "en": "\"Into the bath, you say?\"",
    "status": "done"
   },
   {
@@ -1250,7 +1250,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。一緒に入るん\\n　だって大騒ぎでした」\\n",
-   "en": "\"Yes. She made such a fuss about wanting to wear them together.\"",
+   "en": "\"Yes. She made such a fuss about wanting to get in together.\"",
    "status": "done"
   },
   {
@@ -1280,7 +1280,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、いえ違うんです。\\n　リムちゃんが入ろうとした\\n　のは私じゃなくて……」\\n",
-   "en": "\"Oh, no, that's not it. The one whose hair Rim-chan wanted to put up wasn't me...\"",
+   "en": "\"Oh, no, that's not it. The one Rim-chan tried to get in with wasn't me...\"",
    "status": "done"
   },
   {
@@ -1295,7 +1295,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "困ったように笑いながら\\n楓が俺を見る。\\nまあなんというか、\\n厳密に言えば入ろうとした、\\nではないんだが……。\\n",
-   "en": "Kaede looked at me with a troubled smile. Well, how shall I put it? Strictly speaking, \"wanted to\" isn't quite the right way to say it...",
+   "en": "Kaede looked at me with a troubled smile. Well, how shall I put it? Strictly speaking, \"tried to get in\" isn't quite accurate...",
    "status": "done"
   },
   {
@@ -1325,7 +1325,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「はい。今お風呂に\\n　誰か入ってるのか\\n　聞かれたので、稟くん\\n　がって答えたら……」\\n",
-   "en": "\"Yes. She came looking for someone to practice on, and when I mentioned that Rin-kun was taking a nap...\"",
+   "en": "\"Yes. She asked me if anyone was in the bath right now, so when I told her it was Rin-kun...\"",
    "status": "done"
   },
   {
@@ -1400,7 +1400,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「土見くん的には、\\n　なんで取り押さえちゃった\\n　んだろうなあ、とか思って\\n　るんじゃない？\\n　かな〜り残念だったで\\n　しょう」\\n",
-   "en": "\"I bet Tsuchimi-kun's sitting there thinking, 'Aw, why'd you have to stop her? I wanted to match with Rim-chan!' You must've been sooo disappointed, huh?\"",
+   "en": "\"I bet Tsuchimi-kun's sitting there thinking, 'Aw, why'd you have to hold her back?' You must've been sooo disappointed, huh?\"",
    "status": "done"
   },
   {
@@ -1460,7 +1460,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「は、入ったんですか、\\n　稟さま！？」\\n",
-   "en": "\"Y-You wore them, Rin-sama!?\"",
+   "en": "\"Y-You bathed together, Rin-sama!?\"",
    "status": "done"
   },
   {
@@ -1475,7 +1475,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「私も、私も稟くんと\\n　入りたいー！！」\\n",
-   "en": "\"Me too! I wanna wear matching twin tails with Rin-kun, tooo!!\"",
+   "en": "\"Me too! I wanna take a bath with Rin-kun, tooo!!\"",
    "status": "done"
   },
   {
@@ -1520,7 +1520,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「プリムラちゃんのっ、\\n　あのっ、麻弓よりも更に\\n　薄いだろう芸術的な胸も\\n　見たのかいっ！」\\n",
-   "en": "\"So you let dear Primula-chan give you those, ah, artistic twin tails, then!? Surely even stubbier than anything Mayumi could manage!?\"",
+   "en": "\"Did you see dear Primula-chan's—that artistic chest of hers, surely even flatter than Mayumi's!?\"",
    "status": "done"
   },
   {
@@ -1535,7 +1535,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、確かに小さかった\\n　けど見て分かるくらいの\\n　膨らみはあったし、間違い\\n　なく麻弓よりは……」\\n",
-   "en": "\"Well, sure, my hair was short, but somehow there was enough to make proper little twin tails—honestly better than Mayumi's...\"",
+   "en": "\"Well, sure, they were small, but there was definitely enough of a curve to see—certainly more than Mayumi has...\"",
    "status": "done"
   },
   {
@@ -1550,7 +1550,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「しっかり\\n　見てるじゃない……」\\n",
-   "en": "\"You looked closely enough in the mirror to compare them to mine...\"",
+   "en": "\"So you really did get a good look...\"",
    "status": "done"
   },
   {
@@ -1565,7 +1565,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「いや、その……\\n　さ、さすがにそこが\\n　限界だぞ？\\n　それ以上は本当に……」\\n",
-   "en": "\"No, I mean... Th-That was as far as it went, okay? I drew the line at frilly ribbons, I swear...\"",
+   "en": "\"No, I mean... Th-That's as far as I saw, okay? Anything beyond that, really...\"",
    "status": "done"
   },
   {
@@ -1580,7 +1580,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「り、稟さまが見たいと\\n　望んでくださるのなら」\\n",
-   "en": "\"I-If you like twin tails that much, Rin-sama, then I would gladly wear them for you...\"",
+   "en": "\"I-If you ever wished to see mine, Rin-sama...\"",
    "status": "done"
   },
   {
@@ -1595,7 +1595,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「うう〜、さすがに\\n　リンちゃんには\\n　勝てないのです……」\\n",
-   "en": "\"Uuu, when it comes to long, pretty hair, I just can't beat Lin-chan...\"",
+   "en": "\"Uuu, I really can't beat Lin-chan...\"",
    "status": "done"
   },
   {
@@ -1610,7 +1610,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……小さいか大きいか、\\n　はっきりした方がいいんで\\n　しょうか……\\n　こんな中途半端より……」\\n",
-   "en": "\"...I wonder if I ought to make up my mind and have it either short or long... rather than this in-between length...\"",
+   "en": "\"...I wonder if it would be better to be clearly small or clearly big... rather than stuck in between like this...\"",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言いながら、自らの胸を\\n確認する女性陣。いや、\\nそれはいいから、君達っ。\\n",
-   "en": "So saying, the girls all began inspecting their own hair. No, never mind that, all of you!",
+   "en": "So saying, the girls all began checking their own chests. No, never mind that, all of you!",
    "status": "done"
   },
   {

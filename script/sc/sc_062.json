@@ -65,7 +65,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "なんだろう、\\n楓にしては珍しい、\\n妙に慌てた声だ。\\n確か今日は休みのはずで、\\nだから昨夜だって……。\\n",
-   "en": "What could it be? She sounded oddly flustered, which was rare for Kaede. I was pretty sure today was a day off, and that's why last night I stayed up so late...",
+   "en": "What could it be? She sounded oddly flustered, which was rare for Kaede. I was pretty sure today was a day off, and that's why last night...",
    "status": "done"
   },
   {
@@ -95,7 +95,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "腕を伸ばし、\\n隣にあるはずの柔らかな\\n感触を確かめようとする。\\nけれどそこにあったのは、\\nベッドの固い感触だけ。\\n",
-   "en": "I stretched out an arm, feeling for the soft blanket I must have kicked aside. All I found there was the hard mattress.",
+   "en": "I stretched out an arm, reaching for the softness that should have been right beside me. All I found there was the hard feel of the bed.",
    "status": "done"
   },
   {
@@ -170,7 +170,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "そこをすかさず樹の奴が、\\nこの夏も一センチたりとも\\n増えなかった胸に対する\\n弔い合戦だってね、\\nとか突っ込んでいたような\\n気もする……。\\n",
-   "en": "I also seemed to recall Itsuki instantly chiming in that it was a memorial battle for Mayumi's height, which hadn't grown a single centimeter all summer...",
+   "en": "I also seemed to recall Itsuki instantly chiming in that it was a memorial battle for her chest, which hadn't grown a single centimeter all summer...",
    "status": "done"
   },
   {
@@ -215,7 +215,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "寝ぼけ眼で枕元の目覚ましを\\n掴み、確認。\\n既にオフになってるそれは、\\n楓が起きた時にでも\\n止めていったものだろう。\\nそして時間は……。\\n",
-   "en": "Bleary-eyed, I grabbed the alarm clock by my pillow and checked it. It was already switched off. Kaede must have done that when she came in. And the time was...",
+   "en": "Bleary-eyed, I grabbed the alarm clock by my pillow and checked it. It was already switched off. Kaede must have turned it off when she got up. And the time was...",
    "status": "done"
   },
   {
@@ -455,7 +455,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "あの大きく開いた背中。\\nエプロンの向こうにあるべき\\nものが……ない。\\n",
-   "en": "That hood with its two round ears. Under the apron, where her everyday clothes should have been... there was a bear.",
+   "en": "That wide-open back. Under the apron, what should have been there... wasn't.",
    "status": "done"
   },
   {
@@ -500,7 +500,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "裸エプロン。\\n耳にする単語ではあっても、\\n現実に生きていて目にする\\n機会が全くなさそうな……\\nまさにファンタジーと\\n言える光景。\\n",
-   "en": "Bear pajamas under an apron. It's not a combination you'd ever expect to see even once in your life... A sight that could only be called a fantasy.",
+   "en": "A naked apron. You hear the phrase thrown around, sure, but it's not something you'd ever expect to actually witness in real life... A sight that could only be called a fantasy.",
    "status": "done"
   },
   {
@@ -515,7 +515,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "それが目の前に展開された\\nとき、俺は語るべき言葉を\\n失って立ち尽くすしか\\nなかった。\\n",
-   "en": "Now that it was unfolding right before my eyes, stubby tail and all, I could only stand there, completely lost for words.",
+   "en": "Now that it was unfolding right before my eyes, I could only stand there, completely lost for words.",
    "status": "done"
   },
   {
@@ -620,7 +620,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「普段通りに起きた\\n　つもりだったんですけど、\\n　時計を見てみたらかなり\\n　ギリギリで驚いて\\n　しまって、それでベッド\\n　から降りたところで……」\\n",
-   "en": "\"I thought I'd gotten up the same as always, but when I looked at the clock, I was shocked at how little time there was, so I got out of bed and went to check on you, and...\"",
+   "en": "\"I thought I'd gotten up the same as always, but when I looked at the clock, I was shocked at how little time we had, so I got out of bed, and right then...\"",
    "status": "done"
   },
   {
@@ -770,7 +770,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "言われるがままに自分を\\n見直す楓。そうだ……楓、\\n忘れちゃったんだよ。\\n服を着るって言う\\nプロセスを。\\n",
-   "en": "Kaede looked herself over as she'd been told. That's right... You forgot, Kaede. You put your pajamas back on, and forgot the entire process known as getting dressed.",
+   "en": "Kaede looked herself over as she'd been told. That's right... You forgot, Kaede. You forgot the entire process known as getting dressed.",
    "status": "done"
   },
   {
@@ -830,7 +830,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だからまあ、\\n　早く着替えてきてくれ。\\n　マジメに目のやり場に\\n　困る……」\\n",
-   "en": "\"So, well, please go and get changed, quickly. I seriously can't keep a straight face...\"",
+   "en": "\"So, well, please go get dressed, quickly. I seriously don't know where to look...\"",
    "status": "done"
   },
   {
@@ -845,7 +845,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「正直、目が離れなく\\n　なりそうだ。\\n　いや、もう離そうとしても\\n　無理だ。凝固した」\\n",
-   "en": "\"To be honest, I'm close to not being able to look away from those ears. No, it's already too late, I couldn't if I tried. My eyes have frozen solid.\"",
+   "en": "\"To be honest, I'm about to lose the ability to look away. No, it's already too late—I couldn't if I tried. My eyes have frozen solid.\"",
    "status": "done"
   },
   {
@@ -875,7 +875,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「自分で言うのも\\n　なんだが男は狼だ。\\n　至急着替えを命じるぞ、\\n　楓二等兵！」\\n",
-   "en": "\"If you go to the picnic like that, somebody is going to call animal control. I order you to get changed on the double, Private Kaede!\"",
+   "en": "\"I hate to say it myself, but men are wolves. I order you to go get dressed on the double, Private Kaede!\"",
    "status": "done"
   },
   {
@@ -905,7 +905,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ビシイッ、と扉を思い切り\\n指差し命令口調で言い切った\\n俺の言葉に、楓は大慌てで\\nキッチンを飛び出して\\n行った。\\n",
-   "en": "I thrust a finger at the door and gave the command in no uncertain terms, and Kaede went flying out of the kitchen in a panic, round ears flapping.",
+   "en": "I thrust a finger at the door and gave the command in no uncertain terms, and Kaede went flying out of the kitchen in a panic.",
    "status": "done"
   },
   {

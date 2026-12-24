@@ -1550,7 +1550,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「や、やっぱり\\n　似合ってませんか……？\\n　今はこういう、ご主人様に\\n　ご奉仕、みたいなのが\\n　喜ばれるって聞いて\\n　いたんですけど……」\\n",
-   "en": "\"S-So it really doesn't suit me...? I'd heard that nowadays people are happiest with this sort of thing, the devoted heroine who is always at your service...\"",
+   "en": "\"S-So it really doesn't suit me...? I'd heard that nowadays, this sort of 'serving your Master' thing is what makes people happiest...\"",
    "status": "done"
   },
   {
@@ -1580,7 +1580,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "楓はいつもご奉仕モードだと\\n思うが……そこに魔法少女の\\nテイストを加えると\\nああなってしまうのか。\\n",
-   "en": "If you ask me, Kaede is always in at-your-service mode... So that's what you get when you add a dash of magical girl.",
+   "en": "If you ask me, Kaede is always in full service mode... So that's what happens when you add a dash of magical girl.",
    "status": "done"
   },
   {
@@ -1625,7 +1625,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「嬉しくない、といえば\\n　ウソになる。\\n　けれどご奉仕してくれ、\\n　というのは人として\\n　どうか……そう思う俺が\\n　いないこともなくもない」\\n",
-   "en": "\"I'd be lying if I said I wasn't happy. But having somebody wait on you like that, as a human being, is a bit... well, it's not as if I couldn't say there isn't a part of me that thinks so.\"",
+   "en": "\"I'd be lying if I said I wasn't happy. But asking her to 'serve me' like that—as a human being, is that really okay...? Well, I can't say there isn't a part of me that wonders.\"",
    "status": "done"
   },
   {
@@ -2420,7 +2420,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "胸の無さなら世界に誇れる、\\n樹に並ぶバーベナ学園の\\n名物娘。日々を楽しく生きる\\nことが信条で、赤点と補習の\\n常習犯。課題提出率三割未満\\nは伊達じゃないっ！\\n",
-   "en": "Verbena's other local legend besides Itsuki, with a world-class lack of elegance. Her creed is to enjoy every day. A serial flunker and extra-lesson regular who really does hand in under 30% of her homework!",
+   "en": "Verbena's other local legend besides Itsuki, boasting a world-class flat chest. Her creed is to enjoy every day. A serial flunker and extra-lesson regular who really does hand in under 30% of her homework!",
    "status": "done"
   },
   {
@@ -2780,7 +2780,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あの……お二人の気持ちは\\n　よく分かったので両腕に\\n　抱きつくのはちょっと……\\n　や、柔らかいものが\\n　その……」\\n",
-   "en": "\"Um... I understand very well how you both feel, so if you could not hang off both my arms... m-my shoulders are starting to make a funny noise...\"",
+   "en": "\"Um... I understand very well how you both feel, so if you could not cling to both my arms... s-something soft is, um...\"",
    "status": "done"
   },
   {
@@ -2840,7 +2840,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「あ、亜沙先輩？\\n　あの、なにやら背中に\\n　嬉し恥ずかし的な\\n　感触が……」\\n",
-   "en": "\"A-Asa-senpai? Um, having you jump on my back is a great honor, but my spine seems to have some objections...\"",
+   "en": "\"A-Asa-senpai? Um, there's a rather delightfully embarrassing sensation against my back...\"",
    "status": "done"
   },
   {
@@ -2900,7 +2900,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……稟、ペタンコでも\\n　押し付けて楽しい……？」\\n",
-   "en": "\"...Rin. I am tiny. Safe to jump on you...?\"",
+   "en": "\"...Rin. Even flat... is it fun if I press against you...?\"",
    "status": "done"
   },
   {
@@ -2915,7 +2915,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「……自分の身体を\\n　大事にしなさい、\\n　プリムラ」\\n",
-   "en": "\"...Don't jump onto the pile, Primula. You'll hurt yourself.\"",
+   "en": "\"...You need to treasure your own body more, Primula.\"",
    "status": "done"
   },
   {
@@ -2930,7 +2930,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "今にも抱きついてきそうな\\nプリムラの頭を撫でて\\nなだめると、なんとか\\n分かってくれたようだった。\\n",
-   "en": "Primula looked ready to jump on me at any moment. I patted her head to calm her down, and somehow she seemed to understand.",
+   "en": "Primula looked ready to hug me at any moment. I patted her head to calm her down, and somehow she seemed to understand.",
    "status": "done"
   },
   {

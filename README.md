@@ -20,7 +20,7 @@ helps most.
 | Game and company logos | Japanese, as in the original |
 | Voices and songs | Japanese, no subtitles for songs |
 
-Lines that sexualised the school-age cast were rewritten: [docs/adapted-lines.md](docs/adapted-lines.md) lists them.
+The dialogue, profiles, and minigames are translated faithfully to the Japanese DS script (see [docs/adapted-lines.md](docs/adapted-lines.md) for credit romanization notes).
 
 Known issues: see [Issues](../../issues) and [docs/bugs.md](docs/bugs.md). Tested in the DeSmuME emulator only, not on a
 real DS.
@@ -85,4 +85,4 @@ Tools and English translation: MIT. The original Japanese text in `script/` is K
 the translation can be checked against it. Really? Really! ReaRea DS is (c) Kadokawa; this project is not affiliated with them.
 Do not share patched ROMs.
 
-The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
+The translation was made with extensive AI assistance (Claude by Anthropic and Gemini by Google). Corrections are very welcome.

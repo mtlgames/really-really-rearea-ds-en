@@ -3029,3 +3029,71 @@ Minor points from the reviews. Tick each one when it is fixed or judged fine as 
 - [x] `mg_result_c_002` - New prizes added - keeps dialogue quotes from Japanese UI brackets, unlike `mg_result_c_000` - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
 - [x] `mg_result_d_001` - New features added to minigames - keeps dialogue quotes from Japanese UI brackets, unlike `mg_result_d_000` - suggested EN: New features have been added to the minigames. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
 - [x] `mg_result_d_002` - New prizes added - keeps dialogue quotes from Japanese UI brackets, unlike `mg_result_d_000` - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 04_the_experiment_and_the_memory_world, last review
+- [x] sc002_0078 - Kaede? starts explaining that otherwise the confused memories will absorb her, cutting off mid-word - `absorb m...` reads like a typo for `me...` rather than a sudden self-interruption - suggested EN: "Well, if I'm not, the confused part of the memories will absorb m—" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 07_k3_appears, last review
+- [x] sc014_0028 - Rin prays to Momiji in heaven that Kaede's wild streak (暴走) is starting to enter dangerous territory (危険な領域) after she offers to play strip mahjong at home - "Kaede's enthusiasm has been getting a little out of hand" slightly softens the punch of 暴走 / 危険な領域 - suggested EN: Momiji-san up in heaven, are you watching over us? I think Kaede going off the rails is starting to cross into dangerous territory lately. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 08_sakura_again_and_primula_in_summer, last review
+- [x] sc021_0131 - Primula says 「大丈夫……白玉も黒玉も一緒」 in response to Rin telling her to sleep well - "It's fine..." reads slightly dismissive in English and uses a contraction unusual for Primula's sparse voice, when she means she'll sleep fine because Shiratama and Kurotama are with her - suggested EN: "I will be fine... Shiratama and Kurotama are with me." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 09_the_kitten, last review
+- [x] sc023_0152 - Kaede says Asa loves having fun with everyone - "making fun for everyone" is unidiomatic English even as a setup for the wordplay in sc023_0153 - suggested EN: "Well, Asa-senpai does love making things fun for everyone." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc023_0153 - Rin corrects her: Asa loves playing WITH everyone (as toys) - pairs with sc023_0152 if tightened from "one little word off" - suggested EN: "That's a little off, Kaede. What she loves is making fun OF everyone." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 11_after_the_hatred_and_the_first_meeting, last review
+- [x] sc038_0049 - Rin asks if the warm underwear is freshly taken off (脱ぎたて) - "freshly worn" is slightly awkward and softens the "just took them off" punch of 脱ぎたて - suggested EN: "S-So they're what you'd call freshly taken off...?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc038_0050 - Kaede shyly repeats that they are freshly taken off (脱ぎたて) - echoes sc038_0049 - suggested EN: "Th-They're what you'd call freshly taken off..." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 12_the_princesses_transfer_in, last review
+- [x] sc045_0019 - Nerine rubs her cheek against Rin while clinging to his arm - `俺に頬を擦り寄せる` rendered as "against mine" implies cheek-to-cheek despite petite Nerine clinging to his arm - suggested EN: Nerine rubbed her cheek against me with a smile that looked ready to melt. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc046_0021 - Kaede asks Hanashoubu-sensei if they can check on Nadeshiko in the infirmary - `先生` is rendered as "sir" rather than "Sensei", inconsistent with the glossary honorific rule and every other teacher address in the chapter - suggested EN: "Um, Sensei? Would it be all right to go to the infirmary and see how she's doing...?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 13_nadeshiko_s_lesson_asa_s_summer, last review
+- [x] sc055_0020 - Rin says accompanying Nadeshiko on shopping is a high hurdle for him - "Going along on your shopping" is slightly unnatural English phrasing - suggested EN: "Going along on your shopping trips is a pretty high hurdle for me, though, Sensei... I'll study up with some women's magazines first." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc056_0027 - Nadeshiko says it is the first time she has ever felt happy being called a beauty - "I didn't think being called that would actually make me this happy..." slightly softens the JP contrast that she has been called beautiful before but never felt happy about it until Rin said it - suggested EN: "That's a first... I've never actually felt happy being called that before..." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 14_the_kiss_and_the_picnic, last review
+- [x] sc065_0066 - Sage cheerfully remarks that if the kings stop breathing, then that is that - "that's all she wrote" sounds slightly too folksy/informal for Sage's cheerful-polite voice - suggested EN: "Weeell, if they do stop breathing, then they stop, and that's the end of that♪" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 15_the_promise_and_the_first_date, last review
+- [x] sc067_0032 - child Rin asks Mikio if Momiji's cooking drill is going to leave Kaede with emotional scars - "sir" sounds stiff/adult for elementary-school Rin speaking casually to Mikio, whereas narration uses "Mikio-san" (sc067_0006, sc070_0068) - suggested EN: "Isn't this what they call... emotional scars, Mikio-san...?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 17_sakura_s_confession, last review
+- [x] sc081_0047 - Rin's racing heartbeat sounds as clear as loud noise (`まるで騒音みたいに`) - "construction noise" adds an overly specific detail not in the Japanese - suggested EN: The beating of my racing heart sounded as loud and clear as a racket. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 19_the_koyo_festival_with_mayumi, last review
+- [x] sc094_0053 - Class 1-B shop subtitle `みんな腐ってなんかいない` (total negation parodying Kinpachi-sensei's "rotten oranges": "none of us are rotten") - "Not All of Us Are Rotten" turns Japanese total negation (`みんな〜ない`) into partial negation implying some of them are rotten - suggested EN: And with Ms. Beni's entrance, Class 1-B's costume rental shop for the day, "The Orange Tree: None of Us Are Rotten," was ready for business. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc095_0065 - Class 1-B shop subtitle `みんな腐ってなんかいない` repeated by Nadeshiko - same total-negation shift as sc094_0053 - suggested EN: "Hiii, welcome! Thank you for coming to Class 1-B's costume rental shop, 'The Orange Tree: None of Us Are Rotten'!" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 23_second_year_and_rin_s_confession, last review
+- [x] sc120_0055 - Kaede smiles softly with no hesitation or lingering regret in her voice - "Sure enough" implies Rin expected this reaction, clashing with "far more easily than I'd expected" in sc120_0054; JP 確かに here is emphatic ("truly / unmistakably") rather than "as expected" - suggested EN: She kept her soft smile the whole time, and in her voice there was no doubt, no pain, not even a hitch. There truly wasn't a trace of regret in it. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 28_kaede_s_birthday, last review
+- [x] sc149_0109 - Who will you share that "big moment" with? - Quotes Asa's phrase from sc149_0108 ("when the big moment comes") as `'moment'` rather than `'big moment'`. - suggested EN: "And who exactly are you planning to share that 'big moment' with?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 30_primula_arrives, last review
+- [x] sc163_0000 - Kaede, what is this? - Uses a contraction (`what's`) for true-version Primula, whereas her other lines in this chapter and Chapter 29 avoid contractions (e.g. `sc162_0048` "This, what is it...?"). - suggested EN: "...Kaede, what is this...?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc163_0045 - Don't know. - Uses a contraction (`Don't`) for uncontracted JP `……わからない`, whereas `sc156_0151` renders the same phrase as `"Do not know..."`. - suggested EN: "...Do not know." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] sc163_0067 - Rin... don't you want to? - Uses a contraction (`don't`) for true-version Primula's flat voice. - suggested EN: "Rin... do not want to?" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 31_three_houses, last review
+- [x] sc170_0111 - Asa tells Rin again to look at hers (her body/chest) if he's going to look - softens `ボクの` ("mine") to "me", slightly muting the direct callback to her identical joke in `sc170_0102` ("If you wanna look, look at mine!!") - suggested EN: "And hey, Rin-chan! I told you, if you're gonna look, look at mine!" - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 32_kaede_s_promise_and_the_awakening, last review
+- [x] sc177_0039 - Flashback quote of Kaede's `sc207_0027` ("the me inside you is definitely the real me") - `sc177_0038` matches `sc207_0026` verbatim, but `sc177_0039` uses "without a doubt" where `sc207_0027` uses "truly" (and "without a doubt" already appeared in `sc177_0038`) - suggested EN: 'Because the me who lives inside you, Rin-kun, is truly the real me, exactly as I am...' - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 34_endings, last review
+- [x] sc211_0049 - Primula asks Rin ("onii-chan") to escort Kaede ("Kaede-oneechan") - inconsistent capitalization of the two sibling forms of address in the same sentence ("Big brother" vs. "Big Sister Kaede") - suggested EN: "Big Brother, please escort Big Sister Kaede." - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+
+## 38_menus_profiles_and_minigames, last review
+- [x] mg_result_a_001 - JP "New features have been added to the minigames" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_a_000` omits them - suggested EN: New features have been added to the minigames. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_a_002 - JP "New prizes have been added" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_a_000` omits them - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_b_001 - JP "New features have been added to the minigames" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_b_000` omits them - suggested EN: New features have been added to the minigames. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_b_002 - JP "New prizes have been added" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_b_000` omits them - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_c_001 - JP "New features have been added to the minigames" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_c_000` omits them - suggested EN: New features have been added to the minigames. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_c_002 - JP "New prizes have been added" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_c_000` omits them - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_d_001 - JP "New features have been added to the minigames" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_d_000` omits them - suggested EN: New features have been added to the minigames. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed
+- [x] mg_result_d_002 - JP "New prizes have been added" - system unlock notice keeps literal quotation marks from Japanese brackets while `mg_result_d_000` omits them - suggested EN: New prizes have been added. - kept: read, a matter of taste or no real fault; left alone so that the text stays the one that was reviewed

@@ -47,7 +47,7 @@ Standing non-bugs, `ok`:
 - "Particularity" on the Save/Load top screen and "TYPE-OT" in Prize descriptions are the original game's own English;
 - choice bars in dialogue (`sc_000`, `sc_209`, `sc_238`) are left-aligned in the original game;
 - speaker labels of `sc007_0087` and `sc151_0012` match the original game;
-- in D9-adapted scenes (`docs/adapted-lines.md`), lines that originally sexualised school-age characters were intentionally adapted to harmless comedy;
+- under Decision D13 (replacing D9), scenes and profiles are translated faithfully to the Japanese DS script without censoring romcom/ecchi gags or omitting character measurements;
 - the original game's credits movie (`tour_jp` `credits`) freezes/blacks out after 48s due to a damaged frame in the retail ROM; the English credits movie plays cleanly to "fin";
 - "Shisa Salad" (297.4) and "Kare Hare Fuyukai" (297.50) are intentional verified readings of シーサーサラダ and カレハレフユカイ;
 - the yellow buttons along the bottom of the map ("Block A" to "Block D", "Leave the Memory World") are redrawn in other widths, and the "Block" ones sit further left than in Japanese, because "Leave the Memory World" beside them needs the room. Judge their lettering at full size: open the raw frame when the sheet is too small;

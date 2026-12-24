@@ -155,7 +155,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「楓、もう少し抑えろ！\\n　スカートめくれてるぞ！」\\n",
-   "en": "\"Kaede, slow down a little! Your bag's wide open, everything's falling out!\"",
+   "en": "\"Kaede, slow down a little! Your skirt's flying up!\"",
    "status": "done"
   },
   {
@@ -320,7 +320,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "再びダッシュで逃げ出した。\\n今度はちゃんと気にしている\\nのかスカートもめくれて\\nいない。\\n",
-   "en": "She broke into a run and fled again. She must have been minding it this time, because her bag was shut tight.",
+   "en": "She broke into a run and fled again. She must have been minding it this time, because her skirt wasn't flying up.",
    "status": "done"
   },
   {

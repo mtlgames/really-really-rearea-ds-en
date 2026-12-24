@@ -9,7 +9,7 @@ separates equal choices), and none of the Avoid forms.
 - Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
 - Credits: English.
 - Abbreviations: none. Full names and terms everywhere, prefer engine changes over shortening.
-- School-age characters are never sexualised (D9): such lines become harmless comedy, romance stays.
+- Faithful translation (D13, replacing D9): translate all dialogue, comedy gags, and character profiles faithfully to the Japanese DS script without censorship or rewriting.
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...' inside speech (a bare "..." in narration), ・・・ and …… -> ..., ！？ -> !?,
@@ -184,9 +184,9 @@ Fan club names: S3 = Suki Suki Sia-chan; P3 = Pretty Pretty Primula; Nerine's R3
 - ただ見ていただけ -> "You only watched" (127)
 - 俺様の胸の中にようこそ -> "Welcome to the great Itsuki's embrace♪"; 無念の海に沈め -> "Go sink into the sea of disgrace." (001-005; the
   胸/無念 pun is embrace/disgrace)
-- その大声は、俺たちの誇り / 叫ぶ限りついて行く (106, to Asa, then to Nadeshiko) -> "That big loud voice of yours is our pride!!" /
-  "As long as you keep on yelling, we'll follow you anywhere!!"
-- Kaede's slip at the contest (106) -> "I b-belong to Rin-kun!", corrected to "I've d-devoted my entire life to Rin-kun!"
+- その胸は俺達の誇りだー / その胸があるかぎり、俺たちはあんたについていくぜー (106, to Asa, then to Nadeshiko) -> "Those breasts are our pride!!" /
+  "As long as you have those breasts, we'll follow you anywhere!!"
+- Kaede's slip at the contest (106) -> "I'm R-Rin-kun's property!", corrected to "I've g-given everything to Rin-kun!"
 - 隙あり -> "Caught you off guard."
 - 身も心も稟くんに捧げましたからっ -> "I-I've already given Rin-kun my heart and soul!!" (010, quoted in 018; 身も心も = heart and soul)
 - 似合ってるよな、制服 -> "That uniform suits you." (009, 212, voice prompt)

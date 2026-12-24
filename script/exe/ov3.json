@@ -21,7 +21,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：芙蓉　楓\\n身長　　：１６２ｃｍ\\n３サイズ：８３／５９／８４\\n誕生日　：１１月１０日\\n趣味　　：家事全般\\n",
-   "en": "Name: Kaede Fuyou\\nHeight: 162 cm\\nBirthday: November 10\\nHobbies: All kinds of housework",
+   "en": "Name: Kaede Fuyou\\nHeight: 162 cm\\nMeasurements: 83/59/84\\nBirthday: November 10\\nHobbies: All kinds of housework",
    "status": "done"
   },
   {
@@ -57,7 +57,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：八重　桜\\n身長　　：１５８ｃｍ\\n３サイズ：８２／５８／８３\\n誕生日　：５月９日\\n趣味　　：ぬいぐるみ作り\\n",
-   "en": "Name: Sakura Yae\\nHeight: 158 cm\\nBirthday: May 9\\nHobbies: Making plush toys",
+   "en": "Name: Sakura Yae\\nHeight: 158 cm\\nMeasurements: 82/58/83\\nBirthday: May 9\\nHobbies: Making plush toys",
    "status": "done"
   },
   {
@@ -93,7 +93,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：時雨　亜沙\\n身長　　：１６３ｃｍ\\n３サイズ：８７／６０／８５\\n誕生日　：１０月２０日\\n趣味　　：ケーキ作り\\n",
-   "en": "Name: Asa Shigure\\nHeight: 163 cm\\nBirthday: October 20\\nHobbies: Baking cakes",
+   "en": "Name: Asa Shigure\\nHeight: 163 cm\\nMeasurements: 87/60/85\\nBirthday: October 20\\nHobbies: Baking cakes",
    "status": "done"
   },
   {
@@ -129,7 +129,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：プリムラ\\n身長　　：１５１ｃｍ\\n３サイズ：７８／５５／８０\\n誕生日　：１月２５日\\n趣味　　：ひなたぼっこ\\n",
-   "en": "Name: Primula\\nHeight: 151 cm\\nBirthday: January 25\\nHobbies: Basking in the sun",
+   "en": "Name: Primula\\nHeight: 151 cm\\nMeasurements: 78/55/80\\nBirthday: January 25\\nHobbies: Basking in the sun",
    "status": "done"
   },
   {
@@ -201,7 +201,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：麻弓＝タイム\\n身長　　：１６７ｃｍ\\n３サイズ：７７／５７／８２\\n誕生日　：１月１日\\n趣味　　：スクープ、散歩\\n",
-   "en": "Name: Mayumi Thyme\\nHeight: 167 cm\\nBirthday: January 1\\nHobbies: Chasing scoops, going for walks",
+   "en": "Name: Mayumi Thyme\\nHeight: 167 cm\\nMeasurements: 77/57/82\\nBirthday: January 1\\nHobbies: Chasing scoops, going for walks",
    "status": "done"
   },
   {
@@ -225,7 +225,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "大人しくしていれば美人で、\\nモデル並みのスタイルを持つ。\\n…が、胸はない。けれど胸を\\n張って生きるのが彼女の信条。\\n",
-   "en": "As long as she keeps quiet, she is a beauty with the poise of a model. ...Except that she never keeps quiet. Loud as she is, going through life with her head held high is her creed.",
+   "en": "As long as she keeps quiet, she is a beauty with a model's figure. ...Except she has no chest. Still, holding her chest high and living proudly is her creed.",
    "status": "done"
   },
   {
@@ -273,7 +273,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：リシアンサス\\n身長　　：１６０ｃｍ\\n３サイズ：８１／５８／８３\\n誕生日　：７月３０日\\n趣味　　：ニュース鑑賞\\n　　　　　家事、ハープ\\n",
-   "en": "Name: Lisianthus\\nHeight: 160 cm\\nBirthday: July 30\\nHobbies: Watching the news,\\nhousework, playing the harp",
+   "en": "Name: Lisianthus\\nHeight: 160 cm\\nMeasurements: 81/58/83\\nBirthday: July 30\\nHobbies: Watching the news,\\nhousework, playing the harp",
    "status": "done"
   },
   {
@@ -309,7 +309,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ネリネ\\n身長　　：１５４ｃｍ\\n３サイズ：８８／５９／８５\\n誕生日　：１０月１３日\\n趣味　　：手芸、裁縫、編み物\\n",
-   "en": "Name: Nerine\\nHeight: 154 cm\\nBirthday: October 13\\nHobbies: Handicrafts, sewing, knitting",
+   "en": "Name: Nerine\\nHeight: 154 cm\\nMeasurements: 88/59/85\\nBirthday: October 13\\nHobbies: Handicrafts, sewing, knitting",
    "status": "done"
   },
   {
@@ -345,7 +345,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：カレハ\\n身長　　：１５６ｃｍ\\n３サイズ：８２／５６／８３\\n誕生日　：９月１日\\n趣味　　：お菓子作り、妄想\\n",
-   "en": "Name: Kareha\\nHeight: 156 cm\\nBirthday: September 1\\nHobbies: Making sweets, daydreaming",
+   "en": "Name: Kareha\\nHeight: 156 cm\\nMeasurements: 82/56/83\\nBirthday: September 1\\nHobbies: Making sweets, daydreaming",
    "status": "done"
   },
   {
@@ -381,7 +381,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：時雨　亜麻\\n身長　　：１５８ｃｍ\\n３サイズ：８３／５５／８３\\n誕生日　：６月３日\\n趣味　　：お買い物、カラオケ\\n",
-   "en": "Name: Ama Shigure\\nHeight: 158 cm\\nBirthday: June 3\\nHobbies: Shopping, karaoke",
+   "en": "Name: Ama Shigure\\nHeight: 158 cm\\nMeasurements: 83/55/83\\nBirthday: June 3\\nHobbies: Shopping, karaoke",
    "status": "done"
   },
   {
@@ -417,7 +417,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：セージ\\n身長　　：１４６ｃｍ\\n３サイズ：７８／５６／７９\\n誕生日　：１２月１８日\\n趣味　　：仕事・石鹸作り\\n",
-   "en": "Name: Sage\\nHeight: 146 cm\\nBirthday: December 18\\nHobbies: Work, making soap",
+   "en": "Name: Sage\\nHeight: 146 cm\\nMeasurements: 78/56/79\\nBirthday: December 18\\nHobbies: Work, making soap",
    "status": "done"
   },
   {
@@ -441,7 +441,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "必殺の\\n「スピニングサンダーキック」\\nは、暴走する魔王と神王すら\\n一撃でしとめる威力を持つ。\\n家族を溺愛しているが、ネリネ\\nの胸には嫉妬の炎を燃やしてい\\nるらしい。\\n",
-   "en": "Her finishing move, the \"Spinning Thunder Kick,\" is strong enough to take down even a rampaging King of Devils and King of Gods in one blow. She dotes on her family, but it seems she burns with jealousy over how much taller Nerine is.",
+   "en": "Her finishing move, the \"Spinning Thunder Kick,\" is strong enough to take down even a rampaging King of Devils and King of Gods in one blow. She dotes on her family, though she seems to burn with jealousy over Nerine's bust.",
    "status": "done"
   },
   {
@@ -633,7 +633,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ツボミ\\n身長　　：１５２ｃｍ\\n３サイズ：７９／５４／８１\\n誕生日　：８月１１日\\n趣味　　：小説鑑賞・執筆\\n",
-   "en": "Name: Tsubomi\\nHeight: 152 cm\\nBirthday: August 11\\nHobbies: Reading and writing novels",
+   "en": "Name: Tsubomi\\nHeight: 152 cm\\nMeasurements: 79/54/81\\nBirthday: August 11\\nHobbies: Reading and writing novels",
    "status": "done"
   },
   {
@@ -669,7 +669,7 @@
    "speaker": "",
    "box": "omake_profile",
    "jp": "名前　　：ネリネ（赤）\\n身長　　：１５４ｃｍ\\n３サイズ：８８／５９／８５\\n誕生日　：１０月１３日\\n趣味　　：稟をからかうこと\\n",
-   "en": "Name: Nerine (Red)\\nHeight: 154 cm\\nBirthday: October 13\\nHobbies: Teasing Rin",
+   "en": "Name: Nerine (Red)\\nHeight: 154 cm\\nMeasurements: 88/59/85\\nBirthday: October 13\\nHobbies: Teasing Rin",
    "status": "done"
   },
   {

@@ -560,7 +560,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「今日泊まっていきなさい。\\n　それから、当然この意味\\n　分かってるわよね、\\n　以上っ！」\\n",
-   "en": "\"You're staying over tonight. And you do know I'm not taking no for an answer, right? That is all!\"",
+   "en": "\"You're staying over tonight. And of course you know what that means, right? That is all!\"",
    "status": "done"
   },
   {
@@ -575,7 +575,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……前言撤回。\\nやっぱり積極的な人なんだ\\nよな、亜沙先輩。\\n",
-   "en": "...I take that back. She really is a forceful person, Asa-senpai.",
+   "en": "...I take that back. She really is forward, Asa-senpai.",
    "status": "done"
   },
   {
@@ -710,7 +710,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "……でも、亜沙先輩\\n魅力的だしな……\\n一日ひとつ屋根の下で\\n耐えきれるだろうか。\\nいや、耐えてこそだ。\\n",
-   "en": "...But then, Asa-senpai is awfully charming... Can my heart hold out for a whole day under the same roof? No. Holding out is the whole point.",
+   "en": "...But then, Asa-senpai is awfully attractive... Can I really hold out for a whole day under the same roof? No. Holding out is the whole point.",
    "status": "done"
   },
   {
@@ -1010,7 +1010,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「なるほど……じゃあ、\\n　入っても大丈夫そう\\n　ですね」\\n",
-   "en": "\"I see... Then I guess I can go ahead and get the bath ready.\"",
+   "en": "\"I see... Then I guess it's fine if I take a bath.\"",
    "status": "done"
   },
   {
@@ -1085,7 +1085,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "身体を洗うためのスポンジを\\n借りて、泡立て始める。\\n全身をくまなく洗い、\\n髪を洗い……。\\n",
-   "en": "But first, a guest ought to earn his bath by scrubbing the tub. Sleeves rolled up, I borrow a sponge and start working up a lather. I scrub every last inch of it, the rim, the corners...",
+   "en": "I borrow a body sponge and start working up a lather. I wash myself from head to toe, then wash my hair...",
    "status": "done"
   },
   {
@@ -1145,7 +1145,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ちょっ……あ、亜沙先輩！\\n　いきなり開けるのは\\n　さすがに悪ふざけが……」\\n",
-   "en": "\"Wha—A-Asa-senpai! Don't you think bursting in here with a scrub brush is taking the joke a bit far...?\"",
+   "en": "\"Wha—A-Asa-senpai! Don't you think sliding the door open out of nowhere is taking the joke a bit far...?\"",
    "status": "done"
   },
   {
@@ -1160,7 +1160,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「だって、\\n　稟ちゃんと一緒に\\n　入りたいんだもん♪」\\n",
-   "en": "\"But I wanna do the scrubbing with you, Rin-chan♪\"",
+   "en": "\"But I wanna take a bath with you, Rin-chan♪\"",
    "status": "done"
   },
   {
@@ -1175,7 +1175,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "もしかしてもしかして、\\nと思っていたとおりの展開に\\nなり……俺は恐る恐る目を\\n開ける。まさにそのとき……\\n",
-   "en": "One foam fight later, I wipe the suds from my eyes and look around—both of us white from head to toe. At that very moment...",
+   "en": "Things have unfolded in the exact \"wait, could it really be...?\" way I'd imagined... I gingerly open my eyes. At that very moment...",
    "status": "done"
   },
   {
@@ -1385,7 +1385,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "が、こちらの期待とは\\n正に逆。出て行くどころか\\n鼻歌を歌いだす亜麻さん。\\nそれになにやらゴゾゴゾと\\n音がするのが非常に不気味。\\n",
-   "en": "But the exact opposite of what we're hoping for happens. Far from leaving, Ama-san starts to hum. And there's a rummaging sound along with it, which is extremely unsettling.",
+   "en": "But the exact opposite of what we're hoping for happens. Far from leaving, Ama-san starts to hum. And there's a rustling sound along with it, which is extremely unsettling.",
    "status": "done"
   },
   {
@@ -1475,7 +1475,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "亜麻さんは銭湯でもない\\nのに戦闘態勢だった。\\n",
-   "en": "The only thing in here to battle was bathtub grime, but Ama-san had come in full battle gear: rubber boots, swimming goggles, and a scrub brush in each hand.",
+   "en": "This wasn't even a public bath, yet Ama-san was stripped for battle.",
    "status": "done"
   },
   {
@@ -1535,7 +1535,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "な、なんといいますか……\\n世間の女性陣が羨ましがる\\nナイスなプロポーション\\nなんですが……肌とかも\\n凄く綺麗だし……。\\n",
-   "en": "H-How should I put this...? That's a brush stance that would make homemakers the world over green with envy... Even her goggles are polished to a gorgeous shine...",
+   "en": "H-How should I put this...? She has the kind of amazing figure that would make women the world over green with envy... And her skin is gorgeous too...",
    "status": "done"
   },
   {
@@ -1550,7 +1550,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「こ、こら稟ちゃん見るな！\\n　見ちゃダメー！！\\n　見たいならボクのを\\n　見てなさいーっ！！」\\n",
-   "en": "\"H-Hey, Rin-chan, don't look! No looking!! If you wanna admire somebody's scrubbing, admire mine!!\"",
+   "en": "\"H-Hey, Rin-chan, don't look! No looking!! If you wanna look, look at mine!!\"",
    "status": "done"
   },
   {
@@ -1640,7 +1640,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「えー、あーちゃんズルイ。\\n　ほら、親子三人で、\\n　洗いっこしよ」\\n",
-   "en": "\"Awww, no fair, Aa-chan. Come on, let's all scrub the tub together, one big happy family.\"",
+   "en": "\"Awww, no fair, Aa-chan. Come on, let's wash each other, the three of us, one big happy family.\"",
    "status": "done"
   },
   {
@@ -1655,7 +1655,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "いや、あの、\\nさすがにそれは……。\\n",
-   "en": "No, um, I really don't think there's room in here...",
+   "en": "No, um, that really is going too far...",
    "status": "done"
   },
   {
@@ -1685,7 +1685,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「って、こら稟ちゃん！\\n　だから見るならボクの\\n　見なさい！」\\n",
-   "en": "\"And hey, Rin-chan! I told you, if you're gonna watch somebody, watch me!\"",
+   "en": "\"And hey, Rin-chan! I told you, if you're gonna look, look at me!\"",
    "status": "done"
   },
   {

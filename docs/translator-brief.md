@@ -36,39 +36,13 @@ English, and report it as `RULE: id - why`; don't bend the English to please the
 - False memories sound wrong on purpose. Keep the contradiction.
 - Japanese leaves out subjects: check in the neighbouring lines who acts before writing he, she, I or you.
 
-## Content rule (decision D9)
-Nearly everyone is a school pupil, and Primula is childlike. Never write sexualised text about them. No bodies or underwear
-described to titillate, no groping, arousal, sexual innuendo, or implied sex, and no adult flirting with a pupil. Romance stays:
-confessions, holding hands, hugs, a plain kiss, blushing, jealousy, sharing an umbrella.
-Where the Japanese crosses that line, rewrite the line as harmless comedy with the same beat: a bone-crushing hug, a tickle
-attack, a pratfall, an embarrassing apron, a terrible pun, someone caught in cat pyjamas. Keep every plot fact, the speaker, and
-how the scene starts and ends, and make the neighbouring lines agree with the new version. Jokes about a flat chest become
-jokes about her charm or poise, or drop to plain bickering. In the `omake_profile` pages leave out the ３サイズ row for every
-pupil, Primula and Tsubomi (keep the joke answers of the men). Report each such line.
+## Content rule (decision D13, replacing D9)
+Translate the Japanese DS script faithfully into natural American English without censoring or substituting comedy gags, romantic/ecchi banter, or character profile measurements. Keep every plot fact, speaker, joke, and callback faithful to the Japanese original.
 
 ## Mistakes to avoid
 - "Rin-chan" is always the hero (稟ちゃん). Nerine's nickname リンちゃん is "Lin-chan".
 - Asa and Ama are female although they say ボク.
 - おじさん for a king or Mikio is not "uncle" or "old man" (glossary, Style rules).
-
-## Scenes already rewritten under D9 (retellings must agree)
-- 000: Kaede tripped and lay flat on her back, tied up in her own apron strings, a slipper on her head.
-- 002-007: Mayumi's running gag is "zero elegance": the false Mayumi of 005 overflows with elegance, the true one is an "all-natural
-  roughneck". Itsuki is punished with a wrestling hold.
-- 011: Rin's head landed in Nadeshiko's cloth bag, and he saw her bright red frilly apron with a giant smiling kitten.
-- 038: Rin pulled Kaede's fluffy cat pajamas (ears and tail) out of the laundry basket. 040: he popped open Sakura's apron clasp.
-- 058: Kaede's secret is a stash of mushy romance manga. 061: the changing room incident is a "Surprise Concert in the Changing Room"
-  (duckling pajamas, a hairbrush microphone). 062: she cooks in bear pajamas under her apron.
-- 020, 021: the shopping trip with Asa, Kareha and Ama is for Primula's pajamas (a black panther, tiger stripes, a light green frog that
-  also comes in Rin's size). Ama's shopping bag holds a secret stash of striped lollipops. 149 and 165 look back at this trip.
-- 025, 027: Primula's lap pillow is a plain nap; Rin holds her hand from a seat beside the bed.
-- 035: in the locker, Rin stands on Kaede's old gym shoes, a broom handle in his back; she only reties her ribbon at the mirror.
-- 046-056: the false memory of Rin and Nadeshiko is a doting teacher and her prize pupil: the accidental kiss is a head-butt, holding
-  hands is a tug-of-war over a shopping bag they then carry together.
-- 075: Rin walked in on Asa in fluffy cat pajamas; cat ears hit his face.
-- 106: the boys at the festival cheer Asa's (then Nadeshiko's) "big loud voice".
-- 113: Sakura sits on Rin's shoulders to rescue a kitten; when she turns round her school bag lands over his head with her
-  notebook of plush-toy poems open in front of him. In 115 she is still embarrassed that he may have read it.
 
 ## Consistency
 Never edit `glossary.md` or anything in `tools/`, `script/`, `docs/`. For a recurring name or term not in the glossary, pick a

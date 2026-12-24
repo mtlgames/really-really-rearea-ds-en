@@ -245,7 +245,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ううん、それは大丈夫。\\n　すぐにりんくんとお風呂\\n　入って温まったから」\\n",
-   "en": "\"Nuh-uh, that's not it. I got warm right away. I had my bath, and then Rin-kun and I had hot cocoa out of the same mug.\"",
+   "en": "\"Nuh-uh, that's not it. Rin-kun and I got right in the bath together and warmed up.\"",
    "status": "done"
   },
   {
@@ -275,7 +275,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ほう、稟くんとか。\\n　もうそんなところまで\\n　進展しているとは、\\n　我が娘ながら将来が\\n　楽しみだ」\\n",
-   "en": "\"Oho, with Rin-kun? To think you two have already gotten as far as sharing a mug! That's my daughter! I can't wait to see what the future holds for her.\"",
+   "en": "\"Oho, with Rin-kun? To think you two have already gotten that far! That's my daughter—I can't wait to see what the future holds for her.\"",
    "status": "done"
   },
   {
@@ -365,7 +365,7 @@
    "term": "fffb",
    "box": "narration",
    "jp": "ボクと楓がお風呂に\\n一緒に入ったことで、\\n何か嬉しいことが\\nあったらしい。\\n",
-   "en": "I guess there was something nice about Kaede and me sharing a mug.",
+   "en": "I guess there was something nice about Kaede and me taking a bath together.",
    "status": "done"
   },
   {
@@ -665,7 +665,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「くしゅんっ。\\n　一緒にご飯食べて、\\n　一緒にお風呂入って、\\n　一緒のお布団で眠ろうね」\\n",
-   "en": "\"Achoo! Let's eat together, and play together, and read picture books together until we fall asleep, okay?\"",
+   "en": "\"Achoo! Let's eat together, and take a bath together, and sleep in the same futon together, okay?\"",
    "status": "done"
   },
   {
@@ -995,7 +995,7 @@
    "term": "fffb",
    "box": "dialogue",
    "jp": "「ああ、そっちも\\n　大丈夫だよ。心配ない」\\n",
-   "en": "\"Ah, we don't need to bother them. There's nothing to worry about.\"",
+   "en": "\"Ah, they're fine, too. Nothing to worry about.\"",
    "status": "done"
   },
   {
