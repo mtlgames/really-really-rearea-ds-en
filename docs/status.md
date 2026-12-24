@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release: passed. `python -X utf8 tools/release.py --version 1.0 --force` proves it. The zip is
-  `release/` (not in git): patch and README only. Publishing it is the user's decision: never run `gh release create`.
+  `release/` (not in git): patch and README only. Published 2026-12-24 as `v1.0` (D12). A later version again needs the user's word.
 - **Done:** phases 0 to 9.
   - Phase 9, release.
     - Agent playtesters played the menus, minigames and every chapter; their coverage of chapters 24 to 37 was partial. Every
@@ -77,8 +77,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** nothing is left to do before a release. Publishing (making the repo public, `gh release create`) is the user's decision.
-  After that: player reports, as in AGENTS.md.
+- **Next:** player reports, as in AGENTS.md. `build/`, the emulator and most of `work/` were cleaned after the release: run the
+  "Fresh clone" fetches and `tools/build.py` first.
+- **Human QA:** one session on 2026-12-24, about 2.5 minutes, no reports. It skipped through blocks 0 to 3, so it says little about
+  the text. `tools/qa/human_text.lua` names the story line in each report (not menus, choices, speakers or minigames).
 - **Open bugs:** none.
 - **Not checked:** a real microphone (cheering and voice prompts were counted as won, or opened with the debug tool) and a real DS.
   The slot machine's rare cut-in pictures (763-917) were checked as drawings only.
