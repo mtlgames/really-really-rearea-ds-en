@@ -77,8 +77,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3, identity build and archive codecs: [rom-and-archives.md](re/rom-and-archives.md).
   - Phase 2, debug tool: `tools/debug/` (warps, string viewer, save editor), checked by `tools/debug_check.py`.
   - Phase 1, recon: [docs/re/](re/README.md).
-- **Next:** player reports, as in AGENTS.md. `build/`, the emulator and most of `work/` were cleaned after the release: run the
-  "Fresh clone" fetches and `tools/build.py` first.
+- **Next:** player reports, as in AGENTS.md. Most of `build/` and `work/` was cleaned after the release (the playable
+  build, saves, states, reviews and QA verdicts stay). `tools/qa_check.py` needs `tools/qa/cover.py` run again first.
 - **Human QA:** one session on 2026-12-24, about 2.5 minutes, no reports. It skipped through blocks 0 to 3, so it says little about
   the text. `tools/qa/human_text.lua` names the story line in each report (not menus, choices, speakers or minigames).
 - **Open bugs:** none.

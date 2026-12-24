@@ -1,7 +1,7 @@
 # Playtest findings
 
 Phase 9: agent playtesters played every chapter on the release candidate. One line per finding, ticked when fixed or ruled.
-`fixed` = changed in the build; `ruled` = stays, with the reason. The step names are folders in `work/playtest/` (not in git).
+`fixed` = changed in the build; `ruled` = stays, with the reason. The step names were folders in `work/playtest/`, deleted after release 1.0.
 
 ## Chapters 3 to 6
 - [x] A/ch03 0009, keywords menu: pale pink title on a pink check - ruled: the original's own colours; its palette for these plates has nothing darker, and we already use its darkest pink as the outline
